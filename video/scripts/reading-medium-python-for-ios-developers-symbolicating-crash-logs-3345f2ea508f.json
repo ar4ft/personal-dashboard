@@ -1,0 +1,19 @@
+{
+  "hook": "Turn crash addresses into readable symbols.",
+  "hookText": "Symbolicating crash logs with Python",
+  "beats": [
+    {
+      "say": "When an iOS app crashes, the log is full of raw memory addresses instead of function names.",
+      "visual": 0
+    },
+    {
+      "say": "This guide shows iOS developers how to use Python to symbolicate those crash logs.",
+      "visual": 0
+    },
+    {
+      "say": "The result is a crash report you can actually read, with function names instead of raw addresses.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

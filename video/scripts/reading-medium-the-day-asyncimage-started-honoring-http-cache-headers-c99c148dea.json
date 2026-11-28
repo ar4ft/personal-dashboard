@@ -1,0 +1,19 @@
+{
+  "hook": "AsyncImage finally respects your cache.",
+  "hookText": "AsyncImage honors cache headers",
+  "beats": [
+    {
+      "say": "SwiftUI's AsyncImage now honors HTTP cache headers, so repeated image loads can reuse what is already cached.",
+      "visual": 0
+    },
+    {
+      "say": "You can also pass a URLRequest, or your own URLSession, for finer control over how images are fetched.",
+      "visual": 0
+    },
+    {
+      "say": "That means less redundant downloading and more predictable image loading in SwiftUI apps.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

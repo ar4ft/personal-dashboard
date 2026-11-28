@@ -1,0 +1,19 @@
+{
+  "hook": "A real Linux kernel, running in your browser.",
+  "hookText": "Linux kernel in the browser",
+  "beats": [
+    {
+      "say": "Unkernel is a project that compiles a real Linux kernel to WebAssembly, so it can boot and run in a browser tab.",
+      "visual": 0
+    },
+    {
+      "say": "The page boots the kernel as a WebAssembly module, which is why it needs JavaScript enabled to work.",
+      "visual": 0
+    },
+    {
+      "say": "There is no virtual machine involved: the Linux kernel itself runs as WebAssembly, booting right on the page.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

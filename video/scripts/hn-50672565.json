@@ -1,0 +1,23 @@
+{
+  "hook": "Transformers, three times faster, same quality.",
+  "hookText": "DeepCrossAttention speeds up transformers",
+  "beats": [
+    {
+      "say": "Google's DeepCrossAttention lets each layer pick which earlier layers matter most, instead of treating them all equally.",
+      "visual": 0
+    },
+    {
+      "say": "That stops information from being diluted as it passes through dozens of layers, so models reach the same quality up to three times faster.",
+      "visual": 1,
+      "stat": "3",
+      "statLabel": "times faster to the same quality"
+    },
+    {
+      "say": "To reach a perplexity under 14, a standard transformer needed 42 layers, while the DeepCrossAttention model needed only 30.",
+      "visual": 2,
+      "stat": "30",
+      "statLabel": "layers instead of 42"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

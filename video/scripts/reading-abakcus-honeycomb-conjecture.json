@@ -1,0 +1,21 @@
+{
+  "hook": "Bees solved the cheapest wall in geometry.",
+  "hookText": "Why bees build hexagons",
+  "beats": [
+    {
+      "say": "Lift a frame from a beehive and every cell is six-sided, every wall the same thickness, every corner the same angle.",
+      "visual": 0
+    },
+    {
+      "say": "A Roman farmer wrote it down in 36 BC, and a mathematician proved it in 1999: the hexagon encloses the most space for the least wax.",
+      "visual": 1
+    },
+    {
+      "say": "For the same storage, squares need 7.5 percent more wax than hexagons, and triangles need 22.5 percent more.",
+      "visual": 2,
+      "stat": "7.5%",
+      "statLabel": "more wax for squares than hexagons"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

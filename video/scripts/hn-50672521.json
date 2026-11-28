@@ -1,0 +1,21 @@
+{
+  "hook": "Kubernetes, where every node is a browser tab.",
+  "hookText": "Kubernetes in browser tabs",
+  "beats": [
+    {
+      "say": "Tabernetes is a Kubernetes cluster whose nodes are browser tabs: open the page and your phone becomes a node.",
+      "visual": 0
+    },
+    {
+      "say": "The scheduler sends each tab a pod, and the pod's program runs on a Linux kernel booted inside the tab.",
+      "visual": 1
+    },
+    {
+      "say": "Close the tab and the node is gone, so Kubernetes starts the pod on someone else's tab, and the picture is split into 64 tiles for the nodes to render.",
+      "visual": 0,
+      "stat": "64",
+      "statLabel": "tiles in the demo picture"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
