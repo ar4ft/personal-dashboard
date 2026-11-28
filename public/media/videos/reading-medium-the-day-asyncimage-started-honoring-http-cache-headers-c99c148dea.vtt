@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.765
+AsyncImage finally
+
+00:00:01.576 --> 00:00:02.814
+respects your cache
+
+00:00:03.342 --> 00:00:04.922
+SwiftUI's AsyncImage
+
+00:00:04.734 --> 00:00:06.301
+now honors HTTP
+
+00:00:06.113 --> 00:00:07.021
+cache headers
+
+00:00:07.198 --> 00:00:08.389
+so repeated image
+
+00:00:08.200 --> 00:00:09.403
+loads can reuse
+
+00:00:09.215 --> 00:00:10.134
+what is already
+
+00:00:09.946 --> 00:00:10.712
+cached
+
+00:00:11.230 --> 00:00:12.031
+You can also
+
+00:00:11.843 --> 00:00:13.340
+pass a URLRequest
+
+00:00:13.376 --> 00:00:14.095
+or your own
+
+00:00:13.907 --> 00:00:15.652
+URLSession for finer
+
+00:00:15.463 --> 00:00:16.560
+control over how
+
+00:00:16.371 --> 00:00:17.680
+images are fetched
+
+00:00:18.206 --> 00:00:19.172
+That means less
+
+00:00:18.984 --> 00:00:20.222
+redundant downloading
+
+00:00:20.022 --> 00:00:21.283
+and more predictable
+
+00:00:21.095 --> 00:00:22.191
+image loading in
+
+00:00:22.003 --> 00:00:23.300
+SwiftUI apps
+
+00:00:23.838 --> 00:00:24.852
+Full story on
+
+00:00:24.663 --> 00:00:25.559
+the dashboard

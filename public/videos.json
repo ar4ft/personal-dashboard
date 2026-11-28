@@ -2,6 +2,247 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-honeycomb-conjecture",
+      "feedId": "reading:abakcus-honeycomb-conjecture",
+      "title": "The Honeycomb Conjecture: Why Bees Build Hexagons",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/honeycomb-conjecture",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9a9a07b9352d38305ba41ef8b0d86dcc31a6c9ec/reading-abakcus-honeycomb-conjecture.mp4",
+      "poster": "media/videos/reading-abakcus-honeycomb-conjecture.jpg",
+      "captions": "media/videos/reading-abakcus-honeycomb-conjecture.vtt",
+      "duration": 33.26,
+      "transcript": "Bees solved the cheapest wall in geometry. Lift a frame from a beehive and every cell is six-sided, every wall the same thickness, every corner the same angle. A Roman farmer wrote it down in 36 BC, and a mathematician proved it in 1999: the hexagon encloses the most space for the least wax. For the same storage, squares need 7.5 percent more wax than hexagons, and triangles need 22.5 percent more. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:26:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50662313",
+      "feedId": "hn:50662313",
+      "title": "Citroën Hydraulic System",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a23547fba1a8e981e9bb7e65eb86dab28621b2b7/hn-50662313.mp4",
+      "poster": "media/videos/hn-50662313.jpg",
+      "captions": "media/videos/hn-50662313.vtt",
+      "duration": 26.27,
+      "transcript": "The car that floated on hydraulics. Citroën's famous hydraulic system powered the DS and its successors, and this page explains in detail how it worked. The hydraulics handled the suspension, the steering and the braking, all from one high-pressure system. It is one of the most distinctive engineering ideas in car history, and the page walks through the whole system. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:25:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50667371",
+      "feedId": "hn:50667371",
+      "title": "Rayshader 1.0: Exit the Matrix",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2cfc6f7d0d4b5fcad4cac6d815e9c36119749665/hn-50667371.mp4",
+      "poster": "media/videos/hn-50667371.jpg",
+      "captions": "media/videos/hn-50667371.vtt",
+      "duration": 26.15,
+      "transcript": "Maps that leap off the page in 3D. Rayshader 1.0 is a major release of the tool for rendering maps and landscapes in two and three dimensions. The release is called Exit the Matrix, and its release post walks through everything that is new. The post includes code for loading Microsoft building footprints and rendering a scene, showing the new features in action. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:25:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-1a29e62d-b18d-4bad-937d-34f3eae0587a",
+      "feedId": "reading:ft-1a29e62d-b18d-4bad-937d-34f3eae0587a",
+      "title": "Can AI crack encryption?",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@43f2d2172cf75d6e1304b69bd51eaba270bf1f63/reading-ft-1a29e62d-b18d-4bad-937d-34f3eae0587a.mp4",
+      "poster": "media/videos/reading-ft-1a29e62d-b18d-4bad-937d-34f3eae0587a.jpg",
+      "captions": "media/videos/reading-ft-1a29e62d-b18d-4bad-937d-34f3eae0587a.vtt",
+      "duration": 34.63,
+      "transcript": "Encryption's next threat may be AI, not quantum. AI models are making mathematical discoveries so fast that experts now fear they could break the encryption guarding banking and commerce. Last week, an Anthropic researcher said he had used Claude to prove the Riemann hypothesis, a 167-year-old problem about prime numbers. The Bank of England governor says frontier AI firms are on the exponential part of the development curve, and the FT argues for faster security upgrades, not panic. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:24:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50672008",
+      "feedId": "hn:50672008",
+      "title": "9/UX: a Macintosh-inspired desktop for 9front",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://progrium.github.io/9ux/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3fa3e410d17c0d54c72590915510d35410af45ae/hn-50672008.mp4",
+      "poster": "media/videos/hn-50672008.jpg",
+      "captions": "media/videos/hn-50672008.vtt",
+      "duration": 34.05,
+      "transcript": "A classic Mac desktop, rebuilt the Plan 9 way. 9/UX brings the classic Mac desktop, with its spatial desktop and global menu bar, to 9front, the Plan 9 fork. It is not an emulator: rio and libdraw draw the screen, 9P exposes each app's interface as files, and native 9front programs stay first-class. The project is at version zero point one and under active development, with its design document setting out the acceptance criteria. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:24:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50672521",
+      "feedId": "hn:50672521",
+      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://tabernet.es/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@45361a3c0b7f9abc70a540a4e0101c40bc90f78f/hn-50672521.mp4",
+      "poster": "media/videos/hn-50672521.jpg",
+      "captions": "media/videos/hn-50672521.vtt",
+      "duration": 29.8,
+      "transcript": "Kubernetes, where every node is a browser tab. Tabernetes is a Kubernetes cluster whose nodes are browser tabs: open the page and your phone becomes a node. The scheduler sends each tab a pod, and the pod's program runs on a Linux kernel booted inside the tab. Close the tab and the node is gone, so Kubernetes starts the pod on someone else's tab, and the picture is split into 64 tiles for the nodes to render. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:23:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50672565",
+      "feedId": "hn:50672565",
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@720e54e7be5529c0064fc28349de0b9d114b8376/hn-50672565.mp4",
+      "poster": "media/videos/hn-50672565.jpg",
+      "captions": "media/videos/hn-50672565.vtt",
+      "duration": 32.49,
+      "transcript": "Transformers, three times faster, same quality. Google's DeepCrossAttention lets each layer pick which earlier layers matter most, instead of treating them all equally. That stops information from being diluted as it passes through dozens of layers, so models reach the same quality up to three times faster. To reach a perplexity under 14, a standard transformer needed 42 layers, while the DeepCrossAttention model needed only 30. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:22:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-mathematics-of-snowflakes",
+      "feedId": "reading:abakcus-mathematics-of-snowflakes",
+      "title": "The Mathematics of Snowflakes",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/mathematics-of-snowflakes",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9fc5972263caea2d0c83f8c3c7c43963d62d6044/reading-abakcus-mathematics-of-snowflakes.mp4",
+      "poster": "media/videos/reading-abakcus-mathematics-of-snowflakes.jpg",
+      "captions": "media/videos/reading-abakcus-mathematics-of-snowflakes.vtt",
+      "duration": 34.34,
+      "transcript": "Six sides, no two alike, seven numbers. Every snow crystal has six arms that match each other, while the crystal beside it is different, and explaining that took centuries. In 1611, Kepler asked why snow always falls as a six-cornered starlet, and Wilson Bentley photographed his first single crystal in 1885, aged 19. Bentley kept going for 46 winters and more than 5,000 plates, catching crystals on a black tray and moving them with a feather. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:22:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50674218",
+      "feedId": "hn:50674218",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://unkernel.dev",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a91ed16ccdcb9247a8f60a140b6cd97dcdc92ea5/hn-50674218.mp4",
+      "poster": "media/videos/hn-50674218.jpg",
+      "captions": "media/videos/hn-50674218.vtt",
+      "duration": 26.71,
+      "transcript": "A real Linux kernel, running in your browser. Unkernel is a project that compiles a real Linux kernel to WebAssembly, so it can boot and run in a browser tab. The page boots the kernel as a WebAssembly module, which is why it needs JavaScript enabled to work. There is no virtual machine involved: the Linux kernel itself runs as WebAssembly, booting right on the page. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:21:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50674452",
+      "feedId": "hn:50674452",
+      "title": "Knuth: Moratorium on Error Reports",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@15b54a4b6056591024a96ca4e4d8e8bad39d423c/hn-50674452.mp4",
+      "poster": "media/videos/hn-50674452.jpg",
+      "captions": "media/videos/hn-50674452.vtt",
+      "duration": 31.94,
+      "transcript": "Knuth is drowning in error reports. For more than fifty years, Donald Knuth welcomed reports of errors in his books, so he could correct them before new copies were printed. But language models made readers so productive that reports now arrive much faster than he can read them, and most recent ones are repeats. So he will not look at any error reports submitted after the twenty-fifth of November, twenty twenty-six, until he has posted updated lists of the known errors. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:20:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-f27646d1-d8f2-4592-8d0e-bcce6c6da061",
+      "feedId": "reading:ft-f27646d1-d8f2-4592-8d0e-bcce6c6da061",
+      "title": "The mathematicians living through an AI revolution",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f17811d306c2dd12a9d1f8f9ae973c958469407d/reading-ft-f27646d1-d8f2-4592-8d0e-bcce6c6da061.mp4",
+      "poster": "media/videos/reading-ft-f27646d1-d8f2-4592-8d0e-bcce6c6da061.jpg",
+      "captions": "media/videos/reading-ft-f27646d1-d8f2-4592-8d0e-bcce6c6da061.vtt",
+      "duration": 36.64,
+      "transcript": "Mathematicians watch AI prove their theorems. AI agents are now producing answers to problems that puzzled mathematicians for decades, raising questions about the future of human experts. This month, an Anthropic mathematician claimed an AI-enabled proof of the Riemann hypothesis, a 167-year-old problem about the distribution of primes. OpenAI unveiled hundreds of manuscripts claiming proofs, though experts said some contained errors, and one researcher admits nobody fully understands one proof even now. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:20:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-python-for-ios-developers-symbolicating-crash-logs-3345f2ea508f",
+      "feedId": "reading:medium-python-for-ios-developers-symbolicating-crash-logs-3345f2ea508f",
+      "title": "Python for iOS Developers: Symbolicating .crash Logs",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@1347/python-for-ios-developers-symbolicating-crash-logs-3345f2ea508f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bec11987a81ff270bec5b862c59c25a1ff4621b9/reading-medium-python-for-ios-developers-symbolicating-crash-logs-3345f2ea508f.mp4",
+      "poster": "media/videos/reading-medium-python-for-ios-developers-symbolicating-crash-logs-3345f2ea508f.jpg",
+      "captions": "media/videos/reading-medium-python-for-ios-developers-symbolicating-crash-logs-3345f2ea508f.vtt",
+      "duration": 24.09,
+      "transcript": "Turn crash addresses into readable symbols. When an iOS app crashes, the log is full of raw memory addresses instead of function names. This guide shows iOS developers how to use Python to symbolicate those crash logs. The result is a crash report you can actually read, with function names instead of raw addresses. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:19:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth",
+      "feedId": "reading:wired-swift-saw-the-secrets-of-space-before-falling-to-earth",
+      "title": "Swift Saw the Secrets of Space Before Falling to Earth",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f42a78ceef26dbaf19e637c5a82eb38c907f072e/reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth.mp4",
+      "poster": "media/videos/reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth.jpg",
+      "captions": "media/videos/reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth.vtt",
+      "duration": 37.58,
+      "transcript": "Twenty-two years watching the sky explode. Designed for a two-year mission, NASA's Neil Gehrels Swift Observatory flew for just under 22 years, watching gamma-ray bursts, the most powerful explosions in the universe. Launched in November 2004, it reentered the atmosphere on November 4 over North Sumatra, after its orbit fell below 275 kilometers. Its archive holds about 12 terabytes, including 22 years of brightness measurements and more than 1.5 million images, all publicly available. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:19:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-day-asyncimage-started-honoring-http-cache-headers-c99c148dea",
+      "feedId": "reading:medium-the-day-asyncimage-started-honoring-http-cache-headers-c99c148dead0",
+      "title": "The Day AsyncImage Started Honoring HTTP Cache Headers",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@iboudhayan/the-day-asyncimage-started-honoring-http-cache-headers-c99c148dead0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5b00ec280e189d397774d70a61c7726b102e7210/reading-medium-the-day-asyncimage-started-honoring-http-cache-headers-c99c148dea.mp4",
+      "poster": "media/videos/reading-medium-the-day-asyncimage-started-honoring-http-cache-headers-c99c148dea.jpg",
+      "captions": "media/videos/reading-medium-the-day-asyncimage-started-honoring-http-cache-headers-c99c148dea.vtt",
+      "duration": 26.59,
+      "transcript": "AsyncImage finally respects your cache. SwiftUI's AsyncImage now honors HTTP cache headers, so repeated image loads can reuse what is already cached. You can also pass a URLRequest, or your own URLSession, for finer control over how images are fetched. That means less redundant downloading and more predictable image loading in SwiftUI apps. Full story on the dashboard.",
+      "createdAt": "2026-11-28T13:18:49Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50657392",
       "feedId": "hn:50657392",
       "title": "First images of the impact of DART asteroid deflection experiment",

@@ -1,91 +1,82 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:01.942
+00:00:00.350 --> 00:00:01.835
+Transformers three
+
+00:00:01.647 --> 00:00:02.743
+times faster
+
+00:00:02.791 --> 00:00:03.864
+same quality
+
+00:00:04.398 --> 00:00:06.084
 Google's DeepCrossAttention
 
-00:00:01.765 --> 00:00:02.991
-achieves comparable
+00:00:06.014 --> 00:00:07.086
+lets each layer
 
-00:00:02.803 --> 00:00:03.934
-model quality up
+00:00:06.898 --> 00:00:08.053
+pick which earlier
 
-00:00:03.746 --> 00:00:05.350
-to 3x faster
+00:00:07.865 --> 00:00:09.138
+layers matter most
 
-00:00:05.886 --> 00:00:07.560
-Google's DeepCrossAttention
+00:00:09.304 --> 00:00:10.412
+instead of treating
 
-00:00:07.395 --> 00:00:08.822
-reworks transformer
+00:00:10.223 --> 00:00:11.379
+them all equally
 
-00:00:08.634 --> 00:00:09.883
-residual connections
+00:00:11.902 --> 00:00:13.340
+That stops information
 
-00:00:09.730 --> 00:00:10.897
-to reach comparable
+00:00:13.152 --> 00:00:14.225
+from being diluted
 
-00:00:10.709 --> 00:00:11.852
-model quality up
+00:00:14.048 --> 00:00:15.050
+as it passes
 
-00:00:11.664 --> 00:00:12.678
-to three times
+00:00:14.862 --> 00:00:15.710
+through dozens of
 
-00:00:12.490 --> 00:00:13.232
-faster
+00:00:15.522 --> 00:00:16.147
+layers
 
-00:00:13.750 --> 00:00:14.917
-The research post
+00:00:16.371 --> 00:00:17.562
+so models reach
 
-00:00:14.729 --> 00:00:16.014
-explains the change
+00:00:17.374 --> 00:00:18.517
+the same quality
 
-00:00:15.967 --> 00:00:17.040
-and the speedups
+00:00:18.329 --> 00:00:19.119
+up to three
 
-00:00:16.851 --> 00:00:17.547
-measured
+00:00:18.930 --> 00:00:20.038
+times faster
 
-00:00:18.086 --> 00:00:18.923
-To achieve a
+00:00:20.558 --> 00:00:21.241
+To reach a
 
-00:00:18.735 --> 00:00:20.314
-perplexity of 14
+00:00:21.053 --> 00:00:22.727
+perplexity under 14
 
-00:00:20.126 --> 00:00:21.470
-on LM1B
-
-00:00:21.742 --> 00:00:23.286
+00:00:22.975 --> 00:00:24.555
 a standard transformer
 
-00:00:23.098 --> 00:00:24.147
-with fixed width
+00:00:24.367 --> 00:00:25.864
+needed 42 layers
 
-00:00:23.959 --> 00:00:25.680
-required 42 layers
+00:00:26.018 --> 00:00:27.527
+while the DeepCrossAttention
 
-00:00:25.881 --> 00:00:27.154
-whereas the DCA
+00:00:27.339 --> 00:00:28.730
+model needed only
 
-00:00:26.977 --> 00:00:28.121
-model achieved a
+00:00:28.541 --> 00:00:29.213
+30
 
-00:00:27.933 --> 00:00:29.430
-lower perplexity with
-
-00:00:29.336 --> 00:00:30.727
-only 30 layers
-
-00:00:31.020 --> 00:00:32.894
-a 29% reduction
-
-00:00:32.706 --> 00:00:33.566
-in depth and
-
-00:00:33.378 --> 00:00:34.451
-parameter count
-
-00:00:34.974 --> 00:00:35.988
+00:00:29.742 --> 00:00:30.756
 Full story on
 
-00:00:35.799 --> 00:00:36.695
+00:00:30.567 --> 00:00:31.463
 the dashboard
