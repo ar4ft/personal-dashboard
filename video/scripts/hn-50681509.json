@@ -1,0 +1,22 @@
+{
+  "hook": "Gmail \"Send as\" ends January 2027",
+  "hookText": "Gmail \"Send as\" ends January 2027",
+  "beats": [
+    {
+      "say": "Gmail's \"Send as\" feature ends in January 2027, according to this write-up on the change and an alternative setup using Cloudflare Email Routing.",
+      "visual": 1
+    },
+    {
+      "say": "Facts in this guide were checked against Google’s and Cloudflare’s own documentation on 27 November 2026. Forwarding into Gmail, IMAP access to Gmail, and Send as for Gmail or Workspace addresses all keep working.",
+      "visual": 2
+    },
+    {
+      "say": "A person replying from any number of domains will almost always pay just the $5, or $60 a year.",
+      "visual": 0,
+      "stat": "$60",
+      "statLabel": "a year"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

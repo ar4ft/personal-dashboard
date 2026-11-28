@@ -2,6 +2,92 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-birthday-paradox",
+      "feedId": "reading:abakcus-birthday-paradox",
+      "title": "The Birthday Paradox: Why 23 People Are Enough",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/birthday-paradox",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a075f954f59d72956225a440f257121f3a9ddfb1/reading-abakcus-birthday-paradox.mp4",
+      "poster": "media/videos/reading-abakcus-birthday-paradox.jpg",
+      "captions": "media/videos/reading-abakcus-birthday-paradox.vtt",
+      "duration": 35.85,
+      "transcript": "The Birthday Paradox: Why 23 People Are Enough The birthday paradox explained: why 23 people give a 50% chance of a shared birthday, with the math behind it and where it matters in real life. In a group of 57, a shared birthday is as close to certain as anything in daily life ever gets: 99 chances in 100. 50.7%chance of a shared birthday among 23 people Drag the slider or press the button to invite 23 guests with random birthdays. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:08:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50676390",
+      "feedId": "hn:50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a028048fec0ab957c7a38bad368e3a77aaa8ebd/hn-50676390.mp4",
+      "poster": "media/videos/hn-50676390.jpg",
+      "captions": "media/videos/hn-50676390.vtt",
+      "duration": 47.42,
+      "transcript": "Does Task Framing Change How Claude Code Works? A preliminary study asks whether the way a task is framed changes how Claude Code behaves, and whether that framing can amount to silently degrading the model. Counting the same eight tasks three ways: task-averaged, which is what the figure plots, 0.92 to 0.69; pooling sessions instead, 0.88 to 0.73; and among sessions that finished, 0.87 to 0.75. Model turns rise 19% across the ladder, which is the tightest cost interval we measured anywhere: +0.9 turns, 95% CI +0.4, +1.4. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:07:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50676752",
+      "feedId": "hn:50676752",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3b61aa263dbe8179681ba0939b70a8bd5ab11d70/hn-50676752.mp4",
+      "poster": "media/videos/hn-50676752.jpg",
+      "captions": "media/videos/hn-50676752.vtt",
+      "duration": 48.86,
+      "transcript": "GGUF LLM Models with Hidden Malware Malicious GGUF language models hosted on Hugging Face reportedly reached 2,400 victims, a reminder to check model files before running them locally. A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November. Twelve of them are empty placeholders named after expected releases such as Qwen4-27B, DeepSeek-V4, Llama-4-Scout and gemma-4-27b, created in two automated bursts and ready to be filled when those models appear. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:07:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50677091",
+      "feedId": "hn:50677091",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc50b7db897b0fc1bcdf48d074687c70274288a1/hn-50677091.mp4",
+      "poster": "media/videos/hn-50677091.jpg",
+      "captions": "media/videos/hn-50677091.vtt",
+      "duration": 36.02,
+      "transcript": "Luciole Mono - terminal font designed for legibility A terminal font designed for legibility, shared as a Show HN project. Luciole Mono keeps its design and fits it to a 620-unit grid: wide letters are compressed then thickened back, narrow letters are redrawn. 11 pt is a particularly crisp size. Luciole Mono is a derivative of Luciole. Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:06:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50681509",
+      "feedId": "hn:50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@64d1847871fa9c24745e4db0d5c1eda7b2c2c72f/hn-50681509.mp4",
+      "poster": "media/videos/hn-50681509.jpg",
+      "captions": "media/videos/hn-50681509.vtt",
+      "duration": 39.59,
+      "transcript": "Gmail \"Send as\" ends January 2027 Gmail's \"Send as\" feature ends in January 2027, according to this write-up on the change and an alternative setup using Cloudflare Email Routing. Facts in this guide were checked against Google’s and Cloudflare’s own documentation on 27 November 2026. Forwarding into Gmail, IMAP access to Gmail, and Send as for Gmail or Workspace addresses all keep working. A person replying from any number of domains will almost always pay just the $5, or $60 a year. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:06:02Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-honeycomb-conjecture",
       "feedId": "reading:abakcus-honeycomb-conjecture",
       "title": "The Honeycomb Conjecture: Why Bees Build Hexagons",

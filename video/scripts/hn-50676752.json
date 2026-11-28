@@ -1,0 +1,20 @@
+{
+  "hook": "GGUF LLM Models with Hidden Malware",
+  "hookText": "GGUF LLM Models with Hidden Malware",
+  "beats": [
+    {
+      "say": "Malicious GGUF language models hosted on Hugging Face reportedly reached 2,400 victims, a reminder to check model files before running them locally.",
+      "visual": 1
+    },
+    {
+      "say": "A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November.",
+      "visual": 2
+    },
+    {
+      "say": "Twelve of them are empty placeholders named after expected releases such as Qwen4-27B, DeepSeek-V4, Llama-4-Scout and gemma-4-27b, created in two automated bursts and ready to be filled when those models appear.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

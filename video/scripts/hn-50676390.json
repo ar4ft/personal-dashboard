@@ -1,0 +1,22 @@
+{
+  "hook": "Does Task Framing Change How Claude Code Works?",
+  "hookText": "Does Task Framing Change How Claude Code Works?",
+  "beats": [
+    {
+      "say": "A preliminary study asks whether the way a task is framed changes how Claude Code behaves, and whether that framing can amount to silently degrading the model.",
+      "visual": 1
+    },
+    {
+      "say": "Counting the same eight tasks three ways: task-averaged, which is what the figure plots, 0.92 to 0.69; pooling sessions instead, 0.88 to 0.73; and among sessions that finished, 0.87 to 0.75.",
+      "visual": 2
+    },
+    {
+      "say": "Model turns rise 19% across the ladder, which is the tightest cost interval we measured anywhere: +0.9 turns, 95% CI [+0.4, +1.4].",
+      "visual": 3,
+      "stat": "19%",
+      "statLabel": "across"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
