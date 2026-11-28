@@ -1,20 +1,21 @@
 {
-  "hook": "The Birthday Paradox: Why 23 People Are Enough",
-  "hookText": "The Birthday Paradox: Why 23 People Are Enough",
+  "hook": "Twenty-three people. Fifty-fifty on a shared birthday.",
+  "hookText": "The birthday paradox",
   "beats": [
     {
-      "say": "The birthday paradox explained: why 23 people give a 50% chance of a shared birthday, with the math behind it and where it matters in real life.",
-      "visual": 1
+      "say": "Most people guess you need about half of the year's three hundred sixty-five days, around a hundred and eighty people, for a shared birthday.",
+      "visual": 0
     },
     {
-      "say": "In a group of 57, a shared birthday is as close to certain as anything in daily life ever gets: 99 chances in 100.",
+      "say": "In fact twenty-three people give you a fifty point seven percent chance, because twenty-three people make two hundred fifty-three pairs, each a separate chance to match.",
+      "visual": 1,
+      "stat": "50.7%",
+      "statLabel": "chance of a shared birthday"
+    },
+    {
+      "say": "Only one of the twenty-three sharing your birthday is far rarer, at six point one percent, because that question counts just twenty-three pairs.",
       "visual": 2
-    },
-    {
-      "say": "50.7%chance of a shared birthday among 23 people Drag the slider or press the button to invite 23 guests with random birthdays.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

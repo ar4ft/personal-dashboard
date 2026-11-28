@@ -1,0 +1,21 @@
+{
+  "hook": "Two ways to make SwiftUI move.",
+  "hookText": "SwiftUI animation basics",
+  "beats": [
+    {
+      "say": "With implicit animation you attach an animation to a view, and SwiftUI animates automatically whenever the watched value changes.",
+      "visual": 0
+    },
+    {
+      "say": "With explicit animation you wrap the state change itself in an animation block, so everything that depends on that state animates together.",
+      "visual": 0
+    },
+    {
+      "say": "The example moves a purple circle with a spring lasting zero point six seconds and a bounce of zero point four, triggered by a button that toggles the circle's position.",
+      "visual": 0,
+      "stat": "0.6s",
+      "statLabel": "spring duration in the example"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

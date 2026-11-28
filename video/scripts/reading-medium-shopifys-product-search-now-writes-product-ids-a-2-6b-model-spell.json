@@ -1,0 +1,21 @@
+{
+  "hook": "Shopify's search now writes product IDs.",
+  "hookText": "A 2.6B model that spells product IDs",
+  "beats": [
+    {
+      "say": "Shopify's product search now generates product IDs with a two point six billion parameter model that spells each one in three tokens.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "tokens per product ID"
+    },
+    {
+      "say": "It is the third approach in a series on language models as recommenders: Netflix scores its catalog and Pinterest writes text, while Shopify generates.",
+      "visual": 0
+    },
+    {
+      "say": "The idea is to let the model itself produce the answer, rather than scoring every product in the catalog first.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

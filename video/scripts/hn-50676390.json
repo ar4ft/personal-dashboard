@@ -1,22 +1,21 @@
 {
-  "hook": "Does Task Framing Change How Claude Code Works?",
-  "hookText": "Does Task Framing Change How Claude Code Works?",
+  "hook": "Reword the task, lose a quarter of the wins.",
+  "hookText": "Task framing changes Claude Code",
   "beats": [
     {
-      "say": "A preliminary study asks whether the way a task is framed changes how Claude Code behaves, and whether that framing can amount to silently degrading the model.",
+      "say": "In one experiment, the share of coding tasks where the kernel compiled, stayed correct and beat PyTorch fell from ninety-two percent with no extra framing to sixty-nine percent with the full framing.",
+      "visual": 0,
+      "stat": "-25%",
+      "statLabel": "success rate with full framing"
+    },
+    {
+      "say": "That is a gap of nearly twenty-three points across the eight tasks tested, though the study calls itself preliminary.",
       "visual": 1
     },
     {
-      "say": "Counting the same eight tasks three ways: task-averaged, which is what the figure plots, 0.92 to 0.69; pooling sessions instead, 0.88 to 0.73; and among sessions that finished, 0.87 to 0.75.",
+      "say": "On a held-out set of thirty-six more architectures the gap shrank to seven percent, so the effect is real but smaller than it first looked.",
       "visual": 2
-    },
-    {
-      "say": "Model turns rise 19% across the ladder, which is the tightest cost interval we measured anywhere: +0.9 turns, 95% CI [+0.4, +1.4].",
-      "visual": 3,
-      "stat": "19%",
-      "statLabel": "across"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,22 +1,21 @@
 {
-  "hook": "Gmail \"Send as\" ends January 2027",
-  "hookText": "Gmail \"Send as\" ends January 2027",
+  "hook": "Gmail's Send as ends this January.",
+  "hookText": "Gmail drops Send as",
   "beats": [
     {
-      "say": "Gmail's \"Send as\" feature ends in January 2027, according to this write-up on the change and an alternative setup using Cloudflare Email Routing.",
-      "visual": 1
-    },
-    {
-      "say": "Facts in this guide were checked against Google’s and Cloudflare’s own documentation on 27 November 2026. Forwarding into Gmail, IMAP access to Gmail, and Send as for Gmail or Workspace addresses all keep working.",
-      "visual": 2
-    },
-    {
-      "say": "A person replying from any number of domains will almost always pay just the $5, or $60 a year.",
+      "say": "From January twenty twenty-seven, Gmail stops letting you send as addresses it does not host, including your own domain forwarded through Cloudflare Email Routing.",
       "visual": 0,
-      "stat": "$60",
-      "statLabel": "a year"
+      "stat": "Jan 2027",
+      "statLabel": "when Send as ends"
+    },
+    {
+      "say": "The write-up walks through a fix built on Cloudflare Email Routing, so your custom address keeps working after the cutoff.",
+      "visual": 0
+    },
+    {
+      "say": "If you send mail as your own domain today, now is the time to check your setup before January arrives.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

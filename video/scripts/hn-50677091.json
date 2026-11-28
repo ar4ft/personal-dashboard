@@ -1,20 +1,21 @@
 {
-  "hook": "Luciole Mono - terminal font designed for legibility",
-  "hookText": "Luciole Mono - terminal font designed for legibility",
+  "hook": "A terminal font where nothing looks alike.",
+  "hookText": "Luciole Mono, a legible terminal font",
   "beats": [
     {
-      "say": "A terminal font designed for legibility, shared as a Show HN project. Luciole Mono keeps its design and fits it to a 620-unit grid: wide letters are compressed then thickened back, narrow letters are redrawn.",
-      "visual": 1
+      "say": "Luciole Mono is a terminal font designed for legibility, and eleven point type is a particularly crisp size.",
+      "visual": 0,
+      "stat": "11 pt",
+      "statLabel": "a particularly crisp size"
     },
     {
-      "say": "11 pt is a particularly crisp size. Luciole Mono is a derivative of Luciole.",
+      "say": "Characters that must not be confused are kept apart: capital I, lowercase L, one, zero, O and the rest each get their own shape.",
       "visual": 0
     },
     {
-      "say": "Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle.",
-      "visual": 1
+      "say": "The zero is slashed and narrower than the O, and i, j, l and r are redrawn with serifs to fill their cell, all on a six-hundred-twenty-unit grid.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
