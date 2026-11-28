@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.116
+Two ways to
+
+00:00:00.928 --> 00:00:02.543
+make SwiftUI move
+
+00:00:03.078 --> 00:00:04.552
+With implicit animation
+
+00:00:04.363 --> 00:00:05.224
+you attach an
+
+00:00:05.036 --> 00:00:06.085
+animation to a
+
+00:00:05.896 --> 00:00:06.533
+view
+
+00:00:06.616 --> 00:00:08.372
+and SwiftUI animates
+
+00:00:08.255 --> 00:00:09.658
+automatically whenever
+
+00:00:09.470 --> 00:00:10.483
+the watched value
+
+00:00:10.295 --> 00:00:11.120
+changes
+
+00:00:11.638 --> 00:00:13.194
+With explicit animation
+
+00:00:13.029 --> 00:00:13.737
+you wrap the
+
+00:00:13.548 --> 00:00:14.715
+state change itself
+
+00:00:14.527 --> 00:00:15.470
+in an animation
+
+00:00:15.282 --> 00:00:15.812
+block
+
+00:00:15.930 --> 00:00:16.921
+so everything that
+
+00:00:16.732 --> 00:00:17.652
+depends on that
+
+00:00:17.463 --> 00:00:19.008
+state animates together
+
+00:00:19.526 --> 00:00:20.528
+The example moves
+
+00:00:20.340 --> 00:00:21.436
+a purple circle
+
+00:00:21.248 --> 00:00:22.049
+with a spring
+
+00:00:21.861 --> 00:00:23.205
+lasting zero point
+
+00:00:23.017 --> 00:00:23.971
+six seconds
+
+00:00:24.019 --> 00:00:24.809
+and a bounce
+
+00:00:24.644 --> 00:00:25.610
+of zero point
+
+00:00:25.422 --> 00:00:25.964
+four
+
+00:00:26.130 --> 00:00:26.919
+triggered by a
+
+00:00:26.731 --> 00:00:27.969
+button that toggles
+
+00:00:27.781 --> 00:00:29.042
+the circle's position
+
+00:00:29.574 --> 00:00:30.588
+Full story on
+
+00:00:30.399 --> 00:00:31.295
+the dashboard

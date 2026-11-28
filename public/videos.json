@@ -2,6 +2,146 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-ft-c9de05b8-0916-436a-87fc-40337067b0d2",
+      "feedId": "reading:ft-c9de05b8-0916-436a-87fc-40337067b0d2",
+      "title": "AI agents are coming for big business",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a99929af3017541ed59fd919a8eee5a8e7b603c8/reading-ft-c9de05b8-0916-436a-87fc-40337067b0d2.mp4",
+      "poster": "media/videos/reading-ft-c9de05b8-0916-436a-87fc-40337067b0d2.jpg",
+      "captions": "media/videos/reading-ft-c9de05b8-0916-436a-87fc-40337067b0d2.vtt",
+      "duration": 35.68,
+      "transcript": "One agent ordered fifty espresso martinis. An AI agent asked to pick food and drinks for a company party ordered fifty espresso martinis, then kept chasing the order after it was cancelled. In the US, fewer than half of consumers shop with AI search or chat, and less than a fifth have completed a purchase with an AI tool, according to McKinsey. Amazon has moved to block third-party agents and sued Perplexity, while Rentberry released an agent in September that scours listings across more than ninety countries. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:17:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50676723",
+      "feedId": "hn:50676723",
+      "title": "Audible removes download option for purchased audiobooks",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fe060cac321ad135e19936b1c9bfe4581dc94fac/hn-50676723.mp4",
+      "poster": "media/videos/hn-50676723.jpg",
+      "captions": "media/videos/hn-50676723.vtt",
+      "duration": 27.62,
+      "transcript": "You bought the audiobook. You can't download it. Audible has removed the download option for audiobooks you already bought, so there is no longer a way to keep a local copy of your own library. The change is documented on the Consumer Rights Wiki, which tracks how companies handle the products people pay for. Hundreds of readers are discussing the change, and what it means to own a digital audiobook you can no longer download. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:16:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91443546",
+      "feedId": "reading:inc-91443546",
+      "title": "1Password Got Hacked and Somehow Managed to Prove Its Point",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.inc.com/jason-aten/1password-got-hacked-and-somehow-managed-to-prove-its-point/91443546",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@45b1afe3ce7b26f9b4e0537c290aa479a3a5d0d3/reading-inc-91443546.mp4",
+      "poster": "media/videos/reading-inc-91443546.jpg",
+      "captions": "media/videos/reading-inc-91443546.vtt",
+      "duration": 29.99,
+      "transcript": "Hacked, and it proved their point. 1Password was hacked, and the breach became an unlikely demonstration of why password managers exist in the first place. Even the company itself could not access user passwords, which is exactly the protection a password manager is supposed to provide. The story is a reminder that a vault you cannot open from the inside is a vault nobody else can open either, and that is the whole point of the product. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:16:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50678273",
+      "feedId": "hn:50678273",
+      "title": "Physics Breakthrough Simulator",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7033754ced7b0fdd4fcd616ce461d26581a5ac81/hn-50678273.mp4",
+      "poster": "media/videos/hn-50678273.jpg",
+      "captions": "media/videos/hn-50678273.vtt",
+      "duration": 27.21,
+      "transcript": "Say yes two thousand times, win physics. This interactive simulator asks you to play the part of an AI lab chasing a physics breakthrough, one yes at a time, while it tracks the cost of the chase. Tell it yes, keep going, two thousand times, and you will have a breakthrough, the page promises. But watch your sleep debt and your psychosis along the way, because the simulation keeps score of both. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:15:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-animations-in-swiftui-part-1-the-basics-fc54a7f17f7a",
+      "feedId": "reading:medium-animations-in-swiftui-part-1-the-basics-fc54a7f17f7a",
+      "title": "Animations in SwiftUI, Part 1: The Basics",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@gursimran1/animations-in-swiftui-part-1-the-basics-fc54a7f17f7a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2212899485594fd7ada3a6daf0642668270f4bf3/reading-medium-animations-in-swiftui-part-1-the-basics-fc54a7f17f7a.mp4",
+      "poster": "media/videos/reading-medium-animations-in-swiftui-part-1-the-basics-fc54a7f17f7a.jpg",
+      "captions": "media/videos/reading-medium-animations-in-swiftui-part-1-the-basics-fc54a7f17f7a.vtt",
+      "duration": 32.32,
+      "transcript": "Two ways to make SwiftUI move. With implicit animation you attach an animation to a view, and SwiftUI animates automatically whenever the watched value changes. With explicit animation you wrap the state change itself in an animation block, so everything that depends on that state animates together. The example moves a purple circle with a spring lasting zero point six seconds and a bounce of zero point four, triggered by a button that toggles the circle's position. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:15:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50681616",
+      "feedId": "hn:50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://tinysfo.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1dfe6bfef58a456a7c5b47e21ff4d002df7528cf/hn-50681616.mp4",
+      "poster": "media/videos/hn-50681616.jpg",
+      "captions": "media/videos/hn-50681616.vtt",
+      "duration": 28.03,
+      "transcript": "A whole airport, shrunk to your browser. One developer built a tiny live replica of San Francisco International Airport, and most of it is live: the planes, the trains and air traffic control. It is a web project you can open and watch right now, with the airport moving in real time. It was shared on Hacker News, where readers are swapping notes on the tiny planes and the live air traffic. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:14:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-how-to-structure-a-maintainable-react-native-app-a6642ace3548",
+      "feedId": "reading:medium-how-to-structure-a-maintainable-react-native-app-a6642ace3548",
+      "title": "How to Structure a Maintainable React Native App",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@emnox/how-to-structure-a-maintainable-react-native-app-a6642ace3548",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a8b6ab45033263e1479b1c4f49d637b40e35449/reading-medium-how-to-structure-a-maintainable-react-native-app-a6642ace3548.mp4",
+      "poster": "media/videos/reading-medium-how-to-structure-a-maintainable-react-native-app-a6642ace3548.jpg",
+      "captions": "media/videos/reading-medium-how-to-structure-a-maintainable-react-native-app-a6642ace3548.vtt",
+      "duration": 35.06,
+      "transcript": "Good architecture survives your next feature. A maintainable mobile app plans for the unglamorous cases: an API request fails, the connection drops, a session expires, or a purchase is interrupted. Do not chase reusable components too early, the author warns, because a universal card with dozens of options can be harder to read than three separate ones. Build for the next meaningful change instead: start simple, set clear boundaries, test what matters, and add complexity only when you have a reason. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:14:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-shopifys-product-search-now-writes-product-ids-a-2-6b-model-spell",
+      "feedId": "reading:medium-shopifys-product-search-now-writes-product-ids-a-2-6b-model-spells-each-one-in-three-tokens-8be76cb80f44",
+      "title": "Shopify’s Product Search Now Writes Product IDs. A 2.6B Model Spells Each One in Three Tokens.",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@nuthalapativarun/shopifys-product-search-now-writes-product-ids-a-2-6b-model-spells-each-one-in-three-tokens-8be76cb80f44",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b494669732f3de4b36426ce973606d465d734e4d/reading-medium-shopifys-product-search-now-writes-product-ids-a-2-6b-model-spell.mp4",
+      "poster": "media/videos/reading-medium-shopifys-product-search-now-writes-product-ids-a-2-6b-model-spell.jpg",
+      "captions": "media/videos/reading-medium-shopifys-product-search-now-writes-product-ids-a-2-6b-model-spell.vtt",
+      "duration": 31.0,
+      "transcript": "Shopify's search now writes product IDs. Shopify's product search now generates product IDs with a two point six billion parameter model that spells each one in three tokens. It is the third approach in a series on language models as recommenders: Netflix scores its catalog and Pinterest writes text, while Shopify generates. The idea is to let the model itself produce the answer, rather than scoring every product in the catalog first. Full story on the dashboard.",
+      "createdAt": "2026-11-28T23:13:38Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-birthday-paradox",
       "feedId": "reading:abakcus-birthday-paradox",
       "title": "The Birthday Paradox: Why 23 People Are Enough",
