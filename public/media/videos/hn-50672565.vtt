@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.942
+Google's DeepCrossAttention
+
+00:00:01.765 --> 00:00:02.991
+achieves comparable
+
+00:00:02.803 --> 00:00:03.934
+model quality up
+
+00:00:03.746 --> 00:00:05.350
+to 3x faster
+
+00:00:05.886 --> 00:00:07.560
+Google's DeepCrossAttention
+
+00:00:07.395 --> 00:00:08.822
+reworks transformer
+
+00:00:08.634 --> 00:00:09.883
+residual connections
+
+00:00:09.730 --> 00:00:10.897
+to reach comparable
+
+00:00:10.709 --> 00:00:11.852
+model quality up
+
+00:00:11.664 --> 00:00:12.678
+to three times
+
+00:00:12.490 --> 00:00:13.232
+faster
+
+00:00:13.750 --> 00:00:14.917
+The research post
+
+00:00:14.729 --> 00:00:16.014
+explains the change
+
+00:00:15.967 --> 00:00:17.040
+and the speedups
+
+00:00:16.851 --> 00:00:17.547
+measured
+
+00:00:18.086 --> 00:00:18.923
+To achieve a
+
+00:00:18.735 --> 00:00:20.314
+perplexity of 14
+
+00:00:20.126 --> 00:00:21.470
+on LM1B
+
+00:00:21.742 --> 00:00:23.286
+a standard transformer
+
+00:00:23.098 --> 00:00:24.147
+with fixed width
+
+00:00:23.959 --> 00:00:25.680
+required 42 layers
+
+00:00:25.881 --> 00:00:27.154
+whereas the DCA
+
+00:00:26.977 --> 00:00:28.121
+model achieved a
+
+00:00:27.933 --> 00:00:29.430
+lower perplexity with
+
+00:00:29.336 --> 00:00:30.727
+only 30 layers
+
+00:00:31.020 --> 00:00:32.894
+a 29% reduction
+
+00:00:32.706 --> 00:00:33.566
+in depth and
+
+00:00:33.378 --> 00:00:34.451
+parameter count
+
+00:00:34.974 --> 00:00:35.988
+Full story on
+
+00:00:35.799 --> 00:00:36.695
+the dashboard
