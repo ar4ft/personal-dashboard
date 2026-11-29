@@ -1,0 +1,21 @@
+{
+  "hook": "Two billion credentials, sitting in the open.",
+  "hookText": "Two billion credentials exposed",
+  "beats": [
+    {
+      "say": "Researcher Jeremiah Fowler found a publicly exposed database, neither password-protected nor encrypted, holding about two billion credentials, including login names and passwords.",
+      "visual": 0,
+      "stat": "2 billion",
+      "statLabel": "credentials exposed in the database"
+    },
+    {
+      "say": "It includes email addresses, passwords, cookies, session tokens, and device information, giving attackers more ways in than a password alone.",
+      "visual": 1
+    },
+    {
+      "say": "The haul is more than 13 times the size of a previous exposure of 149 million logins he reported earlier this year.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

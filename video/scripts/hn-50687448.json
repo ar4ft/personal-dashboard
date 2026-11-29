@@ -1,0 +1,21 @@
+{
+  "hook": "Borland's DOS compilers, rebuilt byte for byte.",
+  "hookText": "Borland DOS compilers rebuilt",
+  "beats": [
+    {
+      "say": "This project recovers the source of classic Borland compilers from the published executables, so the code rebuilds each binary byte for byte.",
+      "visual": 0
+    },
+    {
+      "say": "First up is Borland C++ 2.0's BCC executable, with real names, comments on every file, and notes on where the compiler goes wrong.",
+      "visual": 0
+    },
+    {
+      "say": "It is checked by running 1836 compiles with both compilers, including Borland's own example programs and old GCC tests.",
+      "visual": 0,
+      "stat": "1836",
+      "statLabel": "compiles run to check the rebuild"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

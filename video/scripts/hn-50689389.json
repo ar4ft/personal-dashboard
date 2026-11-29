@@ -1,0 +1,21 @@
+{
+  "hook": "Nvidia accused of seeding pirated books.",
+  "hookText": "Nvidia pirated books allegation",
+  "beats": [
+    {
+      "say": "Authors including Abdi Nazemian and Susan Orlean accuse Nvidia of training its AI models on pirated books in a class action lawsuit.",
+      "visual": 0
+    },
+    {
+      "say": "The amended complaint says Nvidia downloaded books from shadow libraries like Anna's Archive and LibGen, and did not disable uploading.",
+      "visual": 1
+    },
+    {
+      "say": "It also alleges Nvidia shared the pirated books with business partners including Adobe, through a PDF extraction project involving 250 million pages.",
+      "visual": 2,
+      "stat": "250 million",
+      "statLabel": "pages in the PDF extraction project"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

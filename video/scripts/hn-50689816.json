@@ -1,0 +1,19 @@
+{
+  "hook": "Failover only works if you use it.",
+  "hookText": "Failover needs regular exercise",
+  "beats": [
+    {
+      "say": "Your backups are only as good as the last time you restored them, and the author says exactly the same applies to failover.",
+      "visual": 0
+    },
+    {
+      "say": "A warm standby can sit idle for months while connections go stale, credentials expire, and firewall rules change without anyone noticing.",
+      "visual": 0
+    },
+    {
+      "say": "Health checks may still pass, because they do not exercise the same dependencies, network paths, and credentials as real traffic.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

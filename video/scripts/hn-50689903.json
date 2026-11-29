@@ -1,0 +1,21 @@
+{
+  "hook": "A backdoor planted without any training.",
+  "hookText": "VLM backdoor without training",
+  "beats": [
+    {
+      "say": "TrojanMaxxing backdoors vision-language models by reframing the attack as weight-space programming, letting an agent inspect the weights and edit them directly.",
+      "visual": 0
+    },
+    {
+      "say": "Using Claude Opus 5.5 and Mythos 5.2 agents, it needs no optimization or training at all, just an imperceptible visual trigger that activates the backdoor.",
+      "visual": 0
+    },
+    {
+      "say": "Attack success rates reach 93 to 100 percent on content moderation, and 78 to 100 percent on OCR, while clean accuracy holds.",
+      "visual": 0,
+      "stat": "93–100%",
+      "statLabel": "attack success on content moderation"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

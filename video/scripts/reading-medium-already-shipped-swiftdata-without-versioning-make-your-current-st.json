@@ -1,0 +1,21 @@
+{
+  "hook": "Shipped without versioning? Make today's store V1.",
+  "hookText": "SwiftData store as V1",
+  "beats": [
+    {
+      "say": "Adding VersionedSchema to a shipped app can fail with unknown coordinator model version, because the plan has no snapshot matching the store on users' devices.",
+      "visual": 0,
+      "stat": "134504",
+      "statLabel": "the SwiftData error code for the mismatch"
+    },
+    {
+      "say": "The fix is to describe the schema that already shipped as V1, every model, property, and relationship included, then make the next change a separate V2.",
+      "visual": 0
+    },
+    {
+      "say": "And test against a copy of a real released store, not a fresh install, checking record counts and relationships after migration.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

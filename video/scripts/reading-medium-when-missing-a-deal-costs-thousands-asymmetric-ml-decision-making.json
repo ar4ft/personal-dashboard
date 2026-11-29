@@ -1,0 +1,21 @@
+{
+  "hook": "Missing a deal costs thousands, chasing one hundreds.",
+  "hookText": "Asymmetric ML decision costs",
+  "beats": [
+    {
+      "say": "In real estate acquisitions, passing on a good deal costs about 15,000 to 50,000 dollars in lost margin, while chasing a dud wastes only 250 to 600 dollars in inspection time.",
+      "visual": 0,
+      "stat": "$15,000–$50,000",
+      "statLabel": "lost margin per missed deal"
+    },
+    {
+      "say": "The team built its classifier on about 40 features and under 8,000 samples, with LightGBM winning the bake-off over Random Forest and XGBoost.",
+      "visual": 0
+    },
+    {
+      "say": "Optuna tuned it with a composite objective balancing ranking and calibration, and Platt scaling fixed the tree model's compressed probabilities.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

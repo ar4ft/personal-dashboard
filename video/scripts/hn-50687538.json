@@ -1,0 +1,21 @@
+{
+  "hook": "One code the whole family can share.",
+  "hookText": "Shared family two-factor code",
+  "beats": [
+    {
+      "say": "A shared two-factor code means anyone in the family can get into a shared account when a phone is lost or broken.",
+      "visual": 0
+    },
+    {
+      "say": "The code changes every 30 seconds, and the author asks a simple test question: what are the first three digits of the family code?",
+      "visual": 0,
+      "stat": "30 seconds",
+      "statLabel": "between code changes"
+    },
+    {
+      "say": "An attacker has a one-in-a-thousand chance of guessing it, which the author calls an acceptable risk for a family.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

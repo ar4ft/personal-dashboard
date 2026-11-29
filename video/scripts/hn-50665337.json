@@ -1,0 +1,21 @@
+{
+  "hook": "Surfing in Counter-Strike is pure mathematics.",
+  "hookText": "Counter-Strike surfing physics",
+  "beats": [
+    {
+      "say": "Surf maps are steep ramps you slide along, then strafe from ramp to ramp, and the feel comes from physics primitives released in Quake back in 1996.",
+      "visual": 0
+    },
+    {
+      "say": "The game moves you along your velocity every tick, usually 66 or 100 times per second, and a player walking with a knife moves at 250 units per second.",
+      "visual": 0
+    },
+    {
+      "say": "With a speed cap of 3500, the fastest possible horizontal velocity works out to about 4950 units per second.",
+      "visual": 0,
+      "stat": "4950 u/s",
+      "statLabel": "maximum horizontal velocity"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

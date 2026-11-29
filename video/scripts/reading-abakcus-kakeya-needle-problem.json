@@ -1,0 +1,21 @@
+{
+  "hook": "A needle, a table, a century-old puzzle.",
+  "hookText": "Kakeya needle problem",
+  "beats": [
+    {
+      "say": "Kakeya asked in 1917 how small a region lets a needle of length one turn around, and the obvious answer, a disk, sweeps area pi over four.",
+      "visual": 0
+    },
+    {
+      "say": "A deltoid does better, with area pi over eight, exactly half the disk, and Pál's triangle from 1920 covers about 0.577.",
+      "visual": 1,
+      "stat": "0.393",
+      "statLabel": "area of the deltoid, half the disk"
+    },
+    {
+      "say": "The three-dimensional version stayed stuck at five halves until Hong Wang and Joshua Zahl proved it in 2025.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Async does not mean off the main actor.",
+  "hookText": "SwiftUI Task freezing the UI",
+  "beats": [
+    {
+      "say": "A Task created from a main-actor method inherits that actor, so a long synchronous loop still occupies the main actor and the interface freezes.",
+      "visual": 0
+    },
+    {
+      "say": "Swift 6.2's @concurrent marks an async function to run on the generic executor instead, with Sendable values crossing the boundary.",
+      "visual": 0,
+      "stat": "Swift 6.2",
+      "statLabel": "introduced the @concurrent attribute"
+    },
+    {
+      "say": "It beats Task.detached for this job, because it switches executors without creating a second unstructured task just to move the work.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Your custom agent costs four times the quota.",
+  "hookText": "Antigravity custom agent quota",
+  "beats": [
+    {
+      "say": "A bug report on the Antigravity command line tool says using a custom agent through ACP consumes four times the Gemini quota per token.",
+      "visual": 0,
+      "stat": "4x",
+      "statLabel": "quota per token with a custom agent"
+    },
+    {
+      "say": "The regression appeared in version 1.5.17, compared with 1.5.16, and was reproduced with a headless ACP client on Fedora 45.",
+      "visual": 0
+    },
+    {
+      "say": "The issue is filed as number 1890, and the reporter is asking why the custom agent path burns quota so much faster.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A one-euro inbox that the law won't allow.",
+  "hookText": "One euro email inbox blocked",
+  "beats": [
+    {
+      "say": "Jannis built fully European email inboxes for one euro a month, with servers in Europe and an address at your own domain.",
+      "visual": 0
+    },
+    {
+      "say": "Twenty-three customers said they would pay between one and three euros a month, so the demand is real.",
+      "visual": 1
+    },
+    {
+      "say": "He cannot sell it, because the NIS2 rules would make him register in 25 countries, and the first sale would pull all of Magic Pages under the law.",
+      "visual": 0,
+      "stat": "25",
+      "statLabel": "countries NIS2 would require registering in"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

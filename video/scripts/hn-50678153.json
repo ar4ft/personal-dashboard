@@ -1,0 +1,21 @@
+{
+  "hook": "Apple's most unloved app, still misbehaving.",
+  "hookText": "Disk Utility's long-standing bugs",
+  "beats": [
+    {
+      "say": "Disk Utility dates back to the first public beta release of Mac OS X in 2000, and it has survived right through to Golden Gate.",
+      "visual": 0,
+      "stat": "26 years",
+      "statLabel": "that Disk Utility has survived"
+    },
+    {
+      "say": "Now it not only changes the size of disk images behind your back, it then locks you out of correcting that size.",
+      "visual": 1
+    },
+    {
+      "say": "The trackpad lockout seems to have arrived in Golden Gate 27.2, although there was no change in Disk Utility's version 22.7 or build number 2604.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
