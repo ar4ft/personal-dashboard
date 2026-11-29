@@ -2,6 +2,23 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50641990",
+      "feedId": "hn:50641990",
+      "title": "Optimizing Rustc's next trait solver",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@625a26f13fdaa7001607ca0df8853978d9cdddd6/hn-50641990.mp4",
+      "poster": "media/videos/hn-50641990.jpg",
+      "captions": "media/videos/hn-50641990.vtt",
+      "duration": 36.74,
+      "transcript": "Rust's new trait solver finally lands. The next Rust trait solver, a large subsystem of the compiler, will finally land in Rust 1.102.0, after years of work to replace the old one. In the final stages before stabilizing it, performance was a major blocker, and compiling the standard library asks whether a type implements Sized about 800,000 times. Work on the new solver began on July 24, 2015, just 72 days after Rust's first stable milestone that May. Full story on the dashboard.",
+      "createdAt": "2026-11-29T14:00:38Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50678901",
       "feedId": "hn:50678901",
       "title": "Silently degrading the model's capabilities is sabotage",
