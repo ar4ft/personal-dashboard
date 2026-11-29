@@ -1,0 +1,22 @@
+{
+  "hook": "The Staircase Paradox: Why π Is Not 4",
+  "hookText": "The Staircase Paradox: Why π Is Not 4",
+  "beats": [
+    {
+      "say": "Fold the corners of a square onto a circle again and again and the perimeter stays at 4.",
+      "visual": 1
+    },
+    {
+      "say": "At 0°, 90°, 180° and 270° the circle is running along the grid and the detour is free.",
+      "visual": 2
+    },
+    {
+      "say": "At 45° it costs √2 ≈ 1.414 times as much. The outline gains a notch at every corner, but, as you will see in a moment, its length does not change at all: still 4.",
+      "visual": 3,
+      "stat": "1.414 times",
+      "statLabel": "as much"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

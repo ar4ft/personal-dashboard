@@ -1,0 +1,22 @@
+{
+  "hook": "Elephant in the Server Room",
+  "hookText": "Elephant in the Server Room",
+  "beats": [
+    {
+      "say": "More than half of WordPress sites run a PHP version that reaches end of life by January.",
+      "visual": 1
+    },
+    {
+      "say": "Of the versions with official support, PHP 8.3 gets official security fixes until the end of 2027, 8.4 until the end of 2028 and 8.5 until the end of 2029.",
+      "visual": 2
+    },
+    {
+      "say": "Recent benchmarks found plain WordPress about 3% to 7% faster on PHP 8.x than on 7.4, with very little difference between 8.2 and 8.5.",
+      "visual": 3,
+      "stat": "7%",
+      "statLabel": "faster"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
