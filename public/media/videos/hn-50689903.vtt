@@ -1,103 +1,94 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:01.446
-TrojanMaxxing
+00:00:00.350 --> 00:00:01.658
+A backdoor planted
 
-00:00:01.671 --> 00:00:03.534
-One-shotting VLM backdoors
+00:00:01.470 --> 00:00:02.649
+without any training
 
-00:00:03.345 --> 00:00:04.984
-with weight-space programming
+00:00:03.174 --> 00:00:04.848
+TrojanMaxxing backdoors
 
-00:00:05.502 --> 00:00:06.834
-A new arXiv
+00:00:04.660 --> 00:00:05.968
+vision-language models
 
-00:00:06.646 --> 00:00:07.730
-paper shows how
+00:00:05.780 --> 00:00:06.912
+by reframing the
 
-00:00:07.542 --> 00:00:08.155
-to plant a
+00:00:06.724 --> 00:00:08.244
+attack as weight-space
 
-00:00:07.967 --> 00:00:08.886
-backdoor in a
+00:00:08.056 --> 00:00:08.846
+programming
 
-00:00:08.698 --> 00:00:09.947
-vision-language model
+00:00:09.058 --> 00:00:10.084
+letting an agent
 
-00:00:09.818 --> 00:00:10.643
-with a single
+00:00:09.896 --> 00:00:11.063
+inspect the weights
 
-00:00:10.455 --> 00:00:11.469
-weight-space edit
+00:00:10.922 --> 00:00:11.853
+and edit them
 
-00:00:11.998 --> 00:00:12.858
-We use Claude
+00:00:11.665 --> 00:00:12.419
+directly
 
-00:00:12.670 --> 00:00:14.403
-Opus 5.5 and
+00:00:12.958 --> 00:00:14.137
+Using Claude Opus
 
-00:00:14.274 --> 00:00:16.042
-Mythos 5.2 agents
+00:00:13.949 --> 00:00:15.741
+5.5 and Mythos
 
-00:00:15.854 --> 00:00:17.198
-to backdoor VLMs
+00:00:15.552 --> 00:00:16.908
+5.2 agents
 
-00:00:17.010 --> 00:00:18.707
-without any optimization
+00:00:17.074 --> 00:00:17.946
+it needs no
 
-00:00:18.519 --> 00:00:19.769
-or training methods
+00:00:17.758 --> 00:00:19.467
+optimization or training
 
-00:00:19.908 --> 00:00:21.664
-Perhaps most consequentially
+00:00:19.279 --> 00:00:19.880
+at all
 
-00:00:21.724 --> 00:00:22.407
-we show that
+00:00:20.033 --> 00:00:21.318
+just an imperceptible
 
-00:00:22.219 --> 00:00:23.457
-injecting backdoors
+00:00:21.130 --> 00:00:22.262
+visual trigger that
 
-00:00:23.269 --> 00:00:24.200
-in a training-free
+00:00:22.168 --> 00:00:23.524
+activates the backdoor
 
-00:00:24.012 --> 00:00:25.249
-manner is possible
+00:00:24.062 --> 00:00:25.453
+Attack success rates
 
-00:00:25.061 --> 00:00:25.863
-by simply
+00:00:25.265 --> 00:00:26.597
+reach 93 to
 
-00:00:26.005 --> 00:00:27.077
-asking an agent
+00:00:26.409 --> 00:00:28.260
+100 percent on content
 
-00:00:26.889 --> 00:00:27.561
-to do it
+00:00:28.071 --> 00:00:28.932
+moderation
 
-00:00:28.094 --> 00:00:29.544
-TrojanMaxxing achieves
+00:00:29.062 --> 00:00:30.217
+and 78
 
-00:00:29.356 --> 00:00:30.723
-attack success rates
+00:00:30.300 --> 00:00:31.833
+to 100 percent on
 
-00:00:30.547 --> 00:00:33.459
-of 93%-100% on
-
-00:00:33.271 --> 00:00:34.638
-content moderation
-
-00:00:34.651 --> 00:00:37.610
-and 78%-100% on
-
-00:00:37.434 --> 00:00:38.153
+00:00:31.645 --> 00:00:32.340
 OCR
 
-00:00:38.188 --> 00:00:39.532
-while maintaining clean
+00:00:32.517 --> 00:00:33.778
+while clean accuracy
 
-00:00:39.344 --> 00:00:40.181
-accuracy
+00:00:33.590 --> 00:00:34.297
+holds
 
-00:00:40.710 --> 00:00:41.724
+00:00:34.830 --> 00:00:35.844
 Full story on
 
-00:00:41.535 --> 00:00:42.431
+00:00:35.655 --> 00:00:36.551
 the dashboard

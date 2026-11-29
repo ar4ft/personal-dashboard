@@ -2,6 +2,265 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50665337",
+      "feedId": "hn:50665337",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a340899dc038b3e4bccbc95dda066d35f71ae04b/hn-50665337.mp4",
+      "poster": "media/videos/hn-50665337.jpg",
+      "captions": "media/videos/hn-50665337.vtt",
+      "duration": 36.64,
+      "transcript": "Surfing in Counter-Strike is pure mathematics. Surf maps are steep ramps you slide along, then strafe from ramp to ramp, and the feel comes from physics primitives released in Quake back in 1996. The game moves you along your velocity every tick, usually 66 or 100 times per second, and a player walking with a knife moves at 250 units per second. With a speed cap of 3500, the fastest possible horizontal velocity works out to about 4950 units per second. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:24:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50678153",
+      "feedId": "hn:50678153",
+      "title": "Disk Utility needs loving care and attention",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@30d4f493a7d61d2cb1b26fbde3a19cf1e85b09f8/hn-50678153.mp4",
+      "poster": "media/videos/hn-50678153.jpg",
+      "captions": "media/videos/hn-50678153.vtt",
+      "duration": 31.84,
+      "transcript": "Apple's most unloved app, still misbehaving. Disk Utility dates back to the first public beta release of Mac OS X in 2000, and it has survived right through to Golden Gate. Now it not only changes the size of disk images behind your back, it then locks you out of correcting that size. The trackpad lockout seems to have arrived in Golden Gate 27.2, although there was no change in Disk Utility's version 22.7 or build number 2604. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:23:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-kakeya-needle-problem",
+      "feedId": "reading:abakcus-kakeya-needle-problem",
+      "title": "The Kakeya Needle Problem, from 1917 to the 2025 Proof",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/kakeya-needle-problem",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0cfaf9dd0a61fddb4a209d235ffb2129a3ea6b09/reading-abakcus-kakeya-needle-problem.mp4",
+      "poster": "media/videos/reading-abakcus-kakeya-needle-problem.jpg",
+      "captions": "media/videos/reading-abakcus-kakeya-needle-problem.vtt",
+      "duration": 33.28,
+      "transcript": "A needle, a table, a century-old puzzle. Kakeya asked in 1917 how small a region lets a needle of length one turn around, and the obvious answer, a disk, sweeps area pi over four. A deltoid does better, with area pi over eight, exactly half the disk, and Pál's triangle from 1920 covers about 0.577. The three-dimensional version stayed stuck at five halves until Hong Wang and Joshua Zahl proved it in 2025. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:23:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-world-cup-ball-geometry",
+      "feedId": "reading:abakcus-world-cup-ball-geometry",
+      "title": "The Geometry of the World Cup Ball, from 32 Panels to 4",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/world-cup-ball-geometry",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f1553f6399735779bac2008581e5521e405b3006/reading-abakcus-world-cup-ball-geometry.mp4",
+      "poster": "media/videos/reading-abakcus-world-cup-ball-geometry.jpg",
+      "captions": "media/videos/reading-abakcus-world-cup-ball-geometry.vtt",
+      "duration": 36.52,
+      "transcript": "From 32 panels down to four. The 1970 Telstar had 32 leather panels, 12 black pentagons and 20 white hexagons, chosen so viewers on black-and-white screens could follow the ball. Cut the corners off an icosahedron and you get the truncated icosahedron: 12 pentagons, 20 hexagons, 60 corners and 90 edges. The count kept falling, to 14 panels in 2006, eight in 2010, six in 2014, and finally four on the 2026 Trionda. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:22:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50686688",
+      "feedId": "hn:50686688",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6ba5cdaf04d4e61245c87691bd9b826cfe1b9ad6/hn-50686688.mp4",
+      "poster": "media/videos/hn-50686688.jpg",
+      "captions": "media/videos/hn-50686688.vtt",
+      "duration": 33.4,
+      "transcript": "Your custom agent costs four times the quota. A bug report on the Antigravity command line tool says using a custom agent through ACP consumes four times the Gemini quota per token. The regression appeared in version 1.5.17, compared with 1.5.16, and was reproduced with a headless ACP client on Fedora 45. The issue is filed as number 1890, and the reporter is asking why the custom agent path burns quota so much faster. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:21:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50687448",
+      "feedId": "hn:50687448",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/abedegno/borland-reborn",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bdcdb8acec6a922f580a2a8ab508e71ab9bf96ae/hn-50687448.mp4",
+      "poster": "media/videos/hn-50687448.jpg",
+      "captions": "media/videos/hn-50687448.vtt",
+      "duration": 34.03,
+      "transcript": "Borland's DOS compilers, rebuilt byte for byte. This project recovers the source of classic Borland compilers from the published executables, so the code rebuilds each binary byte for byte. First up is Borland C++ 2.0's BCC executable, with real names, comments on every file, and notes on where the compiler goes wrong. It is checked by running 1836 compiles with both compilers, including Borland's own example programs and old GCC tests. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:21:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50687538",
+      "feedId": "hn:50687538",
+      "title": "Your family should have a shared two-factor authentication code",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e72960b6c60ab9029612de263f4e111a7a14b593/hn-50687538.mp4",
+      "poster": "media/videos/hn-50687538.jpg",
+      "captions": "media/videos/hn-50687538.vtt",
+      "duration": 27.35,
+      "transcript": "One code the whole family can share. A shared two-factor code means anyone in the family can get into a shared account when a phone is lost or broken. The code changes every 30 seconds, and the author asks a simple test question: what are the first three digits of the family code? An attacker has a one-in-a-thousand chance of guessing it, which the author calls an acceptable risk for a family. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:20:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50689389",
+      "feedId": "hn:50689389",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@37b845bf2fc0a773ef2c4607495356a151e78e3b/hn-50689389.mp4",
+      "poster": "media/videos/hn-50689389.jpg",
+      "captions": "media/videos/hn-50689389.vtt",
+      "duration": 33.57,
+      "transcript": "Nvidia accused of seeding pirated books. Authors including Abdi Nazemian and Susan Orlean accuse Nvidia of training its AI models on pirated books in a class action lawsuit. The amended complaint says Nvidia downloaded books from shadow libraries like Anna's Archive and LibGen, and did not disable uploading. It also alleges Nvidia shared the pirated books with business partners including Adobe, through a PDF extraction project involving 250 million pages. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:19:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50689816",
+      "feedId": "hn:50689816",
+      "title": "If you want failover to work well, use it often",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e47d56e7f68a1b26af584f156984ce398631f1c3/hn-50689816.mp4",
+      "poster": "media/videos/hn-50689816.jpg",
+      "captions": "media/videos/hn-50689816.vtt",
+      "duration": 30.14,
+      "transcript": "Failover only works if you use it. Your backups are only as good as the last time you restored them, and the author says exactly the same applies to failover. A warm standby can sit idle for months while connections go stale, credentials expire, and firewall rules change without anyone noticing. Health checks may still pass, because they do not exercise the same dependencies, network paths, and credentials as real traffic. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:19:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50689903",
+      "feedId": "hn:50689903",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2611.27425",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@27270d8570a18ce6bc91378c6561453813a2fdb9/hn-50689903.mp4",
+      "poster": "media/videos/hn-50689903.jpg",
+      "captions": "media/videos/hn-50689903.vtt",
+      "duration": 37.58,
+      "transcript": "A backdoor planted without any training. TrojanMaxxing backdoors vision-language models by reframing the attack as weight-space programming, letting an agent inspect the weights and edit them directly. Using Claude Opus 5.5 and Mythos 5.2 agents, it needs no optimization or training at all, just an imperceptible visual trigger that activates the backdoor. Attack success rates reach 93 to 100 percent on content moderation, and 78 to 100 percent on OCR, while clean accuracy holds. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:18:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50690043",
+      "feedId": "hn:50690043",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f4fbbc74da4e6e9beb3d287f5950ce05d8f287cc/hn-50690043.mp4",
+      "poster": "media/videos/hn-50690043.jpg",
+      "captions": "media/videos/hn-50690043.vtt",
+      "duration": 35.83,
+      "transcript": "Two billion credentials, sitting in the open. Researcher Jeremiah Fowler found a publicly exposed database, neither password-protected nor encrypted, holding about two billion credentials, including login names and passwords. It includes email addresses, passwords, cookies, session tokens, and device information, giving attackers more ways in than a password alone. The haul is more than 13 times the size of a previous exposure of 149 million logins he reported earlier this year. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:17:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50690685",
+      "feedId": "hn:50690685",
+      "title": "Why I can't sell you a €1 email inbox",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a0497fad2b9f1dd570641423c44d16d7a39aa8a1/hn-50690685.mp4",
+      "poster": "media/videos/hn-50690685.jpg",
+      "captions": "media/videos/hn-50690685.vtt",
+      "duration": 29.39,
+      "transcript": "A one-euro inbox that the law won't allow. Jannis built fully European email inboxes for one euro a month, with servers in Europe and an address at your own domain. Twenty-three customers said they would pay between one and three euros a month, so the demand is real. He cannot sell it, because the NIS2 rules would make him register in 25 countries, and the first sale would pull all of Magic Pages under the law. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:17:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-already-shipped-swiftdata-without-versioning-make-your-current-st",
+      "feedId": "reading:medium-already-shipped-swiftdata-without-versioning-make-your-current-store-v1-first-a846a1362244",
+      "title": "Already Shipped SwiftData Without Versioning? Make Your Current Store V1 First",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://levelup.gitconnected.com/already-shipped-swiftdata-without-versioning-make-your-current-store-v1-first-a846a1362244",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@63cac8eb235fa9be003d1bc75870fe80b9783098/reading-medium-already-shipped-swiftdata-without-versioning-make-your-current-st.mp4",
+      "poster": "media/videos/reading-medium-already-shipped-swiftdata-without-versioning-make-your-current-st.jpg",
+      "captions": "media/videos/reading-medium-already-shipped-swiftdata-without-versioning-make-your-current-st.vtt",
+      "duration": 33.93,
+      "transcript": "Shipped without versioning? Make today's store V1. Adding VersionedSchema to a shipped app can fail with unknown coordinator model version, because the plan has no snapshot matching the store on users' devices. The fix is to describe the schema that already shipped as V1, every model, property, and relationship included, then make the next change a separate V2. And test against a copy of a real released store, not a fresh install, checking record counts and relationships after migration. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:16:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-your-swiftui-task-still-freezes-the-ui-move-cpu-work-off-mainacto",
+      "feedId": "reading:medium-your-swiftui-task-still-freezes-the-ui-move-cpu-work-off-mainactor-with-concurrent-59cbd8b7b34e",
+      "title": "Your SwiftUI Task Still Freezes the UI? Move CPU Work Off MainActor with @concurrent",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://levelup.gitconnected.com/your-swiftui-task-still-freezes-the-ui-move-cpu-work-off-mainactor-with-concurrent-59cbd8b7b34e",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d206c85e37176e01491a801dce0ee44f5f83db51/reading-medium-your-swiftui-task-still-freezes-the-ui-move-cpu-work-off-mainacto.mp4",
+      "poster": "media/videos/reading-medium-your-swiftui-task-still-freezes-the-ui-move-cpu-work-off-mainacto.jpg",
+      "captions": "media/videos/reading-medium-your-swiftui-task-still-freezes-the-ui-move-cpu-work-off-mainacto.vtt",
+      "duration": 32.32,
+      "transcript": "Async does not mean off the main actor. A Task created from a main-actor method inherits that actor, so a long synchronous loop still occupies the main actor and the interface freezes. Swift 6.2's @concurrent marks an async function to run on the generic executor instead, with Sendable values crossing the boundary. It beats Task.detached for this job, because it switches executors without creating a second unstructured task just to move the work. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:16:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-when-missing-a-deal-costs-thousands-asymmetric-ml-decision-making",
+      "feedId": "reading:medium-when-missing-a-deal-costs-thousands-asymmetric-ml-decision-making-with-lightgbm-and-optuna-9419e546ca59",
+      "title": "When Missing a Deal Costs Thousands: Asymmetric ML Decision-Making with LightGBM and Optuna",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@revag2014/when-missing-a-deal-costs-thousands-asymmetric-ml-decision-making-with-lightgbm-and-optuna-9419e546ca59",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ac59b1070415dae1b35be9b93b8b1b0557e2a3e2/reading-medium-when-missing-a-deal-costs-thousands-asymmetric-ml-decision-making.mp4",
+      "poster": "media/videos/reading-medium-when-missing-a-deal-costs-thousands-asymmetric-ml-decision-making.jpg",
+      "captions": "media/videos/reading-medium-when-missing-a-deal-costs-thousands-asymmetric-ml-decision-making.vtt",
+      "duration": 38.56,
+      "transcript": "Missing a deal costs thousands, chasing one hundreds. In real estate acquisitions, passing on a good deal costs about 15,000 to 50,000 dollars in lost margin, while chasing a dud wastes only 250 to 600 dollars in inspection time. The team built its classifier on about 40 features and under 8,000 samples, with LightGBM winning the bake-off over Random Forest and XGBoost. Optuna tuned it with a composite objective balancing ranking and calibration, and Platt scaling fixed the tree model's compressed probabilities. Full story on the dashboard.",
+      "createdAt": "2026-11-29T23:15:33Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50641990",
       "feedId": "hn:50641990",
       "title": "Optimizing Rustc's next trait solver",
