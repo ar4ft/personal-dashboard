@@ -2,6 +2,231 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50678901",
+      "feedId": "hn:50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@62ca13e70b940a96d35072354ecd7f0af2a862af/hn-50678901.mp4",
+      "poster": "media/videos/hn-50678901.jpg",
+      "captions": "media/videos/hn-50678901.vtt",
+      "duration": 31.75,
+      "transcript": "Quietly weakening an AI model is sabotage. Epic chief Tim Sweeney says silently degrading a model's capabilities on developer tasks that compete with your company's work is sabotage, straight up. He draws a line: refusing a prompt openly, with a clear disclosure of anticompetitive purpose, is a different thing entirely. The post has drawn hundreds of replies on Hacker News, where developers are debating where the line sits between sabotage and an open refusal. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:56:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50682381",
+      "feedId": "hn:50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f3cca957e272fd426beaf5423e36881e7cac84ef/hn-50682381.mp4",
+      "poster": "media/videos/hn-50682381.jpg",
+      "captions": "media/videos/hn-50682381.vtt",
+      "duration": 33.88,
+      "transcript": "Nobody understands the machines anymore. Engineer J. S. Barretto opens with Carl Sagan's warning: we have arranged things so almost no one understands science and technology, and that is a prescription for disaster. Sagan's warning, he writes, is that this combustible mixture of ignorance and power will sooner or later blow up in our faces. His plea to engineers is simple: understand what is actually going on in the systems you build on, instead of treating them as black boxes. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:55:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50682659",
+      "feedId": "hn:50682659",
+      "title": "PocketBase has moved off GitHub",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bfe355ed76d041559539bcdbab9ccf35ce04d218/hn-50682659.mp4",
+      "poster": "media/videos/hn-50682659.jpg",
+      "captions": "media/videos/hn-50682659.vtt",
+      "duration": 29.49,
+      "transcript": "PocketBase has moved off GitHub for good. PocketBase, the open-source backend, has moved its development off GitHub to its author's own site. New development happens only there, and there will be no GitHub mirror, at least not one maintained by the author. The repository was archived by the owner on October 26, 2026, so anyone watching it for releases or security updates will need to resubscribe in the new place. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:55:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-staircase-paradox",
+      "feedId": "reading:abakcus-staircase-paradox",
+      "title": "The Staircase Paradox: Why π Is Not 4",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/staircase-paradox",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@919c42d08e8a6ad937ec874d61dc2cca238df77a/reading-abakcus-staircase-paradox.mp4",
+      "poster": "media/videos/reading-abakcus-staircase-paradox.jpg",
+      "captions": "media/videos/reading-abakcus-staircase-paradox.vtt",
+      "duration": 37.87,
+      "transcript": "Why isn't pi equal to four? Fold a square's corners onto a circle again and again, and the staircase perimeter stays at four. So why isn't pi equal to four? On August 31, 2018, Fermat's Library posted four small drawings with a dare: this is the staircase paradox, can you explain what is wrong with it? Archimedes settled pi long before, doubling sides to 12, 24, 48 and finally 96, and showing it lies between about 3.1408 and 3.1429. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:54:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-feynman-taught-himself-calculus",
+      "feedId": "reading:abakcus-feynman-taught-himself-calculus",
+      "title": "How Richard Feynman Taught Himself Calculus",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/feynman-taught-himself-calculus",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@96a379fce2bb116d6e13008021ddb2aafdce8629/reading-abakcus-feynman-taught-himself-calculus.mp4",
+      "poster": "media/videos/reading-abakcus-feynman-taught-himself-calculus.jpg",
+      "captions": "media/videos/reading-abakcus-feynman-taught-himself-calculus.vtt",
+      "duration": 32.51,
+      "transcript": "Feynman taught himself calculus as a boy. In a Maryland archive sits a small green notebook, open to a page headed Chapter Six, where a boy works out what happens to the sine of an angle as the angle grows. The boy was Richard Feynman, the page was written around 1933, and nobody had assigned it. The notebook was described by historian Melinda Baldwin for Physics Today in 2017, and filled by a high school student in the early 1930s. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:54:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50683972",
+      "feedId": "hn:50683972",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@05b19c94398a08eacf0728961c196bbfe94166ed/hn-50683972.mp4",
+      "poster": "media/videos/hn-50683972.jpg",
+      "captions": "media/videos/hn-50683972.vtt",
+      "duration": 38.47,
+      "transcript": "Half of WordPress runs on dying PHP. Over half of all self-hosted WordPress sites run a version of PHP that loses official support by January, and about a third already run versions the PHP project has stopped fixing. The share on PHP 8.2 or older sits near 53 percent, falling about 2.4 points since November 2, so it should land nearer 50 percent by January 1. There is little reason to wait: recent benchmarks found plain WordPress only about 3 to 7 percent faster on PHP 8 than on 7.4. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:53:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "feedId": "reading:ft-f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@053bad97cc9f63870d428d077ed724fe01083ab2/reading-ft-f39caa56-dcac-4a01-83d2-64979e5709b1.mp4",
+      "poster": "media/videos/reading-ft-f39caa56-dcac-4a01-83d2-64979e5709b1.jpg",
+      "captions": "media/videos/reading-ft-f39caa56-dcac-4a01-83d2-64979e5709b1.vtt",
+      "duration": 35.73,
+      "transcript": "DeepMind says AI is improving itself. Google DeepMind's new chief, Koray Kavukcuoglu, says the recent leap in AI capability comes from recursive self-improvement, letting systems upgrade themselves. He took over from co-founder Demis Hassabis in August, calling the AI frontier priority zero and artificial general intelligence the north star. Google released four new Gemini models in recent months, named Argon, Carbon, Hydrogen and Neon, hoping to win back users and lift earnings. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:52:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50685643",
+      "feedId": "hn:50685643",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2609.37693",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dc558ccaf24e7d71b5c208b4110f7423ce951434/hn-50685643.mp4",
+      "poster": "media/videos/hn-50685643.jpg",
+      "captions": "media/videos/hn-50685643.vtt",
+      "duration": 35.75,
+      "transcript": "Eighty-three times faster than double precision. A new paper treats fast low-precision math as one family, and picks the scheme that minimizes the number of low-precision matrix multiplications. On three Blackwell GPUs, the new INT8, FP8 and FP4 schemes run faster than native FP64, up to 83 times on the B300. The method also gives the first FP6 schemes, and an FP8 scheme with fewer multiplications than any previous one. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:52:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-my-subscription-endpoint-would-have-accepted-a-fake-apple-receipt",
+      "feedId": "reading:medium-my-subscription-endpoint-would-have-accepted-a-fake-apple-receipt-what-the-server-has-to-check-e16cea097341",
+      "title": "My subscription endpoint would have accepted a fake Apple receipt. What the server has to check.",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@alexeybulatnikov/my-subscription-endpoint-would-have-accepted-a-fake-apple-receipt-what-the-server-has-to-check-e16cea097341",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fd7139a5b9ce3b4ff9399a08d4964baa662a24a9/reading-medium-my-subscription-endpoint-would-have-accepted-a-fake-apple-receipt.mp4",
+      "poster": "media/videos/reading-medium-my-subscription-endpoint-would-have-accepted-a-fake-apple-receipt.jpg",
+      "captions": "media/videos/reading-medium-my-subscription-endpoint-would-have-accepted-a-fake-apple-receipt.vtt",
+      "duration": 31.48,
+      "transcript": "Your server would accept a fake Apple receipt. A developer re-read his subscription code days before launch and found the server only read Apple's signed transaction. It never verified it. With StoreKit 2, a purchase is a signed JWS, but anyone can write a payload. Only Apple can sign one. The fix: accept ES256 only, walk the certificate chain from the header, and pin its top to Apple Root CA G3. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:51:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses",
+      "feedId": "reading:wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses",
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "source": "Reading",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1058a9a52e9186c0c08108e5d065ba24c8b29459/reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses.mp4",
+      "poster": "media/videos/reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses.jpg",
+      "captions": "media/videos/reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses.vtt",
+      "duration": 34.51,
+      "transcript": "Smart glasses are getting banned everywhere. Governments, schools, courts and businesses around the world are restricting smart glasses, often after Meta's Ray-Ban glasses made filming people in public places without their consent routine. A Dutch optician chain with around 400 stores stopped selling the glasses in October 2026 over privacy concerns. A New York nightclub banned them in August 2026, saying devices that allow discreet recording are incompatible with its no-photos policy. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:51:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-99-accuracy-can-mean-nothing-in-medical-image-classification-",
+      "feedId": "reading:medium-why-99-accuracy-can-mean-nothing-in-medical-image-classification-a64e963dd1ff",
+      "title": "Why 99% Accuracy Can Mean Nothing in Medical Image Classification",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://www.towardsdeeplearning.com/why-99-accuracy-can-mean-nothing-in-medical-image-classification-a64e963dd1ff",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f3edd99d9b53c218e74150a6fb37e7691ee4e9b1/reading-medium-why-99-accuracy-can-mean-nothing-in-medical-image-classification-.mp4",
+      "poster": "media/videos/reading-medium-why-99-accuracy-can-mean-nothing-in-medical-image-classification-.jpg",
+      "captions": "media/videos/reading-medium-why-99-accuracy-can-mean-nothing-in-medical-image-classification-.vtt",
+      "duration": 38.18,
+      "transcript": "Ninety-eight percent accurate, zero patients caught. Imagine 1,000 scans with only 20 showing disease. A model that labels every scan healthy gets 980 right, yet catches none of the sick patients. Accuracy alone hides the failure, so report sensitivity, specificity, and the full confusion matrix instead of one number. In a 2018 study of 158,323 chest X-rays, sorting images by hospital alone scored 0.861, without looking at a single lung. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:50:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-understanding-generics-in-swift-writing-flexible-and-reusable-cod",
+      "feedId": "reading:medium-understanding-generics-in-swift-writing-flexible-and-reusable-code-448184f5d8b0",
+      "title": "Understanding Generics in Swift: Writing Flexible and Reusable Code",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@akshay.as597/understanding-generics-in-swift-writing-flexible-and-reusable-code-448184f5d8b0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d2d0112f44a311969917037edda370f965be4acd/reading-medium-understanding-generics-in-swift-writing-flexible-and-reusable-cod.mp4",
+      "poster": "media/videos/reading-medium-understanding-generics-in-swift-writing-flexible-and-reusable-cod.jpg",
+      "captions": "media/videos/reading-medium-understanding-generics-in-swift-writing-flexible-and-reusable-cod.vtt",
+      "duration": 32.59,
+      "transcript": "One Swift function for every type. Swift developers often write one function to print an integer, another for a string, and another for a boolean, even though the code is nearly identical. Generics fix that: one flexible, reusable, type-safe function works with all of them, using a placeholder type decided when the code runs. They work across functions, structures, classes and enums alike, and the compiler still checks how every value is used. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:49:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60",
+      "feedId": "reading:medium-meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60b80e2cb8c4",
+      "title": "Meta Just Beat a 70-Year-Old Machine Learning Algorithm (K-mean)",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://www.towardsdeeplearning.com/meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60b80e2cb8c4",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ebfee8776dae912ee6677b17fa52b7c01fae5999/reading-medium-meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60.mp4",
+      "poster": "media/videos/reading-medium-meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60.jpg",
+      "captions": "media/videos/reading-medium-meta-just-beat-a-70-year-old-machine-learning-algorithm-k-mean-60.vtt",
+      "duration": 32.39,
+      "transcript": "Meta beat a 70-year-old algorithm. K-means has grouped data the same way since the mid-1950s, when Hugo Steinhaus and Stuart Lloyd came up with it. On November 6, 2026, a team from Meta's FAIR lab and École des Ponts published e-means, which finds better groups in about a tenth of the passes. The trick is an exponential moving average: recent batches count more than old ones, which slowly fade away until they barely matter. Full story on the dashboard.",
+      "createdAt": "2026-11-29T13:49:21Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-ft-c9de05b8-0916-436a-87fc-40337067b0d2",
       "feedId": "reading:ft-c9de05b8-0916-436a-87fc-40337067b0d2",
       "title": "AI agents are coming for big business",
