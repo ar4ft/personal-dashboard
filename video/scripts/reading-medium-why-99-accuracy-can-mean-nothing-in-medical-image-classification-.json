@@ -1,0 +1,23 @@
+{
+  "hook": "Ninety-eight percent accurate, zero patients caught.",
+  "hookText": "Why 99 percent accuracy means nothing",
+  "beats": [
+    {
+      "say": "Imagine 1,000 scans with only 20 showing disease. A model that labels every scan healthy gets 980 right, yet catches none of the sick patients.",
+      "visual": 0,
+      "stat": "98%",
+      "statLabel": "accuracy while missing every sick patient"
+    },
+    {
+      "say": "Accuracy alone hides the failure, so report sensitivity, specificity, and the full confusion matrix instead of one number.",
+      "visual": 0
+    },
+    {
+      "say": "In a 2018 study of 158,323 chest X-rays, sorting images by hospital alone scored 0.861, without looking at a single lung.",
+      "visual": 0,
+      "stat": "0.861",
+      "statLabel": "AUC from hospital alone"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

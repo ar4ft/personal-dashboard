@@ -1,0 +1,21 @@
+{
+  "hook": "Rust's new trait solver finally lands.",
+  "hookText": "Rust's next trait solver lands",
+  "beats": [
+    {
+      "say": "The next Rust trait solver, a large subsystem of the compiler, will finally land in Rust 1.102.0, after years of work to replace the old one.",
+      "visual": 0
+    },
+    {
+      "say": "In the final stages before stabilizing it, performance was a major blocker, and compiling the standard library asks whether a type implements Sized about 800,000 times.",
+      "visual": 1,
+      "stat": "800,000",
+      "statLabel": "Sized checks to compile the standard library"
+    },
+    {
+      "say": "Work on the new solver began on July 24, 2015, just 72 days after Rust's first stable milestone that May.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Your server would accept a fake Apple receipt.",
+  "hookText": "A fake Apple receipt would pass",
+  "beats": [
+    {
+      "say": "A developer re-read his subscription code days before launch and found the server only read Apple's signed transaction. It never verified it.",
+      "visual": 0
+    },
+    {
+      "say": "With StoreKit 2, a purchase is a signed JWS, but anyone can write a payload. Only Apple can sign one.",
+      "visual": 0
+    },
+    {
+      "say": "The fix: accept ES256 only, walk the certificate chain from the header, and pin its top to Apple Root CA G3.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

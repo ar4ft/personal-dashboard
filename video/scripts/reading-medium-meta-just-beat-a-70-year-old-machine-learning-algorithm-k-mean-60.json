@@ -1,0 +1,21 @@
+{
+  "hook": "Meta beat a 70-year-old algorithm.",
+  "hookText": "Meta beats 70-year-old k-means",
+  "beats": [
+    {
+      "say": "K-means has grouped data the same way since the mid-1950s, when Hugo Steinhaus and Stuart Lloyd came up with it.",
+      "visual": 0
+    },
+    {
+      "say": "On November 6, 2026, a team from Meta's FAIR lab and École des Ponts published e-means, which finds better groups in about a tenth of the passes.",
+      "visual": 0,
+      "stat": "10×",
+      "statLabel": "fewer passes than k-means"
+    },
+    {
+      "say": "The trick is an exponential moving average: recent batches count more than old ones, which slowly fade away until they barely matter.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

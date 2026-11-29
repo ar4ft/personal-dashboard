@@ -1,22 +1,21 @@
 {
-  "hook": "FP64 Is All You Want, INT8 Is All You Need",
-  "hookText": "FP64 Is All You Want, INT8 Is All You Need",
+  "hook": "Eighty-three times faster than double precision.",
+  "hookText": "Low-precision math beats FP64",
   "beats": [
     {
-      "say": "A paper on precision in machine learning: FP64 is all you want, INT8 is all you need, and FP4, FP6 and FP8 are all you have.",
-      "visual": 1
+      "say": "A new paper treats fast low-precision math as one family, and picks the scheme that minimizes the number of low-precision matrix multiplications.",
+      "visual": 0
     },
     {
-      "say": "Abstract:Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed.",
-      "visual": 2
-    },
-    {
-      "say": "Implemented on three Blackwell GPUs, the INT8, FP8 and FP4 schemes run faster than native FP64, up to 83x on B300.",
+      "say": "On three Blackwell GPUs, the new INT8, FP8 and FP4 schemes run faster than native FP64, up to 83 times on the B300.",
       "visual": 0,
-      "stat": "83x",
-      "statLabel": "on b300"
+      "stat": "83×",
+      "statLabel": "faster than FP64 on B300"
+    },
+    {
+      "say": "The method also gives the first FP6 schemes, and an FP8 scheme with fewer multiplications than any previous one.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

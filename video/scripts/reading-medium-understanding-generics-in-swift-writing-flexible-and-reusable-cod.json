@@ -1,0 +1,19 @@
+{
+  "hook": "One Swift function for every type.",
+  "hookText": "Swift generics in one function",
+  "beats": [
+    {
+      "say": "Swift developers often write one function to print an integer, another for a string, and another for a boolean, even though the code is nearly identical.",
+      "visual": 0
+    },
+    {
+      "say": "Generics fix that: one flexible, reusable, type-safe function works with all of them, using a placeholder type decided when the code runs.",
+      "visual": 0
+    },
+    {
+      "say": "They work across functions, structures, classes and enums alike, and the compiler still checks how every value is used.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

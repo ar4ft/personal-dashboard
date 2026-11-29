@@ -1,22 +1,21 @@
 {
-  "hook": "Elephant in the Server Room",
-  "hookText": "Elephant in the Server Room",
+  "hook": "Half of WordPress runs on dying PHP.",
+  "hookText": "WordPress sites on expiring PHP",
   "beats": [
     {
-      "say": "More than half of WordPress sites run a PHP version that reaches end of life by January.",
-      "visual": 1
+      "say": "Over half of all self-hosted WordPress sites run a version of PHP that loses official support by January, and about a third already run versions the PHP project has stopped fixing.",
+      "visual": 0
     },
     {
-      "say": "Of the versions with official support, PHP 8.3 gets official security fixes until the end of 2027, 8.4 until the end of 2028 and 8.5 until the end of 2029.",
+      "say": "The share on PHP 8.2 or older sits near 53 percent, falling about 2.4 points since November 2, so it should land nearer 50 percent by January 1.",
+      "visual": 1,
+      "stat": "53%",
+      "statLabel": "of sites on PHP 8.2 or older"
+    },
+    {
+      "say": "There is little reason to wait: recent benchmarks found plain WordPress only about 3 to 7 percent faster on PHP 8 than on 7.4.",
       "visual": 2
-    },
-    {
-      "say": "Recent benchmarks found plain WordPress about 3% to 7% faster on PHP 8.x than on 7.4, with very little difference between 8.2 and 8.5.",
-      "visual": 3,
-      "stat": "7%",
-      "statLabel": "faster"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
