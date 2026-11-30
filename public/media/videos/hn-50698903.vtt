@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.293
+A free Rust
+
+00:00:01.105 --> 00:00:02.295
+driver to replace
+
+00:00:02.131 --> 00:00:03.545
+Nvidia's closed one
+
+00:00:04.062 --> 00:00:05.052
+Nvdriver is a
+
+00:00:04.864 --> 00:00:05.677
+clean-room
+
+00:00:05.795 --> 00:00:07.234
+open-source Rust driver
+
+00:00:07.045 --> 00:00:08.236
+for Nvidia graphics
+
+00:00:08.048 --> 00:00:08.661
+cards
+
+00:00:08.767 --> 00:00:09.415
+built as a
+
+00:00:09.227 --> 00:00:10.453
+drop-in replacement
+
+00:00:10.265 --> 00:00:11.326
+for Nvidia's own
+
+00:00:11.137 --> 00:00:12.352
+proprietary kernel
+
+00:00:12.163 --> 00:00:12.835
+driver
+
+00:00:13.366 --> 00:00:14.203
+It works with
+
+00:00:14.121 --> 00:00:16.196
+unmodified Nvidia userspace
+
+00:00:16.243 --> 00:00:17.340
+from CUDA and
+
+00:00:17.163 --> 00:00:18.861
+PyTorch to nvidia-smi
+
+00:00:18.991 --> 00:00:20.488
+and unlocks features
+
+00:00:20.300 --> 00:00:21.420
+the closed driver
+
+00:00:21.232 --> 00:00:22.045
+holds back
+
+00:00:22.199 --> 00:00:23.790
+like peer-to-peer transfers
+
+00:00:23.602 --> 00:00:24.946
+across consumer and
+
+00:00:24.816 --> 00:00:26.101
+datacenter cards
+
+00:00:26.630 --> 00:00:27.738
+It even supports
+
+00:00:27.550 --> 00:00:28.858
+cards from Maxwell
+
+00:00:28.670 --> 00:00:29.566
+to the newest
+
+00:00:29.378 --> 00:00:30.839
+Blackwell and Rubin
+
+00:00:30.651 --> 00:00:31.571
+generations
+
+00:00:31.654 --> 00:00:32.349
+and on a
+
+00:00:32.161 --> 00:00:33.788
+Tesla V100 it
+
+00:00:33.658 --> 00:00:35.120
+unlocks memory clocks
+
+00:00:34.944 --> 00:00:36.865
+to 1107 megahertz
+
+00:00:37.398 --> 00:00:38.412
+Full story on
+
+00:00:38.223 --> 00:00:39.119
+the dashboard
