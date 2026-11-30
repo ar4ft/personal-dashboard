@@ -1,0 +1,20 @@
+{
+  "hook": "Emulator for Symbolics XL-1200 Lisp machine",
+  "hookText": "Emulator for Symbolics XL-1200 Lisp machine",
+  "beats": [
+    {
+      "say": "No Symbolics Binaries Distributed, This project ships emulator code, an open-source Boot PROM, and documentation only. Original Boot PROM dumps are not required: build the included Boot PROM to boot directly from a user-supplied Genera 8.3 distribution.",
+      "visual": 1
+    },
+    {
+      "say": "Symbolics XL1200 Lisp Machine Emulator A register-level emulator for the Symbolics XL1200 workstation and its 40-bit tagged Ivory Rev 4/4A VLSI processor, written in C11.",
+      "visual": 0
+    },
+    {
+      "say": "Physical 115988 + 115989 dumps remain supported if you prefer to run the stock Symbolics Device PROM.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

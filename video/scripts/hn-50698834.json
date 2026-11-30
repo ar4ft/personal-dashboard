@@ -1,0 +1,20 @@
+{
+  "hook": "Roc version 0.1.0, eight years in the making",
+  "hookText": "Roc version 0.1.0, eight years in the making",
+  "beats": [
+    {
+      "say": "After eight years of development, the Roc programming language reaches version 0.1.0. Roc has evolved its own character over time, so although the languages still have much in common.",
+      "visual": 1
+    },
+    {
+      "say": "Its cold-run median build times on an M5 MacBook Pro were 1s for roc check, 3.5s for roc build --opt=dev, and 7.5s for roc test.",
+      "visual": 2
+    },
+    {
+      "say": "The next release after 0.1.0 will most likely be 0.1.1, with bugfixes and performance improvements based on issues people have already reported on 0.1.0.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

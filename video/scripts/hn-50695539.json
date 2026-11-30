@@ -1,0 +1,20 @@
+{
+  "hook": "Sudoku's Hidden Rule",
+  "hookText": "Sudoku's Hidden Rule",
+  "beats": [
+    {
+      "say": "How the uniqueness rule shapes Sudoku solving, and how solvers can use it to crack puzzles.",
+      "visual": 1
+    },
+    {
+      "say": "There is an unstated rule that can push us to the solution of a puzzle without necessarily only using the stated basic sudoku rules.",
+      "visual": 0
+    },
+    {
+      "say": "Look at this snippet of a sudoku grid, in the four notated cells we will assume there are only two possible options for values in the cells, either a 2 or 3.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

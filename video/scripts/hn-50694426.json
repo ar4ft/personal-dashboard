@@ -1,0 +1,22 @@
+{
+  "hook": "Looped Models are Fast Multi-Token Predictors",
+  "hookText": "Looped Models are Fast Multi-Token Predictors",
+  "beats": [
+    {
+      "say": "A paper on looped models that predict several tokens at once, speeding up text generation.",
+      "visual": 1
+    },
+    {
+      "say": "Abstract:Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops.",
+      "visual": 2
+    },
+    {
+      "say": "Across seven models, five benchmarks, a range of batch sizes, and both greedy and sampled decoding, Floodgates is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration.",
+      "visual": 0,
+      "stat": "7.5x",
+      "statLabel": "acceleration"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

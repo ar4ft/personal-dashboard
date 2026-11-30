@@ -1,0 +1,20 @@
+{
+  "hook": "The state of Rust allocators in 2026: stabilised",
+  "hookText": "The state of Rust allocators in 2026: stabilised",
+  "beats": [
+    {
+      "say": "A survey of Rust's allocator landscape in 2026, and why it has finally stabilised. Allocated: 167772160 bytes Loop 9, Vec Capacity: 167772160 One production use case, is that we're using thresher on logfire to provide us heap profiles of our rust services.",
+      "visual": 1
+    },
+    {
+      "say": "While it feels like the never type did steal a bit of thunder, rust 1.100 was nonetheless a monumental release.",
+      "visual": 0
+    },
+    {
+      "say": "Essentially if the impl of the bump allocator is: const SIZE: usize = 32 1024 1024; con.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,20 @@
+{
+  "hook": "So, I rewrote my game in C3",
+  "hookText": "So, I rewrote my game in C3",
+  "beats": [
+    {
+      "say": "A game developer rewrites their game in the C3 language and reports on how it went.",
+      "visual": 1
+    },
+    {
+      "say": "To give you an idea of what I am talking about, a full build of the Traction Point debug configuration, at a little over 100k LoC of Zig, takes around 24s.",
+      "visual": 2
+    },
+    {
+      "say": "C3 compiles the full game, without caching, in about 3s. All the Zig code in the game has been replaced with C3, and the modding SDK will follow when the next playtest version is released.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

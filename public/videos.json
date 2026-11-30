@@ -2,6 +2,195 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50671342",
+      "feedId": "hn:50671342",
+      "title": "So, I rewrote my game in C3",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b3d7dfcaf536398621478320441e555652d98fe/hn-50671342.mp4",
+      "poster": "media/videos/hn-50671342.jpg",
+      "captions": "media/videos/hn-50671342.vtt",
+      "duration": 33.43,
+      "transcript": "So, I rewrote my game in C3 A game developer rewrites their game in the C3 language and reports on how it went. To give you an idea of what I am talking about, a full build of the Traction Point debug configuration, at a little over 100k LoC of Zig, takes around 24s. C3 compiles the full game, without caching, in about 3s. All the Zig code in the game has been replaced with C3, and the modding SDK will follow when the next playtest version is released. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:17:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50676130",
+      "feedId": "hn:50676130",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c8a9190f97daf2ee14ef73c36f705844816e4a81/hn-50676130.mp4",
+      "poster": "media/videos/hn-50676130.jpg",
+      "captions": "media/videos/hn-50676130.vtt",
+      "duration": 47.08,
+      "transcript": "The state of Rust allocators in 2026: stabilised A survey of Rust's allocator landscape in 2026, and why it has finally stabilised. Allocated: 167772160 bytes Loop 9, Vec Capacity: 167772160 One production use case, is that we're using thresher on logfire to provide us heap profiles of our rust services. While it feels like the never type did steal a bit of thunder, rust 1.100 was nonetheless a monumental release. Essentially if the impl of the bump allocator is: const SIZE: usize 32 1024 1024; con. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:16:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50680841",
+      "feedId": "hn:50680841",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eae8602473f8f19606b782c454c211ce1cf37369/hn-50680841.mp4",
+      "poster": "media/videos/hn-50680841.jpg",
+      "captions": "media/videos/hn-50680841.vtt",
+      "duration": 28.41,
+      "transcript": "\"This message has been on the screen A story about a message that stayed on screen for almost two hours, and what it reveals about interface design. Shutting down was now just as much software as it was previously hardware, and we know software has problems. 0% complete.” I was attempting a hard reboot because the keyboard wasn’t functioning. I believe that delay grew over time to be about 10 seconds. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:16:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50693617",
+      "feedId": "hn:50693617",
+      "title": "Self-hosted software development factory",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@212958ec4d87b3b1fcda02eb72427a5c8b29281c/hn-50693617.mp4",
+      "poster": "media/videos/hn-50693617.jpg",
+      "captions": "media/videos/hn-50693617.vtt",
+      "duration": 37.6,
+      "transcript": "Self-hosted software development factory Building a self-hosted setup that turns AI coding agents into a software development factory. In that article, I said that it would be cool to buy a machine that will be at home, to which I can VPN from my laptop and monitor my army or LLM agents who do the work for me 24/7. Hardware and virtualization# At the core of everything lays a refurbished Dell Optiplex Micro 7010 with 13th Gen Intel Core i5-13500T, and 32 GB of RAM. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:15:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50693649",
+      "feedId": "hn:50693649",
+      "title": "Claude and I found a dwarf planet candidate",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c85ab8b1858169d5921943011a64c8e9261052c/hn-50693649.mp4",
+      "poster": "media/videos/hn-50693649.jpg",
+      "captions": "media/videos/hn-50693649.vtt",
+      "duration": 40.31,
+      "transcript": "Claude and I found a dwarf planet candidate A writer teams up with Claude to sift through telescope data and turns up a candidate dwarf planet. The object was there in 2013, 2014, 2015, 2017, 2018, and 2019 across the Dark Energy Camera and the Canada-France-Hawaii Telescope. Using albedos measured from distant bodies beyond Neptune of similar brightness, the likely range is 462 km to 707 km, though the object may reach above 1000 km. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:14:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-biruni-measures-the-earth",
+      "feedId": "reading:abakcus-biruni-measures-the-earth",
+      "title": "How al-Biruni Measured the Earth from a Mountain",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/biruni-measures-the-earth",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b99f67932974cb2d221c179f3a67da9cfe8dd19d/reading-abakcus-biruni-measures-the-earth.mp4",
+      "poster": "media/videos/reading-abakcus-biruni-measures-the-earth.jpg",
+      "captions": "media/videos/reading-abakcus-biruni-measures-the-earth.vtt",
+      "duration": 40.91,
+      "transcript": "How al-Biruni Measured the Earth from a Mountain Around 1030, al-Biruni climbed a hill above a flat plain, measured how far the horizon sank, and sized the whole planet. Using 22/7 for π, he turned that into a circumference of 80,780,039 cubits, and a degree of 56;5,50 Arabic miles. With the exact cosine the same mountain and the same dip give a radius of about 13.33 million cubits and 58;11 miles per degree, roughly 3 to 4 percent too large. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:13:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-monty-hall-problem",
+      "feedId": "reading:abakcus-monty-hall-problem",
+      "title": "The Monty Hall Problem: Why You Should Always Switch Doors",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/monty-hall-problem",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d8f57b0642095168e3c3d2e96d8b8c95e35bfe70/reading-abakcus-monty-hall-problem.mp4",
+      "poster": "media/videos/reading-abakcus-monty-hall-problem.jpg",
+      "captions": "media/videos/reading-abakcus-monty-hall-problem.vtt",
+      "duration": 30.98,
+      "transcript": "The Monty Hall Problem: Why You Should Always Switch Doors Three doors, one car, two goats and a host who knows too much: the game that fooled thousands of PhDs. When you stayed, 0 wins in 0 games. For readers who want it in symbols: you picked door 1 and the host opened door 3. The Monty Hall problem explained: why switching doors wins 2/3 of the time. Say you always start with door 1. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:12:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50694426",
+      "feedId": "hn:50694426",
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2611.33896",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0bb1460f7d265757ab7c386b4e1e0000058b1f07/hn-50694426.mp4",
+      "poster": "media/videos/hn-50694426.jpg",
+      "captions": "media/videos/hn-50694426.vtt",
+      "duration": 37.19,
+      "transcript": "Looped Models are Fast Multi-Token Predictors A paper on looped models that predict several tokens at once, speeding up text generation. Abstract:Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. Across seven models, five benchmarks, a range of batch sizes, and both greedy and sampled decoding, Floodgates is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:12:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50695539",
+      "feedId": "hn:50695539",
+      "title": "Sudoku's Hidden Rule",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2a2df5d4df8dab6d247640f1d84837da1a5279b1/hn-50695539.mp4",
+      "poster": "media/videos/hn-50695539.jpg",
+      "captions": "media/videos/hn-50695539.vtt",
+      "duration": 28.12,
+      "transcript": "Sudoku's Hidden Rule How the uniqueness rule shapes Sudoku solving, and how solvers can use it to crack puzzles. There is an unstated rule that can push us to the solution of a puzzle without necessarily only using the stated basic sudoku rules. Look at this snippet of a sudoku grid, in the four notated cells we will assume there are only two possible options for values in the cells, either a 2 or 3. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:11:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50695689",
+      "feedId": "hn:50695689",
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://unya.github.io/xl1200-emu/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@40864a260e3ec337dc15be0d028cfaaab02be6bb/hn-50695689.mp4",
+      "poster": "media/videos/hn-50695689.jpg",
+      "captions": "media/videos/hn-50695689.vtt",
+      "duration": 51.02,
+      "transcript": "Emulator for Symbolics XL-1200 Lisp machine No Symbolics Binaries Distributed, This project ships emulator code, an open-source Boot PROM, and documentation only. Original Boot PROM dumps are not required: build the included Boot PROM to boot directly from a user-supplied Genera 8.3 distribution. Symbolics XL1200 Lisp Machine Emulator A register-level emulator for the Symbolics XL1200 workstation and its 40-bit tagged Ivory Rev 4/4A VLSI processor, written in C11. Physical 115988 + 115989 dumps remain supported if you prefer to run the stock Symbolics Device PROM. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:10:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50698834",
+      "feedId": "hn:50698834",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ef55a2af1f2634717877116562a45651c1cfacbd/hn-50698834.mp4",
+      "poster": "media/videos/hn-50698834.jpg",
+      "captions": "media/videos/hn-50698834.vtt",
+      "duration": 43.91,
+      "transcript": "Roc version 0.1.0, eight years in the making After eight years of development, the Roc programming language reaches version 0.1.0. Roc has evolved its own character over time, so although the languages still have much in common. Its cold-run median build times on an M5 MacBook Pro were 1s for roc check, 3.5s for roc build --optdev, and 7.5s for roc test. The next release after 0.1.0 will most likely be 0.1.1, with bugfixes and performance improvements based on issues people have already reported on 0.1.0. Full story on the dashboard.",
+      "createdAt": "2026-11-30T13:09:49Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50665337",
       "feedId": "hn:50665337",
       "title": "The Math Behind Counter-Strike Surfing",

@@ -1,0 +1,22 @@
+{
+  "hook": "\"This message has been on the screen",
+  "hookText": "\"This message has been on the screen",
+  "beats": [
+    {
+      "say": "A story about a message that stayed on screen for almost two hours, and what it reveals about interface design.",
+      "visual": 1
+    },
+    {
+      "say": "Shutting down was now just as much software as it was previously hardware, and we know software has problems.",
+      "visual": 2
+    },
+    {
+      "say": "0% complete.” I was attempting a hard reboot because the keyboard wasn’t functioning. I believe that delay grew over time to be about 10 seconds.",
+      "visual": 0,
+      "stat": "0%",
+      "statLabel": "complete"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

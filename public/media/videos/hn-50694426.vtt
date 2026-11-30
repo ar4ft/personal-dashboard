@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.576
+Looped Models are
+
+00:00:01.388 --> 00:00:03.321
+Fast Multi-Token Predictors
+
+00:00:03.846 --> 00:00:04.824
+A paper on
+
+00:00:04.636 --> 00:00:05.720
+looped models that
+
+00:00:05.532 --> 00:00:06.912
+predict several tokens
+
+00:00:06.723 --> 00:00:07.360
+at once
+
+00:00:07.513 --> 00:00:08.539
+speeding up text
+
+00:00:08.351 --> 00:00:09.246
+generation
+
+00:00:09.766 --> 00:00:10.650
+Abstract
+
+00:00:10.768 --> 00:00:12.065
+Looped language models
+
+00:00:11.877 --> 00:00:13.445
+can adapt computation
+
+00:00:13.257 --> 00:00:14.058
+for predicting a
+
+00:00:13.870 --> 00:00:14.954
+token without a
+
+00:00:14.766 --> 00:00:16.263
+proportional rescaling
+
+00:00:16.075 --> 00:00:17.124
+in unique model
+
+00:00:16.936 --> 00:00:17.784
+parameters
+
+00:00:17.820 --> 00:00:18.728
+by adjusting the
+
+00:00:18.540 --> 00:00:19.600
+number of loops
+
+00:00:20.126 --> 00:00:21.600
+Across seven models
+
+00:00:21.494 --> 00:00:22.802
+five benchmarks a
+
+00:00:22.638 --> 00:00:23.475
+range of batch
+
+00:00:23.286 --> 00:00:24.571
+sizes and both
+
+00:00:24.383 --> 00:00:25.597
+greedy and sampled
+
+00:00:25.409 --> 00:00:26.163
+decoding
+
+00:00:26.411 --> 00:00:27.555
+Floodgates is the
+
+00:00:27.367 --> 00:00:29.347
+fastest lossless decoding
+
+00:00:29.159 --> 00:00:30.196
+method in most
+
+00:00:30.008 --> 00:00:30.703
+cases
+
+00:00:30.916 --> 00:00:31.800
+attaining up to
+
+00:00:31.612 --> 00:00:32.484
+7 .
+
+00:00:32.296 --> 00:00:33.923
+5x acceleration
+
+00:00:34.446 --> 00:00:35.460
+Full story on
+
+00:00:35.271 --> 00:00:36.167
+the dashboard
