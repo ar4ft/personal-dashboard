@@ -1,0 +1,21 @@
+{
+  "hook": "The kernel was secretly throttling downloads",
+  "hookText": "The kernel was secretly throttling downloads",
+  "beats": [
+    {
+      "say": "A customer complained about slow downloads from an edge server, with no error codes, random timing, and only some clients affected.",
+      "visual": 0
+    },
+    {
+      "say": "The team traced it to a hidden check in the Linux kernel: when memory pressure frees less than about 40 percent of what it walks, every socket in the group gets throttled for a second.",
+      "visual": 1,
+      "stat": "40%",
+      "statLabel": "freed-memory threshold"
+    },
+    {
+      "say": "In one case the slowdown struck just before 3 a.m., stayed flat for five hours, and cleared around 8 a.m.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

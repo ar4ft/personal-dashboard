@@ -1,0 +1,21 @@
+{
+  "hook": "No neural nets, yet it reasons",
+  "hookText": "No neural nets, yet it reasons",
+  "beats": [
+    {
+      "say": "AlexNot is a pure-symbolic AI that tackles the ARC-AGI reasoning test with no neural networks at all, finding programs that best compress the data.",
+      "visual": 0
+    },
+    {
+      "say": "It scores 13.33 percent on the ARC-AGI-2 public evaluation, on par with the top private scores from 2025, at 30 CPU-seconds per task.",
+      "visual": 0,
+      "stat": "13.33%",
+      "statLabel": "on ARC-AGI-2"
+    },
+    {
+      "say": "Ensembled with last year's top neural solution it reaches 31.53 percent, showing that symbolic and neural approaches are better together than either alone.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

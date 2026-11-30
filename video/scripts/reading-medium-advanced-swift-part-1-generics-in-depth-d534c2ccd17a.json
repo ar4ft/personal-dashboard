@@ -1,0 +1,19 @@
+{
+  "hook": "Some versus any, finally explained",
+  "hookText": "Some versus any, finally explained",
+  "beats": [
+    {
+      "say": "Swift generics are a compile-time promise the optimizer can turn into concrete code, and this guide works through when to use some, any, and the types in between.",
+      "visual": 0
+    },
+    {
+      "say": "Some hides the concrete type from the caller while keeping it visible to the compiler, so specialization still happens; any trades that away for flexibility, with a box and dynamic dispatch.",
+      "visual": 0
+    },
+    {
+      "say": "The rule of thumb: default to some, use any for a genuinely mixed collection, and keep hand-written type erasers for when you need a name.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

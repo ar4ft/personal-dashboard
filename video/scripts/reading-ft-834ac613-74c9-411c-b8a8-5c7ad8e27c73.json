@@ -1,0 +1,21 @@
+{
+  "hook": "Anthropic pauses its next model",
+  "hookText": "Anthropic pauses its next model",
+  "beats": [
+    {
+      "say": "Anthropic has delayed work on its next model by at least six weeks, pushing the launch into next year, to bolster safety and security.",
+      "visual": 0,
+      "stat": "6 weeks",
+      "statLabel": "delay, at least"
+    },
+    {
+      "say": "Chief executive Dario Amodei said the delay is very substantial in a race where frontier companies are rarely more than a few months apart.",
+      "visual": 0
+    },
+    {
+      "say": "Dozens of technical staff are moving to projects that make systems more secure and resistant to misuse, and the delay was proactive, not triggered by any incident.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

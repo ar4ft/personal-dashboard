@@ -1,0 +1,19 @@
+{
+  "hook": "One protocol gave every editor superpowers",
+  "hookText": "One protocol gave every editor superpowers",
+  "beats": [
+    {
+      "say": "A decade ago, go-to-definition and inline errors stopped being reasons to buy an IDE and became table stakes in Vim, Emacs, and Helix, all at once.",
+      "visual": 0
+    },
+    {
+      "say": "The Language Server Protocol did it by turning M-by-N integrations into M-plus-N: one server per language, one client per editor, talking JSON-RPC.",
+      "visual": 0
+    },
+    {
+      "say": "The trickiest part is positions: a character is a UTF-16 code unit by default, so an emoji can put your cursor two columns off if the encoding is wrong.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

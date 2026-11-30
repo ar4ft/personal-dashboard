@@ -1,0 +1,21 @@
+{
+  "hook": "An LLM wrote another LLM's weights as code",
+  "hookText": "An LLM wrote another LLM's weights as code",
+  "beats": [
+    {
+      "say": "Instead of training a language model with gradient descent, the authors had Gemini 4 write a compiler that builds the model's initial weights from corpus statistics.",
+      "visual": 0
+    },
+    {
+      "say": "That compiler turned 31.8 billion tokens into a 7.96 gigabyte bank of sparse tables, filling over 97 percent of the model's stored bytes without a single gradient step.",
+      "visual": 0,
+      "stat": "97%",
+      "statLabel": "of stored weights written as code"
+    },
+    {
+      "say": "Gradient descent then trains only a 103 million parameter network on top, and an edit layer adds new facts later, with no retraining at all.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

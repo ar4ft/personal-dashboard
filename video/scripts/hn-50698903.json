@@ -1,0 +1,21 @@
+{
+  "hook": "A free Rust driver to replace Nvidia's closed one",
+  "hookText": "A free Rust driver to replace Nvidia's closed one",
+  "beats": [
+    {
+      "say": "Nvdriver is a clean-room, open-source Rust driver for Nvidia graphics cards, built as a drop-in replacement for Nvidia's own proprietary kernel driver.",
+      "visual": 0
+    },
+    {
+      "say": "It works with unmodified Nvidia userspace, from CUDA and PyTorch to nvidia-smi, and unlocks features the closed driver holds back, like peer-to-peer transfers across consumer and datacenter cards.",
+      "visual": 1
+    },
+    {
+      "say": "It even supports cards from Maxwell to the newest Blackwell and Rubin generations, and on a Tesla V100 it unlocks memory clocks to 1107 megahertz.",
+      "visual": 0,
+      "stat": "1107 MHz",
+      "statLabel": "V100 memory clock"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

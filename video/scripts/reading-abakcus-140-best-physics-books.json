@@ -1,0 +1,21 @@
+{
+  "hook": "140 physics books, sixteen shelves",
+  "hookText": "140 physics books, sixteen shelves",
+  "beats": [
+    {
+      "say": "This reading list rebuilds the physics canon that Usenet physicists argued into shape in the 1990s, as sixteen shelves from Feynman's lectures to Jackson, Weinberg, and Landau.",
+      "visual": 0
+    },
+    {
+      "say": "It holds 140 books spanning 86 years, from 1920 to 2006, each placed by the year of its first edition and graded by level.",
+      "visual": 1,
+      "stat": "140",
+      "statLabel": "physics books"
+    },
+    {
+      "say": "The longest shelf is quantum mechanics, with 15 books, and the one its contributors argued about most.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

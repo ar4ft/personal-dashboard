@@ -1,0 +1,21 @@
+{
+  "hook": "DoorDash cut LLM search costs 98 percent",
+  "hookText": "DoorDash cut LLM search costs 98 percent",
+  "beats": [
+    {
+      "say": "DoorDash built Decoupled Search Grounding, a shared layer that separates reasoning from retrieval, so search becomes a controllable gateway instead of a black box inside the model.",
+      "visual": 0
+    },
+    {
+      "say": "On its query-intent workload it matched or slightly beat native search accuracy while cutting search costs by more than 98 percent.",
+      "visual": 0,
+      "stat": "98%",
+      "statLabel": "lower search costs"
+    },
+    {
+      "say": "A warm cache cuts latency 68 percent, and a query answered once can be served instantly to a different workload asking the same thing.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

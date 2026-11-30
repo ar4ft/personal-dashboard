@@ -1,0 +1,21 @@
+{
+  "hook": "MCP went stateless, and everything changed",
+  "hookText": "MCP went stateless, and everything changed",
+  "beats": [
+    {
+      "say": "In July 2026, the Model Context Protocol dropped its handshake and session header, becoming a plain request-and-response protocol where every request carries everything the server needs.",
+      "visual": 0
+    },
+    {
+      "say": "That makes it cloud-native: any request can land on any instance behind a load balancer, and one November snapshot counted over 53,000 registry records.",
+      "visual": 0,
+      "stat": "53,000",
+      "statLabel": "MCP registry records"
+    },
+    {
+      "say": "But only 70 of those had evidence of an official publisher, so the guide's advice is to review a server's source and maintainer before connecting it to anything that matters.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
