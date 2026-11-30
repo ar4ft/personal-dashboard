@@ -2,6 +2,93 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50678290",
+      "feedId": "hn:50678290",
+      "title": "iOS on iPod Nano",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://github.com/nfzerox/iOSOniPodNano",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9506c232f204d63d27e959c8ea8d9c62e8333264/hn-50678290.mp4",
+      "poster": "media/videos/hn-50678290.jpg",
+      "captions": "media/videos/hn-50678290.vtt",
+      "duration": 37.89,
+      "transcript": "iOS, running on a 31-gram iPod This project turns a seventh-generation iPod Nano into what its author calls the world's lightest iOS device, at just 31 grams. It runs iPhone OS 1 through iOS 10, with GPU acceleration, multi-touch, storage, audio, microphone, accelerometer, and USB support. The tiny 240 by 432 display gets a UIKit and SpringBoard adapter, and a modern TLS shim brings secure HTTPS to these classic releases. Full story on the dashboard.",
+      "createdAt": "2026-11-30T23:49:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50693569",
+      "feedId": "hn:50693569",
+      "title": "Post-quantum encryption adoption",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e91f55a91b48582f0f10e1e98d8a3a2de471b57d/hn-50693569.mp4",
+      "poster": "media/videos/hn-50693569.jpg",
+      "captions": "media/videos/hn-50693569.vtt",
+      "duration": 28.84,
+      "transcript": "The internet is quietly switching to quantum-proof encryption. Cloudflare's radar now tracks how post-quantum encryption is being adopted across the web, as sites prepare for a future with quantum computers. The new encryption is designed to stay safe even when quantum computers grow powerful enough to break today's codes. Adoption is the story to watch, as sites move to the new encryption before the threat arrives. Full story on the dashboard.",
+      "createdAt": "2026-11-30T23:48:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a",
+      "feedId": "reading:medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a",
+      "title": "Why Did This SwiftUI Screen Fetch Twice?",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@euijjang97/why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7f23f85d5d091b041cb4e7f5ed756b482d31b8fc/reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a.mp4",
+      "poster": "media/videos/reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a.jpg",
+      "captions": "media/videos/reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a.vtt",
+      "duration": 27.71,
+      "transcript": "Your SwiftUI screen may not have fetched twice. A paginated list loads two pages, and after saving an item it refreshes both, so two more requests can be entirely expected. The same URL path can mean different work, so look at what each request actually asked for before changing code. If two requests both start with no cursor for the same list, that is where to look for a duplicate trigger. Full story on the dashboard.",
+      "createdAt": "2026-11-30T23:48:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b",
+      "feedId": "reading:medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b654e49",
+      "title": "Safari quietly got an MCP server, and almost nobody noticed",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://medium.com/@sisarahitesh/safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b654e49",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a2faca8b6eac7e72cfa21a1fd5ead0a6f4f91c65/reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b.mp4",
+      "poster": "media/videos/reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b.jpg",
+      "captions": "media/videos/reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b.vtt",
+      "duration": 27.88,
+      "transcript": "Safari quietly grew an MCP server. Most coding-agent browser tools drive Chromium, so Safari bugs stayed a manual job of screenshots and pasted explanations. Apple fixed it quietly: Safari 27 ships an MCP server, so an agent can drive a real Safari window. One checkbox in Settings and one terminal command are all it takes to connect your coding agent. Full story on the dashboard.",
+      "createdAt": "2026-11-30T23:47:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-deepseek-v4-1-bc975452b9d5",
+      "feedId": "reading:medium-deepseek-v4-1-bc975452b9d5",
+      "title": "DeepSeek V4.1",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://systemdesignacademy.medium.com/deepseek-v4-1-bc975452b9d5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8754ea666f98ab45df213ab366bf08251ab9af71/reading-medium-deepseek-v4-1-bc975452b9d5.mp4",
+      "poster": "media/videos/reading-medium-deepseek-v4-1-bc975452b9d5.jpg",
+      "captions": "media/videos/reading-medium-deepseek-v4-1-bc975452b9d5.vtt",
+      "duration": 31.29,
+      "transcript": "A giant model that works less while reading. DeepSeek V4.1 is an open, MIT-licensed model with 552 billion parameters, but only 8 billion work while it reads. When it writes, 16 billion parameters switch on, so reading costs half the effort of writing. One small tool added 266 tokens to every request, turning a 9-token question into a 290-token call. Full story on the dashboard.",
+      "createdAt": "2026-11-30T23:47:27Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-140-best-physics-books",
       "feedId": "reading:abakcus-140-best-physics-books",
       "title": "The 140 Best Physics Books, Subject by Subject",
