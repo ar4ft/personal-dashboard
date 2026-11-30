@@ -1,0 +1,19 @@
+{
+  "hook": "Your SwiftUI screen may not have fetched twice.",
+  "hookText": "SwiftUI double fetch explained",
+  "beats": [
+    {
+      "say": "A paginated list loads two pages, and after saving an item it refreshes both, so two more requests can be entirely expected.",
+      "visual": 0
+    },
+    {
+      "say": "The same URL path can mean different work, so look at what each request actually asked for before changing code.",
+      "visual": 0
+    },
+    {
+      "say": "If two requests both start with no cursor for the same list, that is where to look for a duplicate trigger.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A giant model that works less while reading.",
+  "hookText": "DeepSeek V4.1 reads with half the model",
+  "beats": [
+    {
+      "say": "DeepSeek V4.1 is an open, MIT-licensed model with 552 billion parameters, but only 8 billion work while it reads.",
+      "visual": 0
+    },
+    {
+      "say": "When it writes, 16 billion parameters switch on, so reading costs half the effort of writing.",
+      "visual": 0
+    },
+    {
+      "say": "One small tool added 266 tokens to every request, turning a 9-token question into a 290-token call.",
+      "visual": 0,
+      "stat": "266",
+      "statLabel": "extra tokens one small tool added per request"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
