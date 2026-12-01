@@ -1,0 +1,24 @@
+{
+  "hook": "C++ needs to catch up",
+  "hookText": "C++ needs to catch up",
+  "beats": [
+    {
+      "say": "An argument that C++ needs to catch up, and fast.",
+      "visual": 1
+    },
+    {
+      "say": "Within fifty days, the workspace reached 45 crates, 210,000 lines of Rust, a strict TypeScript UI, and 3,400 tests across Windows, macOS, and Linux installers.",
+      "visual": 2,
+      "stat": "210,000",
+      "statLabel": "lines"
+    },
+    {
+      "say": "In JetBrains’ The State of C++ 2025, only 11% of respondents use vcpkg and 6% use Conan (while 35% compile third-party source directly inside their build), 37% write no unit tests, and C++17 has hovered near 43% since 2020.",
+      "visual": 3,
+      "stat": "11%",
+      "statLabel": "respondents use vcpkg"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

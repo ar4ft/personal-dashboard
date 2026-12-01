@@ -1,0 +1,22 @@
+{
+  "hook": "Clairic and Clairic-flash are now open-weight",
+  "hookText": "Clairic and Clairic-flash are now open-weight",
+  "beats": [
+    {
+      "say": "Both extraction models are hosted on Workers AI and full open weights are available on Hugging Face.",
+      "visual": 1
+    },
+    {
+      "say": "Due to Clairic’s new architecture, image reading accuracy has improved from 207 errors to 0 on our internal benchmarks, explicitly covering text and images.",
+      "visual": 2
+    },
+    {
+      "say": "The 27B Clairic model will be priced at $0.24 per M input tokens, while the 9B Clairic-flash model will be priced at $0.10 per M input tokens.",
+      "visual": 3,
+      "stat": "27B",
+      "statLabel": "clairic model will"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

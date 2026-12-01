@@ -1,0 +1,22 @@
+{
+  "hook": "Ty 1.0: Fast Python type checker and language server",
+  "hookText": "Ty 1.0: Fast Python type checker and language server",
+  "beats": [
+    {
+      "say": "Today, we're announcing the 1.0 release of ty, an extremely fast Python type checker and language server, written in Rust.",
+      "visual": 1
+    },
+    {
+      "say": "Among those repositories created in the last year, 22.6% used ty, 26.0% used Pyright, and 62.9% used mypy. ty takes a novel approach to Python typing based.",
+      "visual": 2,
+      "stat": "22.6%",
+      "statLabel": "used ty"
+    },
+    {
+      "say": "On the Python typing conformance suite, an imperfect proxy for real-world correctness, ty now records just 14 false positives and 13 false negatives, down from 224 and 405 at the Beta release.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,22 @@
+{
+  "hook": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "hookText": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "beats": [
+    {
+      "say": "On this held-out set, Ergo outperforms every open-weights model we tested, as well as the previous generation of proprietary models, GPT-5.5 and Opus 4.8.",
+      "visual": 1
+    },
+    {
+      "say": "Among open-weights models, Ergo ranks first across our held-out evals and competitively on public coding benchmarks like DeepSWE, AutomationBench-AA and Terminal-Bench Science 0.1.",
+      "visual": 2
+    },
+    {
+      "say": "On AI SWE, it averages 14.3 minutes and $1.41 per task: 50% faster than Kimi K3.1 Pro, at about 10% lower cost.",
+      "visual": 3,
+      "stat": "$1.41",
+      "statLabel": "per task"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

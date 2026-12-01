@@ -1,0 +1,24 @@
+{
+  "hook": "Claude 5-minute prompt cache vs GPT 30-minute cache",
+  "hookText": "Claude 5-minute prompt cache vs GPT 30-minute cache",
+  "beats": [
+    {
+      "say": "Claude's five-minute prompt cache versus GPT's thirty-minute cache, and what pauses in a conversation cost.",
+      "visual": 1
+    },
+    {
+      "say": "On breaks between 5 and 30 minutes, Claude loses 15.2% of the bill and GPT loses 0.8%.",
+      "visual": 2,
+      "stat": "15.2%",
+      "statLabel": "the bill"
+    },
+    {
+      "say": "One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic's list price, and that happens on 81% of Opus 5.5 pauses in that window.",
+      "visual": 3,
+      "stat": "$0.04",
+      "statLabel": "cache read"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
