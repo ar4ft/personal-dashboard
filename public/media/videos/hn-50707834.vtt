@@ -1,118 +1,100 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:01.588
-Initial Assessment
+00:00:00.350 --> 00:00:01.446
+The lattice attack
 
-00:00:01.411 --> 00:00:03.003
-of Anthropic's Findings
+00:00:01.270 --> 00:00:02.260
+is galactic in
 
-00:00:02.838 --> 00:00:04.477
-on Lattice Cryptography
+00:00:02.072 --> 00:00:02.732
+scale
 
-00:00:04.998 --> 00:00:06.377
-An initial assessment
+00:00:03.270 --> 00:00:04.696
+On November 16th
 
-00:00:06.189 --> 00:00:07.745
-of Anthropic's reported
+00:00:04.732 --> 00:00:06.725
+Anthropic shared mathematical
 
-00:00:07.557 --> 00:00:08.818
-findings on lattice
+00:00:06.537 --> 00:00:07.704
+results on lattice
 
-00:00:08.630 --> 00:00:09.573
-cryptography
+00:00:07.515 --> 00:00:09.343
+cryptography with outside
 
-00:00:09.833 --> 00:00:11.460
-the mathematics behind
+00:00:09.154 --> 00:00:10.168
+cryptographers
 
-00:00:11.272 --> 00:00:12.297
-much of today's
+00:00:10.322 --> 00:00:11.571
+and the Cryptography
 
-00:00:12.109 --> 00:00:12.981
-encryption
+00:00:11.383 --> 00:00:12.515
+Incident Review Group
 
-00:00:13.510 --> 00:00:14.936
-Anthropic’s findings
+00:00:12.350 --> 00:00:13.529
+has now published
 
-00:00:14.748 --> 00:00:15.774
-relate to two
+00:00:13.341 --> 00:00:14.708
+its first assessment
 
-00:00:15.585 --> 00:00:16.906
-flavors of lattices
+00:00:15.238 --> 00:00:16.417
+The findings touch
 
-00:00:17.012 --> 00:00:18.321
-structured ones and
+00:00:16.229 --> 00:00:16.983
+two kinds of
 
-00:00:18.192 --> 00:00:19.453
-unstructured ones
+00:00:16.795 --> 00:00:18.304
+lattices and module
 
-00:00:19.592 --> 00:00:20.735
-By contrast
+00:00:18.115 --> 00:00:19.271
+lattices form the
 
-00:00:20.783 --> 00:00:22.033
-Anthropic said it
+00:00:19.082 --> 00:00:20.414
+basis of several
 
-00:00:21.844 --> 00:00:23.212
-found no improvement
+00:00:20.226 --> 00:00:21.865
+NIST post-quantum standards
 
-00:00:23.024 --> 00:00:24.427
-in classical attacks
+00:00:21.995 --> 00:00:23.728
+including ML-KEM and
 
-00:00:24.285 --> 00:00:25.594
-on any mainstream
+00:00:23.587 --> 00:00:24.719
+ML-DSA
 
-00:00:25.406 --> 00:00:26.691
-lattice cryptosystems
+00:00:25.238 --> 00:00:26.157
+The new attack
 
-00:00:26.502 --> 00:00:27.528
-of either flavor
+00:00:25.969 --> 00:00:27.396
+needs large-scale quantum
 
-00:00:27.646 --> 00:00:28.684
-or in quantum
+00:00:27.207 --> 00:00:28.752
+computation and is
 
-00:00:28.495 --> 00:00:29.379
-attacks on the
+00:00:28.563 --> 00:00:30.002
+far beyond practical
 
-00:00:29.191 --> 00:00:30.393
-unstructured ones
+00:00:29.813 --> 00:00:30.403
+reach
 
-00:00:30.926 --> 00:00:32.588
-Anthropic’s most prominent
+00:00:30.486 --> 00:00:31.641
+so today's encryption
 
-00:00:32.400 --> 00:00:33.154
-claim is a
+00:00:31.453 --> 00:00:32.124
+stands
 
-00:00:32.966 --> 00:00:33.826
-quantum
+00:00:32.196 --> 00:00:33.315
+but confidence in
 
-00:00:33.874 --> 00:00:35.360
-quasi-polynomial-time
+00:00:33.127 --> 00:00:34.400
+structured lattices
 
-00:00:35.195 --> 00:00:36.574
-algorithm for attacking
+00:00:34.318 --> 00:00:35.061
+is a little
 
-00:00:36.386 --> 00:00:37.541
-certain module-lattice
+00:00:34.872 --> 00:00:35.497
+lower
 
-00:00:37.353 --> 00:00:38.060
-problems
-
-00:00:38.226 --> 00:00:39.381
-including some versions
-
-00:00:39.193 --> 00:00:40.230
-of Ring and
-
-00:00:40.101 --> 00:00:41.621
-Module-LWE .
-
-00:00:41.433 --> 00:00:42.199
-1 This is
-
-00:00:42.011 --> 00:00:43.166
-discussed below
-
-00:00:43.686 --> 00:00:44.700
+00:00:36.030 --> 00:00:37.044
 Full story on
 
-00:00:44.511 --> 00:00:45.407
+00:00:36.855 --> 00:00:37.751
 the dashboard

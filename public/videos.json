@@ -2,6 +2,219 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50702171",
+      "feedId": "hn:50702171",
+      "title": "A Visual Guide to Agent Harnesses",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b51330b7f5015a337e6aec2667c3f26496420039/hn-50702171.mp4",
+      "poster": "media/videos/hn-50702171.jpg",
+      "captions": "media/videos/hn-50702171.vtt",
+      "duration": 35.47,
+      "transcript": "Same model, four completely different agents Not all agent harnesses are created equally: Pi, OpenCode, Hermes and OpenClaw each have their own philosophy and give you different capabilities. Put the exact same language model inside each of them and you get four completely different agents, so the choice can shape your whole application. Pi is the most minimalistic, with a bit more than 100,000 lines of code, storing everything locally and giving the model back only the last 2,000 lines plus the file path. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:25:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50704595",
+      "feedId": "hn:50704595",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://devicedaw.github.io/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@35ef7bcf3b21212570b639eb7540731300bde10e/hn-50704595.mp4",
+      "poster": "media/videos/hn-50704595.jpg",
+      "captions": "media/videos/hn-50704595.vtt",
+      "duration": 33.67,
+      "transcript": "A free studio for Mac, Windows and Linux Device is a free, open-source digital audio workstation for Mac, Windows and Linux, now at version 0.5 and free for good. You can record, write, arrange and mix whole songs, with 44 instruments and effects built in, and your own plug-ins welcome. It runs on macOS 13 or later on Apple silicon or Intel, Windows on x64, and Linux on x64 or ARM64. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:25:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50705136",
+      "feedId": "hn:50705136",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.crowdgpt.net/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@01d346d497ef090f824fe5bbcb1e9ee64f68a3fe/hn-50705136.mp4",
+      "poster": "media/videos/hn-50705136.jpg",
+      "captions": "media/videos/hn-50705136.vtt",
+      "duration": 35.03,
+      "transcript": "Your GPU can help train a shared AI model CrowdGPT trains one model together: your device gets a 10-megabyte slice of a public, curated dataset and the latest weights from Hugging Face. Your GPU trains locally and keeps only the difference, the delta, between the old weights and the new ones, and nothing personal on your computer is read. Valid deltas are averaged into the global model on a fixed schedule, and every new version is published to Hugging Face for anyone to test or audit. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:24:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50706614",
+      "feedId": "hn:50706614",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://usb2shell.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0b16550842784f203dfc48ad18ce986b4e7eacaa/hn-50706614.mp4",
+      "poster": "media/videos/hn-50706614.jpg",
+      "captions": "media/videos/hn-50706614.vtt",
+      "duration": 33.52,
+      "transcript": "Plug in a USB stick, get root Usb2shell is the physical version of this year's wave of two-shell bugs: instead of a crafted request, the attacker plugs in a crafted USB device. A malicious device can make the Linux kernel run a command of its choice as root, with no login, no mounting and nothing to click. The fix is a patched kernel, tracked as CVE-2026-98232, and a checker script can tell you whether your kernel is affected. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:24:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50707490",
+      "feedId": "hn:50707490",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://bel.belfortlabs.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1518403a4cf100d4b4e5419fd89fed2ae20267cd/hn-50707490.mp4",
+      "poster": "media/videos/hn-50707490.jpg",
+      "captions": "media/videos/hn-50707490.vtt",
+      "duration": 31.75,
+      "transcript": "A chatbot that never sees your question Bel runs Bel-0, the first language model that runs entirely on encrypted data: Llama 3.1 with 8 billion parameters under fully homomorphic encryption. Your question is encrypted on your device before it is sent, the model computes on the encrypted data, and only you can read the answer. It is a research preview running at 1.7 tokens per second, with a white paper introducing Bel-0. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:23:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50707834",
+      "feedId": "hn:50707834",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://cirg.org/statements/1/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ccad8daf4cf0cc447b5dada1dca89efe4dfc5be5/hn-50707834.mp4",
+      "poster": "media/videos/hn-50707834.jpg",
+      "captions": "media/videos/hn-50707834.vtt",
+      "duration": 38.78,
+      "transcript": "The lattice attack is galactic in scale On November 16th, Anthropic shared mathematical results on lattice cryptography with outside cryptographers, and the Cryptography Incident Review Group has now published its first assessment. The findings touch two kinds of lattices, and module lattices form the basis of several NIST post-quantum standards, including ML-KEM and ML-DSA. The new attack needs large-scale quantum computation and is far beyond practical reach, so today's encryption stands, but confidence in structured lattices is a little lower. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:23:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-best-biographies-of-physicists",
+      "feedId": "reading:abakcus-best-biographies-of-physicists",
+      "title": "The 20 Best Biographies of Physicists",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/book-lists/best-biographies-of-physicists",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2ca4c31feb257e1c387ebde47caa7b6c5cb67612/reading-abakcus-best-biographies-of-physicists.mp4",
+      "poster": "media/videos/reading-abakcus-best-biographies-of-physicists.jpg",
+      "captions": "media/videos/reading-abakcus-best-biographies-of-physicists.vtt",
+      "duration": 34.34,
+      "transcript": "Twenty lives that made modern physics This list gathers 20 biographies of physicists, from Galileo's letters to his daughter to the Los Alamos years, sorted by era and by how much physics each book asks of you. Physics hides its people, the list argues: Maxwell wrote comic verse, and Dirac was so silent his colleagues joked about measuring speech in diracs, one word per hour. The picks run from The Making of the Atomic Bomb to Isaacson's Einstein and Feynman's Surely You're Joking, Mr. Feynman. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:22:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-best-number-theory-books",
+      "feedId": "reading:abakcus-best-number-theory-books",
+      "title": "The 21 Best Number Theory Books, in Reading Order",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/book-lists/best-number-theory-books",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c38ab298506ea4f8ca4cfa0102d321542d8e8568/reading-abakcus-best-number-theory-books.mp4",
+      "poster": "media/videos/reading-abakcus-best-number-theory-books.jpg",
+      "captions": "media/videos/reading-abakcus-best-number-theory-books.vtt",
+      "duration": 35.27,
+      "transcript": "Twenty-one books, from primes to Gauss This reading list gathers 21 number theory books in five steps, from the stories of the primes to Gauss's own Disquisitiones Arithmeticae, with two free to read online. It starts with Fermat's 1637 margin note, claiming an equation has no whole-number solutions when n is greater than 2. Do the primes keep coming in pairs like 11 and 13, or 41 and 43, forever? Nobody knows, and the list has the books that chase the question. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:22:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-525a1f3d-6348-4b15-8f0f-d36919c108e7",
+      "feedId": "reading:ft-525a1f3d-6348-4b15-8f0f-d36919c108e7",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c212dadf732013e51510f0fad81094e31ce9bdbc/reading-ft-525a1f3d-6348-4b15-8f0f-d36919c108e7.mp4",
+      "poster": "media/videos/reading-ft-525a1f3d-6348-4b15-8f0f-d36919c108e7.jpg",
+      "captions": "media/videos/reading-ft-525a1f3d-6348-4b15-8f0f-d36919c108e7.vtt",
+      "duration": 35.39,
+      "transcript": "Anthropic found a crack in quantum-safe maths Anthropic's AI systems discovered an algorithm that could theoretically solve the maths behind lattice-based cryptography, designed to resist quantum computers. The results are theoretical: the method is too costly to run, and the large-scale quantum computers it needs do not exist yet. The algorithm targets ML-KEM and ML-DSA, two leading post-quantum standards, though Anthropic says both remain among the strongest public-key algorithms available. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:21:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when",
+      "feedId": "reading:wired-congress-wants-to-know-what-jensen-huang-knew-and-when",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d448f1db806b9f622d94167bdc8bd88937dabf4e/reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when.mp4",
+      "poster": "media/videos/reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when.jpg",
+      "captions": "media/videos/reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when.vtt",
+      "duration": 34.34,
+      "transcript": "Congress finally gets to grill Jensen Huang On Tuesday, Nvidia chief Jensen Huang faces a closed-door deposition on Capitol Hill, the first time House investigators question him directly. The deposition is before the House Foreign Affairs Committee and the House China select committee, over a scandal around chip sales. Investigators want to know when he learned of concerns about Megaspeed, and why Nvidia kept sending chips to its subsidiaries after placing Megaspeed on its no-sell list in 2025. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:21:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-beyond-the-context-window-designing-memory-for-ai-agents-4b5b32ec",
+      "feedId": "reading:medium-beyond-the-context-window-designing-memory-for-ai-agents-4b5b32ecc3ab",
+      "title": "Beyond the Context Window: Designing Memory for AI Agents",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@airgen.ai/beyond-the-context-window-designing-memory-for-ai-agents-4b5b32ecc3ab",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8457961c0e9f709f5a6f20ce444460b2ccdcd7e1/reading-medium-beyond-the-context-window-designing-memory-for-ai-agents-4b5b32ec.mp4",
+      "poster": "media/videos/reading-medium-beyond-the-context-window-designing-memory-for-ai-agents-4b5b32ec.jpg",
+      "captions": "media/videos/reading-medium-beyond-the-context-window-designing-memory-for-ai-agents-4b5b32ec.vtt",
+      "duration": 32.06,
+      "transcript": "More context is not more memory When an agent forgets a decision, the reflex is to buy more context, but stuffing everything in buries the signal under noise, and accuracy drops. Memory is a filtering problem: what to persist, how to organize it, and when retrieval is worth the complexity over passing raw context. The piece offers four tests for what deserves to persist: is it durable, costly to rebuild, decision-bearing, and scoped to this agent. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:20:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-our-coding-agent-invented-a-package-name-someone-registered-it-ou",
+      "feedId": "reading:medium-our-coding-agent-invented-a-package-name-someone-registered-it-our-ci-installed-it-68c81f9f055e",
+      "title": "Our Coding Agent Invented a Package Name. Someone Registered It. Our CI Installed It",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://medium.com/@coding_with_tech/our-coding-agent-invented-a-package-name-someone-registered-it-our-ci-installed-it-68c81f9f055e",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@32c9a4460c03dfe380070754ec66c5c048db1f4e/reading-medium-our-coding-agent-invented-a-package-name-someone-registered-it-ou.mp4",
+      "poster": "media/videos/reading-medium-our-coding-agent-invented-a-package-name-someone-registered-it-ou.jpg",
+      "captions": "media/videos/reading-medium-our-coding-agent-invented-a-package-name-someone-registered-it-ou.vtt",
+      "duration": 34.39,
+      "transcript": "Your AI invented a package. Attackers registered it. A coding agent was asked to add startup validation, and it imported a package called env-guard-lite, a name that did not exist yet. Twelve days after the pull request, someone registered that exact name with malicious code, and the next clean CI install downloaded it and ran its install script. The script sent the build environment, including CI credentials, to an unknown server. The attack even has a name now: slopsquatting. Full story on the dashboard.",
+      "createdAt": "2026-12-01T13:20:13Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50678290",
       "feedId": "hn:50678290",
       "title": "iOS on iPod Nano",
