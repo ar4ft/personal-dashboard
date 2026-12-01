@@ -1,0 +1,21 @@
+{
+  "hook": "RAG is more than vector search.",
+  "hookText": "A production RAG architecture",
+  "beats": [
+    {
+      "say": "Building a RAG pipeline is straightforward when everything works — the real engineering begins when retrieval returns weak evidence, documents go stale, or the system simply does not know.",
+      "visual": 0
+    },
+    {
+      "say": "A low reranker score, zero point four one against a zero point seven threshold, triggers query rewrites and retries before answering, and not answering is a valid outcome.",
+      "visual": 0,
+      "stat": "0.41",
+      "statLabel": "reranker score that triggers a retry"
+    },
+    {
+      "say": "Langfuse traces the full run in two point three two seconds, while Redis serves repeat questions in twelve milliseconds with zero extra model tokens.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

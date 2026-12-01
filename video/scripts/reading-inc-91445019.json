@@ -1,0 +1,19 @@
+{
+  "hook": "No, AI did not break encryption.",
+  "hookText": "What Anthropic's papers actually showed",
+  "beats": [
+    {
+      "say": "After rumors that AI had cracked twenty-forty-eight-bit RSA, Anthropic published papers showing something different: a theoretical way to break post-quantum standards with a very powerful quantum computer.",
+      "visual": 0
+    },
+    {
+      "say": "A usable quantum computer does not yet exist and is at best ten or more years away, and Anthropic itself says the results have no practical consequences for today's security.",
+      "visual": 0
+    },
+    {
+      "say": "Cryptographers still recommend continuing the move to post-quantum cryptography, and NIST plans to sunset today's vulnerable standards by twenty thirty and ban them by twenty thirty-five.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
