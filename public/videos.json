@@ -2,6 +2,75 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50717723",
+      "feedId": "hn:50717723",
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2779cba001237d812f3f119f0d561a6456def552/hn-50717723.mp4",
+      "poster": "media/videos/hn-50717723.jpg",
+      "captions": "media/videos/hn-50717723.vtt",
+      "duration": 30.81,
+      "transcript": "Your file names went to an ad tracker. Backblaze is sending the names of files stored on B2, its cloud storage service, to an ad tracker the file names, not the contents. The files live on B2, Backblaze's cloud storage, where customers keep backups and archives, and a file name alone can reveal a lot about what you store. And this is not the first time: the story notes Backblaze has sent file names to an ad tracker before. Full story on the dashboard.",
+      "createdAt": "2026-12-01T23:21:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91445019",
+      "feedId": "reading:inc-91445019",
+      "title": "Encryption Underpins the Modern Internet. Is It Still Safe?",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.inc.com/chloe-aiello/encryption-underpins-the-modern-internet-is-it-still-safe/91445019",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2b4fa515e2d3a518199aaa8cd7ab57d2f2c8feb7/reading-inc-91445019.mp4",
+      "poster": "media/videos/reading-inc-91445019.jpg",
+      "captions": "media/videos/reading-inc-91445019.vtt",
+      "duration": 40.41,
+      "transcript": "No, AI did not break encryption. After rumors that AI had cracked twenty-forty-eight-bit RSA, Anthropic published papers showing something different: a theoretical way to break post-quantum standards with a very powerful quantum computer. A usable quantum computer does not yet exist and is at best ten or more years away, and Anthropic itself says the results have no practical consequences for today's security. Cryptographers still recommend continuing the move to post-quantum cryptography, and NIST plans to sunset today's vulnerable standards by twenty thirty and ban them by twenty thirty-five. Full story on the dashboard.",
+      "createdAt": "2026-12-01T23:20:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro",
+      "feedId": "reading:medium-rag-is-more-than-vector-search-a-production-architecture-walkthrough-31a113fb5cfa",
+      "title": "RAG Is More Than Vector Search: A Production Architecture Walkthrough",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@savitham.sse23/rag-is-more-than-vector-search-a-production-architecture-walkthrough-31a113fb5cfa",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c0308f44299608a047c38a865bbdca294a23e0a9/reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro.mp4",
+      "poster": "media/videos/reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro.jpg",
+      "captions": "media/videos/reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro.vtt",
+      "duration": 36.88,
+      "transcript": "RAG is more than vector search. Building a RAG pipeline is straightforward when everything works the real engineering begins when retrieval returns weak evidence, documents go stale, or the system simply does not know. A low reranker score, zero point four one against a zero point seven threshold, triggers query rewrites and retries before answering, and not answering is a valid outcome. Langfuse traces the full run in two point three two seconds, while Redis serves repeat questions in twelve milliseconds with zero extra model tokens. Full story on the dashboard.",
+      "createdAt": "2026-12-01T23:20:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50722140",
+      "feedId": "hn:50722140",
+      "title": "Impact of a Smartwatch Hypertension Notification Feature for Screening",
+      "source": "Hacker News",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2844767",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1a37aad882abd31458566c254b5dfb263ab62d0c/hn-50722140.mp4",
+      "poster": "media/videos/hn-50722140.jpg",
+      "captions": "media/videos/hn-50722140.vtt",
+      "duration": 38.39,
+      "transcript": "Your watch can flag high blood pressure sometimes. The Apple Watch hypertension notification feature, cleared by the FDA in September twenty twenty-five, uses light-based signals to warn of possible high blood pressure without a cuff. In validation, forty-one point two percent of people with undiagnosed hypertension received an alert, while fifty-eight point eight percent did not. Across nearly four thousand study participants, representing one hundred twenty-seven million American adults, an alert raised the chance of hypertension to sixty-nine point one percent. Full story on the dashboard.",
+      "createdAt": "2026-12-01T23:19:47Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-how-smart-scales-measure-body-fat",
       "feedId": "reading:abakcus-how-smart-scales-measure-body-fat",
       "title": "How Smart Scales Measure Body Fat, Muscle and Bone",

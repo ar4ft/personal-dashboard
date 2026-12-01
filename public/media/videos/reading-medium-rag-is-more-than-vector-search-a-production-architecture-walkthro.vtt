@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.352
+RAG is more
+
+00:00:01.164 --> 00:00:02.272
+than vector search
+
+00:00:02.790 --> 00:00:03.851
+Building a RAG
+
+00:00:03.663 --> 00:00:05.266
+pipeline is straightforward
+
+00:00:05.078 --> 00:00:06.280
+when everything works
+
+00:00:06.092 --> 00:00:07.294
+the real engineering
+
+00:00:07.106 --> 00:00:08.403
+begins when retrieval
+
+00:00:08.215 --> 00:00:09.523
+returns weak evidence
+
+00:00:09.582 --> 00:00:10.962
+documents go stale
+
+00:00:11.080 --> 00:00:11.988
+or the system
+
+00:00:11.799 --> 00:00:12.766
+simply does not
+
+00:00:12.578 --> 00:00:13.132
+know
+
+00:00:13.654 --> 00:00:14.762
+A low reranker
+
+00:00:14.574 --> 00:00:15.163
+score
+
+00:00:15.352 --> 00:00:16.378
+zero point four
+
+00:00:16.189 --> 00:00:17.073
+one against a
+
+00:00:16.885 --> 00:00:18.146
+zero point seven
+
+00:00:17.958 --> 00:00:18.712
+threshold
+
+00:00:18.843 --> 00:00:20.281
+triggers query rewrites
+
+00:00:20.093 --> 00:00:21.425
+and retries before
+
+00:00:21.237 --> 00:00:21.908
+answering
+
+00:00:22.074 --> 00:00:23.205
+and not answering
+
+00:00:23.029 --> 00:00:23.701
+is a valid
+
+00:00:23.512 --> 00:00:24.184
+outcome
+
+00:00:24.710 --> 00:00:26.042
+Langfuse traces the
+
+00:00:25.854 --> 00:00:26.820
+full run in
+
+00:00:26.632 --> 00:00:27.575
+two point three
+
+00:00:27.387 --> 00:00:28.259
+two seconds
+
+00:00:28.389 --> 00:00:29.556
+while Redis serves
+
+00:00:29.368 --> 00:00:30.618
+repeat questions in
+
+00:00:30.429 --> 00:00:31.714
+twelve milliseconds
+
+00:00:31.573 --> 00:00:32.776
+with zero extra
+
+00:00:32.587 --> 00:00:33.601
+model tokens
+
+00:00:34.134 --> 00:00:35.148
+Full story on
+
+00:00:34.959 --> 00:00:35.855
+the dashboard
