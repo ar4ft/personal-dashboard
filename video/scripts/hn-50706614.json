@@ -1,0 +1,19 @@
+{
+  "hook": "Plug in a USB stick, get root",
+  "hookText": "Plug in a USB stick, get root",
+  "beats": [
+    {
+      "say": "Usb2shell is the physical version of this year's wave of two-shell bugs: instead of a crafted request, the attacker plugs in a crafted USB device.",
+      "visual": 0
+    },
+    {
+      "say": "A malicious device can make the Linux kernel run a command of its choice as root, with no login, no mounting and nothing to click.",
+      "visual": 0
+    },
+    {
+      "say": "The fix is a patched kernel, tracked as CVE-2026-98232, and a checker script can tell you whether your kernel is affected.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

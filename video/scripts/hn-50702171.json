@@ -1,0 +1,21 @@
+{
+  "hook": "Same model, four completely different agents",
+  "hookText": "Same model, four completely different agents",
+  "beats": [
+    {
+      "say": "Not all agent harnesses are created equally: Pi, OpenCode, Hermes and OpenClaw each have their own philosophy and give you different capabilities.",
+      "visual": 0
+    },
+    {
+      "say": "Put the exact same language model inside each of them and you get four completely different agents, so the choice can shape your whole application.",
+      "visual": 1
+    },
+    {
+      "say": "Pi is the most minimalistic, with a bit more than 100,000 lines of code, storing everything locally and giving the model back only the last 2,000 lines plus the file path.",
+      "visual": 2,
+      "stat": "100K+",
+      "statLabel": "lines of code in Pi"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

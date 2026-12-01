@@ -1,0 +1,21 @@
+{
+  "hook": "Anthropic found a crack in quantum-safe maths",
+  "hookText": "Anthropic found a crack in quantum-safe maths",
+  "beats": [
+    {
+      "say": "Anthropic's AI systems discovered an algorithm that could theoretically solve the maths behind lattice-based cryptography, designed to resist quantum computers.",
+      "visual": 0
+    },
+    {
+      "say": "The results are theoretical: the method is too costly to run, and the large-scale quantum computers it needs do not exist yet.",
+      "visual": 0
+    },
+    {
+      "say": "The algorithm targets ML-KEM and ML-DSA, two leading post-quantum standards, though Anthropic says both remain among the strongest public-key algorithms available.",
+      "visual": 0,
+      "stat": "2",
+      "statLabel": "post-quantum standards targeted"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "More context is not more memory",
+  "hookText": "More context is not more memory",
+  "beats": [
+    {
+      "say": "When an agent forgets a decision, the reflex is to buy more context, but stuffing everything in buries the signal under noise, and accuracy drops.",
+      "visual": 0
+    },
+    {
+      "say": "Memory is a filtering problem: what to persist, how to organize it, and when retrieval is worth the complexity over passing raw context.",
+      "visual": 0
+    },
+    {
+      "say": "The piece offers four tests for what deserves to persist: is it durable, costly to rebuild, decision-bearing, and scoped to this agent.",
+      "visual": 0,
+      "stat": "4",
+      "statLabel": "tests for what to persist"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

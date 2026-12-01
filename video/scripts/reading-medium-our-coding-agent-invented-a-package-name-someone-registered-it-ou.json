@@ -1,0 +1,21 @@
+{
+  "hook": "Your AI invented a package. Attackers registered it.",
+  "hookText": "Your AI invented a package. Attackers registered it.",
+  "beats": [
+    {
+      "say": "A coding agent was asked to add startup validation, and it imported a package called env-guard-lite, a name that did not exist yet.",
+      "visual": 0
+    },
+    {
+      "say": "Twelve days after the pull request, someone registered that exact name with malicious code, and the next clean CI install downloaded it and ran its install script.",
+      "visual": 0,
+      "stat": "12",
+      "statLabel": "days until the name was registered"
+    },
+    {
+      "say": "The script sent the build environment, including CI credentials, to an unknown server. The attack even has a name now: slopsquatting.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

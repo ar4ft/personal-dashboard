@@ -1,0 +1,21 @@
+{
+  "hook": "Your GPU can help train a shared AI model",
+  "hookText": "Your GPU can help train a shared AI model",
+  "beats": [
+    {
+      "say": "CrowdGPT trains one model together: your device gets a 10-megabyte slice of a public, curated dataset and the latest weights from Hugging Face.",
+      "visual": 0,
+      "stat": "10MB",
+      "statLabel": "dataset slice per device"
+    },
+    {
+      "say": "Your GPU trains locally and keeps only the difference, the delta, between the old weights and the new ones, and nothing personal on your computer is read.",
+      "visual": 1
+    },
+    {
+      "say": "Valid deltas are averaged into the global model on a fixed schedule, and every new version is published to Hugging Face for anyone to test or audit.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A chatbot that never sees your question",
+  "hookText": "A chatbot that never sees your question",
+  "beats": [
+    {
+      "say": "Bel runs Bel-0, the first language model that runs entirely on encrypted data: Llama 3.1 with 8 billion parameters under fully homomorphic encryption.",
+      "visual": 0
+    },
+    {
+      "say": "Your question is encrypted on your device before it is sent, the model computes on the encrypted data, and only you can read the answer.",
+      "visual": 0
+    },
+    {
+      "say": "It is a research preview running at 1.7 tokens per second, with a white paper introducing Bel-0.",
+      "visual": 0,
+      "stat": "1.7",
+      "statLabel": "tokens per second"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
