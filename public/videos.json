@@ -2,6 +2,244 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50720630",
+      "feedId": "hn:50720630",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@82c753d72a382dabedb3e3d846bf496d8a044246/hn-50720630.mp4",
+      "poster": "media/videos/hn-50720630.jpg",
+      "captions": "media/videos/hn-50720630.vtt",
+      "duration": 30.69,
+      "transcript": "SRAM speed, ninety times the density. A startup backed by former Intel chief Pat Gelsinger claims its Z2RAM memory matches SRAM speeds while packing far more bits into the same space. The first generation targets six stacked layers and a density of one hundred eighty-five megabits per square millimeter. Eventually, stacking up to one hundred six layers could make it ninety times as dense as SRAM, if the tech hurdles are cleared. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:21:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50724017",
+      "feedId": "hn:50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c2478f996c22c99ef6d642086b98874a3ea5bbdf/hn-50724017.mp4",
+      "poster": "media/videos/hn-50724017.jpg",
+      "captions": "media/videos/hn-50724017.vtt",
+      "duration": 31.51,
+      "transcript": "Stop generating pictures. Draw them with code. Simon Willison argues that illustrations written as code beat images from image models when you explain technical ideas clearly. A code-drawn diagram is editable, precise, and reproducible, while a generated image is hard to fix, check, or reuse today. His point is simple: for showing how software works, a diagram you can change wins over a picture you can only look at and never change. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:21:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50724381",
+      "feedId": "hn:50724381",
+      "title": "OpenMono: The open-source mono font",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://openmono.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@95c25dc9fb4f90514c5582081687341c722e9f9e/hn-50724381.mp4",
+      "poster": "media/videos/hn-50724381.jpg",
+      "captions": "media/videos/hn-50724381.vtt",
+      "duration": 32.49,
+      "transcript": "Ninety styles, one free monospace font. OpenMono is a new open source monospace font, completely free for anyone, built for terminals, editors, apps, and the web. It comes in ninety styles across nine weights and five widths, upright and italic, with fifty-five code ligatures that keep their cells. For terminals it even packs more than ten thousand icons from sixteen Nerd Font sets, every single character exactly one cell wide. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:20:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50724771",
+      "feedId": "hn:50724771",
+      "title": "TinyGo 0.45.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5ae1bf1b8bd16f9708c8f4a09bdbb260dd461b90/hn-50724771.mp4",
+      "poster": "media/videos/hn-50724771.jpg",
+      "captions": "media/videos/hn-50724771.vtt",
+      "duration": 36.43,
+      "transcript": "TinyGo's biggest release yet lands. TinyGo zero point forty-five is the project's biggest release so far, with more than five hundred sixty commits since the last version. On hardware, it adds first support for the new ESP32-P4 chip, and the core scheduler now runs on the original ESP32 as well. New boards include the Waveshare ESP32-P4-Nano and the Adafruit ESP32-S3 Feather TFT, but note TinyGo now needs Go one point twenty-six or newer. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:20:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91444612",
+      "feedId": "reading:inc-91444612",
+      "title": "Your Office Might Have a Secret Cyborg Problem. Here’s How You Can Solve It",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.inc.com/ethan-mollick/your-office-might-have-a-secret-cyborg-problem-heres-how-you-can-solve-it/91444612",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@65f202a6000286fd322939c45efe3517aa0be39b/reading-inc-91444612.mp4",
+      "poster": "media/videos/reading-inc-91444612.jpg",
+      "captions": "media/videos/reading-inc-91444612.vtt",
+      "duration": 27.86,
+      "transcript": "Your best staff may be secret cyborgs. Ethan Mollick says your best employees may be hiding their strongest work if they used AI to help produce it. When people fear being judged for using AI, they keep quiet, and the team loses the chance to learn what actually works. Good leadership can change that dynamic, turning hidden AI use into a shared skill the whole office can learn from, instead of a secret. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:19:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "feedId": "reading:wired-ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@aaf22af8084d4327a66e8a02ca7791371b0826b4/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.mp4",
+      "poster": "media/videos/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.jpg",
+      "captions": "media/videos/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.vtt",
+      "duration": 31.82,
+      "transcript": "Tired of AI's problems? Run it locally. Wired argues local AI could solve many of modern AI's problems, from hacks and privacy breaches to corporate control. It started with quantization: rounding a model's billions of sixteen-bit numbers down to eight or four bits so it fits on your own machine. When Meta released the sixty-five billion parameter open-source LLaMA in February twenty twenty-three, local models suddenly became real for everyone. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:19:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50727922",
+      "feedId": "hn:50727922",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@788803e4261da9f2c5708d335a60bc34a7bd4f27/hn-50727922.mp4",
+      "poster": "media/videos/hn-50727922.jpg",
+      "captions": "media/videos/hn-50727922.vtt",
+      "duration": 33.64,
+      "transcript": "Your AI factory is already outdated. Most of us keep clinging to outdated, over-engineered AI workflows for months after they have outlived their usefulness, and it keeps getting worse. Each new model quietly kills yesterday's tricks: OpenAI's o-one made few-shot prompting and chain-of-thought scaffolding unnecessary. These days a naive, concise prompt into Claude Code with Opus five point five performs far better than every AI factory, because factories needlessly constrain it. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:18:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-your-random-train-test-split-is-lying-to-you-9972009605a5",
+      "feedId": "reading:medium-your-random-train-test-split-is-lying-to-you-9972009605a5",
+      "title": "Your Random Train Test Split Is Lying to You",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@teerathap/your-random-train-test-split-is-lying-to-you-9972009605a5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@75adabafcd681139cfd701daad33e091a6206863/reading-medium-your-random-train-test-split-is-lying-to-you-9972009605a5.mp4",
+      "poster": "media/videos/reading-medium-your-random-train-test-split-is-lying-to-you-9972009605a5.jpg",
+      "captions": "media/videos/reading-medium-your-random-train-test-split-is-lying-to-you-9972009605a5.vtt",
+      "duration": 33.57,
+      "transcript": "Your ninety percent accuracy is a mirage. A satellite model reports ninety percent accuracy, then falls apart on a new province or a new year, and the culprit is often the validation. A random split puts test pixels metres from training pixels in the same field, so the model memorizes instead of learning. In one forest study, spatial validation cut the explained variation from more than half to almost nothing, so split by field, block, or region instead. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:18:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728249",
+      "feedId": "hn:50728249",
+      "title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.nytimes.com/2026-12-01/technology/ai-agents-black-friday.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e698aaef139bd419584722f5994b15fd1c377b5d/hn-50728249.mp4",
+      "poster": "media/videos/hn-50728249.jpg",
+      "captions": "media/videos/hn-50728249.vtt",
+      "duration": 28.27,
+      "transcript": "Almost nobody shopped with AI agents. Despite all the hype around AI shopping agents, almost no one actually used one to buy anything over Black Friday. The New York Times reports that the much-hyped moment for AI agents doing the shopping simply did not arrive this year at all. Shoppers stuck with their usual ways of buying, leaving the AI agent shopping revolution waiting for another season to prove itself. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:17:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728284",
+      "feedId": "hn:50728284",
+      "title": "EVs outsell petrol cars in EU over a full year for the first time",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ef57b9a0e3f1576ff581ff36561e85852343c74e/hn-50728284.mp4",
+      "poster": "media/videos/hn-50728284.jpg",
+      "captions": "media/videos/hn-50728284.vtt",
+      "duration": 30.95,
+      "transcript": "Electric cars just passed petrol in Europe. Electric cars have outsold petrol cars in the EU over a full year for the first time, a milestone for cleaner transport across the bloc. Battery electrics reached twenty-three percent of new registrations in the year to October twenty twenty-six, while petrol fell to twenty-two percent. Electric cars now outsell petrol in twelve of the twenty-seven member states, up from just three the year before. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:17:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728332",
+      "feedId": "hn:50728332",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7bf3fb0b00a2a0c3334ae4f1153d91e900b21e66/hn-50728332.mp4",
+      "poster": "media/videos/hn-50728332.jpg",
+      "captions": "media/videos/hn-50728332.vtt",
+      "duration": 26.87,
+      "transcript": "Prove your Erlang code correct with Lean. Lynx is a new project that lets you formally verify Erlang and Elixir programs using the Lean proof assistant. You write laws in Erlang or Elixir, they are translated to Lean automatically, and you write the proofs in Lean. The laws and proofs are then checked by Lean's kernel, so the guarantees hold for your actual code, not just a model of it. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:16:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-redis-is-single-threaded-what-that-one-thread-is-really-doing-bf9",
+      "feedId": "reading:medium-redis-is-single-threaded-what-that-one-thread-is-really-doing-bf9b9b1849c9",
+      "title": "Redis Is Single-Threaded: What That One Thread Is Really Doing",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://liu-111.medium.com/redis-is-single-threaded-what-that-one-thread-is-really-doing-bf9b9b1849c9",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c7bd8eb6e3c7d19abea318fcc40311bba095c00/reading-medium-redis-is-single-threaded-what-that-one-thread-is-really-doing-bf9.mp4",
+      "poster": "media/videos/reading-medium-redis-is-single-threaded-what-that-one-thread-is-really-doing-bf9.jpg",
+      "captions": "media/videos/reading-medium-redis-is-single-threaded-what-that-one-thread-is-really-doing-bf9.vtt",
+      "duration": 33.04,
+      "transcript": "One slow command stalls every Redis client. Redis runs commands on a single thread, which is why they are atomic, and why one careless command stalls everybody at once. A three hundred millisecond command that lists every key froze every client, while scanning in small steps took just eight hundred fifteen microseconds. The fix is to start with the slow log, treat every slow command as a design decision, and scale with more processes, not more threads. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:16:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728431",
+      "feedId": "hn:50728431",
+      "title": "1000 tok/sec Qwen3.6-35b-a3b on AMD 8745HS APU",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://github.com/busterwood/shifter-780m",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3d02f3a069bfc041ee6abbf7b4af8ede3405f051/hn-50728431.mp4",
+      "poster": "media/videos/hn-50728431.jpg",
+      "captions": "media/videos/hn-50728431.vtt",
+      "duration": 31.07,
+      "transcript": "A thousand tokens a second, on a laptop. A project called Shifter runs the Qwen three point six thirty-five B model at one thousand tokens per second on a laptop AMD APU. It is a self-contained pure Vulkan inference engine with zero ROCm or CUDA build dependencies, built for the Radeon seven eighty M. The same machine and model run through llama dot cpp Vulkan for comparison, showing just how far local inference has come. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:15:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728467",
+      "feedId": "hn:50728467",
+      "title": "Show HN: OffSight – A software camera shutter for Macs with notched cameras",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://github.com/StoriInnovations/OffSight",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c88797939219c620afec04dda67c0224ae236144/hn-50728467.mp4",
+      "poster": "media/videos/hn-50728467.jpg",
+      "captions": "media/videos/hn-50728467.vtt",
+      "duration": 30.23,
+      "transcript": "A camera shutter for your notched Mac. OffSight is a Mac app that works like a physical camera shutter for Macs with notched displays, which cannot use a real one. It blocks accidental camera sharing in Zoom, Teams, and Google Meet, showing a default graphic until you approve live video for each session. It is free, with no purchases, no subscription, no ads, and no account, for macOS thirteen Ventura or later. Full story on the dashboard.",
+      "createdAt": "2026-12-02T14:15:20Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50717723",
       "feedId": "hn:50717723",
       "title": "Backblaze sending the names of files on B2 to an ad tracker again",
