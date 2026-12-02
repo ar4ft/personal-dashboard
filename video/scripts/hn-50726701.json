@@ -1,0 +1,22 @@
+{
+  "hook": "CellGemma: Model built to help accelerate discovery",
+  "hookText": "CellGemma: Model built to help accelerate discovery",
+  "beats": [
+    {
+      "say": "Google DeepMind's CellGemma is a model built to help accelerate the discovery of new cancer therapies.",
+      "visual": 1
+    },
+    {
+      "say": "Built on the Gemma 4 E4B architecture, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly and affordably, directly on a single modern workstation GPU.",
+      "visual": 2
+    },
+    {
+      "say": "A built-in vocabulary of whole genes. We gave CellGemma nearly 20,000 dedicated tokens for human genes.",
+      "visual": 3,
+      "stat": "20,000",
+      "statLabel": "dedicated tokens"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

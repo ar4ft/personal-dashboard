@@ -1,0 +1,20 @@
+{
+  "hook": "Subminute CI",
+  "hookText": "Subminute CI",
+  "beats": [
+    {
+      "say": "The Moab engineering team describes how they got their continuous integration pipeline down to under a minute. We achieved subminute CI by collectively sweating every second of wasted time at every layer of the stack.",
+      "visual": 1
+    },
+    {
+      "say": "Over a weekend in August, we migrated our entire codebase to a monorepo and brought its median CI time to under 1 minute.",
+      "visual": 2
+    },
+    {
+      "say": "Most of our jobs use 16 vCPU Ubuntu x64 runners and start within 8 to 12 seconds.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,22 @@
+{
+  "hook": "Zig gets improved float parser/formatter",
+  "hookText": "Zig gets improved float parser/formatter",
+  "beats": [
+    {
+      "say": "Zig has landed an improved float parser and formatter, sharpening how the language handles floating-point numbers.",
+      "visual": 1
+    },
+    {
+      "say": "Generally, fp is 2x faster than ryu for formatting, and 10-20% faster than eisel-lemire. Tests were run on AMD Ryzen 5 5600X 6-Core Processor.",
+      "visual": 2,
+      "stat": "2x",
+      "statLabel": "faster"
+    },
+    {
+      "say": "Shortest $ zig build perf -Doptimize=ReleaseFast -- --seed=0 --zmij=true # mode=scientific precision=null seed=0x0 iters=10000 accumulator=0x1f357339e4ee5c3073c sample=null fp: format: 14.49ns, parse: 16.50ns std: format: 28.64ns, parse: 19.09ns zmij: format: 16.51ns.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

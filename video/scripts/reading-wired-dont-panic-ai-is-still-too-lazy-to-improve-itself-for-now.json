@@ -1,0 +1,20 @@
+{
+  "hook": "Don’t Panic: AI Is Still Too Lazy to Improve Itself",
+  "hookText": "Don’t Panic: AI Is Still Too Lazy to Improve Itself",
+  "beats": [
+    {
+      "say": "A new benchmark exposes surprising weaknesses in today's most advanced AI models, suggesting they are still too lazy to improve themselves, for now.",
+      "visual": 1
+    },
+    {
+      "say": "Claude Fable 5.2 was close behind at 27.4 percent. Grok 4.7 was the worst at self-improvement, according to their testing, improving on the baselines by just 4.7 percent.",
+      "visual": 2
+    },
+    {
+      "say": "OpenAI’s GPT-6 Astra scored 23.1 percent on the benchmark, compared with 29.7 percent for its successor GPT-6.2 Astra, which was released just a month later.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

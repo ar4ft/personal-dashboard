@@ -1,0 +1,20 @@
+{
+  "hook": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries",
+  "hookText": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries",
+  "beats": [
+    {
+      "say": "The WireGuard mailing list discusses post-quantum WireGuard, the upcoming WireGuard v2, and ongoing AI discoveries.",
+      "visual": 1
+    },
+    {
+      "say": "Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security.",
+      "visual": 0
+    },
+    {
+      "say": "WireGuard protocol comes down to breaking that 256-bit ChaCha20 key, which isn't going to happen, rather than any asymmetric primitive.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

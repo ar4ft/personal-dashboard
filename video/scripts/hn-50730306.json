@@ -1,0 +1,22 @@
+{
+  "hook": "Pryzmera: Fast PDF viewer, over 1200x faster rendering than Acrobat",
+  "hookText": "Pryzmera: Fast PDF viewer, over 1200x faster rendering than Acrobat",
+  "beats": [
+    {
+      "say": "Pryzmera is a fast PDF viewer that its author claims renders over 1,200 times faster than Acrobat.",
+      "visual": 1
+    },
+    {
+      "say": "From technical drawings to thousand-page manuals, Pryzmera can open documents up to 10x faster and render pages over 1000x faster compared to other PDF viewers, making panning and zooming frictionless, even in massive PDFs.",
+      "visual": 0,
+      "stat": "10x",
+      "statLabel": "faster"
+    },
+    {
+      "say": "In a thousand-page PDF, the search typically completes in 0.03 seconds or less.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,24 @@
+{
+  "hook": "Warpspec: TLA+ model checking",
+  "hookText": "Warpspec: TLA+ model checking",
+  "beats": [
+    {
+      "say": "Warpspec runs TLA+ model checking on a GPU, claiming to be 4,600 times faster than TLC.",
+      "visual": 1
+    },
+    {
+      "say": "On 24 CPU cores, the generated code is 13× to 73× faster than tla-mc, and 47× to 123× faster than everystate on models that fit in memory.",
+      "visual": 2,
+      "stat": "73×",
+      "statLabel": "faster"
+    },
+    {
+      "say": "EWD998 looked great at first, the GPU was 48× faster than 24 CPU threads, but its entire state fits in 61 bits, which is an easy case.",
+      "visual": 0,
+      "stat": "48×",
+      "statLabel": "faster"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

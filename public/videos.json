@@ -2,6 +2,180 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50701715",
+      "feedId": "hn:50701715",
+      "title": "Getting to Go: The Journey of Go's Garbage Collector",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://go.dev/blog/ismmkeynote",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bdb696e7fbda83f3095e5b17cffc7c0e2dd0fcff/hn-50701715.mp4",
+      "poster": "media/videos/hn-50701715.jpg",
+      "captions": "media/videos/hn-50701715.vtt",
+      "duration": 33.55,
+      "transcript": "Getting to Go: The Journey of Go's Garbage Collector A keynote-style tour of the journey of Go's garbage collector, from its early design to where it stands today. Getting to Go: The Journey of Go's Garbage Collector This is the transcript from the keynote I gave at the International Symposium on Memory Management on June 18. A 99%ile isolated GC latency service level objective, such as 99% of the time a GC cycle takes 10ms, just simply doesn’t scale. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:08:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-seven-bridges-of-konigsberg",
+      "feedId": "reading:abakcus-seven-bridges-of-konigsberg",
+      "title": "The Seven Bridges of Königsberg: Euler’s Impossible Walk",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/seven-bridges-of-konigsberg",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@904b4436ed2217a4008ab561631511fc5b7dc3ec/reading-abakcus-seven-bridges-of-konigsberg.mp4",
+      "poster": "media/videos/reading-abakcus-seven-bridges-of-konigsberg.jpg",
+      "captions": "media/videos/reading-abakcus-seven-bridges-of-konigsberg.vtt",
+      "duration": 29.97,
+      "transcript": "The Seven Bridges of Königsberg: Euler’s Impossible Walk A city on four pieces of land, a Sunday walk that nobody could finish, and the young mathematician who proved it never would be. Euler solved the Königsberg bridge puzzle without measuring a single street, and graph theory fell out of the answer. The total is always even: in Königsberg, 5 + 3 + 3 + 3 14, twice the seven bridges. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:07:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50726701",
+      "feedId": "hn:50726701",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5e1c7fa34cf1c34f08b418d2b8bba88ba91e9ef5/hn-50726701.mp4",
+      "poster": "media/videos/hn-50726701.jpg",
+      "captions": "media/videos/hn-50726701.vtt",
+      "duration": 34.41,
+      "transcript": "CellGemma: Model built to help accelerate discovery Google DeepMind's CellGemma is a model built to help accelerate the discovery of new cancer therapies. Built on the Gemma 4 E4B architecture, CellGemma’s small footprint means biological scientists around the world can run large-scale virtual screens quickly and affordably, directly on a single modern workstation GPU. A built-in vocabulary of whole genes. We gave CellGemma nearly 20,000 dedicated tokens for human genes. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:07:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50730306",
+      "feedId": "hn:50730306",
+      "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://pryzmera.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@96fc8f28e6a20726479dd6ac7298acb13b5b043c/hn-50730306.mp4",
+      "poster": "media/videos/hn-50730306.jpg",
+      "captions": "media/videos/hn-50730306.vtt",
+      "duration": 37.65,
+      "transcript": "Pryzmera: Fast PDF viewer, over 1200x faster rendering than Acrobat Pryzmera is a fast PDF viewer that its author claims renders over 1,200 times faster than Acrobat. From technical drawings to thousand-page manuals, Pryzmera can open documents up to 10x faster and render pages over 1000x faster compared to other PDF viewers, making panning and zooming frictionless, even in massive PDFs. In a thousand-page PDF, the search typically completes in 0.03 seconds or less. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:06:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50730556",
+      "feedId": "hn:50730556",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3333a176dfb0448751f19ab81669bc772370c4eb/hn-50730556.mp4",
+      "poster": "media/videos/hn-50730556.jpg",
+      "captions": "media/videos/hn-50730556.vtt",
+      "duration": 42.09,
+      "transcript": "Nvidia Partners with SpaceX to Launch Datacenters into Space Nvidia is partnering with SpaceX to launch datacenters into space, taking compute infrastructure off Earth. Revenues from AI infrastructure spending are continuing to climb, with global consultancy PwC predicting about $800 billion is being invested. Space-based datacenters could solve many of those issues, according to Ian Buck, vice president and general manager of hyperscale and HPC at Nvidia. With unlimited solar power and unlimited room to scale, space is not constrained by the limits of terrestrial datacenters. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:06:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50730725",
+      "feedId": "hn:50730725",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b0eafc151430d1829bbda6a423f4b530c35935c9/hn-50730725.mp4",
+      "poster": "media/videos/hn-50730725.jpg",
+      "captions": "media/videos/hn-50730725.vtt",
+      "duration": 40.07,
+      "transcript": "Warpspec: TLA+ model checking Warpspec runs TLA+ model checking on a GPU, claiming to be 4,600 times faster than TLC. On 24 CPU cores, the generated code is 13× to 73× faster than tla-mc, and 47× to 123× faster than everystate on models that fit in memory. EWD998 looked great at first, the GPU was 48× faster than 24 CPU threads, but its entire state fits in 61 bits, which is an easy case. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:05:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50732761",
+      "feedId": "hn:50732761",
+      "title": "Subminute CI",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1eee6522b74638d94d6473248c69d430b6185635/hn-50732761.mp4",
+      "poster": "media/videos/hn-50732761.jpg",
+      "captions": "media/videos/hn-50732761.vtt",
+      "duration": 32.47,
+      "transcript": "Subminute CI The Moab engineering team describes how they got their continuous integration pipeline down to under a minute. We achieved subminute CI by collectively sweating every second of wasted time at every layer of the stack. Over a weekend in August, we migrated our entire codebase to a monorepo and brought its median CI time to under 1 minute. Most of our jobs use 16 vCPU Ubuntu x64 runners and start within 8 to 12 seconds. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:05:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50733624",
+      "feedId": "hn:50733624",
+      "title": "Zig gets improved float parser/formatter",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@24c88bc8f5cfed51608fbc1ac9415cee36e38f96/hn-50733624.mp4",
+      "poster": "media/videos/hn-50733624.jpg",
+      "captions": "media/videos/hn-50733624.vtt",
+      "duration": 61.89,
+      "transcript": "Zig gets improved float parser/formatter Zig has landed an improved float parser and formatter, sharpening how the language handles floating-point numbers. Generally, fp is 2x faster than ryu for formatting, and 10-20% faster than eisel-lemire. Tests were run on AMD Ryzen 5 5600X 6-Core Processor. Shortest $ zig build perf -DoptimizeReleaseFast -- --seed0 --zmijtrue # modescientific precisionnull seed0x0 iters10000 accumulator0x1f357339e4ee5c3073c samplenull fp: format: 14.49ns, parse: 16.50ns std: format: 28.64ns, parse: 19.09ns zmij: format: 16.51ns. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:04:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+      "feedId": "reading:wired-dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now",
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eae8a6193b1d84e087d9b0b0453718cf33942d47/reading-wired-dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now.mp4",
+      "poster": "media/videos/reading-wired-dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now.jpg",
+      "captions": "media/videos/reading-wired-dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now.vtt",
+      "duration": 43.22,
+      "transcript": "Don’t Panic: AI Is Still Too Lazy to Improve Itself A new benchmark exposes surprising weaknesses in today's most advanced AI models, suggesting they are still too lazy to improve themselves, for now. Claude Fable 5.2 was close behind at 27.4 percent. Grok 4.7 was the worst at self-improvement, according to their testing, improving on the baselines by just 4.7 percent. OpenAI’s GPT-6 Astra scored 23.1 percent on the benchmark, compared with 29.7 percent for its successor GPT-6.2 Astra, which was released just a month later. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:04:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50736464",
+      "feedId": "hn:50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@db14934fad964de84fd421d79fec32d82d4027a6/hn-50736464.mp4",
+      "poster": "media/videos/hn-50736464.jpg",
+      "captions": "media/videos/hn-50736464.vtt",
+      "duration": 36.93,
+      "transcript": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries The WireGuard mailing list discusses post-quantum WireGuard, the upcoming WireGuard v2, and ongoing AI discoveries. Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter 1 about mathematical advances via AI that might impact cryptographic security. WireGuard protocol comes down to breaking that 256-bit ChaCha20 key, which isn't going to happen, rather than any asymmetric primitive. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:03:33Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-physics-books-harvard-student",
       "feedId": "reading:abakcus-physics-books-harvard-student",
       "title": "Physics Books Recommended by a Harvard Physics Student",

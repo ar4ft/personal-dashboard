@@ -1,0 +1,22 @@
+{
+  "hook": "Getting to Go: The Journey of Go's Garbage Collector",
+  "hookText": "Getting to Go: The Journey of Go's Garbage Collector",
+  "beats": [
+    {
+      "say": "A keynote-style tour of the journey of Go's garbage collector, from its early design to where it stands today.",
+      "visual": 1
+    },
+    {
+      "say": "Getting to Go: The Journey of Go's Garbage Collector This is the transcript from the keynote I gave at the International Symposium on Memory Management on June 18.",
+      "visual": 2
+    },
+    {
+      "say": "A 99%ile isolated GC latency service level objective, such as 99% of the time a GC cycle takes < 10ms, just simply doesn’t scale.",
+      "visual": 3,
+      "stat": "99%",
+      "statLabel": "the time"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
