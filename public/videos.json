@@ -2,6 +2,176 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50720630",
+      "feedId": "hn:50720630",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fb286e6086408940c6227787ea5bb561e5e2e84d/hn-50720630.mp4",
+      "poster": "media/videos/hn-50720630.jpg",
+      "captions": "media/videos/hn-50720630.vtt",
+      "duration": 36.14,
+      "transcript": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density Z2RAM, a new memory technology, claims SRAM-like speeds at much greater density, which could reshape on-chip memory if it delivers. SRAM, DRAM, and flash memory still dominate. Playground has backed Nagare Labs, a company spun out of Georgia Tech working on a prototype memory technology called Z2RAM. The company emerged from stealth on 26 October with US $5 million in funding led by Playground. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:22:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50724017",
+      "feedId": "hn:50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@87baf9ff3a5103dafc99949a96af78c22a0edac1/hn-50724017.mp4",
+      "poster": "media/videos/hn-50724017.jpg",
+      "captions": "media/videos/hn-50724017.vtt",
+      "duration": 45.16,
+      "transcript": "Code-driven AI illustrations are more useful than images Simon Willison argues that illustrations generated as code beat image-model output for technical writing: code-drawn diagrams are editable, precise and reproducible where generated images are not. Code-driven AI illustrations are more useful than images from dedicated image models 28th November 2026. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets, 3D models, textures, sprites, etc, entirely through writing code. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:22:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50724381",
+      "feedId": "hn:50724381",
+      "title": "OpenMono: The open-source mono font",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://openmono.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2bc8d31ca4f8ecab0d2b8a81ded333daba3cd893/hn-50724381.mp4",
+      "poster": "media/videos/hn-50724381.jpg",
+      "captions": "media/videos/hn-50724381.vtt",
+      "duration": 44.73,
+      "transcript": "OpenMono: The open-source mono font OpenMono is a new open-source monospace font, designed for code and terminal use. The cap height is 690, the x-height is 520, and the italic leans 11.8°. OpenMono for terminals: 10,876 icons from 16 Nerd Fonts sets, every character one cell wide, in 4 styles. On the web, set font-stretch: 100% for Normal, 87.5% for SemiCondensed, 75% for Condensed, 62.5% for ExtraCondensed and 50% for UltraCondensed. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:21:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50724771",
+      "feedId": "hn:50724771",
+      "title": "TinyGo 0.45.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ff3e61215cbf0329a73401969c95a21cec7151d4/hn-50724771.mp4",
+      "poster": "media/videos/hn-50724771.jpg",
+      "captions": "media/videos/hn-50724771.vtt",
+      "duration": 45.23,
+      "transcript": "TinyGo 0.45.0 TinyGo 0.45.0 is out, the latest release of the Go compiler for microcontrollers, WebAssembly and other small targets. The compiler builds faster, and better escape analysis keeps more values on the stack. Important: TinyGo now requires Go 1.26 or newer. On Linux, os now starts processes with posixspawn, which brings Process.Wait, Kill and Signal. The cores scheduler now runs on the original ESP32, and PSRAM works on ESP32 WROVER, ESP32-S3 Octal and Pimoroni Pico Plus 2. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:20:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "feedId": "reading:wired-ai-has-so-many-problems-local-ai-might-solve-them-all",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3db9efa5380407d877a5d5b0efcfbe9856088d28/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.mp4",
+      "poster": "media/videos/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.jpg",
+      "captions": "media/videos/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.vtt",
+      "duration": 33.4,
+      "transcript": "AI Has So Many Problems. Local AI Might Solve Them Sick of hacks, privacy breaches and corporate control in modern AI? Running models locally instead sidesteps much of that, Wired argues. By November, as OpenAI was preparing to unleash ChatGPT on the unsuspecting masses, Gerganov had become interested in the idea of quantizing models, taking the billions of 16-bit numbers that make up a neural network and rounding them down to 8 bits or 4 bits. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:19:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50727922",
+      "feedId": "hn:50727922",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0e4a6ea97d705baa66e5d41256bd5b614ee1b5ad/hn-50727922.mp4",
+      "poster": "media/videos/hn-50727922.jpg",
+      "captions": "media/videos/hn-50727922.vtt",
+      "duration": 35.3,
+      "transcript": "The Bitter Lesson Ate Your AI Factory The Bitter Lesson applies to AI infrastructure too: general methods and scale keep winning over hand-built specialization, and AI factories should be built accordingly. What’s worse: most of us keep clinging to the outdated workflows for months after they’ve outlived their usefulness. A default Opus 5.5 can make much better decisions by going beyond the constraints and rules that factories commonly put on it since the written rules cannot foresee every situation and invariant. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:19:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728284",
+      "feedId": "hn:50728284",
+      "title": "EVs outsell petrol cars in EU over a full year for the first time",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1ea51fb7fbe0a065c69775e709742470ade3b746/hn-50728284.mp4",
+      "poster": "media/videos/hn-50728284.jpg",
+      "captions": "media/videos/hn-50728284.vtt",
+      "duration": 35.9,
+      "transcript": "EVs outsell petrol cars in EU over a full year Electric vehicles outsold petrol cars across the EU over a full year for the first time, a milestone for the region's shift away from combustion engines. Battery electric vehicles rose to 23% of new car registrations in the EU in the 12 months to October 2026, while petrol cars fell to 22%, according to Ember, an energy thinktank. Globally, BEV sales reached record shares in 49 out of 56 countries tracked. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:18:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728332",
+      "feedId": "hn:50728332",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ff66996c845831efc77ebcb349593b30c0c42b09/hn-50728332.mp4",
+      "poster": "media/videos/hn-50728332.jpg",
+      "captions": "media/videos/hn-50728332.vtt",
+      "duration": 33.19,
+      "transcript": "Formally verifying Erlang/Elixir programs with embedded Lean proofs Dashbit shows how to formally verify Erlang and Elixir programs by embedding Lean proofs, bringing machine-checked correctness to the BEAM ecosystem. The laws and proofs are combined and verified by Lean’s kernel. In other words, laws state the properties you expect from your code, and the proofs are written about the actual Erlang/Elixir code, instead of a model or a compilation artifact. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:18:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728431",
+      "feedId": "hn:50728431",
+      "title": "1000 tok/sec Qwen3.6-35b-a3b on AMD 8745HS APU",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://github.com/busterwood/shifter-780m",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1089c45127135973c02d08184472d35c34ff2cec/hn-50728431.mp4",
+      "poster": "media/videos/hn-50728431.jpg",
+      "captions": "media/videos/hn-50728431.vtt",
+      "duration": 56.95,
+      "transcript": "1000 tok/sec Qwen3.6-35b-a3b on AMD 8745HS APU A project reports running Qwen3.5-35B at 1,000 tokens per second on a laptop AMD 8745HS APU, showing how far local inference on consumer hardware has come. Same machine, same model vs. llama.cpp Vulkan (llama-bench -ngl 99 -fa 1, unsloth Qwen3.6-35B-A3B-UD-Q4KM, 20.6 GiB). The model loads in 3 s (21.0 GiB resident at 8K context, 24.7 GiB at 128K context with MTP enabled and 4K prefill chunks). serve.py enables lossless. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:17:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50728467",
+      "feedId": "hn:50728467",
+      "title": "Show HN: OffSight – A software camera shutter for Macs with notched cameras",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://github.com/StoriInnovations/OffSight",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d0693afb17239c6857ec99ee07caccf6e8096ae6/hn-50728467.mp4",
+      "poster": "media/videos/hn-50728467.jpg",
+      "captions": "media/videos/hn-50728467.vtt",
+      "duration": 33.02,
+      "transcript": "OffSight: A software camera shutter for Macs with notched cameras OffSight is a Mac app that works as a software camera shutter for Macs with notched displays, covering the camera when it is not in use. After installing, open OffSight and follow the welcome guide: allow the OffSight camera extension and camera access, then choose OffSight Camera as the camera in each meeting app. Requires macOS 13+, Xcode 16+ and XcodeGen. Full story on the dashboard.",
+      "createdAt": "2026-12-02T13:16:47Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50717723",
       "feedId": "hn:50717723",
       "title": "Backblaze sending the names of files on B2 to an ad tracker again",

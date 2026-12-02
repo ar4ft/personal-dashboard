@@ -1,0 +1,24 @@
+{
+  "hook": "OpenMono: The open-source mono font",
+  "hookText": "OpenMono: The open-source mono font",
+  "beats": [
+    {
+      "say": "OpenMono is a new open-source monospace font, designed for code and terminal use. The cap height is 690, the x-height is 520, and the italic leans 11.8°.",
+      "visual": 1
+    },
+    {
+      "say": "OpenMono for terminals: 10,876 icons from 16 Nerd Fonts sets, every character one cell wide, in 4 styles.",
+      "visual": 2,
+      "stat": "10,876",
+      "statLabel": "icons"
+    },
+    {
+      "say": "On the web, set font-stretch: 100% for Normal, 87.5% for SemiCondensed, 75% for Condensed, 62.5% for ExtraCondensed and 50% for UltraCondensed.",
+      "visual": 0,
+      "stat": "100%",
+      "statLabel": "for normal"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

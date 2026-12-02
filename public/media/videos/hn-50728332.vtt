@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.753
+Formally verifying
+
+00:00:01.565 --> 00:00:03.144
+Erlang / Elixir
+
+00:00:02.956 --> 00:00:04.465
+programs with embedded
+
+00:00:04.277 --> 00:00:05.255
+Lean proofs
+
+00:00:05.790 --> 00:00:06.969
+Dashbit shows how
+
+00:00:06.781 --> 00:00:08.207
+to formally verify
+
+00:00:08.019 --> 00:00:09.410
+Erlang and Elixir
+
+00:00:09.222 --> 00:00:10.565
+programs by embedding
+
+00:00:10.377 --> 00:00:11.273
+Lean proofs
+
+00:00:11.391 --> 00:00:12.582
+bringing machine-checked
+
+00:00:12.394 --> 00:00:13.419
+correctness to the
+
+00:00:13.231 --> 00:00:14.528
+BEAM ecosystem
+
+00:00:15.046 --> 00:00:15.942
+The laws and
+
+00:00:15.754 --> 00:00:17.121
+proofs are combined
+
+00:00:16.933 --> 00:00:18.076
+and verified by
+
+00:00:17.888 --> 00:00:18.854
+Lean’s kernel
+
+00:00:19.382 --> 00:00:20.384
+In other words
+
+00:00:20.502 --> 00:00:21.363
+laws state the
+
+00:00:21.174 --> 00:00:22.412
+properties you expect
+
+00:00:22.224 --> 00:00:23.073
+from your code
+
+00:00:23.179 --> 00:00:24.028
+and the proofs
+
+00:00:23.840 --> 00:00:24.700
+are written about
+
+00:00:24.512 --> 00:00:25.761
+the actual Erlang
+
+00:00:25.573 --> 00:00:26.905
+/ Elixir code
+
+00:00:27.059 --> 00:00:27.801
+instead of a
+
+00:00:27.613 --> 00:00:28.568
+model or a
+
+00:00:28.380 --> 00:00:29.900
+compilation artifact
+
+00:00:30.438 --> 00:00:31.452
+Full story on
+
+00:00:31.263 --> 00:00:32.159
+the dashboard

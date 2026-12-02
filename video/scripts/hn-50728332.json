@@ -1,0 +1,20 @@
+{
+  "hook": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+  "hookText": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+  "beats": [
+    {
+      "say": "Dashbit shows how to formally verify Erlang and Elixir programs by embedding Lean proofs, bringing machine-checked correctness to the BEAM ecosystem.",
+      "visual": 1
+    },
+    {
+      "say": "The laws and proofs are combined and verified by Lean’s kernel.",
+      "visual": 0
+    },
+    {
+      "say": "In other words, laws state the properties you expect from your code, and the proofs are written about the actual Erlang/Elixir code, instead of a model or a compilation artifact.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

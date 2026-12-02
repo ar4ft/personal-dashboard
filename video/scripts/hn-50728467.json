@@ -1,0 +1,20 @@
+{
+  "hook": "OffSight: A software camera shutter for Macs with notched cameras",
+  "hookText": "OffSight: A software camera shutter for Macs with notched cameras",
+  "beats": [
+    {
+      "say": "OffSight is a Mac app that works as a software camera shutter for Macs with notched displays, covering the camera when it is not in use.",
+      "visual": 1
+    },
+    {
+      "say": "After installing, open OffSight and follow the welcome guide: allow the OffSight camera extension and camera access, then choose OffSight Camera as the camera in each meeting app.",
+      "visual": 2
+    },
+    {
+      "say": "Requires macOS 13+, Xcode 16+ and XcodeGen.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
