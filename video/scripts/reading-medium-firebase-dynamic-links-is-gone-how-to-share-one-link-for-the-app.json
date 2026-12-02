@@ -1,0 +1,21 @@
+{
+  "hook": "Firebase killed Dynamic Links. Here's the 15-line replacement",
+  "hookText": "Firebase killed Dynamic Links. Here's the 15-line replacement",
+  "beats": [
+    {
+      "say": "Firebase Dynamic Links is gone, so sharing a single link that works across the App Store and Google Play now needs a do-it-yourself approach.",
+      "visual": 0
+    },
+    {
+      "say": "The replacement is a do-it-yourself version in just fifteen lines, plus the tricky edge cases that bite later.",
+      "visual": 0,
+      "stat": "15",
+      "statLabel": "lines in the DIY replacement"
+    },
+    {
+      "say": "It is a small piece of plumbing, but it is the one link that every single app share depends on.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

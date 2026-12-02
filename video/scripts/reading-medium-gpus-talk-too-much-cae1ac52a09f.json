@@ -1,0 +1,19 @@
+{
+  "hook": "Your GPUs spend training time just talking to each other",
+  "hookText": "Your GPUs spend training time just talking to each other",
+  "beats": [
+    {
+      "say": "Inside AI training there is a surprising amount of hidden traffic, as GPUs constantly talk to each other to stay in sync.",
+      "visual": 0
+    },
+    {
+      "say": "All that chatter moves data between the chips while the GPUs wait on each other, and it can quietly slow the whole training run down.",
+      "visual": 0
+    },
+    {
+      "say": "The answer may be compression: shrink what the GPUs say to each other, and training runs faster.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

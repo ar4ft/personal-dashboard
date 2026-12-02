@@ -1,0 +1,19 @@
+{
+  "hook": "Your server looks idle while the disk is the outage",
+  "hookText": "Your server looks idle while the disk is the outage",
+  "beats": [
+    {
+      "say": "A low CPU percentage can still mean a full disk queue, and the hidden culprit behind the outage is often iowait.",
+      "visual": 0
+    },
+    {
+      "say": "Iowait is the time the processor spends sitting idle, waiting for disk input and output that has not finished yet.",
+      "visual": 0
+    },
+    {
+      "say": "So when the host looks idle but everything feels slow, check the disk queue before you blame the processor.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
