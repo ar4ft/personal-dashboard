@@ -2,6 +2,75 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50730738",
+      "feedId": "hn:50730738",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@36c7c2f3ac295c6266c2a9c446c204c0f6a16539/hn-50730738.mp4",
+      "poster": "media/videos/hn-50730738.jpg",
+      "captions": "media/videos/hn-50730738.vtt",
+      "duration": 31.1,
+      "transcript": "The NSA says switch to quantum-proof encryption now The NSA has advised an immediate transition to post-quantum cryptography, to protect national security systems from a threat that is still on the horizon. Today's encryption could be broken by future quantum computers, so the agency wants organizations to move away from vulnerable algorithms now. The message is simple: do not wait for the quantum computer to arrive before changing how you encrypt. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:22:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50733695",
+      "feedId": "hn:50733695",
+      "title": "NPM crossed 1T monthly downloads in September",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://jonchurch.com/npm-global-trend/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bb6135904c71303b41eeccd84e974b2bae2fd6f7/hn-50733695.mp4",
+      "poster": "media/videos/hn-50733695.jpg",
+      "captions": "media/videos/hn-50733695.vtt",
+      "duration": 28.6,
+      "transcript": "NPM just passed one trillion downloads a month The npm registry crossed one trillion monthly downloads in September, a new milestone for the package hub that JavaScript runs on. That total counts downloads across all packages on the registry, from tiny utilities to the frameworks that power much of the modern web. It is a quiet measure of how much of the world's software now depends on a single registry. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:22:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa",
+      "feedId": "reading:medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outage-582355b45e6b",
+      "title": "Linux iowait: The Host Looks Idle While the Disk Queue Is the Outage",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/engineering-playbook/linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outage-582355b45e6b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bce949aba4471f074e1243745699e4091679fdbd/reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa.mp4",
+      "poster": "media/videos/reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa.jpg",
+      "captions": "media/videos/reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa.vtt",
+      "duration": 27.11,
+      "transcript": "Your server looks idle while the disk is the outage A low CPU percentage can still mean a full disk queue, and the hidden culprit behind the outage is often iowait. Iowait is the time the processor spends sitting idle, waiting for disk input and output that has not finished yet. So when the host looks idle but everything feels slow, check the disk queue before you blame the processor. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:21:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-gpus-talk-too-much-cae1ac52a09f",
+      "feedId": "reading:medium-gpus-talk-too-much-cae1ac52a09f",
+      "title": "GPUs Talk Too Much",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@neilknj/gpus-talk-too-much-cae1ac52a09f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7dc75b2cee4338b999f6c79a24a76f5480741440/reading-medium-gpus-talk-too-much-cae1ac52a09f.mp4",
+      "poster": "media/videos/reading-medium-gpus-talk-too-much-cae1ac52a09f.jpg",
+      "captions": "media/videos/reading-medium-gpus-talk-too-much-cae1ac52a09f.vtt",
+      "duration": 28.31,
+      "transcript": "Your GPUs spend training time just talking to each other Inside AI training there is a surprising amount of hidden traffic, as GPUs constantly talk to each other to stay in sync. All that chatter moves data between the chips while the GPUs wait on each other, and it can quietly slow the whole training run down. The answer may be compression: shrink what the GPUs say to each other, and training runs faster. Full story on the dashboard.",
+      "createdAt": "2026-12-02T23:21:15Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50701715",
       "feedId": "hn:50701715",
       "title": "Getting to Go: The Journey of Go's Garbage Collector",
