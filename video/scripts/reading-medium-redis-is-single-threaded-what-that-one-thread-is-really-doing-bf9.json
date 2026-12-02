@@ -1,0 +1,21 @@
+{
+  "hook": "One slow command stalls every Redis client.",
+  "hookText": "A single thread serving many clients",
+  "beats": [
+    {
+      "say": "Redis runs commands on a single thread, which is why they are atomic, and why one careless command stalls everybody at once.",
+      "visual": 0
+    },
+    {
+      "say": "A three hundred millisecond command that lists every key froze every client, while scanning in small steps took just eight hundred fifteen microseconds.",
+      "visual": 0,
+      "stat": "815 µs",
+      "statLabel": "scanning vs 302 ms listing keys"
+    },
+    {
+      "say": "The fix is to start with the slow log, treat every slow command as a design decision, and scale with more processes, not more threads.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

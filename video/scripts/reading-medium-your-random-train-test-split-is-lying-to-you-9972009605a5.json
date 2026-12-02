@@ -1,0 +1,21 @@
+{
+  "hook": "Your ninety percent accuracy is a mirage.",
+  "hookText": "Satellite fields seen from above",
+  "beats": [
+    {
+      "say": "A satellite model reports ninety percent accuracy, then falls apart on a new province or a new year, and the culprit is often the validation.",
+      "visual": 0,
+      "stat": "90%",
+      "statLabel": "reported accuracy, before spatial validation"
+    },
+    {
+      "say": "A random split puts test pixels metres from training pixels in the same field, so the model memorizes instead of learning.",
+      "visual": 0
+    },
+    {
+      "say": "In one forest study, spatial validation cut the explained variation from more than half to almost nothing, so split by field, block, or region instead.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

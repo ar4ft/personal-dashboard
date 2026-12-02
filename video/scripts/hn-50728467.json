@@ -1,20 +1,19 @@
 {
-  "hook": "OffSight: A software camera shutter for Macs with notched cameras",
-  "hookText": "OffSight: A software camera shutter for Macs with notched cameras",
+  "hook": "A camera shutter for your notched Mac.",
+  "hookText": "A MacBook with its camera covered",
   "beats": [
     {
-      "say": "OffSight is a Mac app that works as a software camera shutter for Macs with notched displays, covering the camera when it is not in use.",
-      "visual": 1
+      "say": "OffSight is a Mac app that works like a physical camera shutter for Macs with notched displays, which cannot use a real one.",
+      "visual": 0
     },
     {
-      "say": "After installing, open OffSight and follow the welcome guide: allow the OffSight camera extension and camera access, then choose OffSight Camera as the camera in each meeting app.",
-      "visual": 2
+      "say": "It blocks accidental camera sharing in Zoom, Teams, and Google Meet, showing a default graphic until you approve live video for each session.",
+      "visual": 0
     },
     {
-      "say": "Requires macOS 13+, Xcode 16+ and XcodeGen.",
+      "say": "It is free, with no purchases, no subscription, no ads, and no account, for macOS thirteen Ventura or later.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

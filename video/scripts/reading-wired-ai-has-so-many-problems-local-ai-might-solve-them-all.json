@@ -1,20 +1,21 @@
 {
-  "hook": "AI Has So Many Problems. Local AI Might Solve Them",
-  "hookText": "AI Has So Many Problems. Local AI Might Solve Them",
+  "hook": "Tired of AI's problems? Run it locally.",
+  "hookText": "A small model running on a home computer",
   "beats": [
     {
-      "say": "Sick of hacks, privacy breaches and corporate control in modern AI?",
+      "say": "Wired argues local AI could solve many of modern AI's problems, from hacks and privacy breaches to corporate control.",
+      "visual": 0
+    },
+    {
+      "say": "It started with quantization: rounding a model's billions of sixteen-bit numbers down to eight or four bits so it fits on your own machine.",
       "visual": 1
     },
     {
-      "say": "Running models locally instead sidesteps much of that, Wired argues.",
-      "visual": 2
-    },
-    {
-      "say": "By November, as OpenAI was preparing to unleash ChatGPT on the unsuspecting masses, Gerganov had become interested in the idea of quantizing models, taking the billions of 16-bit numbers that make up a neural network and rounding them down to 8 bits or 4 bits.",
-      "visual": 3
+      "say": "When Meta released the sixty-five billion parameter open-source LLaMA in February twenty twenty-three, local models suddenly became real for everyone.",
+      "visual": 0,
+      "stat": "65B",
+      "statLabel": "parameters in Meta's LLaMA"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

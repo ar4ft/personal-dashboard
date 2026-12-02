@@ -1,20 +1,21 @@
 {
-  "hook": "TinyGo 0.45.0",
-  "hookText": "TinyGo 0.45.0",
+  "hook": "TinyGo's biggest release yet lands.",
+  "hookText": "A microcontroller running TinyGo",
   "beats": [
     {
-      "say": "TinyGo 0.45.0 is out, the latest release of the Go compiler for microcontrollers, WebAssembly and other small targets. The compiler builds faster, and better escape analysis keeps more values on the stack.",
-      "visual": 1
+      "say": "TinyGo zero point forty-five is the project's biggest release so far, with more than five hundred sixty commits since the last version.",
+      "visual": 0,
+      "stat": "560+",
+      "statLabel": "commits since 0.44.0"
     },
     {
-      "say": "Important: TinyGo now requires Go 1.26 or newer. On Linux, os now starts processes with posixspawn, which brings Process.Wait, Kill and Signal.",
-      "visual": 2
+      "say": "On hardware, it adds first support for the new ESP32-P4 chip, and the core scheduler now runs on the original ESP32 as well.",
+      "visual": 0
     },
     {
-      "say": "The cores scheduler now runs on the original ESP32, and PSRAM works on ESP32 WROVER, ESP32-S3 Octal and Pimoroni Pico Plus 2.",
+      "say": "New boards include the Waveshare ESP32-P4-Nano and the Adafruit ESP32-S3 Feather TFT, but note TinyGo now needs Go one point twenty-six or newer.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,20 +1,19 @@
 {
-  "hook": "The Bitter Lesson Ate Your AI Factory",
-  "hookText": "The Bitter Lesson Ate Your AI Factory",
+  "hook": "Your AI factory is already outdated.",
+  "hookText": "A tangled workflow diagram being simplified",
   "beats": [
     {
-      "say": "The Bitter Lesson applies to AI infrastructure too: general methods and scale keep winning over hand-built specialization, and AI factories should be built accordingly.",
+      "say": "Most of us keep clinging to outdated, over-engineered AI workflows for months after they have outlived their usefulness, and it keeps getting worse.",
+      "visual": 0
+    },
+    {
+      "say": "Each new model quietly kills yesterday's tricks: OpenAI's o-one made few-shot prompting and chain-of-thought scaffolding unnecessary.",
       "visual": 1
     },
     {
-      "say": "What’s worse: most of us keep clinging to the outdated workflows for months after they’ve outlived their usefulness.",
-      "visual": 2
-    },
-    {
-      "say": "A default Opus 5.5 can make much better decisions by going beyond the constraints and rules that factories commonly put on it since the written rules cannot foresee every situation and invariant.",
-      "visual": 3
+      "say": "These days a naive, concise prompt into Claude Code with Opus five point five performs far better than every AI factory, because factories needlessly constrain it.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

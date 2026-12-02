@@ -1,22 +1,21 @@
 {
-  "hook": "1000 tok/sec Qwen3.6-35b-a3b on AMD 8745HS APU",
-  "hookText": "1000 tok/sec Qwen3.6-35b-a3b on AMD 8745HS APU",
+  "hook": "A thousand tokens a second, on a laptop.",
+  "hookText": "A laptop running a local AI model",
   "beats": [
     {
-      "say": "A project reports running Qwen3.5-35B at 1,000 tokens per second on a laptop AMD 8745HS APU, showing how far local inference on consumer hardware has come.",
-      "visual": 1
-    },
-    {
-      "say": "Same machine, same model vs. llama.cpp Vulkan (llama-bench -ngl 99 -fa 1, unsloth Qwen3.6-35B-A3B-UD-Q4KM, 20.6 GiB).",
-      "visual": 2
-    },
-    {
-      "say": "The model loads in 3 s (21.0 GiB resident at 8K context, 24.7 GiB at 128K context with MTP enabled and 4K prefill chunks). serve.py enables lossless.",
+      "say": "A project called Shifter runs the Qwen three point six thirty-five B model at one thousand tokens per second on a laptop AMD APU.",
       "visual": 0,
-      "stat": "8K",
-      "statLabel": "context"
+      "stat": "1000",
+      "statLabel": "tokens per second"
+    },
+    {
+      "say": "It is a self-contained pure Vulkan inference engine with zero ROCm or CUDA build dependencies, built for the Radeon seven eighty M.",
+      "visual": 0
+    },
+    {
+      "say": "The same machine and model run through llama dot cpp Vulkan for comparison, showing just how far local inference has come.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

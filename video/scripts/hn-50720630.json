@@ -1,22 +1,21 @@
 {
-  "hook": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-  "hookText": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+  "hook": "SRAM speed, ninety times the density.",
+  "hookText": "A wafer of stacked memory layers",
   "beats": [
     {
-      "say": "Z2RAM, a new memory technology, claims SRAM-like speeds at much greater density, which could reshape on-chip memory if it delivers.",
+      "say": "A startup backed by former Intel chief Pat Gelsinger claims its Z2RAM memory matches SRAM speeds while packing far more bits into the same space.",
+      "visual": 0
+    },
+    {
+      "say": "The first generation targets six stacked layers and a density of one hundred eighty-five megabits per square millimeter.",
       "visual": 1
     },
     {
-      "say": "SRAM, DRAM, and flash memory still dominate. Playground has backed Nagare Labs, a company spun out of Georgia Tech working on a prototype memory technology called Z2RAM.",
-      "visual": 2
-    },
-    {
-      "say": "The company emerged from stealth on 26 October with US $5 million in funding led by Playground.",
-      "visual": 3,
-      "stat": "$5 million",
-      "statLabel": "in funding led"
+      "say": "Eventually, stacking up to one hundred six layers could make it ninety times as dense as SRAM, if the tech hurdles are cleared.",
+      "visual": 2,
+      "stat": "90×",
+      "statLabel": "the density of SRAM"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

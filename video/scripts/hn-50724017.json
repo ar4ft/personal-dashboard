@@ -1,20 +1,19 @@
 {
-  "hook": "Code-driven AI illustrations are more useful than images",
-  "hookText": "Code-driven AI illustrations are more useful than images",
+  "hook": "Stop generating pictures. Draw them with code.",
+  "hookText": "A code-drawn diagram beside an AI image",
   "beats": [
     {
-      "say": "Simon Willison argues that illustrations generated as code beat image-model output for technical writing: code-drawn diagrams are editable, precise and reproducible where generated images are not.",
-      "visual": 1
+      "say": "Simon Willison argues that illustrations written as code beat images from image models when you explain technical ideas clearly.",
+      "visual": 0
     },
     {
-      "say": "Code-driven AI illustrations are more useful than images from dedicated image models 28th November 2026.",
-      "visual": 2
+      "say": "A code-drawn diagram is editable, precise, and reproducible, while a generated image is hard to fix, check, or reuse today.",
+      "visual": 0
     },
     {
-      "say": "One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets, 3D models, textures, sprites, etc, entirely through writing code.",
-      "visual": 3
+      "say": "His point is simple: for showing how software works, a diagram you can change wins over a picture you can only look at and never change.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

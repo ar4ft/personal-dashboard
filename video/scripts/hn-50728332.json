@@ -1,20 +1,19 @@
 {
-  "hook": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-  "hookText": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+  "hook": "Prove your Erlang code correct with Lean.",
+  "hookText": "A Lean proof beside Erlang code",
   "beats": [
     {
-      "say": "Dashbit shows how to formally verify Erlang and Elixir programs by embedding Lean proofs, bringing machine-checked correctness to the BEAM ecosystem.",
-      "visual": 1
-    },
-    {
-      "say": "The laws and proofs are combined and verified by Lean’s kernel.",
+      "say": "Lynx is a new project that lets you formally verify Erlang and Elixir programs using the Lean proof assistant.",
       "visual": 0
     },
     {
-      "say": "In other words, laws state the properties you expect from your code, and the proofs are written about the actual Erlang/Elixir code, instead of a model or a compilation artifact.",
-      "visual": 1
+      "say": "You write laws in Erlang or Elixir, they are translated to Lean automatically, and you write the proofs in Lean.",
+      "visual": 0
+    },
+    {
+      "say": "The laws and proofs are then checked by Lean's kernel, so the guarantees hold for your actual code, not just a model of it.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
