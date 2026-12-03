@@ -2,6 +2,92 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-medium-how-can-a-swift-enum-cause-a-memory-problem-when-an-enum-is-a-val",
+      "feedId": "reading:medium-how-can-a-swift-enum-cause-a-memory-problem-when-an-enum-is-a-value-type-a82e897b0d0d",
+      "title": "How can a Swift enum cause a memory problem when an enum is a value type?",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@awasthi027.ashish/how-can-a-swift-enum-cause-a-memory-problem-when-an-enum-is-a-value-type-a82e897b0d0d",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1253509d9b8d3358140aae507068dcb79b056e92/reading-medium-how-can-a-swift-enum-cause-a-memory-problem-when-an-enum-is-a-val.mp4",
+      "poster": "media/videos/reading-medium-how-can-a-swift-enum-cause-a-memory-problem-when-an-enum-is-a-val.jpg",
+      "captions": "media/videos/reading-medium-how-can-a-swift-enum-cause-a-memory-problem-when-an-enum-is-a-val.vtt",
+      "duration": 32.56,
+      "transcript": "Your Swift enum is hiding a leak A Swift enum is a value type, so it cannot leak memory on its own. The problem is the object stored inside it, and who keeps a reference to that object. Copying a value type is like photocopying a document, but copying a reference just shares the address of the same house. Put a class inside an enum and the enum can keep the object alive. That is normal memory management, until a retain cycle means nothing ever lets go. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:28:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-a-swiftui-datepicker-can-move-a-date-back-one-day-7809550a74d",
+      "feedId": "reading:medium-why-a-swiftui-datepicker-can-move-a-date-back-one-day-7809550a74dd",
+      "title": "Why a SwiftUI DatePicker Can Move a Date Back One Day",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@euijjang97/why-a-swiftui-datepicker-can-move-a-date-back-one-day-7809550a74dd",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d3ac6c27f4d4b270aa24f0e33b68add8be84f0c0/reading-medium-why-a-swiftui-datepicker-can-move-a-date-back-one-day-7809550a74d.mp4",
+      "poster": "media/videos/reading-medium-why-a-swiftui-datepicker-can-move-a-date-back-one-day-7809550a74d.jpg",
+      "captions": "media/videos/reading-medium-why-a-swiftui-datepicker-can-move-a-date-back-one-day-7809550a74d.vtt",
+      "duration": 31.58,
+      "transcript": "Your date picker just stole a day A library membership begins on December first, but if the app turns the date into midnight UTC, it shows November thirtieth on a Mac in Los Angeles. The formatter did its job; the app invented a time and a zone the API never supplied. Calendar dates are not timestamps. Decide what the field means before parsing it: store a calendar day as year, month and day, and keep it out of timestamp fields. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:28:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-how-to-reverse-engineer-any-app-website-or-api-without-source-cod",
+      "feedId": "reading:medium-how-to-reverse-engineer-any-app-website-or-api-without-source-code-ca2070aaf758",
+      "title": "How to Reverse Engineer Any App, Website, or API Without Source Code",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://pub.towardsai.net/how-to-reverse-engineer-any-app-website-or-api-without-source-code-ca2070aaf758",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cddd7b61ed7043f39ad2aa749bb9dd2402229a0d/reading-medium-how-to-reverse-engineer-any-app-website-or-api-without-source-cod.mp4",
+      "poster": "media/videos/reading-medium-how-to-reverse-engineer-any-app-website-or-api-without-source-cod.jpg",
+      "captions": "media/videos/reading-medium-how-to-reverse-engineer-any-app-website-or-api-without-source-cod.vtt",
+      "duration": 34.29,
+      "transcript": "No source code? No problem. To reverse engineer software without source code, observe what it does, capture what it sends, and test your theory by reproducing one behavior. Browser DevTools covers websites, an intercepting proxy covers APIs, and jadx with Apktool covers Android apps. Start with the right tool for the target: DevTools for scripts and requests, mitmproxy for endpoints and login flows, Apktool for Android apps, and Ghidra for desktop programs. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:27:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-data-quality-matters-more-than-ai-models-in-2027-2b4830e7434b",
+      "feedId": "reading:medium-why-data-quality-matters-more-than-ai-models-in-2027-2b4830e7434b",
+      "title": "Why Data Quality Matters More Than AI Models in 2027",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@datafusion07/why-data-quality-matters-more-than-ai-models-in-2027-2b4830e7434b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8b0823fc75917df46ea8e1f9d787fe9b79a01b4d/reading-medium-why-data-quality-matters-more-than-ai-models-in-2027-2b4830e7434b.mp4",
+      "poster": "media/videos/reading-medium-why-data-quality-matters-more-than-ai-models-in-2027-2b4830e7434b.jpg",
+      "captions": "media/videos/reading-medium-why-data-quality-matters-more-than-ai-models-in-2027-2b4830e7434b.vtt",
+      "duration": 32.42,
+      "transcript": "Your AI is not the problem A team upgraded its model on a Monday, and by Wednesday the answers were more fluent, more confident, and still wrong, because the data underneath never got fixed. Their customer table held four versions of the same company. A better model reads bad data more eloquently; it does not make the data true. Gartner predicted that through twenty twenty-six, organizations will abandon sixty percent of AI projects not supported by AI-ready data. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:26:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-mastering-ai-coding-agents-the-six-thinking-skills-every-develope",
+      "feedId": "reading:medium-mastering-ai-coding-agents-the-six-thinking-skills-every-developer-needs-6200b0119134",
+      "title": "Mastering AI Coding Agents: The Six Thinking Skills Every Developer Needs",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://medium.com/codex/mastering-ai-coding-agents-the-six-thinking-skills-every-developer-needs-6200b0119134",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d619cc31f7d842ddd857d4166eacbc5b957245b4/reading-medium-mastering-ai-coding-agents-the-six-thinking-skills-every-develope.mp4",
+      "poster": "media/videos/reading-medium-mastering-ai-coding-agents-the-six-thinking-skills-every-develope.jpg",
+      "captions": "media/videos/reading-medium-mastering-ai-coding-agents-the-six-thinking-skills-every-develope.vtt",
+      "duration": 33.98,
+      "transcript": "Six skills for steering AI coders Working with AI coding agents takes six thinking skills: logical, analytical, critical, systems, lateral and strategic thinking, and developers need all of them. Picture an agent adding order cancellation to a shop: the build passes, yet a refund can run before the database transaction commits. Meanwhile the warehouse might ship the order at the same moment, leaving it cancelled in one system and shipped in another. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:26:07Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50732864",
       "feedId": "hn:50732864",
       "title": "The end of freelance web development",
