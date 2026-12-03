@@ -2,6 +2,270 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-leonardo-da-vinci-polyhedra",
+      "feedId": "reading:abakcus-leonardo-da-vinci-polyhedra",
+      "title": "Leonardo da Vinci's Polyhedra",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/leonardo-da-vinci-polyhedra",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@49f785ecfb18f3c269ec845d25ebafa8ccd49d17/reading-abakcus-leonardo-da-vinci-polyhedra.mp4",
+      "poster": "media/videos/reading-abakcus-leonardo-da-vinci-polyhedra.jpg",
+      "captions": "media/videos/reading-abakcus-leonardo-da-vinci-polyhedra.vtt",
+      "duration": 32.13,
+      "transcript": "Leonardo drew sixty impossible solids five hundred years ago. In 1498 a Franciscan mathematician gave the Duke of Milan a book on the golden ratio, and at the back were sixty solids designed by Leonardo. Half of them were drawn as open skeletons, a way of showing a solid that nobody had tried before. The article shows all thirty-two shapes from the Duke's own copy: sixty figure pages, thirty-two different shapes, twenty-eight solid and hollow pairs. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:56:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50731995",
+      "feedId": "hn:50731995",
+      "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f571449f55a19a7a0fd3f765073aa20edab49c7b/hn-50731995.mp4",
+      "poster": "media/videos/hn-50731995.jpg",
+      "captions": "media/videos/hn-50731995.vtt",
+      "duration": 30.93,
+      "transcript": "CircleBack moved 1.7 terabytes of meeting search into Rust. CircleBack moved one point seven terabytes of meeting search off Postgres pgvector to a search engine written in Rust. The post explains why pgvector stopped fitting their workload, how the Rust engine was built to replace it, and what changed after the move. It is a familiar engineering story: a database add-on works until scale arrives, and then a purpose-built engine takes over. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:56:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50744609",
+      "feedId": "hn:50744609",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@38f0065faf93543f6fc294c57b77d18b28d93d95/hn-50744609.mp4",
+      "poster": "media/videos/hn-50744609.jpg",
+      "captions": "media/videos/hn-50744609.vtt",
+      "duration": 40.96,
+      "transcript": "Cloudflare is moving its post-quantum deadline two years earlier. Cloudflare spent almost a decade pushing the industry toward post-quantum cryptography, and today 73 percent of browser connections to Cloudflare are already post-quantum encrypted. Earlier this year the plan was to finish by 2029, but AI-accelerated research and a joint statement from the NSA, CISA and the National Cyber Director pushed the date to 2027. The statement says recent advances do not present an immediate and widespread threat, but urges industry and government to upgrade digital infrastructure expeditiously. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:55:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50745210",
+      "feedId": "hn:50745210",
+      "title": "Transferring Human Thoughts into Qwen",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bf526cfc00909e424c40a8ab80620619acc9b6ae/hn-50745210.mp4",
+      "poster": "media/videos/hn-50745210.jpg",
+      "captions": "media/videos/hn-50745210.vtt",
+      "duration": 35.66,
+      "transcript": "Brain recordings, plugged into Qwen, spoke sentences nobody said aloud. Researchers mapped public brain recordings through a small adapter into Qwen2.5-7B, with no words or hints from the sentence in the prompt. Out of one hundred test recordings, twenty-one came back word for word and another twenty-three were only one word off. It needs implanted electrodes and a willing speaker, so none of this works involuntarily, and the data comes from a public 2025 Cell study of paralyzed volunteers. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:55:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50747624",
+      "feedId": "hn:50747624",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@886c454c1d0edf7a49c8b4106db8beec0d0d4b4e/hn-50747624.mp4",
+      "poster": "media/videos/hn-50747624.jpg",
+      "captions": "media/videos/hn-50747624.vtt",
+      "duration": 38.66,
+      "transcript": "A two-point-seven-trillion-parameter model, open weight and multimodal. MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with two point seven four trillion total parameters and sixty-six billion active per token. It carries a one-million-token context window, and its runtime KV cache can be offloaded directly to SSDs without compromising latency. On the Ascend 950DT accelerator it beats many smaller open-weight models on throughput and latency, while staying competitive on long coding and agentic tasks. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:54:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50748168",
+      "feedId": "hn:50748168",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1794f9767a90b6547adf79c0a5996d1e9dc2d869/hn-50748168.mp4",
+      "poster": "media/videos/hn-50748168.jpg",
+      "captions": "media/videos/hn-50748168.vtt",
+      "duration": 41.51,
+      "transcript": "Open-weight models are three to six months behind the frontier. Sebastian Raschka plotted the open-weight lag from May 2024 to December 2026, measuring in days how long it took open models to reach earlier frontier scores. Llama 3.1 405B was seventy-one days behind, DeepSeek-R1 was one hundred thirty days behind, and Amazon Ergo was one hundred seventy-five days behind at launch. Today Kimi K3.1 Pro leads open-weight models with a score of three hundred thirty-seven, a level Claude Fable 5.1 had reached ninety-three days earlier. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:53:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50748433",
+      "feedId": "hn:50748433",
+      "title": "Laravel for COBOL",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4e2cc7e9de363dbf087cf00cbf43df9849b67957/hn-50748433.mp4",
+      "poster": "media/videos/hn-50748433.jpg",
+      "captions": "media/videos/hn-50748433.vtt",
+      "duration": 36.11,
+      "transcript": "Laravel has come to COBOL, and it is gloriously unserious. Laravel for COBOL is a satirical, unofficial project that brings the modern framework's expressive developer experience to a language that has processed the world's money since 1959. Routing lives in the procedure division, the Eloquent ORM talks to IBM DB2, and queues are just batch jobs with better marketing. The pitch is AI-first: generating thousands of lines of COBOL instead of hundreds of lines of PHP gives agents more context to reason about. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:53:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50749376",
+      "feedId": "hn:50749376",
+      "title": "Prelude 9B open European model",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@445f4dcb7fb3bf974541713ab1742df38740c43b/hn-50749376.mp4",
+      "poster": "media/videos/hn-50749376.jpg",
+      "captions": "media/videos/hn-50749376.vtt",
+      "duration": 39.02,
+      "transcript": "Europe just shipped its first fully open nine-billion-parameter model. Prelude 9B is the first official model from the OpenEuroLLM consortium, a dense text-only base model trained on about ten trillion tokens across thirty-five languages. Everything is released under Apache 2.0: the base model, checkpoints, training data, configuration, code, training logs and evaluation results. It was trained on the Leonardo supercomputer with one thousand twenty-four GPUs, and on multilingual benchmarks it ranks among the strongest open models tested. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:52:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50750276",
+      "feedId": "hn:50750276",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ae525536fe8dab7493e3ea83e714a5f02adefa23/hn-50750276.mp4",
+      "poster": "media/videos/hn-50750276.jpg",
+      "captions": "media/videos/hn-50750276.vtt",
+      "duration": 39.4,
+      "transcript": "Tailscale 1.106 brings post-quantum key exchange to your VPN. Tailscale 1.106 adds post-quantum key exchange, protecting VPN traffic against future quantum decryption of recorded sessions, even sessions recorded years before quantum computers exist. The new key exchange works alongside existing encryption, so today's traffic stays safe even if quantum computers later break today's algorithms. The point is timing: upgrade the keys now, before quantum computers arrive, so recorded traffic can never be decrypted later. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:52:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50751083",
+      "feedId": "hn:50751083",
+      "title": "NixOS 26.11",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b29b49442eb8f85a8e7b4bbdbc6b682617a7e7a3/hn-50751083.mp4",
+      "poster": "media/videos/hn-50751083.jpg",
+      "captions": "media/videos/hn-50751083.vtt",
+      "duration": 43.96,
+      "transcript": "NixOS 26.11 Zokor is out, built by 3,348 contributors. The release adds eight thousand four hundred eighty-six new packages, updates twenty-three thousand nine hundred sixty-five, and removes three thousand ninety-eight outdated ones. It also adds one hundred thirty-five new modules and two thousand two hundred seventy-six configuration options, with GNOME updated to version fifty-one. NixOS 26.11 gets bugfixes and security updates for seven months, until June 30, 2027, while the old 26.05 release reaches end of life after December 31. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:51:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50751730",
+      "feedId": "hn:50751730",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b2523df32e839ae9c6f88d99611efff3a7d9ef1a/hn-50751730.mp4",
+      "poster": "media/videos/hn-50751730.jpg",
+      "captions": "media/videos/hn-50751730.vtt",
+      "duration": 32.85,
+      "transcript": "A twenty-one-year-old Linux flaw lets hackers bypass firewall rules. A critical flaw in Linux, twenty-one years old, lets attackers bypass firewall rules, a long-lived bug with serious implications for affected systems. Firewall rules are supposed to decide what traffic gets through, and this flaw lets attackers slip past them entirely. Bugs this old hide in code that everyone trusts, which is why a twenty-one-year-old flaw can still be critical today. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:50:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50751970",
+      "feedId": "hn:50751970",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0666fdcfd0c07ad9f04087f7567e0f8f77974d2e/hn-50751970.mp4",
+      "poster": "media/videos/hn-50751970.jpg",
+      "captions": "media/videos/hn-50751970.vtt",
+      "duration": 42.16,
+      "transcript": "A 748-billion-parameter model just ran on one RTX 4090. The full 748-billion-parameter DeepSeek-V4.1-Flash ran unmodified on a single 24-gigabyte RTX 4090, using the official FP8 and MXFP4 weights with no re-quantization. It generated six thousand eight hundred sixty-two tokens in ninety-one point six one seconds, averaging seventy-eight point seven six tokens per second during decode. The filmed dashboard showed twenty-two point seven of twenty-four gigabytes of VRAM in use, with the other three installed GPUs idle. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:50:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50752861",
+      "feedId": "hn:50752861",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a056afb2b03f3faffb8bee2bc3ce872d025915cb/hn-50752861.mp4",
+      "poster": "media/videos/hn-50752861.jpg",
+      "captions": "media/videos/hn-50752861.vtt",
+      "duration": 39.4,
+      "transcript": "macOS 27.3 adds a scary new Accessibility permission flow. The permission has been renamed for the second time: from Accessibility to Device Control and Data Access, and now to System and App Protection Override. It is the most widely used permission on macOS, powering apps like Alfred, Raycast, Rectangle, Magnet and Bartender, for window management, automation and text expansion. The author calls the new flow ridiculous: the permission gives apps a lot of power, but it is far from full access, and the warning scares users anyway. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:49:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-we-let-our-junior-engineers-use-ai-for-everything-for-a-month-the",
+      "feedId": "reading:medium-we-let-our-junior-engineers-use-ai-for-everything-for-a-month-then-we-gave-them-a-real-incident-6b3af6b313b5",
+      "title": "We Let Our Junior Engineers Use AI for Everything for a Month. Then We Gave Them a Real Incident",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://medium.com/javarevisited/we-let-our-junior-engineers-use-ai-for-everything-for-a-month-then-we-gave-them-a-real-incident-6b3af6b313b5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f27aa40105f64215e452b496b8a5e6bd27095ac8/reading-medium-we-let-our-junior-engineers-use-ai-for-everything-for-a-month-the.mp4",
+      "poster": "media/videos/reading-medium-we-let-our-junior-engineers-use-ai-for-everything-for-a-month-the.jpg",
+      "captions": "media/videos/reading-medium-we-let-our-junior-engineers-use-ai-for-everything-for-a-month-the.vtt",
+      "duration": 33.38,
+      "transcript": "Three juniors, one month of AI, then one real incident. For a month three junior engineers could use AI for everything, and within two weeks all three had shipped real features to production. By the end of the month their combined output beat any new-hire group the team had onboarded, and one junior shipped more tickets than a mid-level engineer. Then week five took the agents away for the first hour of a staged outage, and the juniors froze: they had never formed the first hypothesis on their own. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:49:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-http-range-requests-in-go-resumable-downloads-206-and-416-if-rang",
+      "feedId": "reading:medium-http-range-requests-in-go-resumable-downloads-206-and-416-if-range-and-capping-multipart-ranges-bd7b317ba891",
+      "title": "HTTP Range requests in Go: resumable downloads, 206 and 416, If-Range, and capping multipart ranges",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@ali.ahmed.work.dev/http-range-requests-in-go-resumable-downloads-206-and-416-if-range-and-capping-multipart-ranges-bd7b317ba891",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@91c44e7641a783347d6a5e9c6d2bc4a53f773cdb/reading-medium-http-range-requests-in-go-resumable-downloads-206-and-416-if-rang.mp4",
+      "poster": "media/videos/reading-medium-http-range-requests-in-go-resumable-downloads-206-and-416-if-rang.jpg",
+      "captions": "media/videos/reading-medium-http-range-requests-in-go-resumable-downloads-206-and-416-if-rang.vtt",
+      "duration": 37.63,
+      "transcript": "Resume a download in Go: one header, three possible answers. A Range request asks for part of a file, like bytes 900 to the end, and the server answers 206 Partial Content with a Content-Range header. If the range starts past the end of the file, the server answers 416 Range Not Satisfiable, and with no range at all it just sends a plain 200. Tested on a one-thousand-byte file, two hundred one-byte ranges returned twenty-six thousand eight hundred forty-six bytes, so the article adds a cap that stops it. Full story on the dashboard.",
+      "createdAt": "2026-12-03T23:48:40Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-leadershipintech-contexting-vs-context",
       "feedId": "reading:leadershipintech-contexting-vs-context",
       "title": "Contexting vs. Context",
