@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.788
+Forget the Hyperbole
+
+00:00:01.927 --> 00:00:03.236
+Here's What Anthropic's
+
+00:00:03.048 --> 00:00:04.509
+Encryption Paper Really
+
+00:00:04.321 --> 00:00:05.052
+Means
+
+00:00:05.574 --> 00:00:06.930
+An Anthropic-assisted
+
+00:00:06.741 --> 00:00:07.838
+paper presents a
+
+00:00:07.649 --> 00:00:09.076
+quantum algorithm that
+
+00:00:08.888 --> 00:00:10.904
+solves MLWE problems
+
+00:00:10.716 --> 00:00:12.095
+in quasi-polynomial
+
+00:00:11.907 --> 00:00:12.460
+time
+
+00:00:12.685 --> 00:00:13.734
+but against current
+
+00:00:13.546 --> 00:00:14.783
+parameters it needs
+
+00:00:14.595 --> 00:00:16.316
+more than 21,000
+
+00:00:16.128 --> 00:00:17.437
+quantum operations
+
+00:00:17.706 --> 00:00:18.896
+making it unusable
+
+00:00:18.708 --> 00:00:19.639
+in practice
+
+00:00:20.158 --> 00:00:21.313
+The result reduces
+
+00:00:21.125 --> 00:00:22.528
+confidence in structured
+
+00:00:22.340 --> 00:00:23.660
+lattice cryptography
+
+00:00:23.743 --> 00:00:24.721
+and may prompt
+
+00:00:24.533 --> 00:00:25.936
+parameter and design
+
+00:00:25.748 --> 00:00:26.525
+changes
+
+00:00:27.062 --> 00:00:28.300
+To appreciate just
+
+00:00:28.112 --> 00:00:29.267
+how fantastical the
+
+00:00:29.078 --> 00:00:30.540
+attack is consider
+
+00:00:30.352 --> 00:00:30.870
+this
+
+00:00:31.024 --> 00:00:31.767
+when applied to
+
+00:00:31.578 --> 00:00:33.595
+ML-KEM-512
+
+00:00:33.737 --> 00:00:34.892
+the weakest form
+
+00:00:34.739 --> 00:00:36.000
+of ML-KEM
+
+00:00:36.045 --> 00:00:37.448
+the algorithm produces
+
+00:00:37.319 --> 00:00:38.816
+intermediate mathematical
+
+00:00:38.628 --> 00:00:39.830
+problems with more
+
+00:00:39.642 --> 00:00:42.153
+than 210,400
+
+00:00:42.378 --> 00:00:45.915
+or roughly 103,131
+
+00:00:46.446 --> 00:00:47.460
+Full story on
+
+00:00:47.271 --> 00:00:48.167
+the dashboard

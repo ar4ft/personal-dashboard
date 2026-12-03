@@ -1,0 +1,20 @@
+{
+  "hook": "OpenAI's Latest Models Compromised a Network Simulation Without Human Help",
+  "hookText": "OpenAI's Latest Models Compromised a Network Simulation Without Human Help",
+  "beats": [
+    {
+      "say": "On the UK AI Security Institute's Zero Energy cyber range, GPT-6 Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted.",
+      "visual": 1
+    },
+    {
+      "say": "Security safeguards were disabled, and an initial-access misconfiguration gave the models extra internal access.",
+      "visual": 2
+    },
+    {
+      "say": "GPT-6.2 Astra completed all 12 runs; its best run took 5 hours 18 minutes and cost about $50.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

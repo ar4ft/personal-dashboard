@@ -1,0 +1,22 @@
+{
+  "hook": "How We Ship Terabyte LLM Models 50x Faster",
+  "hookText": "How We Ship Terabyte LLM Models 50x Faster",
+  "beats": [
+    {
+      "say": "Databricks rebuilt its model upload pipeline around parallel HTTP/1.1 transfers, lifting throughput from about 15 MB/s to about 800 MB/s, the 1.56 TB Kimi-K3 model now uploads in 32 minutes.",
+      "visual": 1
+    },
+    {
+      "say": "Databricks' model upload and replication pipeline was capped at about 15 MB/s because every transfer shared one HTTP/2 connection and its flow-control window.",
+      "visual": 2
+    },
+    {
+      "say": "As models grew past a terabyte, this has become increasingly challenging: a 600 GB model took more than 12 hours to upload and up to three days.",
+      "visual": 3,
+      "stat": "600 GB",
+      "statLabel": "model took"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,20 @@
+{
+  "hook": "Forget the Hyperbole. Here's What Anthropic's Encryption Paper Really Means",
+  "hookText": "Forget the Hyperbole. Here's What Anthropic's Encryption Paper Really Means",
+  "beats": [
+    {
+      "say": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time, but against current parameters it needs more than 2^1,000 quantum operations, making it unusable in practice.",
+      "visual": 1
+    },
+    {
+      "say": "The result reduces confidence in structured lattice cryptography and may prompt parameter and design changes.",
+      "visual": 2
+    },
+    {
+      "say": "To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512, the weakest form of ML-KEM, the algorithm produces intermediate mathematical problems with more than 210,400, or roughly 103,131.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

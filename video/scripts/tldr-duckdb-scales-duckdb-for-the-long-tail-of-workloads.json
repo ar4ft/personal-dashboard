@@ -1,0 +1,20 @@
+{
+  "hook": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+  "hookText": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+  "beats": [
+    {
+      "say": "DuckDB Scales runs DuckDB across many nodes that swap results through files on object storage, on 100 TB of TPC-H data.",
+      "visual": 1
+    },
+    {
+      "say": "To make sure that DuckDB users can keep using DuckDB and its friendly SQL dialect, we built the DuckDB Scales extension that scales horizontally to support workloads in the petabyte range.",
+      "visual": 2
+    },
+    {
+      "say": "TPC-H Queries on 256 Nodes A little over a year ago, we ran the TPC-H queries on single-node DuckDB 1.4 LTS using the SF100,000 dataset.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

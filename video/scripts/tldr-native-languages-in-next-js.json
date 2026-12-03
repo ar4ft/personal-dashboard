@@ -1,0 +1,20 @@
+{
+  "hook": "Native Languages in Next.js",
+  "hookText": "Native Languages in Next.js",
+  "beats": [
+    {
+      "say": "Next.js 16.5 adds experimental route.go files that run Go directly, and a first phase of rewriting the next start server in Go.",
+      "visual": 1
+    },
+    {
+      "say": "We've steadily moved build-time and developer tooling to native code, including Turbopack in Rust, TypeScript 7's Go-based typechecking in Next.js 16.3, and Rust-backed React Compiler improvements in Next.js 16.4.",
+      "visual": 2
+    },
+    {
+      "say": "In a benchmark of a production workload measured across 200 requests, cumulative active CPU time dropped from 23.412s with route.ts to 4.546s with route.go.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
