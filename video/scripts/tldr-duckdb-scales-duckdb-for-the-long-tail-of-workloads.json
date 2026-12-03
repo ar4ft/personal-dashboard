@@ -1,20 +1,21 @@
 {
-  "hook": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
-  "hookText": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+  "hook": "DuckDB goes distributed: 256 nodes, 57-second queries.",
+  "hookText": "DuckDB goes distributed",
   "beats": [
     {
-      "say": "DuckDB Scales runs DuckDB across many nodes that swap results through files on object storage, on 100 TB of TPC-H data.",
-      "visual": 1
+      "say": "DuckDB Scales is a new extension that spreads DuckDB across many nodes, swapping results through files on object storage.",
+      "visual": 0
     },
     {
-      "say": "To make sure that DuckDB users can keep using DuckDB and its friendly SQL dialect, we built the DuckDB Scales extension that scales horizontally to support workloads in the petabyte range.",
-      "visual": 2
+      "say": "On a hundred terabytes of TPC-H data, 256 nodes ran the 22 queries at a median of 57.1 seconds, against 1.19 hours on one large server a year ago.",
+      "visual": 1,
+      "stat": "57.1s",
+      "statLabel": "median query time"
     },
     {
-      "say": "TPC-H Queries on 256 Nodes A little over a year ago, we ran the TPC-H queries on single-node DuckDB 1.4 LTS using the SF100,000 dataset.",
-      "visual": 3
+      "say": "It is in preview in Amazon Athena now, and DuckDB plans to release it as open source in the first half of 2027.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

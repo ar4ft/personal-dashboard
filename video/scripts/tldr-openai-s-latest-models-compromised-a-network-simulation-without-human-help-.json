@@ -1,20 +1,21 @@
 {
-  "hook": "OpenAI's Latest Models Compromised a Network Simulation Without Human Help",
-  "hookText": "OpenAI's Latest Models Compromised a Network Simulation Without Human Help",
+  "hook": "GPT-6.2 hacked a cyber range — with no help.",
+  "hookText": "GPT-6.2 hacked a cyber range",
   "beats": [
     {
-      "say": "On the UK AI Security Institute's Zero Energy cyber range, GPT-6 Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted.",
-      "visual": 1
+      "say": "The UK AI Security Institute ran GPT-6 Astra, GPT-6.2 Astra, and GPT-5.6 Sol on its Zero Energy cyber range, a simulated network with no live security team.",
+      "visual": 0
     },
     {
-      "say": "Security safeguards were disabled, and an initial-access misconfiguration gave the models extra internal access.",
-      "visual": 2
+      "say": "Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted.",
+      "visual": 0
     },
     {
-      "say": "GPT-6.2 Astra completed all 12 runs; its best run took 5 hours 18 minutes and cost about $50.",
-      "visual": 3
+      "say": "GPT-6.2 Astra completed all 12 runs, with its best run taking 5 hours 18 minutes and costing about 50 dollars.",
+      "visual": 0,
+      "stat": "12",
+      "statLabel": "runs completed"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

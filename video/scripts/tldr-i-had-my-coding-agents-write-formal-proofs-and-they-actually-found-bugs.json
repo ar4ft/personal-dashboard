@@ -1,20 +1,21 @@
 {
-  "hook": "I Had My Coding Agents Write Formal Proofs",
-  "hookText": "I Had My Coding Agents Write Formal Proofs",
+  "hook": "Coding agents wrote proofs — and found real bugs.",
+  "hookText": "Coding agents wrote proofs and found real bugs",
   "beats": [
     {
-      "say": "Formal proofs make releases safer, and giving coding agents a way to prove their changes is a step toward letting them work more autonomously.",
-      "visual": 1
-    },
-    {
-      "say": "While models will likely get good enough that formal proofs are needed less for everyday code, there will always be a place for them on gnarly state machines.",
-      "visual": 2
-    },
-    {
-      "say": "A refresh-token model found a race where two concurrent CLI refreshes returned a 403 to the loser and signed an honest client out, while web sessions returned a retryable 409.",
+      "say": "Reviews only spot what a model thinks to look for, and tests only cover cases someone thought to write, so the author pushed further with formal proofs.",
       "visual": 0
+    },
+    {
+      "say": "A refresh-token proof found a race where two concurrent refreshes returned a 403 to the loser and signed an honest client out.",
+      "visual": 0
+    },
+    {
+      "say": "Four backend proofs totaled about fifty-five hundred lines across nearly a hundred files, catching issues unit tests miss.",
+      "visual": 0,
+      "stat": "5,500",
+      "statLabel": "lines of proof"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

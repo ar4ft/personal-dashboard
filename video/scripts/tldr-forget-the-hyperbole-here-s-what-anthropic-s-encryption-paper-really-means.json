@@ -1,20 +1,21 @@
 {
-  "hook": "Forget the Hyperbole. Here's What Anthropic's Encryption Paper Really Means",
-  "hookText": "Forget the Hyperbole. Here's What Anthropic's Encryption Paper Really Means",
+  "hook": "Quantum attack on encryption — that cannot run yet.",
+  "hookText": "A quantum attack that cannot run yet",
   "beats": [
     {
-      "say": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time, but against current parameters it needs more than 2^1,000 quantum operations, making it unusable in practice.",
-      "visual": 1
+      "say": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time.",
+      "visual": 0
     },
     {
-      "say": "The result reduces confidence in structured lattice cryptography and may prompt parameter and design changes.",
-      "visual": 2
+      "say": "MLWE underpins ML-KEM and ML-DSA, the new post-quantum standards — but against current parameters, the attack needs more than 2 to the power of 1,000 quantum operations, making it unusable.",
+      "visual": 0,
+      "stat": "2^1,000",
+      "statLabel": "quantum operations needed"
     },
     {
-      "say": "To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512, the weakest form of ML-KEM, the algorithm produces intermediate mathematical problems with more than 210,400, or roughly 103,131.",
-      "visual": 3
+      "say": "The result reduces confidence in structured lattice cryptography and may prompt parameter changes, while migration to ML-KEM and ML-DSA remains recommended.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

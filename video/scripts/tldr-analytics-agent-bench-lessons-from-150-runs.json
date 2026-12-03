@@ -1,0 +1,21 @@
+{
+  "hook": "Context beats model upgrades for analytics agents.",
+  "hookText": "Context beats model upgrades",
+  "beats": [
+    {
+      "say": "Given only table definitions, an analytics agent answered a sales question confidently — and its number was 4.4 times the right one.",
+      "visual": 0,
+      "stat": "4.4×",
+      "statLabel": "too high"
+    },
+    {
+      "say": "Over 150 runs on 107 real business questions, adding past analyst decisions, trusted SQL, and mined metrics lifted accuracy from 32 percent to 83 percent.",
+      "visual": 1
+    },
+    {
+      "say": "The two most accurate setups were also the two fastest, at 29 and 22 seconds per question — better context beat a better model.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

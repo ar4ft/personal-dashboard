@@ -1,20 +1,21 @@
 {
-  "hook": "Native Languages in Next.js",
-  "hookText": "Native Languages in Next.js",
+  "hook": "Next.js goes native: Go routes are here.",
+  "hookText": "Next.js goes native with Go routes",
   "beats": [
     {
-      "say": "Next.js 16.5 adds experimental route.go files that run Go directly, and a first phase of rewriting the next start server in Go.",
-      "visual": 1
+      "say": "Next.js 16.5 adds experimental support for native languages, starting with Go, alongside a rewrite of the start server in Go.",
+      "visual": 0
     },
     {
-      "say": "We've steadily moved build-time and developer tooling to native code, including Turbopack in Rust, TypeScript 7's Go-based typechecking in Next.js 16.3, and Rust-backed React Compiler improvements in Next.js 16.4.",
-      "visual": 2
+      "say": "In early benchmarks, calling Go directly instead of forwarding through Node raised throughput from about six thousand to nearly twenty-six thousand requests a second.",
+      "visual": 0,
+      "stat": "25,818",
+      "statLabel": "requests per second"
     },
     {
-      "say": "In a benchmark of a production workload measured across 200 requests, cumulative active CPU time dropped from 23.412s with route.ts to 4.546s with route.go.",
+      "say": "The shift is driven by coding agents: on Vercel, agent-driven deployments grew from three percent at the start of the year to sixty percent by November.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

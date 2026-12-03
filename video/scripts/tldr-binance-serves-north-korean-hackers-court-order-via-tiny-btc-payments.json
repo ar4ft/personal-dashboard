@@ -1,24 +1,21 @@
 {
-  "hook": "Binance Serves North Korean Hackers Court Order",
-  "hookText": "Binance Serves North Korean Hackers Court Order",
+  "hook": "Binance served hackers court papers — in dust payments.",
+  "hookText": "Binance served hackers court papers in dust",
   "beats": [
     {
-      "say": "Binance sent 23,444 dust payments of 294 to 546 satoshis each to addresses linked to a North Korean-attributed $6 billion hack, embedding messages directing recipients to court papers, the whole run cost under $5,800 in fees.",
-      "visual": 1
-    },
-    {
-      "say": "The Abu Dhabi Global Market Courts issued freeze orders on November 18 covering up to $6.5 billion worldwide.",
+      "say": "Binance sent 23,444 dust payments of 294 to 546 satoshis each to addresses linked to a North Korean-attributed six-billion-dollar hack.",
       "visual": 0,
-      "stat": "$6.5 billion",
-      "statLabel": "worldwide"
+      "stat": "23,444",
+      "statLabel": "dust payments sent"
     },
     {
-      "say": "CoinDesk traced 19 wallets holding 18,270 BTC still unspent.",
-      "visual": 1,
-      "stat": "18,270",
-      "statLabel": "btc still unspent"
+      "say": "The payments embedded messages in English, Chinese, and Korean directing recipients to court papers hosted on Binance's servers, though the messages alone cannot move funds.",
+      "visual": 0
+    },
+    {
+      "say": "Freeze orders cover up to six-point-five billion dollars worldwide, with holders given 14 days to transfer assets or file a sworn statement.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

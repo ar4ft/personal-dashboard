@@ -1,20 +1,19 @@
 {
-  "hook": "Extensible Software in the Age of LLMs",
-  "hookText": "Extensible Software in the Age of LLMs",
+  "hook": "Your apps could soon build themselves — for you.",
+  "hookText": "Your apps could build themselves",
   "beats": [
     {
-      "say": "Most web apps serve the majority of users well but ignore niche needs.",
-      "visual": 1
+      "say": "Most web software is static: developers focus on features that serve the largest group, leaving a long tail of unmet needs different for every user.",
+      "visual": 0
     },
     {
-      "say": "LLMs now make it cheap to build small, personal tools, and modern sandboxing makes it safer to let users extend web apps directly.",
+      "say": "LLMs are excellent at building software for one person, and modern sandboxing makes it safer to let users extend web apps directly with AI-generated code.",
       "visual": 2
     },
     {
-      "say": "Most of the web software we interact with today is static. The top of the demand curve is well-served by existing software, but there is a long-tail of unmet needs that’s different for every user.",
-      "visual": 3
+      "say": "The real opportunity is a solid core app users can safely customize, the way Salesforce has let businesses encode their own logic for decades, but with far less friction.",
+      "visual": 1
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
