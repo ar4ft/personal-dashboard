@@ -1,0 +1,22 @@
+{
+  "hook": "We moved 1.7 TB off pgvector",
+  "hookText": "We moved 1.7 TB off pgvector",
+  "beats": [
+    {
+      "say": "CircleBack moved 1.7 TB of meeting search off Postgres pgvector to a search engine written in Rust, and writes up what changed.",
+      "visual": 1
+    },
+    {
+      "say": "The post covers why pgvector stopped fitting their workload, how the Rust engine was built, and the performance difference after the move.",
+      "visual": 2
+    },
+    {
+      "say": "In October we served about 3.5 million searches, 18 times more than in January, and almost 9 in 10 came from agents.",
+      "visual": 0,
+      "stat": "3.5 million",
+      "statLabel": "searches"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

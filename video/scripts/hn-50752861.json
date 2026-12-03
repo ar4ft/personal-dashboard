@@ -1,0 +1,20 @@
+{
+  "hook": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+  "hookText": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+  "beats": [
+    {
+      "say": "macOS 27.3 adds a new Accessibility permission warning that the author calls beyond ridiculous, arguing it nags users without improving security.",
+      "visual": 1
+    },
+    {
+      "say": "The post walks through the new warning, when it appears, and why the author thinks it crosses the line from protection into annoyance.",
+      "visual": 2
+    },
+    {
+      "say": "macOS 27.3 introduces a new flow for granting what was formerly known as “Accessibility” permission. The real problem is that, to grant the permission, the user will now have to go through the new, ridiculous flow.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

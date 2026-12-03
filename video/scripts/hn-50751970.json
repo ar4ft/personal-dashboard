@@ -1,0 +1,22 @@
+{
+  "hook": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "hookText": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "beats": [
+    {
+      "say": "An unmodified 748-billion-parameter DeepSeek-v4.1-Flash runs on a single RTX 4090, a striking feat of inference engineering on consumer hardware.",
+      "visual": 1
+    },
+    {
+      "say": "The remaining 6,861 arrived over 87.1076 seconds, giving the 78.76 tok/s decode rate. For a second test on the same RTX 4090 and EPYC socket, we gave DeepSeek a synthetic engineering log containing 127,993 tokens.",
+      "visual": 2,
+      "stat": "6,861",
+      "statLabel": "arrived"
+    },
+    {
+      "say": "In a separate benchmark on the same machine, 18 shorter prose and coding requests, each with a 256-token output limit, averaged 42.81 committed decode tok/s in aggregate.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

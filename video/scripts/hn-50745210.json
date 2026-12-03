@@ -1,0 +1,20 @@
+{
+  "hook": "Transferring Human Thoughts into Qwen",
+  "hookText": "Transferring Human Thoughts into Qwen",
+  "beats": [
+    {
+      "say": "Researchers transfer patterns of human thought into Qwen, probing whether a language model can pick up human-like reasoning traces.",
+      "visual": 1
+    },
+    {
+      "say": "Out of 100 test recordings from person T12, 21 came back word for word and another 23 were only one word off, with roughly half the words right overall.",
+      "visual": 2
+    },
+    {
+      "say": "The best run got 26 of 50 right, dropping to 7 of 50 with swapped recordings. Qwen only reached 62 of 100 when we let it use a chain of thought first.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

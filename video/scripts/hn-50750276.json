@@ -1,0 +1,20 @@
+{
+  "hook": "Post-quantum key exchange in Tailscale v1.106",
+  "hookText": "Post-quantum key exchange in Tailscale v1.106",
+  "beats": [
+    {
+      "say": "Tailscale 1.106 adds post-quantum key exchange, protecting VPN traffic against future quantum decryption of recorded sessions. In addition to the cryptographic operations done in standard WireGuard®, the handshake adds an ephemeral ML-KEM-768 key agreement step.",
+      "visual": 1
+    },
+    {
+      "say": "2, 2026, the National Security Agency advised operators and vendors of US national security systems to accelerate their transition to post-quantum cryptography.",
+      "visual": 2
+    },
+    {
+      "say": "Two devices that run version 1.106 or later automatically use a hybrid handshake when establishing a tunnel between them.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

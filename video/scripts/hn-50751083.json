@@ -1,0 +1,20 @@
+{
+  "hook": "NixOS 26.11",
+  "hookText": "NixOS 26.11",
+  "beats": [
+    {
+      "say": "NixOS 26.11 is out, the latest release of the declarative Linux distribution built on the Nix package manager. The 26.11 release was made possible due to the efforts of 3348 contributors, who authored 73910 commits since the previous release.",
+      "visual": 1
+    },
+    {
+      "say": "The release announcement covers the new version's package updates, module changes and upgrade notes for existing NixOS systems.",
+      "visual": 2
+    },
+    {
+      "say": "The old release 26.05 “Yarara” is now officially deprecated and will reach its end-of-life and stop receiving security updates after 2026-12-31.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.873
+MiniMax-M4 an open-weight
+
+00:00:03.098 --> 00:00:04.512
+natively multimodal
+
+00:00:04.324 --> 00:00:05.526
+Mixture-of-Experts
+
+00:00:05.338 --> 00:00:05.963
+model
+
+00:00:06.486 --> 00:00:08.455
+MiniMax-M4 is an
+
+00:00:08.267 --> 00:00:08.997
+open-weight
+
+00:00:09.186 --> 00:00:10.530
+natively multimodal
+
+00:00:10.342 --> 00:00:11.497
+Mixture-of-Experts
+
+00:00:11.309 --> 00:00:11.910
+model
+
+00:00:12.040 --> 00:00:13.136
+released with weights
+
+00:00:12.948 --> 00:00:13.891
+and code on
+
+00:00:13.703 --> 00:00:14.398
+GitHub
+
+00:00:14.926 --> 00:00:15.963
+The model handles
+
+00:00:15.775 --> 00:00:17.190
+text image and
+
+00:00:17.143 --> 00:00:18.286
+other modalities in
+
+00:00:18.098 --> 00:00:19.206
+one architecture
+
+00:00:19.277 --> 00:00:20.091
+and the release
+
+00:00:19.902 --> 00:00:21.128
+includes the model
+
+00:00:20.940 --> 00:00:22.095
+weights and inference
+
+00:00:21.907 --> 00:00:22.414
+code
+
+00:00:22.934 --> 00:00:24.372
+To mitigate HBM
+
+00:00:24.184 --> 00:00:25.422
+capacity constraints
+
+00:00:25.234 --> 00:00:26.636
+across diverse hardware
+
+00:00:26.873 --> 00:00:28.287
+we introduce MiniMax
+
+00:00:28.099 --> 00:00:29.490
+Sparse Attention 2
+
+00:00:29.314 --> 00:00:31.117
+alongside MFlashKV
+
+00:00:31.354 --> 00:00:33.099
+enabling runtime KV
+
+00:00:32.910 --> 00:00:33.818
+caches to be
+
+00:00:33.630 --> 00:00:34.844
+offloaded directly
+
+00:00:34.656 --> 00:00:36.247
+to SSDs without
+
+00:00:36.059 --> 00:00:37.521
+compromising latency
+
+00:00:38.046 --> 00:00:39.060
+Full story on
+
+00:00:38.871 --> 00:00:39.767
+the dashboard

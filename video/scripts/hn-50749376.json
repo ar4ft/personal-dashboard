@@ -1,0 +1,22 @@
+{
+  "hook": "Prelude 9B open European model",
+  "hookText": "Prelude 9B open European model",
+  "beats": [
+    {
+      "say": "Prelude 9B is a new open European language model, built as an openly licensed alternative to closed frontier models.",
+      "visual": 1
+    },
+    {
+      "say": "The announcement from OpenEuroLLM introduces the 9-billion-parameter model and its open approach to training data and weights. The top-level mix is 80% English, math and code, with the remaining 20% spread across the other languages.",
+      "visual": 2,
+      "stat": "80%",
+      "statLabel": "english"
+    },
+    {
+      "say": "The training data spans 35 languages with a strong European flavour, drawn from DCLM, Nemotron-CC, FinePDFs, HPLT 3.0, MultiSynt/MT, Starcoder, Olmo-mix, MegaMath and FineMath.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
