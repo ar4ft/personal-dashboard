@@ -1,0 +1,20 @@
+{
+  "hook": "What to Make of the NSA Advisory",
+  "hookText": "What to Make of the NSA Advisory",
+  "beats": [
+    {
+      "say": "Filippo Valsorda's take on the NSA advisory urging an immediate move to post-quantum cryptography, what the advisory actually asks for, and why its urgency is justified.",
+      "visual": 1
+    },
+    {
+      "say": "CNSA 2.0 specifically requires the largest parameters, ML-DSA-87 and ML-KEM-1024, but that’s because it uniformly targets the 256-bit security level.",
+      "visual": 2
+    },
+    {
+      "say": "(Don’t be confused by BLS12-381’s name, its group order is 255 bits.) If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

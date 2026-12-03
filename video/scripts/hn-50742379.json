@@ -1,0 +1,22 @@
+{
+  "hook": "misa77: Up to 3x faster decompression than zstd",
+  "hookText": "misa77: Up to 3x faster decompression than zstd",
+  "beats": [
+    {
+      "say": "misa77 is a new compression format claiming decompression up to three times faster than zstd, with better compression ratios too.",
+      "visual": 1
+    },
+    {
+      "say": "Level 6 in particular gets smaller ratios and decodes 2x faster. The takeaway is that levels 3-6 dominate LZ4 on decode speed.",
+      "visual": 2,
+      "stat": "2x",
+      "statLabel": "faster"
+    },
+    {
+      "say": "Note: lzbench lists misa77 as two codecs, as its levels are not contiguous. misa77 is levels 1 to 6 and misa77ec is levels 11 to 13.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

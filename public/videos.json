@@ -2,6 +2,162 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50732864",
+      "feedId": "hn:50732864",
+      "title": "The end of freelance web development",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bb44f3a44b44b6f1d0fd702d60a3dad09ceeac33/hn-50732864.mp4",
+      "poster": "media/videos/hn-50732864.jpg",
+      "captions": "media/videos/hn-50732864.vtt",
+      "duration": 27.74,
+      "transcript": "The end of freelance web development A freelance web developer reflects on how AI coding tools are reshaping client work, and why the old model of freelance web development is fading. Freelance web development has become a thing of the past in just a couple of months. The end of freelance web development I've been freelancing for 17 years, but I think I'm about to shut down my web development business. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:18:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50733083",
+      "feedId": "hn:50733083",
+      "title": "Laravel Go",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/laravel/go",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3f51e9df9817a5499e3adff9bce8591921b5138b/hn-50733083.mp4",
+      "poster": "media/videos/hn-50733083.jpg",
+      "captions": "media/videos/hn-50733083.vtt",
+      "duration": 34.63,
+      "transcript": "Laravel Go Laravel comes to Go: the PHP framework's team has released a Go port, bringing Laravel's conventions to a new language. Laravel for Go has extensive and thorough documentation, making it a breeze to get started with the framework. If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via taylorlaravel.com. In order to ensure that the Laravel community is welcoming to all, please review and abide by the Code of Conduct. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:18:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50733552",
+      "feedId": "hn:50733552",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://8e9f.github.io/amber_eye/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d6b6fa2bd9638ab5664d40766fefba5c42e3175d/hn-50733552.mp4",
+      "poster": "media/videos/hn-50733552.jpg",
+      "captions": "media/videos/hn-50733552.vtt",
+      "duration": 31.84,
+      "transcript": "Amber Eye: a Slay the Spire engine approaching top-level play Amber Eye is a game-playing engine for Slay the Spire that is closing in on top-level human play. In a sample of 100 games, Amber Eye won 90, including a streak of 19. In floors 1-6, Cleave was picked 4 times, Wild Strike 6 times, Thunderclap 4 times, and Sword Boomerang 2 times, which is roughly double the rate expected from the self-play games. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:17:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50734452",
+      "feedId": "hn:50734452",
+      "title": "What to Make of the NSA Advisory",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c1ffefa666faba5f9a27eb2bbac1c3dd0d765227/hn-50734452.mp4",
+      "poster": "media/videos/hn-50734452.jpg",
+      "captions": "media/videos/hn-50734452.vtt",
+      "duration": 45.07,
+      "transcript": "What to Make of the NSA Advisory Filippo Valsorda's take on the NSA advisory urging an immediate move to post-quantum cryptography, what the advisory actually asks for, and why its urgency is justified. CNSA 2.0 specifically requires the largest parameters, ML-DSA-87 and ML-KEM-1024, but that’s because it uniformly targets the 256-bit security level. (Don’t be confused by BLS12-381’s name, its group order is 255 bits.) If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:17:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50735572",
+      "feedId": "hn:50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cb8a013a2404ab749d26166d787a1d45e60436fa/hn-50735572.mp4",
+      "poster": "media/videos/hn-50735572.jpg",
+      "captions": "media/videos/hn-50735572.vtt",
+      "duration": 30.07,
+      "transcript": "Anthropic and OpenAI should release their secret internal models Dwarkesh Patel argues the leading AI labs should publish the powerful internal models they keep private, instead of only the polished versions they release. No model can be used to build its successor until it has been publicly deployed to users for at least 90 days. Anthropic should be forced to deploy Model 4, its current newest internal-only model, to the public. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:16:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50740535",
+      "feedId": "hn:50740535",
+      "title": "Agent harnesses need their eBPF",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1d3c0ac173abe8fd2a4df5b08764c6ddb466ef68/hn-50740535.mp4",
+      "poster": "media/videos/hn-50740535.jpg",
+      "captions": "media/videos/hn-50740535.vtt",
+      "duration": 42.93,
+      "transcript": "Agent harnesses need their eBPF A case for giving AI agent harnesses eBPF-level observability, so teams can see what their agents are actually doing under the hood. Increasingly, there is interest in agent-driven, self-evolving harnesses 3, 4, where agents modify this very code. Giving the agent harness tools 5-7 and a live context meter triggered “context anxiety” and reduced long-task success from 92% to 52%. Approach 2: Letting the agent edit its own harness Other systems let agents rewrite their harness before or between runs 4, 8-11. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:15:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50740554",
+      "feedId": "hn:50740554",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f98bd5cad02bf60c6977cdf743bd13392861aed4/hn-50740554.mp4",
+      "poster": "media/videos/hn-50740554.jpg",
+      "captions": "media/videos/hn-50740554.vtt",
+      "duration": 43.65,
+      "transcript": "Joint statement on transition to post-quantum cryptography A joint statement on the transition to post-quantum cryptography, published as the industry responds to the NSA's advisory. We are working to support organizations and governments in implementing this change across the internet. We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology Post-Quantum Cryptography standards. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:15:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50742379",
+      "feedId": "hn:50742379",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3864d225e9704b3a520583fa9504c10b138e3dfd/hn-50742379.mp4",
+      "poster": "media/videos/hn-50742379.jpg",
+      "captions": "media/videos/hn-50742379.vtt",
+      "duration": 40.6,
+      "transcript": "misa77: Up to 3x faster decompression than zstd misa77 is a new compression format claiming decompression up to three times faster than zstd, with better compression ratios too. Level 6 in particular gets smaller ratios and decodes 2x faster. The takeaway is that levels 3-6 dominate LZ4 on decode speed. Note: lzbench lists misa77 as two codecs, as its levels are not contiguous. misa77 is levels 1 to 6 and misa77ec is levels 11 to 13. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:14:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50742477",
+      "feedId": "hn:50742477",
+      "title": "Anatomy of an AI Kill Chain",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://ai-killchain.airwars.org",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c7ee9a2d761abe437f46505721dc61a041cfeab/hn-50742477.mp4",
+      "poster": "media/videos/hn-50742477.jpg",
+      "captions": "media/videos/hn-50742477.vtt",
+      "duration": 38.61,
+      "transcript": "Anatomy of an AI Kill Chain Airwars breaks down how AI is being woven into the military kill chain, step by step, from sensing a target to striking it. To demystify military AI, we construct an abstract kill chain that reflects an AI targeting cycle. Link analysis Approximately 20% of Christo’s Instagram followers and 30% of his Facebook connections are members of the Opposing Army. Operators use the algorithms to automatically assign residents a risk score from 1 to 10 judging their likelihood’ of belonging to the Opposing Army. Full story on the dashboard.",
+      "createdAt": "2026-12-03T13:13:38Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50730738",
       "feedId": "hn:50730738",
       "title": "NSA advises immediate transition to post-quantum cryptography",

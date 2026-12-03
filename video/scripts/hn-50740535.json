@@ -1,0 +1,20 @@
+{
+  "hook": "Agent harnesses need their eBPF",
+  "hookText": "Agent harnesses need their eBPF",
+  "beats": [
+    {
+      "say": "A case for giving AI agent harnesses eBPF-level observability, so teams can see what their agents are actually doing under the hood.",
+      "visual": 1
+    },
+    {
+      "say": "Increasingly, there is interest in agent-driven, self-evolving harnesses [3, 4], where agents modify this very code. Giving the agent harness tools [5-7] and a live context meter triggered “context anxiety” and reduced long-task success from 92% to 52%.",
+      "visual": 0
+    },
+    {
+      "say": "Approach 2: Letting the agent edit its own harness Other systems let agents rewrite their harness before or between runs [4, 8-11].",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
