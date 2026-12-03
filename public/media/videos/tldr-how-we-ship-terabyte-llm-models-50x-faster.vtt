@@ -1,103 +1,88 @@
 WEBVTT
 
-00:00:00.347 --> 00:00:01.196
-How We Ship
+00:00:00.350 --> 00:00:01.682
+Fifty times faster
 
-00:00:01.008 --> 00:00:02.634
-Terabyte LLM Models
+00:00:01.824 --> 00:00:03.274
+shipping terabyte AI
 
-00:00:02.446 --> 00:00:03.778
-50x Faster
+00:00:03.086 --> 00:00:04.253
+models in minutes
 
-00:00:04.782 --> 00:00:06.008
-Databricks rebuilt
+00:00:04.782 --> 00:00:06.374
+Databricks' model uploads
 
-00:00:05.820 --> 00:00:06.916
-its model upload
+00:00:06.185 --> 00:00:06.987
+were capped at
 
-00:00:06.728 --> 00:00:08.425
-pipeline around parallel
+00:00:06.799 --> 00:00:08.248
+about fifteen megabytes
 
-00:00:08.261 --> 00:00:09.947
-HTTP / 1
+00:00:08.060 --> 00:00:08.779
+a second
 
-00:00:09.758 --> 00:00:10.194
-.
+00:00:08.827 --> 00:00:10.065
+because every single
 
-00:00:10.006 --> 00:00:11.020
-1 transfers
+00:00:09.876 --> 00:00:11.197
+transfer shared one
 
-00:00:11.185 --> 00:00:12.164
-lifting throughput
+00:00:11.008 --> 00:00:12.340
+connection and its
 
-00:00:11.975 --> 00:00:14.310
-from about 15 MB/s
+00:00:12.152 --> 00:00:13.449
+flow-control window
 
-00:00:14.263 --> 00:00:16.692
-to about 800 MB/s
+00:00:13.966 --> 00:00:15.039
+Switching the client
 
-00:00:16.916 --> 00:00:20.062
-the 1.56 TB Kimi-K3
+00:00:14.850 --> 00:00:16.336
+to parallel transfers
 
-00:00:19.873 --> 00:00:21.158
-model now uploads
+00:00:16.148 --> 00:00:17.149
+lifted throughput
 
-00:00:20.970 --> 00:00:22.385
-in 32 minutes
+00:00:17.209 --> 00:00:18.105
+to about eight
 
-00:00:22.915 --> 00:00:24.460
-Databricks' model upload
+00:00:17.916 --> 00:00:19.119
+hundred megabytes a
 
-00:00:24.271 --> 00:00:25.709
-and replication pipeline
+00:00:18.931 --> 00:00:19.591
+second
 
-00:00:25.521 --> 00:00:26.287
-was capped at
+00:00:19.850 --> 00:00:21.147
+roughly fifty times
 
-00:00:26.099 --> 00:00:28.445
-about 15 MB/s because
+00:00:20.959 --> 00:00:21.713
+faster
 
-00:00:28.257 --> 00:00:29.518
-every transfer shared
+00:00:22.238 --> 00:00:23.511
+The one-point-five-six
 
-00:00:29.330 --> 00:00:31.051
-one HTTP /
+00:00:23.323 --> 00:00:25.504
+terabyte Kimi-K3 model
 
-00:00:30.863 --> 00:00:31.971
-2 connection and
+00:00:25.316 --> 00:00:26.518
+now uploads in
 
-00:00:31.783 --> 00:00:33.174
-its flow-control window
+00:00:26.330 --> 00:00:27.403
+thirty-two minutes
 
-00:00:34.190 --> 00:00:35.239
-As models grew
+00:00:27.497 --> 00:00:28.334
+and the same
 
-00:00:35.051 --> 00:00:36.194
-past a terabyte
+00:00:28.229 --> 00:00:29.608
+upload reaches every
 
-00:00:36.348 --> 00:00:37.220
-this has become
+00:00:29.420 --> 00:00:30.421
+region in about
 
-00:00:37.032 --> 00:00:38.517
-increasingly challenging
+00:00:30.233 --> 00:00:31.176
+three hours
 
-00:00:38.683 --> 00:00:40.569
-a 600 GB model
-
-00:00:40.381 --> 00:00:41.241
-took more than
-
-00:00:41.053 --> 00:00:42.668
-12 hours to upload
-
-00:00:42.504 --> 00:00:43.116
-and up to
-
-00:00:42.928 --> 00:00:43.918
-three days
-
-00:00:44.454 --> 00:00:45.468
+00:00:31.710 --> 00:00:32.724
 Full story on
 
-00:00:45.279 --> 00:00:46.175
+00:00:32.535 --> 00:00:33.431
 the dashboard
