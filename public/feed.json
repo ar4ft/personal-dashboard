@@ -59423,6 +59423,258 @@
       "createdAt": "2026-12-03T07:53:37Z",
       "updatedAt": "2026-12-03T07:53:37Z",
       "status": "inbox"
+    },
+    {
+      "id": "tldr:how-we-ship-terabyte-llm-models-50x-faster",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How We Ship Terabyte LLM Models 50x Faster",
+      "description": "Databricks rebuilt its model upload pipeline around parallel HTTP/1.1 transfers, lifting throughput from about 15 MB/s to about 800 MB/s — the 1.56 TB Kimi-K3 model now uploads in 32 minutes.",
+      "content": "Databricks' model upload and replication pipeline was capped at about 15 MB/s because every transfer shared one HTTP/2 connection and its flow-control window. Switching the client to HTTP/1.1 and copying files in parallel raised throughput to about 800 MB/s, so the 1.56 TB Kimi-K3 model now uploads in 32 minutes and reaches every region in about 3 hours.\n\n[Read the article](https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "createdAt": "2026-12-03T12:45:41Z",
+      "updatedAt": "2026-12-03T12:45:41Z"
+    },
+    {
+      "id": "tldr:native-languages-in-next-js",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Native Languages in Next.js",
+      "description": "Next.js 16.5 adds experimental route.go files that run Go directly, and a first phase of rewriting the next start server in Go — early benchmarks show throughput rising from 5,956 to 25,818 requests per second.",
+      "content": "Next.js 16.5 adds experimental route.go files that use Go's standard net/http package and follow the same conventions as route.ts, along with a first phase of rewriting the next start server in Go. In early benchmarks, invoking Go directly instead of forwarding through Node.js raised throughput from 5,956 to 25,818 requests per second and cut p99 latency by 59%.\n\n[Read the article](https://nextjs.org/blog/native-languages-in-nextjs)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://nextjs.org/blog/native-languages-in-nextjs",
+      "createdAt": "2026-12-03T12:45:41Z",
+      "updatedAt": "2026-12-03T12:45:41Z"
+    },
+    {
+      "id": "tldr:meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Meta Nears Deal to Lease AI Chips from Google-Blackstone Venture",
+      "description": "Meta is nearing a deal to rent AI chips from Crux AI, a computing company backed by Blackstone and Alphabet, in a transaction expected to be worth tens of billions of dollars.",
+      "content": "Meta is nearing a deal to rent AI chips from Crux AI, a computing company backed by Blackstone and Alphabet. The transaction is expected to be valued at tens of billions of dollars. Meta is also trying to close a deal with Google Cloud for capacity that could also be worth tens of billions of dollars. Terms of both deals are still being negotiated and could change.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+      "createdAt": "2026-12-03T12:14:16Z",
+      "updatedAt": "2026-12-03T12:14:16Z"
+    },
+    {
+      "id": "tldr:i-had-my-coding-agents-write-formal-proofs-and-they-actually-found-bugs",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "I Had My Coding Agents Write Formal Proofs, and They Actually Found Bugs",
+      "description": "Formal proofs make releases safer, and giving coding agents a way to prove their changes is a step toward letting them work more autonomously — the proofs caught real bugs along the way.",
+      "content": "Formal proofs can be really useful and make releases safer, assuming you keep up with them. While models will likely get good enough that formal proofs are needed less for everyday code, there will always be a place for them on gnarly state machines, concurrency, auth flows, and money math. Giving agents a way to prove their changes is a step toward letting them work more autonomously.\n\n[Read the article](https://ryanmccue.ca/writing/coding-agents-formal-proofs/)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://ryanmccue.ca/writing/coding-agents-formal-proofs/",
+      "createdAt": "2026-12-03T12:14:16Z",
+      "updatedAt": "2026-12-03T12:14:16Z"
+    },
+    {
+      "id": "tldr:duckdb-scales-duckdb-for-the-long-tail-of-workloads",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+      "description": "DuckDB Scales runs DuckDB across many nodes that swap results through files on object storage — on 100 TB of TPC-H data, 256 nodes ran the 22 queries at a median of 57.1 seconds.",
+      "content": "DuckDB Scales runs DuckDB across many nodes, which swap results through files on object storage, while one node races the cluster on every query. On 100 TB of TPC-H data, 256 nodes ran the 22 queries at a median of 57.1 seconds, against 1.19 hours on one large server a year ago. It is in preview in AWS Athena.\n\n[Read the article](https://ducklabs.com/news/2026/12/01/duckdb-scales)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://ducklabs.com/news/2026/12/01/duckdb-scales",
+      "createdAt": "2026-12-03T11:30:28Z",
+      "updatedAt": "2026-12-03T11:30:28Z"
+    },
+    {
+      "id": "tldr:analytics-agent-bench-lessons-from-150-runs",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Analytics Agent Bench: Lessons from 150+ Runs",
+      "description": "Over 150 benchmark runs show that context engineering beats model upgrades for analytics agents: adding historical analyst decisions, trusted SQL, and mined metrics lifts accuracy from 32% to 83%.",
+      "content": "Over 150 benchmark runs evaluate the impact of model selection and context quality on analytics agent performance. While schema and documentation provide modest gains, incorporating historical analyst decisions, trusted SQL, and mined metrics boosts accuracy from 32% to 83% while reducing execution time, suggesting that context engineering offers greater returns than model upgrades.\n\n[Read the article](https://contextandchaos.substack.com/p/analytics-agent-bench-lessons-from)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://contextandchaos.substack.com/p/analytics-agent-bench-lessons-from",
+      "createdAt": "2026-12-03T11:30:28Z",
+      "updatedAt": "2026-12-03T11:30:28Z"
+    },
+    {
+      "id": "tldr:leaked-jamf-pro-credentials-35-valid-mdm-credentials-to-41-000-macs-two-with-wipe-rights",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Leaked Jamf Pro Credentials: 35 Valid MDM Credentials to 41,000 Macs, Two with Wipe Rights",
+      "description": "GitGuardian tested 893 Jamf Pro credentials found in public GitHub commits and Docker Hub images and found 35 that still worked, giving access to 33 Apple fleets with 41,102 Macs — two could wipe devices and run root scripts.",
+      "content": "GitGuardian tested 893 Jamf Pro credentials it found in public GitHub commits and Docker Hub images and found 35 that still worked, giving access to 33 Apple fleets with 41,102 Macs, including one account that had been public for almost eight years. Two of them could wipe and run root scripts on every managed device, and one of those controlled 17,067 devices. Most came from admin shell scripts that put the credential straight into a curl call, and six weeks after disclosure, 14 credentials still worked, all but one in organizations GitGuardian had no way to contact.\n\n[Read the article](https://blog.gitguardian.com/jamf-pro-credentials-leaked/)",
+      "topics": [
+        "Technology",
+        "iOS / Mac Apps"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.gitguardian.com/jamf-pro-credentials-leaked/",
+      "createdAt": "2026-12-03T14:34:23Z",
+      "updatedAt": "2026-12-03T14:34:23Z"
+    },
+    {
+      "id": "tldr:openai-s-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI's Latest Models Compromised a Network Simulation Without Human Help or a Built-in Flaw",
+      "description": "On the UK AI Security Institute's Zero Energy cyber range, GPT-6 Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted.",
+      "content": "The UK AI Security Institute ran GPT-6 Astra, GPT-6.2 Astra, and GPT-5.6 Sol on its Zero Energy cyber range. Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted. Security safeguards were disabled, and an initial-access misconfiguration gave the models extra internal access. GPT-6.2 Astra completed all 12 runs; its best run took 5 hours 18 minutes and cost about $50.\n\n[Read the article](https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "createdAt": "2026-12-03T14:34:23Z",
+      "updatedAt": "2026-12-03T14:34:23Z"
+    },
+    {
+      "id": "tldr:forget-the-hyperbole-here-s-what-anthropic-s-encryption-paper-really-means",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Forget the Hyperbole. Here's What Anthropic's Encryption Paper Really Means.",
+      "description": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time — but against current parameters it needs more than 2^1,000 quantum operations, making it unusable in practice.",
+      "content": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time. MLWE underpins ML-KEM and ML-DSA. Against current parameters, the attack needs more than 2^1,000 quantum operations, making it unusable. The result reduces confidence in structured lattice cryptography and may prompt parameter and design changes. Migration to ML-KEM and ML-DSA remains recommended, and RSA and elliptic-curve systems remain the immediate quantum risk.\n\n[Read the article](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "createdAt": "2026-12-03T14:34:23Z",
+      "updatedAt": "2026-12-03T14:34:23Z"
+    },
+    {
+      "id": "tldr:stripe-reports-record-agentic-commerce-spending-on-black-friday",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Stripe Reports Record Agentic Commerce Spending on Black Friday",
+      "description": "Stripe's Link data shows agentic spending nearly doubled on Black Friday versus the previous Friday, with 71% more purchases and 49% more shoppers — and agentic spending over the past seven days reached 99x September 1 levels.",
+      "content": "Stripe's Link data shows agentic spending nearly doubled on Black Friday compared with the previous Friday, with 71% more purchases, 49% more shoppers, and one-third of agentic shoppers making their first AI-powered purchase. Agentic spending over the past seven days reached 99x September 1 levels, with retail overtaking other categories as the largest source of agentic spending.\n\n[Read the article](https://x.com/ernietedeschi/status/2126761033972727947)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://x.com/ernietedeschi/status/2126761033972727947",
+      "createdAt": "2026-12-03T14:21:08Z",
+      "updatedAt": "2026-12-03T14:21:08Z"
+    },
+    {
+      "id": "tldr:spacex-and-tesla-close-in-on-historic-3t-merger",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "SpaceX and Tesla Close in on Historic $3T Merger",
+      "description": "SpaceX and Tesla are reportedly nearing an all-stock merger that would consolidate Elon Musk's business empire and rank as the largest corporate acquisition in history.",
+      "content": "SpaceX and Tesla are reportedly nearing an all-stock merger that would consolidate Elon Musk's business empire and rank as the largest corporate acquisition in history. An agreement could come before year-end or shortly thereafter, bringing electric vehicles, robotics, space exploration, satellite connectivity, and AI infrastructure under one corporate entity.\n\n[Read the article](https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e",
+      "createdAt": "2026-12-03T14:21:08Z",
+      "updatedAt": "2026-12-03T14:21:08Z"
+    },
+    {
+      "id": "tldr:fbi-warns-fake-european-vcs-are-stealing-crypto-from-us-startups",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "FBI Warns Fake European VCs Are Stealing Crypto from US Startups",
+      "description": "The FBI warned that criminals posing as European venture capitalists target US tech startups, negotiating for months before asking for proof of crypto worth at least 10% of the proposed investment — victims who share keys or connect wallets lose the funds.",
+      "content": "The FBI warned on December 1 that criminals posing as European venture capitalists are targeting US tech startups. They negotiate for months, sign NDAs, letters of intent or convertible notes, and then invite founders to meetings in cities like Amsterdam or Barcelona. They then ask for proof of crypto worth at least 10% of the proposed investment, framed as escrow, a liquidity check or prepaid interest. Victims who share private keys, send funds, or connect wallets to malicious sites lose the crypto. The FBI said requests to prepay interest or fund escrow are not standard VC practice.\n\n[Read the article](https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "createdAt": "2026-12-03T13:12:02Z",
+      "updatedAt": "2026-12-03T13:12:02Z"
+    },
+    {
+      "id": "tldr:binance-serves-north-korean-hackers-court-order-via-tiny-btc-payments",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Binance Serves North Korean Hackers Court Order via Tiny BTC Payments",
+      "description": "Binance sent 23,444 dust payments of 294 to 546 satoshis each to addresses linked to a North Korean-attributed $6 billion hack, embedding messages directing recipients to court papers — the whole run cost under $5,800 in fees.",
+      "content": "Binance sent 23,444 dust payments of 294 to 546 satoshis each to addresses linked to a North Korean-attributed $6 billion hack, embedding messages in English, Chinese, and Korean that directed recipients to court papers hosted on Binance's servers. The Abu Dhabi Global Market Courts issued freeze orders on November 18 covering up to $6.5 billion worldwide. The entire service run cost under $5,800 in fees. CoinDesk traced 19 wallets holding 18,270 BTC (~$1.1 billion) still unspent.\n\n[Read the article](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "createdAt": "2026-12-03T13:12:02Z",
+      "updatedAt": "2026-12-03T13:12:02Z"
+    },
+    {
+      "id": "reading:leadershipintech-extensible-software-in-the-age-of-llms",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Extensible Software in the Age of LLMs",
+      "description": "Most web apps serve the majority well but ignore niche needs — LLMs now make it cheap to build small, personal tools, and modern sandboxing makes it safer to let users extend web apps directly with AI-generated code.",
+      "content": "Most web apps serve the majority of users well but ignore niche needs. LLMs now make it cheap to build small, personal tools, and modern sandboxing makes it safer to let users extend web apps directly. The real opportunity is building a solid core app that users can safely customize with AI-generated code, the way Salesforce has let businesses encode their own logic for decades, but with far less friction.\n\n[Read the article](https://jeremymorrell.dev/blog/extensible-software-in-the-age-of-llms/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Leadership in Tech",
+      "url": "https://jeremymorrell.dev/blog/extensible-software-in-the-age-of-llms/",
+      "createdAt": "2026-12-03T07:07:21Z",
+      "updatedAt": "2026-12-03T07:07:21Z",
+      "author": "Jeremy Morrell"
+    },
+    {
+      "id": "reading:leadershipintech-contexting-vs-context",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Contexting vs. Context",
+      "description": "Experts struggle to explain what they know because deep expertise operates below conscious awareness — rather than forcing humans to make everything explicit for AI, we might design AI that learns through collaboration and observation.",
+      "content": "Experts often struggle to explain their knowledge not because they lack skill, but because deep expertise tends to operate below conscious awareness. This same problem plays out on both sides of any conversation: the person asking for context can't always say what they need, while the person answering can't always explain what they know. John says that rather than forcing humans to make everything explicit for AI systems, we might get further by designing AI that learns through collaboration and observation, the way humans naturally build shared understanding.\n\n[Read the article](https://cutlefish.substack.com/p/tbm-452-contexting-vs-context)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Leadership in Tech",
+      "url": "https://cutlefish.substack.com/p/tbm-452-contexting-vs-context",
+      "createdAt": "2026-12-03T07:07:21Z",
+      "updatedAt": "2026-12-03T07:07:21Z",
+      "author": "John Cutler"
     }
   ]
 }
