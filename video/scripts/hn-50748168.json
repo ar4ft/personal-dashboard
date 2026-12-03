@@ -1,20 +1,21 @@
 {
-  "hook": "How Far Behind Are Open-Weight Models?",
-  "hookText": "How Far Behind Are Open-Weight Models?",
+  "hook": "Open-weight models are three to six months behind the frontier.",
+  "hookText": "Open models trail the frontier by months",
   "beats": [
     {
-      "say": "Sebastian Raschka measures how far open-weight models still lag behind closed frontier models, and where the gap is closing fastest.",
-      "visual": 1
-    },
-    {
-      "say": "Several flagship open-weight releases were roughly 2 to 6 months behind at launch. The analysis compares open-weight and proprietary models across benchmarks, looking at capability, cost and what the remaining gap actually consists of.",
-      "visual": 2
-    },
-    {
-      "say": "Kimi K3.1 Pro led open-weight models overall with a score of 337, a level Claude Fable 5.1 had reached 93 days earlier.",
+      "say": "Sebastian Raschka plotted the open-weight lag from May 2024 to December 2026, measuring in days how long it took open models to reach earlier frontier scores.",
       "visual": 0
+    },
+    {
+      "say": "Llama 3.1 405B was seventy-one days behind, DeepSeek-R1 was one hundred thirty days behind, and Amazon Ergo was one hundred seventy-five days behind at launch.",
+      "visual": 0
+    },
+    {
+      "say": "Today Kimi K3.1 Pro leads open-weight models with a score of three hundred thirty-seven, a level Claude Fable 5.1 had reached ninety-three days earlier.",
+      "visual": 0,
+      "stat": "93 days",
+      "statLabel": "behind the frontier"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

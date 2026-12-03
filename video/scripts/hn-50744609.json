@@ -1,20 +1,21 @@
 {
-  "hook": "Cloudflare will be fully post-quantum in 2027",
-  "hookText": "Cloudflare will be fully post-quantum in 2027",
+  "hook": "Cloudflare is moving its post-quantum deadline two years earlier.",
+  "hookText": "Cloudflare moves its post-quantum deadline earlier",
   "beats": [
     {
-      "say": "Cloudflare says its entire network will be fully post-quantum by 2027, moving encryption to algorithms designed to resist quantum-computer attacks.",
+      "say": "Cloudflare spent almost a decade pushing the industry toward post-quantum cryptography, and today 73 percent of browser connections to Cloudflare are already post-quantum encrypted.",
+      "visual": 0,
+      "stat": "73%",
+      "statLabel": "of browser connections already post-quantum"
+    },
+    {
+      "say": "Earlier this year the plan was to finish by 2029, but AI-accelerated research and a joint statement from the NSA, CISA and the National Cyber Director pushed the date to 2027.",
       "visual": 1
     },
     {
-      "say": "The post lays out Cloudflare's Project Quantum Leap and the timeline for rolling post-quantum cryptography across its edge network.",
+      "say": "The statement says recent advances do not present an immediate and widespread threat, but urges industry and government to upgrade digital infrastructure expeditiously.",
       "visual": 2
-    },
-    {
-      "say": "When we started upgrading to post-quantum cryptography in 2016, the reason was quantum computers. Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

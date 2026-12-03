@@ -1,0 +1,21 @@
+{
+  "hook": "Resume a download in Go: one header, three possible answers.",
+  "hookText": "Resume a download in Go",
+  "beats": [
+    {
+      "say": "A Range request asks for part of a file, like bytes 900 to the end, and the server answers 206 Partial Content with a Content-Range header.",
+      "visual": 0
+    },
+    {
+      "say": "If the range starts past the end of the file, the server answers 416 Range Not Satisfiable, and with no range at all it just sends a plain 200.",
+      "visual": 0
+    },
+    {
+      "say": "Tested on a one-thousand-byte file, two hundred one-byte ranges returned twenty-six thousand eight hundred forty-six bytes, so the article adds a cap that stops it.",
+      "visual": 0,
+      "stat": "26,846",
+      "statLabel": "bytes from 200 one-byte ranges"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

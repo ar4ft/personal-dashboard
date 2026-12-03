@@ -1,22 +1,21 @@
 {
-  "hook": "Prelude 9B open European model",
-  "hookText": "Prelude 9B open European model",
+  "hook": "Europe just shipped its first fully open nine-billion-parameter model.",
+  "hookText": "Europe ships its first fully open model",
   "beats": [
     {
-      "say": "Prelude 9B is a new open European language model, built as an openly licensed alternative to closed frontier models.",
-      "visual": 1
+      "say": "Prelude 9B is the first official model from the OpenEuroLLM consortium, a dense text-only base model trained on about ten trillion tokens across thirty-five languages.",
+      "visual": 0,
+      "stat": "10 trillion",
+      "statLabel": "training tokens"
     },
     {
-      "say": "The announcement from OpenEuroLLM introduces the 9-billion-parameter model and its open approach to training data and weights. The top-level mix is 80% English, math and code, with the remaining 20% spread across the other languages.",
-      "visual": 2,
-      "stat": "80%",
-      "statLabel": "english"
+      "say": "Everything is released under Apache 2.0: the base model, checkpoints, training data, configuration, code, training logs and evaluation results.",
+      "visual": 0
     },
     {
-      "say": "The training data spans 35 languages with a strong European flavour, drawn from DCLM, Nemotron-CC, FinePDFs, HPLT 3.0, MultiSynt/MT, Starcoder, Olmo-mix, MegaMath and FineMath.",
+      "say": "It was trained on the Leonardo supercomputer with one thousand twenty-four GPUs, and on multilingual benchmarks it ranks among the strongest open models tested.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

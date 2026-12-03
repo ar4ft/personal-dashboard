@@ -1,20 +1,19 @@
 {
-  "hook": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-  "hookText": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+  "hook": "A twenty-one-year-old Linux flaw lets hackers bypass firewall rules.",
+  "hookText": "A 21-year-old Linux flaw bypasses firewalls",
   "beats": [
     {
-      "say": "A critical 21-year-old Linux flaw lets attackers bypass firewall rules, a long-lived bug with serious implications for affected systems.",
-      "visual": 1
+      "say": "A critical flaw in Linux, twenty-one years old, lets attackers bypass firewall rules, a long-lived bug with serious implications for affected systems.",
+      "visual": 0
     },
     {
-      "say": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.",
-      "visual": 2
+      "say": "Firewall rules are supposed to decide what traffic gets through, and this flaw lets attackers slip past them entirely.",
+      "visual": 0
     },
     {
-      "say": "Red Hat has rated the vulnerability as critical with a CVSS severity score of 9.1, while Debian lists Debian 12 and Debian 13 as vulnerable.",
+      "say": "Bugs this old hide in code that everyone trusts, which is why a twenty-one-year-old flaw can still be critical today.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

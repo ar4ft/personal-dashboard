@@ -1,20 +1,21 @@
 {
-  "hook": "Transferring Human Thoughts into Qwen",
-  "hookText": "Transferring Human Thoughts into Qwen",
+  "hook": "Brain recordings, plugged into Qwen, spoke sentences nobody said aloud.",
+  "hookText": "Brain recordings spoke through Qwen",
   "beats": [
     {
-      "say": "Researchers transfer patterns of human thought into Qwen, probing whether a language model can pick up human-like reasoning traces.",
-      "visual": 1
+      "say": "Researchers mapped public brain recordings through a small adapter into Qwen2.5-7B, with no words or hints from the sentence in the prompt.",
+      "visual": 0
     },
     {
-      "say": "Out of 100 test recordings from person T12, 21 came back word for word and another 23 were only one word off, with roughly half the words right overall.",
-      "visual": 2
+      "say": "Out of one hundred test recordings, twenty-one came back word for word and another twenty-three were only one word off.",
+      "visual": 1,
+      "stat": "21 of 100",
+      "statLabel": "recordings decoded word for word"
     },
     {
-      "say": "The best run got 26 of 50 right, dropping to 7 of 50 with swapped recordings. Qwen only reached 62 of 100 when we let it use a chain of thought first.",
-      "visual": 3
+      "say": "It needs implanted electrodes and a willing speaker, so none of this works involuntarily, and the data comes from a public 2025 Cell study of paralyzed volunteers.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

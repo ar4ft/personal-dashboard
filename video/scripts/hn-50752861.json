@@ -1,20 +1,19 @@
 {
-  "hook": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-  "hookText": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+  "hook": "macOS 27.3 adds a scary new Accessibility permission flow.",
+  "hookText": "macOS 27.3 adds a scary permission flow",
   "beats": [
     {
-      "say": "macOS 27.3 adds a new Accessibility permission warning that the author calls beyond ridiculous, arguing it nags users without improving security.",
+      "say": "The permission has been renamed for the second time: from Accessibility to Device Control and Data Access, and now to System and App Protection Override.",
+      "visual": 0
+    },
+    {
+      "say": "It is the most widely used permission on macOS, powering apps like Alfred, Raycast, Rectangle, Magnet and Bartender, for window management, automation and text expansion.",
       "visual": 1
     },
     {
-      "say": "The post walks through the new warning, when it appears, and why the author thinks it crosses the line from protection into annoyance.",
+      "say": "The author calls the new flow ridiculous: the permission gives apps a lot of power, but it is far from full access, and the warning scares users anyway.",
       "visual": 2
-    },
-    {
-      "say": "macOS 27.3 introduces a new flow for granting what was formerly known as “Accessibility” permission. The real problem is that, to grant the permission, the user will now have to go through the new, ridiculous flow.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

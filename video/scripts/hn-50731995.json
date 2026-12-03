@@ -1,22 +1,21 @@
 {
-  "hook": "We moved 1.7 TB off pgvector",
-  "hookText": "We moved 1.7 TB off pgvector",
+  "hook": "CircleBack moved 1.7 terabytes of meeting search into Rust.",
+  "hookText": "1.7 terabytes of search moves to Rust",
   "beats": [
     {
-      "say": "CircleBack moved 1.7 TB of meeting search off Postgres pgvector to a search engine written in Rust, and writes up what changed.",
-      "visual": 1
-    },
-    {
-      "say": "The post covers why pgvector stopped fitting their workload, how the Rust engine was built, and the performance difference after the move.",
-      "visual": 2
-    },
-    {
-      "say": "In October we served about 3.5 million searches, 18 times more than in January, and almost 9 in 10 came from agents.",
+      "say": "CircleBack moved one point seven terabytes of meeting search off Postgres pgvector to a search engine written in Rust.",
       "visual": 0,
-      "stat": "3.5 million",
-      "statLabel": "searches"
+      "stat": "1.7 TB",
+      "statLabel": "of meeting search moved"
+    },
+    {
+      "say": "The post explains why pgvector stopped fitting their workload, how the Rust engine was built to replace it, and what changed after the move.",
+      "visual": 0
+    },
+    {
+      "say": "It is a familiar engineering story: a database add-on works until scale arrives, and then a purpose-built engine takes over.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

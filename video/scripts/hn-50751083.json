@@ -1,20 +1,21 @@
 {
-  "hook": "NixOS 26.11",
-  "hookText": "NixOS 26.11",
+  "hook": "NixOS 26.11 Zokor is out, built by 3,348 contributors.",
+  "hookText": "NixOS 26.11 Zokor is out",
   "beats": [
     {
-      "say": "NixOS 26.11 is out, the latest release of the declarative Linux distribution built on the Nix package manager. The 26.11 release was made possible due to the efforts of 3348 contributors, who authored 73910 commits since the previous release.",
-      "visual": 1
+      "say": "The release adds eight thousand four hundred eighty-six new packages, updates twenty-three thousand nine hundred sixty-five, and removes three thousand ninety-eight outdated ones.",
+      "visual": 0,
+      "stat": "8,486",
+      "statLabel": "new packages"
     },
     {
-      "say": "The release announcement covers the new version's package updates, module changes and upgrade notes for existing NixOS systems.",
-      "visual": 2
+      "say": "It also adds one hundred thirty-five new modules and two thousand two hundred seventy-six configuration options, with GNOME updated to version fifty-one.",
+      "visual": 0
     },
     {
-      "say": "The old release 26.05 “Yarara” is now officially deprecated and will reach its end-of-life and stop receiving security updates after 2026-12-31.",
+      "say": "NixOS 26.11 gets bugfixes and security updates for seven months, until June 30, 2027, while the old 26.05 release reaches end of life after December 31.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
