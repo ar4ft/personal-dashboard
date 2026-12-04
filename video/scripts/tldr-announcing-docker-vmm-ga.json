@@ -1,0 +1,21 @@
+{
+  "hook": "Docker Desktop searches now run seven times faster.",
+  "hookText": "Docker VMM goes generally available",
+  "beats": [
+    {
+      "say": "Docker VMM, a new virtualization layer under Docker Desktop, is now generally available.",
+      "visual": 0
+    },
+    {
+      "say": "Using the PostHog monorepo as the example, codebase searches run seven times faster on Windows against Hyper-V, and nineteen point five times against WSL 2, with first searches two point six times faster on Mac.",
+      "visual": 1,
+      "stat": "7x",
+      "statLabel": "faster searches on Windows"
+    },
+    {
+      "say": "It also reclaims memory automatically when containers finish, and will gradually become the default for new installations on Mac, Windows and Linux.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Coinbase just called a Code Red.",
+  "hookText": "Coinbase's post-quantum alarm",
+  "beats": [
+    {
+      "say": "Coinbase chief executive Brian Armstrong posted an internal note to staff, calling a Code Red to accelerate post-quantum protections.",
+      "visual": 0
+    },
+    {
+      "say": "The note followed the joint NSA, CISA and ONCD statement urging the industry to move faster toward post-quantum cryptography.",
+      "visual": 1
+    },
+    {
+      "say": "It is one of the loudest corporate responses yet to the government's warning, so exchanges are racing to harden wallets and infrastructure before quantum computers can threaten today's encryption.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

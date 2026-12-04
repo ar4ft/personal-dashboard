@@ -1,0 +1,21 @@
+{
+  "hook": "Oracles that make coding agents prove their work.",
+  "hookText": "TanStack Oracles preview",
+  "beats": [
+    {
+      "say": "TanStack Oracles, now in early preview, lets developers define how software should behave, then has coding agents test real implementations against those requirements.",
+      "visual": 0
+    },
+    {
+      "say": "Its author says it found bugs in every one of the more than one hundred repositories he tried, including popular npm packages.",
+      "visual": 1,
+      "stat": "100+",
+      "statLabel": "repositories tested, bugs in all"
+    },
+    {
+      "say": "It also helps agents compare implementations with independent models and improve the checks as you learn more about your code.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

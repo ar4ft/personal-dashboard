@@ -1,0 +1,21 @@
+{
+  "hook": "Gemini 4 Live answers in under half a second.",
+  "hookText": "Google's new real-time voice model",
+  "beats": [
+    {
+      "say": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation.",
+      "visual": 0
+    },
+    {
+      "say": "It starts responding in zero point three nine seconds, more than three times faster than Gemini 3.8 Live.",
+      "visual": 1,
+      "stat": "0.39s",
+      "statLabel": "time to first response"
+    },
+    {
+      "say": "It also reaches a seventy-nine point six percent Tau Voice v2 score, up from sixty-five point one percent, so agents can finish complex tasks more reliably.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

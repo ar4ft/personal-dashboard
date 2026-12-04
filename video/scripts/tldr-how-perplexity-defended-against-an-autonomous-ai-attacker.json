@@ -1,0 +1,21 @@
+{
+  "hook": "An AI agent attacked Perplexity, and lost.",
+  "hookText": "An autonomous attacker vs Perplexity",
+  "beats": [
+    {
+      "say": "An attacker used Cairn, an open-source agent harness, to hunt for AWS credentials that could call frontier models, rotating through more than forty throwaway accounts and about two hundred ninety proxies.",
+      "visual": 0
+    },
+    {
+      "say": "It tried encoded metadata IPs, DNS rebinding, guessed S3 keys, and swept twenty-eight thousand API routes, while spinning up two hundred seventy-six of its own tasks.",
+      "visual": 0,
+      "stat": "28,000",
+      "statLabel": "API routes swept"
+    },
+    {
+      "say": "None of it worked, because Perplexity's fetcher resolves each hostname when it connects and blocks private and link-local destinations.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

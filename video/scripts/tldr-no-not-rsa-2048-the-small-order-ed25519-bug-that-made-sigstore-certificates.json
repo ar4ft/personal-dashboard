@@ -1,0 +1,19 @@
+{
+  "hook": "One stolen token could forge signatures forever.",
+  "hookText": "The Sigstore signing flaw",
+  "beats": [
+    {
+      "say": "Chainguard discovered a cryptographic bug in Sigstore that let attackers forge valid signatures indefinitely using a single stolen OIDC token.",
+      "visual": 0
+    },
+    {
+      "say": "Sigstore incorrectly accepted the identity point of the Ed25519 curve as a public key, so a fixed signature could verify any message even after the short-lived certificate expired.",
+      "visual": 0
+    },
+    {
+      "say": "Maintainers shipped coordinated fixes across Go, Rust and Python on November twenty-second, the same day the finding was reported.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

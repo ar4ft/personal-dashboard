@@ -1,0 +1,21 @@
+{
+  "hook": "ArkType 3.0 beats Zod 4 by fifteen times.",
+  "hookText": "ArkType 3.0 is generally available",
+  "beats": [
+    {
+      "say": "ArkType 3.0 can precompile each schema into a standalone validator without changing your definitions, so existing code keeps working as-is, and it is generally available now.",
+      "visual": 0
+    },
+    {
+      "say": "In the project's benchmark it was faster than Zod 4 in all thirty-two scenarios, by a median of fifteen times.",
+      "visual": 0,
+      "stat": "15x",
+      "statLabel": "median speedup over Zod 4"
+    },
+    {
+      "say": "It was also faster than Zod 4's own compiler in thirty-two of thirty-two scenarios, and an agent skill handles Zod migrations.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

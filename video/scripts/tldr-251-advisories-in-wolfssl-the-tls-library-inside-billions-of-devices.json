@@ -1,0 +1,21 @@
+{
+  "hook": "251 security advisories in one TLS library.",
+  "hookText": "wolfSSL's huge advisory drop",
+  "beats": [
+    {
+      "say": "ByteRay published 251 wolfSSL advisories, six critical and forty high, in a library whose products secure more than two billion applications and devices.",
+      "visual": 0,
+      "stat": "251",
+      "statLabel": "advisories published"
+    },
+    {
+      "say": "Nearly all the serious flaws only appear when a build option that is off by default is enabled, yet those options are common on embedded devices.",
+      "visual": 1
+    },
+    {
+      "say": "The worst findings include a pre-authentication heap overflow and a placeholder random seed that counted zero, one, two, three, giving every device the same keys.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Five thousand Kubernetes nodes in under five minutes.",
+  "hookText": "GKE's self-service scaling leap",
+  "beats": [
+    {
+      "say": "Google Kubernetes Engine clusters can now scale to five thousand nodes in under five minutes.",
+      "visual": 0
+    },
+    {
+      "say": "The scaling is now self-service, so teams no longer need to file a support ticket to grow a cluster that large.",
+      "visual": 0,
+      "stat": "5,000",
+      "statLabel": "nodes in under five minutes"
+    },
+    {
+      "say": "It removes one of the biggest friction points for running very large workloads on managed Kubernetes, where capacity used to need a human in the loop.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

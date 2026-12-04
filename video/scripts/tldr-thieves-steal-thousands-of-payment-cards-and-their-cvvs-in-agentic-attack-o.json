@@ -1,0 +1,21 @@
+{
+  "hook": "AI agents just stole 737,793 payment cards.",
+  "hookText": "Stolen cards found on an exposed server",
+  "beats": [
+    {
+      "say": "Researchers found an exposed server holding hundreds of thousands of stolen card numbers, many with their security codes attached, mostly from Spain and the UK.",
+      "visual": 0,
+      "stat": "737,793",
+      "statLabel": "card numbers exposed"
+    },
+    {
+      "say": "Attackers used two AI agents to probe twenty-six payment providers, spending about three dollars per target, and compromised eight organizations.",
+      "visual": 0
+    },
+    {
+      "say": "The breaches were enabled by default signing keys, weak database passwords, exposed credentials, SQL injection, and unauthenticated payment callbacks.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
