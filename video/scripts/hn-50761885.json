@@ -1,0 +1,22 @@
+{
+  "hook": "Wax: A User-Friendly Syntax for WebAssembly",
+  "hookText": "Wax: A User-Friendly Syntax for WebAssembly",
+  "beats": [
+    {
+      "say": "Wax is a user-friendly syntax for WebAssembly, aiming to make writing Wasm more approachable.",
+      "visual": 1
+    },
+    {
+      "say": "The runtime of wasmofocaml, the OCaml-to-WebAssembly compiler developed alongside jsofocaml, is nearly 27,000 lines of WebAssembly written by hand.",
+      "visual": 2,
+      "stat": "27,000",
+      "statLabel": "lines"
+    },
+    {
+      "say": "As it ships in the binary, its body is seven bytes: Parameters count as local variables: local.get 0 and local.get 1 read the two arguments, and the leading 00 says the function declares no locals beyond them.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

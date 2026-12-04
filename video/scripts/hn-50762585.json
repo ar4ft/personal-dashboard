@@ -1,0 +1,20 @@
+{
+  "hook": "Did AI rediscover a cryptographic attack NSA had known since",
+  "hookText": "Did AI rediscover a cryptographic attack NSA had known since",
+  "beats": [
+    {
+      "say": "A new write-up asks whether a recent AI finding reproduces a cryptographic attack on elliptic curves that the NSA has reportedly known about since 2015, and walks through the evidence.",
+      "visual": 1
+    },
+    {
+      "say": "There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves6.",
+      "visual": 0
+    },
+    {
+      "say": "8 CNSA 1.0 was NSA’s list of algorithms approved for use on information up to TOP SECRET.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

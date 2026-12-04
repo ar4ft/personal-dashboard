@@ -1,0 +1,20 @@
+{
+  "hook": "Measuring model capabilities for pacing the frontier",
+  "hookText": "Measuring model capabilities for pacing the frontier",
+  "beats": [
+    {
+      "say": "Anthropic researchers describe how they measure model capabilities to pace progress at the frontier. METR estimates that OpenAI’s loss has been falling “roughly 4 to 10 times” faster since early 2026, without a comparable acceleration in ECI.",
+      "visual": 1
+    },
+    {
+      "say": "Note that we measured the losses for Claude 1, Claude 3 Opus, and Claude 3.7 Sonnet on a near-final checkpoint.",
+      "visual": 2
+    },
+    {
+      "say": "Yet the score on the AECI for these models rose from 127 for GPT-4o, to 142.5 for o1, and 149 for o3.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

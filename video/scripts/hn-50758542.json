@@ -1,0 +1,20 @@
+{
+  "hook": "An OS with no threads: The Actor Model",
+  "hookText": "An OS with no threads: The Actor Model",
+  "beats": [
+    {
+      "say": "An exploration of an operating system built with no threads, structured entirely around the actor model. Over the past 50+ years, we’ve invented many schemes to completely avoid this class of bugs.",
+      "visual": 1
+    },
+    {
+      "say": "One such model is the actor model, which originated in a 1973 paper by Carl Hewitt, Peter Bishop, and Richard Steiger.",
+      "visual": 0
+    },
+    {
+      "say": "The actor model is often associated with Erlang, although the Erlang designers weren’t explicitly drawing on this paper as a reference.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

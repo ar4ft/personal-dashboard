@@ -1,0 +1,20 @@
+{
+  "hook": "US banks are sharing Social Security numbers",
+  "hookText": "US banks are sharing Social Security numbers",
+  "beats": [
+    {
+      "say": "Over the past two months, we discovered 8 U.S. banks or credit unions capturing and sharing this data with platforms like X/Twitter or Reddit before submission of a bank account application.",
+      "visual": 1
+    },
+    {
+      "say": "Try the following: use any online SHA-256 hash generation tool and generate the SHA-256 hash of [email protected].",
+      "visual": 2
+    },
+    {
+      "say": "With SHA-256, the result is a string of 64 letters and numbers. Across those applications, the hashed data included email addresses, phone numbers, Social Security numbers, driver’s license numbers.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,20 @@
+{
+  "hook": "Claude still falls for old jailbreak exploits",
+  "hookText": "Claude still falls for old jailbreak exploits",
+  "beats": [
+    {
+      "say": "Despite Anthropic's safety work, Claude still falls for old jailbreak exploits, according to an IEEE Spectrum report.",
+      "visual": 1
+    },
+    {
+      "say": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
+      "visual": 2
+    },
+    {
+      "say": "Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
