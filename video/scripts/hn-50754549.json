@@ -1,0 +1,22 @@
+{
+  "hook": "Personal Finance in Claude",
+  "hookText": "Personal Finance in Claude",
+  "beats": [
+    {
+      "say": "Claude gains personal finance features, letting users work with their financial information inside the assistant. Access is read-only, and Personal Finance can’t move, manage, or invest your money.",
+      "visual": 1
+    },
+    {
+      "say": "With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words.",
+      "visual": 2
+    },
+    {
+      "say": "In this example, that comes to $4,309.37, with more than half going to rent and utilities and $1,024.51 to food and drink.",
+      "visual": 3,
+      "stat": "$1,024.51",
+      "statLabel": "to food"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

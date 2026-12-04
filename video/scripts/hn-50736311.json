@@ -1,0 +1,22 @@
+{
+  "hook": "Launching S3 Wormhole",
+  "hookText": "Launching S3 Wormhole",
+  "beats": [
+    {
+      "say": "A new tool for moving data into S3, announced on Daemonology. As one customer told me, \"I know how much bandwidth it takes to download a 1 MB web page.",
+      "visual": 1
+    },
+    {
+      "say": "Launching S3 Wormhole I'm excited to announce S3 Wormhole, a new networking technology which allows customers to dramatically reduce their cross-AZ data transfer costs.",
+      "visual": 2
+    },
+    {
+      "say": "Using S3 Wormhole, the same traffic costs 93% less: S3 Wormhole is available today in private preview.",
+      "visual": 0,
+      "stat": "93%",
+      "statLabel": "less"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

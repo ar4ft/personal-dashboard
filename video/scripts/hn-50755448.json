@@ -1,0 +1,20 @@
+{
+  "hook": "Qwen4-35B-A3B",
+  "hookText": "Qwen4-35B-A3B",
+  "beats": [
+    {
+      "say": "Alibaba's Qwen team has released Qwen4-35B-A3B, a 35-billion-parameter mixture-of-experts model. ChartoGraphy: The scores of our models were obtained with minpixels set to 4096×32×32.",
+      "visual": 1
+    },
+    {
+      "say": "In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b, with more production features, e.g. official built-in tools.",
+      "visual": 2
+    },
+    {
+      "say": "Qwen4-35B-A3B can be deployed with popular inference frameworks for production-level serving, e.g. For local deployment, model repositories in compatible formats can be found in the model tree on the right.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
