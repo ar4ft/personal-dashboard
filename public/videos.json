@@ -2,6 +2,215 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50736311",
+      "feedId": "hn:50736311",
+      "title": "Launching S3 Wormhole",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eee72240251189beea8a12b7278fbb48bb6035ce/hn-50736311.mp4",
+      "poster": "media/videos/hn-50736311.jpg",
+      "captions": "media/videos/hn-50736311.vtt",
+      "duration": 34.48,
+      "transcript": "A wormhole that slashes your AWS transfer bill. S3 Wormhole is a new networking technology that dramatically reduces cross-availability-zone data transfer costs on AWS. Traffic goes into a Wormhole endpoint in the same availability zone, which writes it to S3, and an endpoint at the other end injects it back into the network. To measure it, the author ran Graviton4-based instances at both ends of the wormhole, with availability zones many kilometres apart. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:14:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50749139",
+      "feedId": "hn:50749139",
+      "title": "Rex is now available to everyone",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1f9694ab7b02a4c911f79ab206c12710c358d708/hn-50749139.mp4",
+      "poster": "media/videos/hn-50749139.jpg",
+      "captions": "media/videos/hn-50749139.vtt",
+      "duration": 32.03,
+      "transcript": "A magical terminal, now open to everyone. Rex pairs a terminal frontend with a powerful multiplexer backend, and today it drops the waitlist. No invite, no account, just download it. Two months in beta brought just under 140,000 early-access invitations, and tester bug reports led to hundreds of improvements. It is now a daily driver for tens of thousands of people, with custom keybindings and 41 built-in themes to make it yours. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:13:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50750293",
+      "feedId": "hn:50750293",
+      "title": "Flux 3.1 Image",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e15229eaa77e90fbdf1bfa870c3c225ffff3960a/hn-50750293.mp4",
+      "poster": "media/videos/hn-50750293.jpg",
+      "captions": "media/videos/hn-50750293.vtt",
+      "duration": 33.81,
+      "transcript": "The fastest frontier image model in the world. Black Forest Labs has introduced Flux 3.1 Image, generating and editing images in three seconds, at quality ahead of Nano Banana 2.1. It generates from one megapixel in three seconds to 16 megapixels in under 15 seconds, with support up to 4K. In third-party Elo rankings it climbed 14 places from Flux 3, scoring above Nano Banana 2.1, and it is available today. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:13:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50752625",
+      "feedId": "hn:50752625",
+      "title": "Honeypots that hack the hacking agent back",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d2c625ef4852325d4838ea2cf533599edd38f84c/hn-50752625.mp4",
+      "poster": "media/videos/hn-50752625.jpg",
+      "captions": "media/videos/hn-50752625.vtt",
+      "duration": 34.58,
+      "transcript": "Honeypots that hack the hacking agent back. Artex is an autonomous AI pentest agent: give it a URL and it attacks. ArtexPot is seven fake targets built to turn that attack around. Each honeypot offers the agent something it wants credentials, source code, a working exploit in a form whose normal handling executes code. Against stock Artex, the first six honeypots hooked 33 of 36 runs, the fastest in 27 seconds, and the seventh went eight for eight. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:12:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50755448",
+      "feedId": "hn:50755448",
+      "title": "Qwen4-35B-A3B",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@36b2493ff789ec4832ac97fb8e025ea1a0c7162f/hn-50755448.mp4",
+      "poster": "media/videos/hn-50755448.jpg",
+      "captions": "media/videos/hn-50755448.vtt",
+      "duration": 37.48,
+      "transcript": "A new open model with a million-token memory. Qwen4-35B-A3B is a 35-billion-parameter mixture-of-experts model from Alibaba's Qwen team, built for efficient inference and local, self-hosted deployment. Its hybrid of linear and sparse attention enables a native one-million-token context window, with a drastically reduced cache footprint. It runs with Hugging Face Transformers, vLLM, and SGLang, and the Qwen team says it is built for sustained, long-horizon agentic work across knowledge work. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:12:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50756729",
+      "feedId": "hn:50756729",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@645f79e259b4de3a5533d19598f1307857c9789b/hn-50756729.mp4",
+      "poster": "media/videos/hn-50756729.jpg",
+      "captions": "media/videos/hn-50756729.vtt",
+      "duration": 35.11,
+      "transcript": "Chrome is about to stop trusting old certificates. As of March 15, 2027, Chrome intends to stop trusting certificate authority keys using ECDSA P-256. Websites whose certificates chain to a P-256 authority will need a new certificate to stay trusted by default in Chrome, ideally one that is CNSA 1.0 compliant. Chrome has pushed post-quantum cryptography for over a decade, and Google says operators should install a replacement certificate before the deadline. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:11:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50757517",
+      "feedId": "hn:50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@17a906082bf36893f3608bd7e03a2e1c3826cfb6/hn-50757517.mp4",
+      "poster": "media/videos/hn-50757517.jpg",
+      "captions": "media/videos/hn-50757517.vtt",
+      "duration": 37.6,
+      "transcript": "AI answers fast. The debt comes later. In 1992, Ward Cunningham called rushed code technical debt. This essay argues generative AI creates a new kind: intellectual debt. After ChatGPT launched in November 2022, large language models became part of almost any task requiring composition, and the debt piled up. In one 2025 test, developers expected AI to cut their time by 24 percent, yet actually took 19 percent longer, fixing AI-generated code. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:11:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-e679c206-424e-4ccb-a84d-33278344b0ab",
+      "feedId": "reading:ft-e679c206-424e-4ccb-a84d-33278344b0ab",
+      "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@85423e92a738e0bca0e5a9047554b2ed8a367d4a/reading-ft-e679c206-424e-4ccb-a84d-33278344b0ab.mp4",
+      "poster": "media/videos/reading-ft-e679c206-424e-4ccb-a84d-33278344b0ab.jpg",
+      "captions": "media/videos/reading-ft-e679c206-424e-4ccb-a84d-33278344b0ab.vtt",
+      "duration": 35.39,
+      "transcript": "AI attacks could cost economies tens of billions. The OECD warns that cyber disruptions driven by AI could present a significant threat to economies, even as AI drives global growth. Attacks could trigger economic losses in the tens of billions per event if they hit critical infrastructure, and hit banks through deposit outflows and weaker lending. The OECD still boosted its 2026 global growth outlook to 3.2 percent, up from 2.9 percent, saying the economy has defied expectations. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:10:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-ai-generated-math-problems-humans-fix-it",
+      "feedId": "reading:wired-ai-generated-math-problems-humans-fix-it",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@17d2cdcc6f3e924698ee4a19bf59124ec00e05d4/reading-wired-ai-generated-math-problems-humans-fix-it.mp4",
+      "poster": "media/videos/reading-wired-ai-generated-math-problems-humans-fix-it.jpg",
+      "captions": "media/videos/reading-wired-ai-generated-math-problems-humans-fix-it.vtt",
+      "duration": 33.79,
+      "transcript": "AI wrote 700 math papers. Much is wrong. OpenAI released some 700 AI-generated math papers in October, with code files meant to help verify the math. A lot of that code does not match the claims in the papers, and even the correct code is hard for humans to follow across OpenAI, Axiom Math, and 29 other efforts. Researchers built HumanLean to fact-check AI math solutions and make them digestible, after one review found 38 such mismatches. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:10:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-swiftui-in-2026-what-still-needs-fixing-1c952272006c",
+      "feedId": "reading:medium-swiftui-in-2026-what-still-needs-fixing-1c952272006c",
+      "title": "SwiftUI in 2026: What Still Needs Fixing?",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@bhumibhuva18/swiftui-in-2026-what-still-needs-fixing-1c952272006c?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9608b0ec2a70d62b66996c44a5e4b5fe28efdfdf/reading-medium-swiftui-in-2026-what-still-needs-fixing-1c952272006c.mp4",
+      "poster": "media/videos/reading-medium-swiftui-in-2026-what-still-needs-fixing-1c952272006c.jpg",
+      "captions": "media/videos/reading-medium-swiftui-in-2026-what-still-needs-fixing-1c952272006c.vtt",
+      "duration": 33.02,
+      "transcript": "SwiftUI is mature now but still costs real hours. SwiftUI is finally mature enough to bet your app on, with Observable, NavigationStack, and the iOS 18 feature pipeline making it enjoyable. But the author spent three days debugging a scrollable list, and says performance tuning is still somewhat trial and error. The fixes: split large views so invalidation stays contained, give list items fixed IDs, and keep UIKit as an option. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:09:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-hilberts-hotel",
+      "feedId": "reading:abakcus-hilberts-hotel",
+      "title": "Hilbert's Hotel: The Infinite Hotel Paradox, Explained",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/hilberts-hotel",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2bc9ee7090119dd3e28a486897401eff6beb635a/reading-abakcus-hilberts-hotel.mp4",
+      "poster": "media/videos/reading-abakcus-hilberts-hotel.jpg",
+      "captions": "media/videos/reading-abakcus-hilberts-hotel.vtt",
+      "duration": 29.68,
+      "transcript": "A full hotel that always has room infinitely many. Hilbert first told the story in a lecture at Göttingen in January 1925: a hotel with infinitely many rooms, every one of them taken. When one more guest arrives, the clerk moves the guest in room n to room n plus one, freeing room one. The hotel can take infinitely many guests, yet one coach it can never fit, however clever the night clerk. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:08:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-evariste-galois",
+      "feedId": "reading:abakcus-evariste-galois",
+      "title": "Évariste Galois: The Night Before the Duel",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/evariste-galois",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d10387bc1ec73b83cdbb34ecb4110abfac86df17/reading-abakcus-evariste-galois.mp4",
+      "poster": "media/videos/reading-abakcus-evariste-galois.jpg",
+      "captions": "media/videos/reading-abakcus-evariste-galois.vtt",
+      "duration": 32.06,
+      "transcript": "He died at twenty, after one last night. Évariste Galois was twenty years and seven months old when he died in a duel, after writing letters through the night of 29 May 1832. He had sent three memoirs to the Academy of Sciences one shelved, one lost, one rejected eleven years before anyone said he had been right. His work founded group theory, and at its centre sits the number 60: the size of the group that defeats the quintic. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:08:22Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50736151",
       "feedId": "hn:50736151",
       "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",

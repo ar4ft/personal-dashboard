@@ -1,85 +1,88 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:02.166
-Launching S3 Wormhole
+00:00:00.350 --> 00:00:01.352
+A wormhole that
 
-00:00:02.694 --> 00:00:03.543
-A new tool
+00:00:01.164 --> 00:00:02.873
+slashes your AWS
 
-00:00:03.354 --> 00:00:04.415
-for moving data
+00:00:02.685 --> 00:00:03.781
+transfer bill
 
-00:00:04.227 --> 00:00:05.311
-into S3
-
-00:00:05.501 --> 00:00:07.057
-announced on Daemonology
-
-00:00:07.196 --> 00:00:08.339
-As one customer
-
-00:00:08.151 --> 00:00:09.023
-told me I
-
-00:00:08.835 --> 00:00:09.684
-know how much
-
-00:00:09.495 --> 00:00:10.533
-bandwidth it takes
-
-00:00:10.344 --> 00:00:11.299
-to download a
-
-00:00:11.111 --> 00:00:12.561
-1 MB web page
-
-00:00:13.102 --> 00:00:14.835
-Launching S3 Wormhole
-
-00:00:14.706 --> 00:00:15.613
-I'm excited to
-
-00:00:15.425 --> 00:00:17.052
-announce S3 Wormhole
-
-00:00:17.241 --> 00:00:17.477
-a
-
-00:00:17.501 --> 00:00:19.068
-new networking technology
-
-00:00:19.069 --> 00:00:20.413
-which allows customers
-
-00:00:20.225 --> 00:00:21.474
-to dramatically reduce
-
-00:00:21.286 --> 00:00:22.500
-their cross-AZ data
-
-00:00:22.312 --> 00:00:23.550
-transfer costs
-
-00:00:24.086 --> 00:00:25.642
-Using S3 Wormhole
-
-00:00:25.702 --> 00:00:26.727
-the same traffic
-
-00:00:26.539 --> 00:00:28.508
-costs 93% less
-
-00:00:28.673 --> 00:00:29.994
+00:00:04.302 --> 00:00:05.752
 S3 Wormhole is
 
-00:00:29.805 --> 00:00:31.067
-available today in
+00:00:05.564 --> 00:00:06.601
+a new networking
 
-00:00:30.878 --> 00:00:31.951
-private preview
+00:00:06.413 --> 00:00:08.099
+technology that dramatically
 
-00:00:32.478 --> 00:00:33.492
+00:00:07.910 --> 00:00:09.868
+reduces cross-availability-zone
+
+00:00:09.679 --> 00:00:11.165
+data transfer costs
+
+00:00:10.988 --> 00:00:12.403
+on AWS
+
+00:00:12.934 --> 00:00:14.160
+Traffic goes into
+
+00:00:13.972 --> 00:00:15.209
+a Wormhole endpoint
+
+00:00:15.021 --> 00:00:15.882
+in the same
+
+00:00:15.693 --> 00:00:16.884
+availability zone
+
+00:00:17.038 --> 00:00:17.910
+which writes it
+
+00:00:17.722 --> 00:00:18.759
+to S3
+
+00:00:18.925 --> 00:00:19.985
+and an endpoint
+
+00:00:19.797 --> 00:00:20.481
+at the other
+
+00:00:20.293 --> 00:00:21.318
+end injects it
+
+00:00:21.130 --> 00:00:21.849
+back into the
+
+00:00:21.660 --> 00:00:22.391
+network
+
+00:00:22.910 --> 00:00:23.794
+To measure it
+
+00:00:23.818 --> 00:00:24.726
+the author ran
+
+00:00:24.537 --> 00:00:26.978
+Graviton4-based instances
+
+00:00:26.790 --> 00:00:27.662
+at both ends
+
+00:00:27.474 --> 00:00:28.310
+of the wormhole
+
+00:00:28.429 --> 00:00:29.808
+with availability zones
+
+00:00:29.643 --> 00:00:31.211
+many kilometres apart
+
+00:00:31.734 --> 00:00:32.748
 Full story on
 
-00:00:33.303 --> 00:00:34.199
+00:00:32.559 --> 00:00:33.455
 the dashboard
