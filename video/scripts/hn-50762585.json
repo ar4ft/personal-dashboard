@@ -1,20 +1,21 @@
 {
-  "hook": "Did AI rediscover a cryptographic attack NSA had known since",
-  "hookText": "Did AI rediscover a cryptographic attack NSA had known since",
+  "hook": "Did AI just rediscover an NSA secret from 2015?",
+  "hookText": "Did AI just rediscover an NSA secret from 2015?",
   "beats": [
     {
-      "say": "A new write-up asks whether a recent AI finding reproduces a cryptographic attack on elliptic curves that the NSA has reportedly known about since 2015, and walks through the evidence.",
-      "visual": 1
-    },
-    {
-      "say": "There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves6.",
+      "say": "The NSA once announced discoveries affecting elliptic curve cryptography, the math behind much web security. A new write-up asks whether AI has found the same attack the agency knew in 2015.",
       "visual": 0
     },
     {
-      "say": "8 CNSA 1.0 was NSA’s list of algorithms approved for use on information up to TOP SECRET.",
-      "visual": 1
+      "say": "It is separate from Monday's galactic quantum attack on lattice post-quantum cryptography, and it does not affect RSA. In 2017, NIST moved to standardise Curve25519 at 128-bit security.",
+      "visual": 0,
+      "stat": "128-bit",
+      "statLabel": "security level for Curve25519"
+    },
+    {
+      "say": "One speculation puts an attack on Curve25519 within reach only for high-value targets. How much did the NSA know all along?",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

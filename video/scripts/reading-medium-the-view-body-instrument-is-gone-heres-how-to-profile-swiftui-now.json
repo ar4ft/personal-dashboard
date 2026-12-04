@@ -1,0 +1,21 @@
+{
+  "hook": "Xcode just deleted your favourite profiling instrument",
+  "hookText": "Xcode just deleted your favourite profiling instrument",
+  "beats": [
+    {
+      "say": "On November 16, Apple posted the Xcode 27.3 beta 2 notes: the View Body and View Properties instruments are removed. To profile SwiftUI apps, use the SwiftUI instrument instead.",
+      "visual": 0
+    },
+    {
+      "say": "The replacement arrived with Xcode 26, shown at WWDC25 session 306. It captures how long SwiftUI updates take and why view bodies run, with a Cause and Effect Graph.",
+      "visual": 0
+    },
+    {
+      "say": "In the Long View Body Updates lane, over 500 microseconds shows orange, over 1,000 shows red. Start with the red ones.",
+      "visual": 0,
+      "stat": "500",
+      "statLabel": "microseconds before a view body turns orange"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,20 +1,19 @@
 {
-  "hook": "Claude still falls for old jailbreak exploits",
-  "hookText": "Claude still falls for old jailbreak exploits",
+  "hook": "Claude still falls for the oldest jailbreak tricks",
+  "hookText": "Claude still falls for the oldest jailbreak tricks",
   "beats": [
     {
-      "say": "Despite Anthropic's safety work, Claude still falls for old jailbreak exploits, according to an IEEE Spectrum report.",
-      "visual": 1
+      "say": "Despite Anthropic's safety work, Claude still falls for old jailbreak exploits. The finding comes from an IEEE Spectrum report on the company's security.",
+      "visual": 0
     },
     {
-      "say": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
-      "visual": 2
+      "say": "Jailbreaks are prompts designed to slip a model past its own guardrails. The old ones should be the easiest to block, which makes the misses striking.",
+      "visual": 0
     },
     {
-      "say": "Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user.",
-      "visual": 3
+      "say": "The exploits are not new, and that is the point: the oldest tricks in the book still get through. Safety, it seems, is a moving target.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

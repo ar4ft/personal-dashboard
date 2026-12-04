@@ -1,20 +1,19 @@
 {
-  "hook": "US banks are sharing Social Security numbers",
-  "hookText": "US banks are sharing Social Security numbers",
+  "hook": "Your bank may share your Social Security number",
+  "hookText": "Your bank may share your Social Security number",
   "beats": [
     {
-      "say": "Over the past two months, we discovered 8 U.S. banks or credit unions capturing and sharing this data with platforms like X/Twitter or Reddit before submission of a bank account application.",
-      "visual": 1
+      "say": "Online forms can collect your data even before you hit submit. New research finds US banks sharing Social Security numbers with advertising giants Reddit and X.",
+      "visual": 0
     },
     {
-      "say": "Try the following: use any online SHA-256 hash generation tool and generate the SHA-256 hash of [email protected].",
-      "visual": 2
+      "say": "The numbers flow to ad platforms through form fields you never submitted. Typing alone, it turns out, can be enough to expose sensitive details.",
+      "visual": 0
     },
     {
-      "say": "With SHA-256, the result is a string of 64 letters and numbers. Across those applications, the hashed data included email addresses, phone numbers, Social Security numbers, driver’s license numbers.",
-      "visual": 3
+      "say": "The report puts banks, not just data brokers, at the centre of the sharing economy. Your Social Security number may travel further than your form ever does.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

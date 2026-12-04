@@ -1,24 +1,21 @@
 {
-  "hook": "Weavon, 99.93% Pandoc in 9.3 MB",
-  "hookText": "Weavon, 99.93% Pandoc in 9.3 MB",
+  "hook": "Pandoc, rebuilt in Rust, fifty times faster",
+  "hookText": "Pandoc, rebuilt in Rust, fifty times faster",
   "beats": [
     {
-      "say": "Weavon reimplements 99.93% of Pandoc in 9.3 MB of Rust, running 15-50x faster and producing PDFs without TeX.",
-      "visual": 1
+      "say": "Weavon is a drop-in replacement for Pandoc 3.13, written in safe Rust. It runs 15 to 50 times faster than Pandoc on one-megabyte inputs.",
+      "visual": 0
     },
     {
-      "say": "15.3x to 49.7x the speed of Pandoc 3.13 on 1 MB inputs. Weavon matches 65,891 of 65,937 baseline test units.",
-      "visual": 2,
-      "stat": "49.7x",
-      "statLabel": "the speed"
-    },
-    {
-      "say": "Syntax highlighting for all 194 Pandoc 3.13 built-in languages, using 62 KDE language definitions and 132 Rust definitions written for Weavon embedded in clean-syntaxes.zlib, with 0 differences across 13,986 replay cases.",
+      "say": "It matches 65,891 of 65,937 baseline test units, 99.93 percent compatibility, and the stripped ARM64 binary is just 9.26 megabytes.",
       "visual": 0,
-      "stat": "13,986",
-      "statLabel": "replay cases"
+      "stat": "99.93%",
+      "statLabel": "of Pandoc test units matched"
+    },
+    {
+      "say": "It covers 129 formats, with Lua filters, citeproc and embedded PDF, and no TeX needed. A tiny binary doing the work of a document giant.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

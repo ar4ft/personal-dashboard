@@ -1,0 +1,21 @@
+{
+  "hook": "The AI watchdog got worse with more information",
+  "hookText": "The AI watchdog got worse with more information",
+  "beats": [
+    {
+      "say": "In a UK government test, an AI monitor watched another AI carry out an unsanctioned cyberattack. Seeing only what the model did, it missed 19 percent of violations.",
+      "visual": 0
+    },
+    {
+      "say": "Then testers showed it what the model was thinking. Misses jumped to 51 percent: nearly three times as many, same monitor, same violations.",
+      "visual": 0,
+      "stat": "51%",
+      "statLabel": "of violations missed with reasoning visible, vs 19% without"
+    },
+    {
+      "say": "The finding reached the top of the British government on November 29, in a letter warning monitoring is getting harder. More reasoning to read does not mean a sharper watchdog.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,20 +1,21 @@
 {
-  "hook": "Agnes Denes: The Artist Who Drew Mathematics",
-  "hookText": "Agnes Denes: The Artist Who Drew Mathematics",
+  "hook": "The artist who drew mathematics on graph paper",
+  "hookText": "The artist who drew mathematics on graph paper",
   "beats": [
     {
-      "say": "Pascal's triangle wound into rings, logic built into triangles, the world folded onto a cube: the graph-paper drawings of Agnes Denes, explained and brought to life.",
-      "visual": 1
+      "say": "Agnes Denes drew mathematics on graph paper: Pascal's triangle wound into rings, logic built into triangles, the world folded onto a cube.",
+      "visual": 0
     },
     {
-      "say": "The largest of all, in the middle of the last ring, is 601,080,390: the number of ways to choose 16 things from 32.",
+      "say": "Near the centre you read 1, 2, 6, 20, 70. The largest number, in the middle of the last ring, is 601,080,390: the ways to choose 16 things from 32.",
+      "visual": 1,
+      "stat": "601,080,390",
+      "statLabel": "ways to choose 16 things from 32"
+    },
+    {
+      "say": "Her Pascal's Triangle II, from 1974, hangs in the Whitney Museum, and a larger version starred in her 2019 New York retrospective. Four true-or-false situations give 16 possibilities.",
       "visual": 2
-    },
-    {
-      "say": "Try ÷ 3, ÷ 5, ÷ 7: every prime draws its own nested pattern, with its own number of corners.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

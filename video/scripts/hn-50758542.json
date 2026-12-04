@@ -1,20 +1,21 @@
 {
-  "hook": "An OS with no threads: The Actor Model",
-  "hookText": "An OS with no threads: The Actor Model",
+  "hook": "An operating system with no threads at all",
+  "hookText": "An operating system with no threads at all",
   "beats": [
     {
-      "say": "An exploration of an operating system built with no threads, structured entirely around the actor model. Over the past 50+ years, we’ve invented many schemes to completely avoid this class of bugs.",
-      "visual": 1
-    },
-    {
-      "say": "One such model is the actor model, which originated in a 1973 paper by Carl Hewitt, Peter Bishop, and Richard Steiger.",
+      "say": "One developer is building an operating system from scratch in Rust with no threads at all. Every part is structured around the actor model instead.",
       "visual": 0
     },
     {
-      "say": "The actor model is often associated with Erlang, although the Erlang designers weren’t explicitly drawing on this paper as a reference.",
-      "visual": 1
+      "say": "The motivation is memory: an idle thread takes 30 to 70 kilobytes even while doing nothing, so 10,000 threads at 50 kilobytes already cost 500 megabytes.",
+      "visual": 0,
+      "stat": "500 MB",
+      "statLabel": "for 10,000 idle threads at 50 KB each"
+    },
+    {
+      "say": "Concurrency bugs are hard to find and easy to make. The actor model is this builder's answer to the problem Dan Kegel named C10K in 1999.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

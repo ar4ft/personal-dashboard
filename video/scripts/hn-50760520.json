@@ -1,0 +1,21 @@
+{
+  "hook": "A late alert turned into a seventy-six-thousand-dollar bill",
+  "hookText": "A late alert turned into a seventy-six-thousand-dollar bill",
+  "beats": [
+    {
+      "say": "A Google Cloud user set a twenty-minute alert on Vertex AI spending. It fired ten hours late, after the bill had already reached seventy-six thousand dollars.",
+      "visual": 0,
+      "stat": "76,000",
+      "statLabel": "dollar Vertex AI bill"
+    },
+    {
+      "say": "The alert was meant to catch runaway AI costs early. Instead, the user ended up in collections over a bill the warning was supposed to prevent.",
+      "visual": 0
+    },
+    {
+      "say": "It is a cautionary tale about cloud billing: alerts only help if they arrive in time. Twenty minutes of warning became ten hours of silence.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,20 +1,21 @@
 {
-  "hook": "Darling: Steam, WebKit and the Road to Mac OS 9",
-  "hookText": "Darling: Steam, WebKit and the Road to Mac OS 9",
+  "hook": "Steam now runs on a Mac compatibility layer",
+  "hookText": "Steam now runs on a Mac compatibility layer",
   "beats": [
     {
-      "say": "Darling, the macOS compatibility layer, adds Steam and WebKit support on its road toward running Mac OS 9 software.",
+      "say": "Darling, the layer that runs macOS software on Linux, has a headline update: Steam now runs under it, on both x86-64 and ARM64.",
+      "visual": 0
+    },
+    {
+      "say": "Support for x86-64 applications is nearly ready to merge, with i386 support in the works. The team also plans the reverse: ARM64 apps on x86-64 hosts.",
       "visual": 1
     },
     {
-      "say": "The headline of this update: Steam runs under Darling, both on x86-64 and on ARM64. At the end, I'll share where we're heading next, including PowerPC and Mac OS 9-era applications.",
-      "visual": 2
-    },
-    {
-      "say": "The Raspberry Pi 5 has all of those, but still lacks newer additions such as FJCVTZS, complex number arithmetic, flag manipulation instructions and SHA-3/SHA-512.",
-      "visual": 3
+      "say": "The road leads to Mac OS 9-era apps. Random checks of 1990s Mac games already cover around 70 percent of the APIs they need.",
+      "visual": 2,
+      "stat": "70%",
+      "statLabel": "of APIs needed by 1990s Mac games"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

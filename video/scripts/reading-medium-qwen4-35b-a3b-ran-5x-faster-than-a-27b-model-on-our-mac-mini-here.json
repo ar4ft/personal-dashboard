@@ -1,0 +1,21 @@
+{
+  "hook": "A 35-billion model that outruns a 27-billion one",
+  "hookText": "A 35-billion model that outruns a 27-billion one",
+  "beats": [
+    {
+      "say": "Qwen4-35B-A3B is Alibaba's first open-weight Qwen4 model, released December 4. Despite the 35B name it carries about 56 billion parameters, and the 4-bit download weighs 37 gigabytes.",
+      "visual": 0
+    },
+    {
+      "say": "On a 48-gigabyte Mac mini, it finished the test in six and a half minutes. The dense 27-billion model took 34.2 minutes: about five times slower.",
+      "visual": 0,
+      "stat": "5x",
+      "statLabel": "faster than the 27B model on a Mac mini"
+    },
+    {
+      "say": "It is a bigger model that touches less of itself per word. The trade-off: it used about six gigabytes more memory and missed two document facts the 27B caught.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

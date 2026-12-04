@@ -1,20 +1,21 @@
 {
-  "hook": "Measuring model capabilities for pacing the frontier",
-  "hookText": "Measuring model capabilities for pacing the frontier",
+  "hook": "Loss is not enough to measure a model",
+  "hookText": "Loss is not enough to measure a model",
   "beats": [
     {
-      "say": "Anthropic researchers describe how they measure model capabilities to pace progress at the frontier. METR estimates that OpenAI’s loss has been falling “roughly 4 to 10 times” faster since early 2026, without a comparable acceleration in ECI.",
-      "visual": 1
-    },
-    {
-      "say": "Note that we measured the losses for Claude 1, Claude 3 Opus, and Claude 3.7 Sonnet on a near-final checkpoint.",
-      "visual": 2
-    },
-    {
-      "say": "Yet the score on the AECI for these models rose from 127 for GPT-4o, to 142.5 for o1, and 149 for o3.",
+      "say": "Anthropic researchers measure model capabilities a new way, because pretraining loss alone misses the story. Claude 3.5, 3.6 and 3.7 Sonnet have near-identical losses, yet score 130, 133 and 140.",
       "visual": 0
+    },
+    {
+      "say": "The same pattern shows up at OpenAI: GPT-4o and o1 share a loss near 0.904, but their scores rise from 127 to 142.5, then 149 for o3.",
+      "visual": 0
+    },
+    {
+      "say": "GPT-4.5 beats o3 on loss, 0.876 against 0.902, but scores only 137 to o3's 149. Capability is more than a loss curve.",
+      "visual": 0,
+      "stat": "149",
+      "statLabel": "o3's capability score, vs 127 for GPT-4o"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
