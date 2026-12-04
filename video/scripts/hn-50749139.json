@@ -1,20 +1,21 @@
 {
-  "hook": "Rex is now available to everyone",
-  "hookText": "Rex is now available to everyone",
+  "hook": "A magical terminal, now open to everyone.",
+  "hookText": "Rex: a magical terminal, open to all",
   "beats": [
     {
-      "say": "Rex, a geospatial data tool from Superlogical, is now available to everyone. Since then we've sent invitations to just under 140,000 people who signed up for early access.",
+      "say": "Rex pairs a terminal frontend with a powerful multiplexer backend, and today it drops the waitlist. No invite, no account, just download it.",
+      "visual": 0
+    },
+    {
+      "say": "Two months in beta brought just under 140,000 early-access invitations, and tester bug reports led to hundreds of improvements.",
+      "visual": 2,
+      "stat": "140,000",
+      "statLabel": "early-access invitations"
+    },
+    {
+      "say": "It is now a daily driver for tens of thousands of people, with custom keybindings and 41 built-in themes to make it yours.",
       "visual": 1
-    },
-    {
-      "say": "Today we're opening Rex up to everyone and removing the waitlist. Thank you to everyone who tried Rex early and took the time to tell us what was broken or missing.",
-      "visual": 2
-    },
-    {
-      "say": "Before that, about 50 people had been using Rex every day in private for months.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

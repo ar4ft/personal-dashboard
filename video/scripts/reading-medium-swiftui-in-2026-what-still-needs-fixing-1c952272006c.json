@@ -1,0 +1,21 @@
+{
+  "hook": "SwiftUI is mature now — but still costs real hours.",
+  "hookText": "SwiftUI in 2026: what still needs fixing",
+  "beats": [
+    {
+      "say": "SwiftUI is finally mature enough to bet your app on, with Observable, NavigationStack, and the iOS 18 feature pipeline making it enjoyable.",
+      "visual": 0
+    },
+    {
+      "say": "But the author spent three days debugging a scrollable list, and says performance tuning is still somewhat trial and error.",
+      "visual": 0,
+      "stat": "3 days",
+      "statLabel": "debugging one list"
+    },
+    {
+      "say": "The fixes: split large views so invalidation stays contained, give list items fixed IDs, and keep UIKit as an option.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

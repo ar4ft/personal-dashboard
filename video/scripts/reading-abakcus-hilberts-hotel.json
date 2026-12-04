@@ -1,20 +1,21 @@
 {
-  "hook": "Hilbert's Hotel: The Infinite Hotel Paradox, Explained",
-  "hookText": "Hilbert's Hotel: The Infinite Hotel Paradox, Explained",
+  "hook": "A full hotel that always has room — infinitely many.",
+  "hookText": "Hilbert's Hotel: always room",
   "beats": [
     {
-      "say": "A full hotel with infinitely many rooms can still take one more guest, or infinitely more, Hilbert's Hotel, explained with an interactive try-it-yourself.",
+      "say": "Hilbert first told the story in a lecture at Göttingen in January 1925: a hotel with infinitely many rooms, every one of them taken.",
+      "visual": 0,
+      "stat": "1925",
+      "statLabel": "first told at Göttingen"
+    },
+    {
+      "say": "When one more guest arrives, the clerk moves the guest in room n to room n plus one, freeing room one.",
       "visual": 1
     },
     {
-      "say": "Room 1, room 2, room 3 and so on along a corridor that never ends. Pair them off, 1 with 1, 2 with 4, 3 with 9, and neither side ever runs out.",
-      "visual": 2
-    },
-    {
-      "say": "The guest in room 1 carries their bags into room 2. Some numbers are perfect squares: 1, 4, 9, 16.",
+      "say": "The hotel can take infinitely many guests, yet one coach it can never fit, however clever the night clerk.",
       "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

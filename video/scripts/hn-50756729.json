@@ -1,20 +1,21 @@
 {
-  "hook": "Keeping HTTPS Connections Safe in Chrome",
-  "hookText": "Keeping HTTPS Connections Safe in Chrome",
+  "hook": "Chrome is about to stop trusting old certificates.",
+  "hookText": "Chrome drops old certificates in 2027",
   "beats": [
     {
-      "say": "Google explains how Chrome keeps HTTPS connections safe, covering the browser's transport-security work. Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome.",
-      "visual": 1
+      "say": "As of March 15, 2027, Chrome intends to stop trusting certificate authority keys using ECDSA P-256.",
+      "visual": 0
     },
     {
-      "say": "As of March 15, 2027, Chrome intends to stop trusting Certification Authority keys using ECDSA P-256.",
-      "visual": 2
+      "say": "Websites whose certificates chain to a P-256 authority will need a new certificate to stay trusted by default in Chrome, ideally one that is CNSA 1.0 compliant.",
+      "visual": 0,
+      "stat": "March 15, 2027",
+      "statLabel": "P-256 trust ends"
     },
     {
-      "say": "The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is CNSA 1.0 compliant.",
+      "say": "Chrome has pushed post-quantum cryptography for over a decade, and Google says operators should install a replacement certificate before the deadline.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

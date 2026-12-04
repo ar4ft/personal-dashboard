@@ -1,22 +1,19 @@
 {
-  "hook": "Launching S3 Wormhole",
-  "hookText": "Launching S3 Wormhole",
+  "hook": "A wormhole that slashes your AWS transfer bill.",
+  "hookText": "S3 Wormhole cuts transfer costs",
   "beats": [
     {
-      "say": "A new tool for moving data into S3, announced on Daemonology. As one customer told me, \"I know how much bandwidth it takes to download a 1 MB web page.",
-      "visual": 1
+      "say": "S3 Wormhole is a new networking technology that dramatically reduces cross-availability-zone data transfer costs on AWS.",
+      "visual": 0
     },
     {
-      "say": "Launching S3 Wormhole I'm excited to announce S3 Wormhole, a new networking technology which allows customers to dramatically reduce their cross-AZ data transfer costs.",
-      "visual": 2
+      "say": "Traffic goes into a Wormhole endpoint in the same availability zone, which writes it to S3, and an endpoint at the other end injects it back into the network.",
+      "visual": 0
     },
     {
-      "say": "Using S3 Wormhole, the same traffic costs 93% less: S3 Wormhole is available today in private preview.",
-      "visual": 0,
-      "stat": "93%",
-      "statLabel": "less"
+      "say": "To measure it, the author ran Graviton4-based instances at both ends of the wormhole, with availability zones many kilometres apart.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

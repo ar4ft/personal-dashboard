@@ -1,20 +1,21 @@
 {
-  "hook": "Qwen4-35B-A3B",
-  "hookText": "Qwen4-35B-A3B",
+  "hook": "A new open model with a million-token memory.",
+  "hookText": "Qwen4: a million-token open model",
   "beats": [
     {
-      "say": "Alibaba's Qwen team has released Qwen4-35B-A3B, a 35-billion-parameter mixture-of-experts model. ChartoGraphy: The scores of our models were obtained with minpixels set to 4096×32×32.",
-      "visual": 1
+      "say": "Qwen4-35B-A3B is a 35-billion-parameter mixture-of-experts model from Alibaba's Qwen team, built for efficient inference and local, self-hosted deployment.",
+      "visual": 0
     },
     {
-      "say": "In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b, with more production features, e.g. official built-in tools.",
-      "visual": 2
+      "say": "Its hybrid of linear and sparse attention enables a native one-million-token context window, with a drastically reduced cache footprint.",
+      "visual": 0,
+      "stat": "1,000,000",
+      "statLabel": "token context window"
     },
     {
-      "say": "Qwen4-35B-A3B can be deployed with popular inference frameworks for production-level serving, e.g. For local deployment, model repositories in compatible formats can be found in the model tree on the right.",
-      "visual": 3
+      "say": "It runs with Hugging Face Transformers, vLLM, and SGLang, and the Qwen team says it is built for sustained, long-horizon agentic work across knowledge work.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

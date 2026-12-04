@@ -1,22 +1,21 @@
 {
-  "hook": "Intellectual Debt After Generative AI",
-  "hookText": "Intellectual Debt After Generative AI",
+  "hook": "AI answers fast. The debt comes later.",
+  "hookText": "The intellectual debt of generative AI",
   "beats": [
     {
-      "say": "A Noema essay on the intellectual debt that follows generative AI.",
-      "visual": 1
+      "say": "In 1992, Ward Cunningham called rushed code technical debt. This essay argues generative AI creates a new kind: intellectual debt.",
+      "visual": 0
     },
     {
-      "say": "In 2019, the eminent internet law scholar Jonathan Zittrain extended the debt metaphor to the broader socio-cultural tendency to embrace practical effectiveness over understanding.",
-      "visual": 2
+      "say": "After ChatGPT launched in November 2022, large language models became part of almost any task requiring composition, and the debt piled up.",
+      "visual": 0
     },
     {
-      "say": "The findings show that developers, while expecting AI to reduce their working time by about 24%, actually took 19% longer to finish because of time spent reviewing and correcting AI-generated code.",
+      "say": "In one 2025 test, developers expected AI to cut their time by 24 percent, yet actually took 19 percent longer, fixing AI-generated code.",
       "visual": 0,
       "stat": "19%",
-      "statLabel": "longer"
+      "statLabel": "longer with AI help"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

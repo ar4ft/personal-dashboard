@@ -1,20 +1,21 @@
 {
-  "hook": "Flux 3.1 Image",
-  "hookText": "Flux 3.1 Image",
+  "hook": "The fastest frontier image model in the world.",
+  "hookText": "Flux 3.1: fastest frontier image model",
   "beats": [
     {
-      "say": "Black Forest Labs releases Flux 3.1, the latest version of its image generation model. FLUX 3.1 Image combines the fastest speed in the world with better quality than almost every other model.",
-      "visual": 1
+      "say": "Black Forest Labs has introduced Flux 3.1 Image, generating and editing images in three seconds, at quality ahead of Nano Banana 2.1.",
+      "visual": 0
     },
     {
-      "say": "Combined with FLUX 3.1 Image’s speed, reference fidelity and precise editing, you get specialized models for high-volume workflows that run on your own infrastructure.",
-      "visual": 2
+      "say": "It generates from one megapixel in three seconds to 16 megapixels in under 15 seconds, with support up to 4K.",
+      "visual": 2,
+      "stat": "3 seconds",
+      "statLabel": "to generate an image"
     },
     {
-      "say": "In third-party Elo rankings, it moves up 14 places from FLUX 3 Image and scores above Nano Banana 2.1.",
+      "say": "In third-party Elo rankings it climbed 14 places from Flux 3, scoring above Nano Banana 2.1, and it is available today.",
       "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

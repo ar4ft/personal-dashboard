@@ -1,20 +1,21 @@
 {
-  "hook": "AI-Generated Math Is Littered With Problems. Humans Are Trying",
-  "hookText": "AI-Generated Math Is Littered With Problems. Humans Are Trying",
+  "hook": "AI wrote 700 math papers. Much is wrong.",
+  "hookText": "AI math: 700 papers, many errors",
   "beats": [
     {
-      "say": "AI-generated math is littered with problems, and humans are trying to fix it, with AI.",
+      "say": "OpenAI released some 700 AI-generated math papers in October, with code files meant to help verify the math.",
+      "visual": 0
+    },
+    {
+      "say": "A lot of that code does not match the claims in the papers, and even the correct code is hard for humans to follow — across OpenAI, Axiom Math, and 29 other efforts.",
       "visual": 1
     },
     {
-      "say": "OpenAI unleashed a flood of AI-generated math in October when it released 700-odd papers. Frontier labs claimed to have solved hundreds of major math problems this year in a bid to showcase that their models have the logic and reasoning capabilities to write code.",
-      "visual": 2
-    },
-    {
-      "say": "A separate review of OpenAI’s October release by British mathematician Kevin Buzzard found 38 instances of this as well.",
-      "visual": 3
+      "say": "Researchers built HumanLean to fact-check AI math solutions and make them digestible, after one review found 38 such mismatches.",
+      "visual": 0,
+      "stat": "38",
+      "statLabel": "mismatches in one review"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

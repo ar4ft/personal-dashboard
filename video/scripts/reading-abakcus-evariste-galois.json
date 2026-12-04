@@ -1,20 +1,21 @@
 {
-  "hook": "Évariste Galois: The Night Before the Duel",
-  "hookText": "Évariste Galois: The Night Before the Duel",
+  "hook": "He died at twenty, after one last night.",
+  "hookText": "Galois: one last night at twenty",
   "beats": [
     {
-      "say": "Évariste Galois founded group theory and died in a duel at 20. 20 years and seven months: his whole life 3 memoirs sent to the Academy of Sciences.",
-      "visual": 1
+      "say": "Évariste Galois was twenty years and seven months old when he died in a duel, after writing letters through the night of 29 May 1832.",
+      "visual": 0
     },
     {
-      "say": "Abakcus retells his last night, his letters, and why the quintic has no formula.",
+      "say": "He had sent three memoirs to the Academy of Sciences — one shelved, one lost, one rejected — eleven years before anyone said he had been right.",
       "visual": 2
     },
     {
-      "say": "Sometime on the night of 29 May 1832, in Paris, a young man took a sheet of paper and began a letter to his closest friend.",
-      "visual": 3
+      "say": "His work founded group theory, and at its centre sits the number 60: the size of the group that defeats the quintic.",
+      "visual": 1,
+      "stat": "60",
+      "statLabel": "the group that defeats the quintic"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
