@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.883
+How Perplexity defended
+
+00:00:01.753 --> 00:00:03.003
+against an autonomous
+
+00:00:02.850 --> 00:00:03.875
+AI attacker
+
+00:00:04.398 --> 00:00:05.447
+An attacker used
+
+00:00:05.259 --> 00:00:06.178
+the Cairn agent
+
+00:00:05.990 --> 00:00:07.169
+harness to target
+
+00:00:06.981 --> 00:00:08.655
+Perplexity for AWS
+
+00:00:08.466 --> 00:00:09.244
+credentials
+
+00:00:09.410 --> 00:00:10.471
+rotating through more
+
+00:00:10.282 --> 00:00:11.402
+than 40 throwaway
+
+00:00:11.214 --> 00:00:12.487
+accounts and about
+
+00:00:12.311 --> 00:00:14.103
+290 proxies
+
+00:00:14.638 --> 00:00:15.687
+The attack failed
+
+00:00:15.499 --> 00:00:16.713
+because Perplexity's
+
+00:00:16.525 --> 00:00:18.069
+fetcher resolves hostnames
+
+00:00:17.881 --> 00:00:18.989
+on connect and
+
+00:00:18.801 --> 00:00:20.675
+blocks private destinations
+
+00:00:20.814 --> 00:00:21.946
+Perplexity found the
+
+00:00:21.758 --> 00:00:23.302
+attacker's server exposed
+
+00:00:23.114 --> 00:00:23.762
+online
+
+00:00:23.939 --> 00:00:25.047
+with its workspaces
+
+00:00:24.859 --> 00:00:25.908
+showing the agent
+
+00:00:25.720 --> 00:00:26.533
+had spun up
+
+00:00:26.369 --> 00:00:28.326
+276 of its
+
+00:00:28.138 --> 00:00:29.045
+own tasks
+
+00:00:29.582 --> 00:00:30.372
+At the same
+
+00:00:30.183 --> 00:00:30.820
+time
+
+00:00:30.879 --> 00:00:32.317
+trying SSRF with
+
+00:00:32.129 --> 00:00:33.862
+encoded metadata IPs
+
+00:00:33.674 --> 00:00:35.136
+and DNS rebinding
+
+00:00:35.325 --> 00:00:36.857
+guessing S3 object
+
+00:00:36.669 --> 00:00:37.282
+keys
+
+00:00:37.306 --> 00:00:39.369
+and sweeping 28,000
+
+00:00:39.205 --> 00:00:40.313
+API routes
+
+00:00:40.830 --> 00:00:41.844
+Full story on
+
+00:00:41.655 --> 00:00:42.551
+the dashboard

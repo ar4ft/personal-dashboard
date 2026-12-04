@@ -1,0 +1,20 @@
+{
+  "hook": "Announcing Rust 1.100.1",
+  "hookText": "Announcing Rust 1.100.1",
+  "beats": [
+    {
+      "say": "The Rust team announced Rust 1.100.1, a patch release of the language. Rust is a programming language that is empowering everyone to build reliable and efficient software.",
+      "visual": 1
+    },
+    {
+      "say": "What's in 1.100.1 Rust 1.100.1 fixes a regression where some types were not inferred as having Iterator impls.",
+      "visual": 2
+    },
+    {
+      "say": "Contributors to 1.100.1 Many people came together to create Rust 1.100.1. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup update stable.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

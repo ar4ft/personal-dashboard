@@ -2,6 +2,23 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-thisweekinrust-announcing-rust-1-100-1",
+      "feedId": "reading:thisweekinrust-announcing-rust-1-100-1",
+      "title": "Announcing Rust 1.100.1",
+      "source": "This Week in Rust",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@155ea2199c09161cca306bcbc6f6251b98352383/reading-thisweekinrust-announcing-rust-1-100-1.mp4",
+      "poster": "media/videos/reading-thisweekinrust-announcing-rust-1-100-1.jpg",
+      "captions": "media/videos/reading-thisweekinrust-announcing-rust-1-100-1.vtt",
+      "duration": 46.19,
+      "transcript": "Announcing Rust 1.100.1 The Rust team announced Rust 1.100.1, a patch release of the language. Rust is a programming language that is empowering everyone to build reliable and efficient software. What's in 1.100.1 Rust 1.100.1 fixes a regression where some types were not inferred as having Iterator impls. Contributors to 1.100.1 Many people came together to create Rust 1.100.1. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup update stable. Full story on the dashboard.",
+      "createdAt": "2026-12-04T14:56:37Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50736311",
       "feedId": "hn:50736311",
       "title": "Launching S3 Wormhole",
