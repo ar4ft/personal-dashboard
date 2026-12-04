@@ -60199,6 +60199,250 @@
       "url": "https://medium.com/@bhumibhuva18/swiftui-in-2026-what-still-needs-fixing-1c952272006c?source=rss------ios-5",
       "createdAt": "2026-12-04T11:01:53Z",
       "updatedAt": "2026-12-04T11:01:53Z"
+    },
+    {
+      "id": "tldr:thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+      "description": "SOCRadar found an exposed server holding 737,793 card numbers, including 184,965 with CVVs, mostly from Spain and the UK. Attackers used Strix and Cairn AI agents to probe 26 payment providers at about $3 per target, compromising eight organizations.",
+      "content": "SOCRadar found an exposed server containing 737,793 card numbers, including 184,965 with CVVs, mostly from Spain and the UK. Attackers used Strix and Cairn AI agents to probe 26 payment providers, costing about $3 per target. Eight organizations were compromised. The breaches were enabled by default signing keys, weak database passwords, exposed credentials, SQL injection, and unauthenticated payment callbacks.\n\n[Read the article](https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+      "createdAt": "2026-12-04T14:27:39Z",
+      "updatedAt": "2026-12-04T14:27:39Z"
+    },
+    {
+      "id": "tldr:251-advisories-in-wolfssl-the-tls-library-inside-billions-of-devices",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "251 Advisories in wolfSSL, the TLS Library Inside Billions of Devices",
+      "description": "ByteRay published 251 wolfSSL advisories, 6 Critical and 40 High, most only triggered by build options that are off by default but common on embedded devices. The worst findings include a pre-authentication heap overflow and a placeholder RNG seed that gave every device the same keys.",
+      "content": "ByteRay published 251 wolfSSL advisories, 6 Critical and 40 High, and nearly all of the serious ones only show up when an option that is off by default is enabled. Those options are common on embedded devices. The worst findings were a pre-authentication heap overflow of up to 512 bytes in the Diffie-Hellman handshake on builds using the alternative math libraries, a placeholder RNG seed that counted 0, 1, 2, and 3 and gave every device the same keys, and session tickets that let clients without a certificate pass mutual TLS checks. Defenders should audit which wolfSSL build options their products have enabled, check build logs for \"write a real random seed\" and rotate any keys made on affected devices, and use separate ticket keys for endpoints with different client-certificate rules until patches arrive.\n\n[Read the article](https://blog.byteray.co.uk/blog/wolfssl-251-advisories-review.html)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.byteray.co.uk/blog/wolfssl-251-advisories-review.html",
+      "createdAt": "2026-12-04T14:27:39Z",
+      "updatedAt": "2026-12-04T14:27:39Z"
+    },
+    {
+      "id": "tldr:how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How Perplexity defended against an autonomous AI attacker",
+      "description": "An attacker used the Cairn agent harness to target Perplexity for AWS credentials, rotating through more than 40 throwaway accounts and about 290 proxies. The attack failed because Perplexity's fetcher resolves hostnames on connect and blocks private destinations.",
+      "content": "An attacker used Cairn, an open-source agent harness, to target Perplexity for AWS credentials that could call frontier models on Bedrock, rotating through more than 40 throwaway accounts and about 290 proxies. At the same time, trying SSRF with encoded metadata IPs and DNS rebinding, guessing S3 object keys, and sweeping 28,000 API routes. Perplexity found the attacker's server exposed online, with its workspaces showing the agent had spun up 276 of its own tasks and broken into two other companies through leaked git history and an exposed demo API. However, these details come from the agent's own notes, which could overstate how far it got. None of it worked against Perplexity, because its fetcher resolves each hostname when it connects and blocks private and link-local destinations, and defenders can stop the same techniques with the same check, plus correlating throwaway signups by shared IPs, email domains, and callback hosts.\n\n[Read the article](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "createdAt": "2026-12-04T14:27:39Z",
+      "updatedAt": "2026-12-04T14:27:39Z"
+    },
+    {
+      "id": "tldr:solana-ethereum-and-others-advance-post-quantum-roadmaps",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Solana, Ethereum, and others advance post-quantum roadmaps",
+      "description": "After a joint NSA, CISA and ONCD statement urging faster post-quantum migration, Solana, Ethereum, StarkWare, BNB Chain, Avalanche, Zcash and Polygon all advanced post-quantum plans. Solana targets Q1 2027 for post-quantum mainnet security.",
+      "content": "A joint NSA, CISA, and ONCD statement urging faster post-quantum migration and Cloudflare CEO Matthew Prince's warning sent bitcoin below $51,000, though officials said there is no immediate, widespread threat. Ethereum Foundation researcher Justin Drake guessed that frontier AI may have found a better classical attack on elliptic-curve cryptography, and urged custodians to rotate addresses and migrate within 8 to 12 weeks. Solana targets Q1 2027 for post-quantum mainnet security, StarkWare proposed a quantum-resistant Layer 1 to replace Ethereum as Starknet's settlement layer by Q1 2027, and BNB Chain proposed a four-phase plan with testnet tools in four to eight weeks. Avalanche, Zcash, and Polygon also outlined or began testing post-quantum signatures.\n\n[Read the article](https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "createdAt": "2026-12-04T13:11:14Z",
+      "updatedAt": "2026-12-04T13:11:14Z"
+    },
+    {
+      "id": "tldr:coinbase-calls-a-code-red-to-accelerate-post-quantum-protections",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Coinbase calls a Code Red to accelerate post-quantum protections",
+      "description": "Coinbase CEO Brian Armstrong sent staff an internal 'Code Red' note urging faster moves to post-quantum cryptography after the NSA advisory.",
+      "content": "Brian Armstrong posted an internal note to Coinbase staff after the NSA advisory urging faster moves to post-quantum cryptography.\n\n[Read the article](https://threadreaderapp.com/thread/2128548577576104301.html)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://threadreaderapp.com/thread/2128548577576104301.html",
+      "createdAt": "2026-12-04T13:11:14Z",
+      "updatedAt": "2026-12-04T13:11:14Z"
+    },
+    {
+      "id": "tldr:how-note-inc-boosted-modern-web-guideline-adherence-from-61-to-94-using-modern-web-guidance",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How note inc. Boosted Modern Web Guideline Adherence from 61% to 94% Using Modern Web Guidance",
+      "description": "note inc.'s coding agents kept writing custom JavaScript instead of using the in-house component library. In a 180-run test, Modern Web Guidance raised one agent's adherence from about 61% to 94%.",
+      "content": "note inc.'s coding agents kept writing custom JavaScript for UI patterns and skipped the in-house component library. In a 180-run test, Modern Web Guidance raised one agent's adherence from about 61% to 94%, and AGENTS.md now ranks in-house components above native browser features.\n\n[Read the article](https://developer.chrome.com/blog/mwg-with-internal-component)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://developer.chrome.com/blog/mwg-with-internal-component",
+      "createdAt": "2026-12-04T12:49:52Z",
+      "updatedAt": "2026-12-04T12:49:52Z"
+    },
+    {
+      "id": "tldr:introducing-tanstack-oracles",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Introducing TanStack Oracles",
+      "description": "TanStack Oracles lets developers define how software should behave and has coding agents test real implementations against it. Its author says it found bugs in every one of the 100+ repositories he tried, including popular npm packages.",
+      "content": "TanStack Oracles lets developers define how software should behave and has coding agents test real implementations against it. Its author says it found bugs in every one of the 100+ repositories he tried, including popular npm packages.\n\n[Read the article](https://tanstack.com/blog/introducing-tanstack-oracles)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
+      "createdAt": "2026-12-04T12:49:52Z",
+      "updatedAt": "2026-12-04T12:49:52Z"
+    },
+    {
+      "id": "tldr:announcing-arktype-3-0",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Announcing ArkType 3.0",
+      "description": "ArkType 3.0 can precompile each schema into a standalone validator without changing your definitions. In the project's benchmark it beat Zod 4 in all 32 scenarios by a median of 15x.",
+      "content": "ArkType 3.0 can precompile each schema into a standalone validator without changing your definitions. In the project's benchmark, it beat Zod 4 in all 32 scenarios by a median of 15x, and an agent skill handles Zod migrations.\n\n[Read the article](https://arktype.io/docs/blog/3.0)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "createdAt": "2026-12-04T12:49:52Z",
+      "updatedAt": "2026-12-04T12:49:52Z"
+    },
+    {
+      "id": "tldr:announcing-docker-vmm-ga",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Announcing Docker VMM GA",
+      "description": "Docker VMM, a new virtualization layer under Docker Desktop, is now generally available. It offers up to 7x faster codebase searches on Windows and automatically reclaims memory when containers finish.",
+      "content": "Docker VMM, a new virtualization layer under Docker Desktop, is now generally available. It offers up to 7x faster codebase searches on Windows and automatically reclaims memory when containers finish. Docker VMM will gradually become the default for new installations on macOS, Windows, and Linux.\n\n[Read the article](https://www.docker.com/blog/announcing-docker-vmm-ga/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+      "createdAt": "2026-12-04T12:43:54Z",
+      "updatedAt": "2026-12-04T12:43:54Z"
+    },
+    {
+      "id": "tldr:announcing-gke-self-service-scaling-to-5-000-nodes-in-five-minutes-or-less",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+      "description": "GKE clusters can now scale to 5,000 nodes in under five minutes through self-service, without requiring a support ticket.",
+      "content": "GKE clusters can now scale to 5,000 nodes in under five minutes without requiring a support ticket.\n\n[Read the article](https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+      "createdAt": "2026-12-04T12:43:54Z",
+      "updatedAt": "2026-12-04T12:43:54Z"
+    },
+    {
+      "id": "tldr:no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "No, not RSA-2048: The small-order Ed25519 bug that made Sigstore certificates last forever",
+      "description": "Chainguard found a bug in Sigstore that let attackers forge valid signatures indefinitely using a single stolen OIDC token, by accepting the Ed25519 identity point as a public key. Fixes shipped across Go, Rust and Python on November 22.",
+      "content": "Chainguard discovered a cryptographic bug in Sigstore that let attackers forge valid signatures indefinitely using a single stolen OIDC token. Sigstore incorrectly accepted the identity point of the Ed25519 curve as a public key, allowing a fixed signature to verify any message even after the short-lived certificate expired. Maintainers shipped fixes across Go, Rust, and Python on November 22 following the report.\n\n[Read the article](https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever",
+      "createdAt": "2026-12-04T12:43:54Z",
+      "updatedAt": "2026-12-04T12:43:54Z"
+    },
+    {
+      "id": "tldr:meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation' Built Around Muse",
+      "description": "Meta is considering a smartphone-like device and other previously shelved products as part of a hardware 'constellation' built around its Muse AI agent. The lineup could include smartwatches, dedicated home devices and handhelds.",
+      "content": "Muse's success has opened the door to the possibility of a broader range of offerings from Meta. The company is considering a smartphone-like device and other previously developed but never released products. Rather than building a hardware ecosystem around a single flagship product, Meta envisions a constellation of devices with its AI agent at the core. Possible device categories include smartwatches, dedicated home devices, and handheld devices.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM2Mjc0MCwiZXhwIjoxNzk2OTY3NTQwLCJhcnRpY2xlSWQiOiJUUEdFWUJLSVAzSVkwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.M-u8MQy8obKM18We-E21fGReVVa40Wk629Pn5GXBxWg)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM2Mjc0MCwiZXhwIjoxNzk2OTY3NTQwLCJhcnRpY2xlSWQiOiJUUEdFWUJLSVAzSVkwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.M-u8MQy8obKM18We-E21fGReVVa40Wk629Pn5GXBxWg",
+      "createdAt": "2026-12-04T12:04:48Z",
+      "updatedAt": "2026-12-04T12:04:48Z"
+    },
+    {
+      "id": "tldr:gemini-4-live-and-gemini-4-live-translate",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Gemini 4 Live and Gemini 4 Live Translate",
+      "description": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+      "content": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live.\n\n[Read the article](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "createdAt": "2026-12-03T15:14:24Z",
+      "updatedAt": "2026-12-03T15:14:24Z"
+    },
+    {
+      "id": "tldr:jeff-dean-s-new-startup-discovery-loop-raises-whopping-1-2b-seed",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+      "description": "Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. It plans to use AI to run research experiments, and has already built its own version control, file system, cluster scheduler and coding harness.",
+      "content": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness organized around collaboration. Building its own in-house tools gives the startup more control over the experiments it can run and allows it to automatically improve its systems based on the resulting observations.\n\n[Read the article](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "createdAt": "2026-12-03T15:14:24Z",
+      "updatedAt": "2026-12-03T15:14:24Z"
+    },
+    {
+      "id": "reading:thisweekinrust-announcing-rust-1-100-1",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Announcing Rust 1.100.1",
+      "description": "The Rust team announced Rust 1.100.1, a patch release of the language.",
+      "content": "The Rust team announced Rust 1.100.1, a patch release of the language.\n\n[Read the article](https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "createdAt": "2026-12-04T02:48:02Z",
+      "updatedAt": "2026-12-04T02:48:02Z"
     }
   ]
 }
