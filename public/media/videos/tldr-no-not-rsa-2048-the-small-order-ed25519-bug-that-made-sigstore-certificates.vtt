@@ -1,109 +1,91 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:01.010
-No
+00:00:00.350 --> 00:00:01.682
+One stolen token
 
-00:00:01.081 --> 00:00:03.003
-not RSA-2048
+00:00:01.494 --> 00:00:02.956
+could forge signatures
 
-00:00:03.192 --> 00:00:05.727
-The small-order Ed25519
-
-00:00:05.539 --> 00:00:06.092
-bug
-
-00:00:06.630 --> 00:00:07.868
-Fixes shipped across
-
-00:00:07.680 --> 00:00:08.139
-Go
-
-00:00:08.352 --> 00:00:09.743
-Rust and Python
-
-00:00:09.555 --> 00:00:11.158
-on November 22
-
-00:00:11.297 --> 00:00:12.806
-Sigstore has become
-
-00:00:12.618 --> 00:00:13.690
-the standard open
-
-00:00:13.502 --> 00:00:14.799
-source ecosystem for
-
-00:00:14.611 --> 00:00:16.072
-keyless software signing
-
-00:00:16.250 --> 00:00:17.653
-replacing long-lived
-
-00:00:17.464 --> 00:00:18.478
-signing keys with
-
-00:00:18.290 --> 00:00:19.834
-short-lived X .
-
-00:00:19.646 --> 00:00:21.238
-509 certificates
-
-00:00:21.262 --> 00:00:22.535
-that last roughly
-
-00:00:22.358 --> 00:00:23.278
-10 minutes
-
-00:00:23.806 --> 00:00:25.067
-Chainguard discovered
-
-00:00:24.891 --> 00:00:26.117
-a cryptographic bug
-
-00:00:25.929 --> 00:00:27.072
-in Sigstore that
-
-00:00:26.884 --> 00:00:28.228
-let attackers forge
-
-00:00:28.040 --> 00:00:29.820
-valid signatures indefinitely
-
-00:00:29.631 --> 00:00:30.633
-using a single
-
-00:00:30.445 --> 00:00:32.072
-stolen OIDC token
-
-00:00:32.606 --> 00:00:33.490
-When you combine
-
-00:00:33.302 --> 00:00:34.256
-that behavior with
-
-00:00:34.068 --> 00:00:35.448
-how Sigstore handles
-
-00:00:35.271 --> 00:00:37.782
-RFC 3161 timestamps
-
-00:00:37.995 --> 00:00:39.221
-a single expired
-
-00:00:39.033 --> 00:00:40.377
-10-minute certificate
-
-00:00:40.354 --> 00:00:41.356
-can keep signing
-
-00:00:41.167 --> 00:00:42.370
-brand-new artifacts
-
-00:00:42.181 --> 00:00:42.924
+00:00:02.767 --> 00:00:03.498
 forever
 
-00:00:43.446 --> 00:00:44.460
+00:00:04.038 --> 00:00:05.299
+Chainguard discovered
+
+00:00:05.123 --> 00:00:06.349
+a cryptographic bug
+
+00:00:06.161 --> 00:00:07.304
+in Sigstore that
+
+00:00:07.116 --> 00:00:08.460
+let attackers forge
+
+00:00:08.271 --> 00:00:10.052
+valid signatures indefinitely
+
+00:00:09.863 --> 00:00:10.865
+using a single
+
+00:00:10.677 --> 00:00:12.304
+stolen OIDC token
+
+00:00:12.838 --> 00:00:14.335
+Sigstore incorrectly
+
+00:00:14.147 --> 00:00:15.396
+accepted the identity
+
+00:00:15.208 --> 00:00:15.892
+point of the
+
+00:00:15.727 --> 00:00:18.109
+Ed25519 curve as
+
+00:00:17.921 --> 00:00:18.863
+a public key
+
+00:00:19.064 --> 00:00:19.830
+so a fixed
+
+00:00:19.642 --> 00:00:21.033
+signature could verify
+
+00:00:20.904 --> 00:00:22.201
+any message even
+
+00:00:22.013 --> 00:00:23.191
+after the short-lived
+
+00:00:23.003 --> 00:00:24.371
+certificate expired
+
+00:00:24.902 --> 00:00:26.010
+Maintainers shipped
+
+00:00:25.822 --> 00:00:27.307
+coordinated fixes across
+
+00:00:27.119 --> 00:00:27.567
+Go
+
+00:00:27.838 --> 00:00:29.300
+Rust and Python
+
+00:00:29.112 --> 00:00:30.609
+on November twenty-second
+
+00:00:30.810 --> 00:00:31.635
+the same day
+
+00:00:31.447 --> 00:00:32.331
+the finding was
+
+00:00:32.143 --> 00:00:32.885
+reported
+
+00:00:33.414 --> 00:00:34.428
 Full story on
 
-00:00:44.271 --> 00:00:45.167
+00:00:34.239 --> 00:00:35.135
 the dashboard
