@@ -1,0 +1,20 @@
+{
+  "hook": "Yes, P-256 is probably cooked",
+  "hookText": "Yes, P-256 is probably cooked",
+  "beats": [
+    {
+      "say": "A look at the P-256 elliptic curve and why its long-term security may be shakier than usually assumed.",
+      "visual": 1
+    },
+    {
+      "say": "Reading between the lines, the consensus is that P-256 probably offers significantly less than the 128 bits of security we’ve counted on.",
+      "visual": 2
+    },
+    {
+      "say": "Instead, AI showed up and marked 2^128 down to 2^64. On November 30, 2026, Stephanie Palazzolo and Amir Efrati published this gem in The Information.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

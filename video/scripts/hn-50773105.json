@@ -1,0 +1,20 @@
+{
+  "hook": "OpenAI mcpfs: MCP Filesystem Tools",
+  "hookText": "OpenAI mcpfs: MCP Filesystem Tools",
+  "beats": [
+    {
+      "say": "OpenAI releases mcpfs, filesystem tools for the Model Context Protocol. To try mcpfs on a FUSE-capable host, run the single-server demo.",
+      "visual": 1
+    },
+    {
+      "say": "Expose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs.",
+      "visual": 2
+    },
+    {
+      "say": "Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input. mcpfs is a developer demo and is not production ready.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

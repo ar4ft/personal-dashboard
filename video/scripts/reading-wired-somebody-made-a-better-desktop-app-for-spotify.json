@@ -1,0 +1,22 @@
+{
+  "hook": "Somebody Made a Better Desktop App for Spotify",
+  "hookText": "Somebody Made a Better Desktop App for Spotify",
+  "beats": [
+    {
+      "say": "Spotifast is a free, unofficial desktop app for Spotify that aims to be leaner than the official, bloated client.",
+      "visual": 1
+    },
+    {
+      "say": "In my testing, on macOS, Spotify used 1,056 MB while idling, and Spotifast used just 404 MB while actively playing music.",
+      "visual": 2,
+      "stat": "1,056 MB",
+      "statLabel": "while idling"
+    },
+    {
+      "say": "You'll need a Spotify Premium subscription to use this application, and there's no support for audiobooks. Spotify offers a mini player of sorts, but this one fully recreates the look and feel of the classic 1990s music player.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
