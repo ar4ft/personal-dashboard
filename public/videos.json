@@ -2,6 +2,249 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50771319",
+      "feedId": "hn:50771319",
+      "title": "California to require businesses to provide customers with human support",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0bc88e823f3b4a7ad5887ea3f55c512fb0c084e5/hn-50771319.mp4",
+      "poster": "media/videos/hn-50771319.jpg",
+      "captions": "media/videos/hn-50771319.vtt",
+      "duration": 31.0,
+      "transcript": "California wants a human on the other end. California is set to require businesses to give customers access to human support, instead of leaving them to automated systems alone. The bill targets the dead ends of automated help, where customers chase chatbots and phone menus with no way to reach a person. Supporters say a real person should always be reachable when a company takes your money, and the rule would set a new bar for customer service. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:49:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-36fc68fb-4170-4901-a3bd-0bdb3a97143a",
+      "feedId": "reading:ft-36fc68fb-4170-4901-a3bd-0bdb3a97143a",
+      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@587475ea14f4eff651c3ff0b45899d69084e6aab/reading-ft-36fc68fb-4170-4901-a3bd-0bdb3a97143a.mp4",
+      "poster": "media/videos/reading-ft-36fc68fb-4170-4901-a3bd-0bdb3a97143a.jpg",
+      "captions": "media/videos/reading-ft-36fc68fb-4170-4901-a3bd-0bdb3a97143a.vtt",
+      "duration": 36.35,
+      "transcript": "Britain's spy chief warns of AI-powered cognitive warfare. MI6 head Blaise Metreweli says Russia is dramatically increasing its spending on disinformation, aiming to sow fear and division in the West. She warns that advances in AI will let Moscow manipulate public opinion more effectively, calling the fakes dangerous and vowing to call them out. Metreweli put Russia's losses at over 1.6 million casualties, with at least 600,000 killed, while its forces took just 0.3 percent of Ukraine this year. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:49:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-somebody-made-a-better-desktop-app-for-spotify",
+      "feedId": "reading:wired-somebody-made-a-better-desktop-app-for-spotify",
+      "title": "Somebody Made a Better Desktop App for Spotify",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@015cb004fc18842c9ed1f7cb79cd5b8aedf74f87/reading-wired-somebody-made-a-better-desktop-app-for-spotify.mp4",
+      "poster": "media/videos/reading-wired-somebody-made-a-better-desktop-app-for-spotify.jpg",
+      "captions": "media/videos/reading-wired-somebody-made-a-better-desktop-app-for-spotify.vtt",
+      "duration": 35.97,
+      "transcript": "A leaner Spotify app, straight from the nineties. Spotifast is a free, unofficial desktop app for Spotify, built for people tired of the official client's clutter, videos and audiobook pushes. The official app takes 430 megabytes on disk before any music, while Spotifast takes just 62, and uses far less memory while playing. It even recreates the look of a classic 1990s music player, with a button that launches MilkDrop, the visualizer from the early 2000s. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:49:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50772977",
+      "feedId": "hn:50772977",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a1eb1c784681ed7bd73ef21c23f27b2bc9425e60/hn-50772977.mp4",
+      "poster": "media/videos/hn-50772977.jpg",
+      "captions": "media/videos/hn-50772977.vtt",
+      "duration": 32.68,
+      "transcript": "OpenSSH is changing its default key. OpenSSH is switching the default key type it generates to ECDSA with the NIST P-384 curve. Newly generated keys will use the stronger P-384 curve by default, while existing keys keep working exactly as before, with nothing to change. The change is already in the upstream project, so the new default will reach users as Linux distributions and other systems pick up the next OpenSSH release. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:48:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50773105",
+      "feedId": "hn:50773105",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://github.com/openai/mcpfs",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@33357ff704576105362dc3b1808279590ea9fc05/hn-50773105.mp4",
+      "poster": "media/videos/hn-50773105.jpg",
+      "captions": "media/videos/hn-50773105.vtt",
+      "duration": 31.72,
+      "transcript": "Your MCP servers, as a filesystem. OpenAI's mcpfs exposes one or more MCP servers as a read-only filesystem, so you can open resource and skill files with normal Unix tools. Mount it locally with Linux FUSE, or serve it to a Linux guest over vhost-user virtio-fs, whichever fits your setup. Each mounted tool runs as a shell command with named options or JSON input, so scripts and agents can call tools like files. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:48:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50773224",
+      "feedId": "hn:50773224",
+      "title": "Why not rewrite ESLint in Rust?",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a0f64f869a06c9dd1b147e979c2261dd7ce75508/hn-50773224.mp4",
+      "poster": "media/videos/hn-50773224.jpg",
+      "captions": "media/videos/hn-50773224.vtt",
+      "duration": 27.4,
+      "transcript": "Should ESLint be rewritten in Rust? The ESLint team is discussing whether to rewrite the linter in Rust, a move that could make it far faster for large projects. A rewrite would be a huge undertaking for a tool that millions of JavaScript projects rely on every single day. The discussion weighs that speed against the cost of rebuilding, and what it would mean for the plugins and rules developers depend on. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:47:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50773827",
+      "feedId": "hn:50773827",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://rlvrbook.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c431cd4539a07180dcf4645f7487da3d2f38763/hn-50773827.mp4",
+      "poster": "media/videos/hn-50773827.jpg",
+      "captions": "media/videos/hn-50773827.vtt",
+      "duration": 34.29,
+      "transcript": "A free book on training AI with verifiable rewards. Reinforcement learning from verifiable rewards is a free eBook that teaches how checkable, verifiable signals can train language models. New to the topic, start with chapters one, two and seven. If you build training systems, head for chapters four, five and ten. Frontier researchers get chapters nine to eleven, including an end-to-end training walkthrough with the OLMo 3 Think model, expanded in May 2026. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:47:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50774578",
+      "feedId": "hn:50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://mistral.ai/products/vibe/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ab69fb592456e6dd927aeaeea650a52fb34b3337/hn-50774578.mp4",
+      "poster": "media/videos/hn-50774578.jpg",
+      "captions": "media/videos/hn-50774578.vtt",
+      "duration": 30.69,
+      "transcript": "A coding agent built for giant codebases. Mistral has introduced Vibe, a coding agent built for large, chonky codebases, the kind of sprawling projects that can overwhelm smaller tools. It aims to stay useful as a project grows, keeping track of far more code at once instead of losing the thread. The launch adds another contender to the crowded coding-agent field, where handling real, messy repositories is the test that matters. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:46:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-always-wanted-a-system-wide-equalizer-on-my-iphone-so-i-built-o",
+      "feedId": "reading:medium-i-always-wanted-a-system-wide-equalizer-on-my-iphone-so-i-built-one-9b2cce162ef1",
+      "title": "I Always Wanted a System-Wide Equalizer on My iPhone. So I Built One.",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@sarangaudio/i-always-wanted-a-system-wide-equalizer-on-my-iphone-so-i-built-one-9b2cce162ef1?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bec3c52c8e7b2becbdba84d4d1a0c853a3dc8de0/reading-medium-i-always-wanted-a-system-wide-equalizer-on-my-iphone-so-i-built-o.mp4",
+      "poster": "media/videos/reading-medium-i-always-wanted-a-system-wide-equalizer-on-my-iphone-so-i-built-o.jpg",
+      "captions": "media/videos/reading-medium-i-always-wanted-a-system-wide-equalizer-on-my-iphone-so-i-built-o.vtt",
+      "duration": 35.3,
+      "transcript": "A system-wide equalizer for your iPhone. A developer built RippleFX, a system-wide equalizer for iPhone and iPad, after years of wanting bass boost and custom tuning across every music app. It offers eight-band and sixteen-band graphic equalizers, bass boost, reverb, and AutoEQ with over five thousand headphone-specific profiles. Pick RippleFX as the AirPlay output in Apple Music or Spotify, and it works across streaming apps, with a seven-day free trial. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:46:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50775641",
+      "feedId": "hn:50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@378e5f9c41afb8ee835bd1207c94ef77a90871d4/hn-50775641.mp4",
+      "poster": "media/videos/hn-50775641.jpg",
+      "captions": "media/videos/hn-50775641.vtt",
+      "duration": 37.24,
+      "transcript": "Two rival AI labs found cracks in the internet's cryptography. While testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses sit in the underlying mathematics and have always existed, but the labs say they are not an immediate threat and do not affect the new post-quantum standards. Both labs reported the flaws to the US government and are pulling their own migration forward, aiming to finish moving their critical systems in the first half of 2027. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:45:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50775795",
+      "feedId": "hn:50775795",
+      "title": "Yes, P-256 is probably cooked",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@433ec8944b9fc08f5795708b7dc806342d8c57cb/hn-50775795.mp4",
+      "poster": "media/videos/hn-50775795.jpg",
+      "captions": "media/videos/hn-50775795.vtt",
+      "duration": 35.47,
+      "transcript": "P-256, the internet's favourite curve, is probably cooked. P-256 secures much of the web, but the consensus now is that it probably offers significantly less than the 128 bits of security we have counted on. Recent AI advances marked the work of breaking it down from two to the 128 down to two to the 64, a huge cut in the effort needed. A small break might only cut the work to two to the 98, but the post argues the curve's safety margin is thinner than anyone assumed. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:45:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50778105",
+      "feedId": "hn:50778105",
+      "title": "RSS Still Works",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://toolbox.rss.here.now/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@11ba8ee5f14d800028d2740508042fbb6386540c/hn-50778105.mp4",
+      "poster": "media/videos/hn-50778105.jpg",
+      "captions": "media/videos/hn-50778105.vtt",
+      "duration": 31.05,
+      "transcript": "RSS still works, and it's thriving. RSS still works, and a new roundup of the RSS universe shows the format is alive, with readers for the browser, the phone and the server. The list covers free readers, hosted services that sync everywhere, and self-hosted options you can run yourself. It even includes new entries from the December 2026 update, like a multi-user reader with rule engines, webhooks and phone alerts. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:44:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17",
+      "feedId": "reading:medium-qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17",
+      "title": "Qwen4–35B-A3B vs Qwen 3.8 27B: Should You Switch?",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://pub.towardsai.net/qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@14bc5d95e342af4018748583eba2eef76c8a1e45/reading-medium-qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17.mp4",
+      "poster": "media/videos/reading-medium-qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17.jpg",
+      "captions": "media/videos/reading-medium-qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17.vtt",
+      "duration": 33.23,
+      "transcript": "Qwen's new model writes three times faster. Qwen4-35B-A3B writes about three times as fast as the 27B, and Qwen says it codes better, but the download is twice the size. A long answer that kept you waiting half a minute on the 27B comes back in about ten seconds on the same Mac. The catch is coding proof: the 27B scored level with Opus 4.8 on a test inside Claude Code, and Qwen4 has not been through that test yet. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:44:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-8-python-libraries-for-charts-that-look-professional-621c474399c1",
+      "feedId": "reading:medium-8-python-libraries-for-charts-that-look-professional-621c474399c1",
+      "title": "8 Python Libraries for Charts That Look Professional",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.stackademic.com/8-python-libraries-for-charts-that-look-professional-621c474399c1?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c085fa541a1143f53a62564810a1c6dccb27d27/reading-medium-8-python-libraries-for-charts-that-look-professional-621c474399c1.mp4",
+      "poster": "media/videos/reading-medium-8-python-libraries-for-charts-that-look-professional-621c474399c1.jpg",
+      "captions": "media/videos/reading-medium-8-python-libraries-for-charts-that-look-professional-621c474399c1.vtt",
+      "duration": 31.03,
+      "transcript": "Eight Python libraries for charts that look professional. The piece walks through eight Python libraries, from Matplotlib and seaborn to Plotly and Altair, that make charts worth sharing. Two choices do most of the work: spend colour on the one series the reader should follow, and label lines directly instead of using a legend box. It also covers adjustText for labels that never collide, and SciencePlots for figures ready for a paper. Full story on the dashboard.",
+      "createdAt": "2026-12-05T23:44:03Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50764457",
       "feedId": "hn:50764457",
       "title": "Open Source Volumetric Capture",
