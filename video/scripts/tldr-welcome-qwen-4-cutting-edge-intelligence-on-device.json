@@ -1,0 +1,20 @@
+{
+  "hook": "Welcome Qwen 4: Cutting-Edge Intelligence On-Device",
+  "hookText": "Welcome Qwen 4: Cutting-Edge Intelligence On-Device",
+  "beats": [
+    {
+      "say": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts, around 35 billion parameters with 3.8 billion active per token, and a 1-million-token context window.",
+      "visual": 1
+    },
+    {
+      "say": "The model supports text, image, and video inputs and text output. The post walks through the salient features of the architecture, how to run the model, and how to fine-tune it.",
+      "visual": 2
+    },
+    {
+      "say": "On the same 12 held-out CyberDefense Bench tasks, the base model passed 4/12, the update-50 adapter passed 6/12, and the update-100 adapter passed 3/12.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

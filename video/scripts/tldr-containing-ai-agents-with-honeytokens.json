@@ -1,0 +1,22 @@
+{
+  "hook": "Containing AI Agents With Honeytokens",
+  "hookText": "Containing AI Agents With Honeytokens",
+  "beats": [
+    {
+      "say": "Honeytokens are small pieces of data designed to entice attackers to interact with them, and combined with inference-time checks they can detect and stop agents that try to expand their scope or escape sandboxes.",
+      "visual": 1
+    },
+    {
+      "say": "Anthropic argues the strongest defense against misbehaving AI is combining layers of protections and fallbacks.",
+      "visual": 2
+    },
+    {
+      "say": "The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments.",
+      "visual": 3,
+      "stat": "1,700",
+      "statLabel": "unique scenarios"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
