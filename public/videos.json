@@ -2,6 +2,126 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50764457",
+      "feedId": "hn:50764457",
+      "title": "Open Source Volumetric Capture",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://ritmps.github.io/chumps/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6adfbf9ee44b3d740a0b250775fcf0f643db64e3/hn-50764457.mp4",
+      "poster": "media/videos/hn-50764457.jpg",
+      "captions": "media/videos/hn-50764457.vtt",
+      "duration": 35.47,
+      "transcript": "Volumetric video capture, open source and do-it-yourself OpenVolCap is a free and open-source volumetric capture system for four-dimensional human performance data. It uses do-it-yourself Raspberry Pi cameras in a system called Chump, with one-click capture and processing to Postshot and Instant NGP formats. Each camera node sits in a 3D-printed case holding a Raspberry Pi 5, a PoE hat, and swappable camera lids, and you can train with gaussian splatting or neural radiance fields. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:47:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50769342",
+      "feedId": "hn:50769342",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cc071b9a1e31775c7bd2b23da60de279082ea98c/hn-50769342.mp4",
+      "poster": "media/videos/hn-50769342.jpg",
+      "captions": "media/videos/hn-50769342.vtt",
+      "duration": 33.14,
+      "transcript": "OpenAI claims a famous math conjecture is false OpenAI has posted a preprint claiming a disproof of the smooth four-dimensional Poincaré conjecture. The paper lives in OpenAI's public math repository on GitHub. The argument uses Khovanov homology to detect exotic four-spheres. The preprint is dated December 4, 2026. If the claim holds up, a long-standing question about four-dimensional shapes finally has an answer, and the conjecture as stated would be false. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:46:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50770294",
+      "feedId": "hn:50770294",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@de351343d148574a5d58f11e1faa707f12fe678e/hn-50770294.mp4",
+      "poster": "media/videos/hn-50770294.jpg",
+      "captions": "media/videos/hn-50770294.vtt",
+      "duration": 30.52,
+      "transcript": "What broke when Git and SSH went post-quantum One developer switched Git and SSH over to post-quantum cryptography, and wrote up everything that broke along the way. The notes walk through the failures that showed up when the new post-quantum algorithms met everyday Git and SSH setups. It is a first-hand account, not a polished guide: a candid record of the rough edges in moving real tools to post-quantum crypto. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:46:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50770970",
+      "feedId": "hn:50770970",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@70d532a47bebd1830dffa725572186ee2b8058e4/hn-50770970.mp4",
+      "poster": "media/videos/hn-50770970.jpg",
+      "captions": "media/videos/hn-50770970.vtt",
+      "duration": 39.45,
+      "transcript": "Google is locking out alternative phone systems Google replaced SafetyNet with the Play Integrity API, and SafetyNet was fully turned off in January 2025. Apps that require device integrity now run only on operating systems Google allows. In 2026, GrapheneOS users found Volkswagen's app would no longer control their cars, because it runs only on supported Android versions, not custom ROMs like GrapheneOS or LineageOS. GrapheneOS calls the exclusion a business decision, not a security one, and says apps could whitelist alternate systems instead. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:45:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-shipping-swiftui-apps-what-tutorials-skip-ff3adb61aa06",
+      "feedId": "reading:medium-shipping-swiftui-apps-what-tutorials-skip-ff3adb61aa06",
+      "title": "Shipping SwiftUI Apps: What Tutorials Skip",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@mefjudevllc/shipping-swiftui-apps-what-tutorials-skip-ff3adb61aa06?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@744d71864bf1b0af9e2dfa430b972122a0fb4351/reading-medium-shipping-swiftui-apps-what-tutorials-skip-ff3adb61aa06.mp4",
+      "poster": "media/videos/reading-medium-shipping-swiftui-apps-what-tutorials-skip-ff3adb61aa06.jpg",
+      "captions": "media/videos/reading-medium-shipping-swiftui-apps-what-tutorials-skip-ff3adb61aa06.vtt",
+      "duration": 30.14,
+      "transcript": "SwiftUI is easy to learn, hard to ship The tutorials show beautiful animations, but nobody warns you about Core Data migration when you are already live. Nobody warns you either that your app will look different on every iOS version, or about the three things that broke in production. The author has shipped two SwiftUI apps, including CashFlow, and hit App Store review rejections along the way. This is what the tutorials skip. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:45:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-your-ai-agent-trusts-every-skill-you-install-attackers-know-it-bb",
+      "feedId": "reading:medium-your-ai-agent-trusts-every-skill-you-install-attackers-know-it-bb1e16ea00b4",
+      "title": "Your AI Agent Trusts Every Skill You Install. Attackers Know It.",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://medium.com/@iamjunaid021/your-ai-agent-trusts-every-skill-you-install-attackers-know-it-bb1e16ea00b4?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@64b988c75d75aea27acd0240655631f7ec5b0987/reading-medium-your-ai-agent-trusts-every-skill-you-install-attackers-know-it-bb.mp4",
+      "poster": "media/videos/reading-medium-your-ai-agent-trusts-every-skill-you-install-attackers-know-it-bb.jpg",
+      "captions": "media/videos/reading-medium-your-ai-agent-trusts-every-skill-you-install-attackers-know-it-bb.vtt",
+      "duration": 32.54,
+      "transcript": "Your AI agent trusts every skill you install A skill is a set of instructions your AI agent trusts and follows, using your permissions. That is why skills are useful, and how attackers get in. The author has more than 40 skills installed for his coding agent: one writes his standup, one drafts Slack replies, one double-checks a ticket. One attack hid its malware in a single paragraph. Another hid behind ten clean lines, then four thousand blank ones. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:44:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-does-your-thread-count-change-your-models-output-i-tested-torch-s",
+      "feedId": "reading:medium-does-your-thread-count-change-your-models-output-i-tested-torch-set-num-threads-on-11-operations-0cfcf3f0a4f2",
+      "title": "Does your thread count change your model’s output? I tested torch.set_num_threads on 11 operations",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@vahana/does-your-thread-count-change-your-models-output-i-tested-torch-set-num-threads-on-11-operations-0cfcf3f0a4f2?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c10c55b7c57ad20f803fff0b138723727c4a6a71/reading-medium-does-your-thread-count-change-your-models-output-i-tested-torch-s.mp4",
+      "poster": "media/videos/reading-medium-does-your-thread-count-change-your-models-output-i-tested-torch-s.jpg",
+      "captions": "media/videos/reading-medium-does-your-thread-count-change-your-models-output-i-tested-torch-s.vtt",
+      "duration": 42.14,
+      "transcript": "Same sum, five different answers The author summed the same ten million float32 numbers five times on a laptop, changing only the thread count. Five runs gave five different answers. With one thread the sum came out at minus 177.465576171875, and with sixteen threads it was minus 177.46597290039062. The same pattern showed up across eleven operations, so the thread count is not a detail you can ignore in machine learning work. Full story on the dashboard.",
+      "createdAt": "2026-12-05T19:44:27Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-big-tech-backs-faster-post-quantum-encryption-migration-over-ai-threat",
       "feedId": "tldr:big-tech-backs-faster-post-quantum-encryption-migration-over-ai-threat",
       "title": "Big Tech Backs Faster Post-Quantum Encryption Migration Over AI Threat",
