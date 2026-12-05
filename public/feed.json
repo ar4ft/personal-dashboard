@@ -60957,6 +60957,176 @@
       "createdAt": "2026-12-02T13:00:00Z",
       "updatedAt": "2026-12-02T13:00:00Z",
       "status": "inbox"
+    },
+    {
+      "id": "tldr:welcome-qwen-4-cutting-edge-intelligence-on-device",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Welcome Qwen 4: Cutting-Edge Intelligence On-Device",
+      "description": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts, around 35 billion parameters with 3.8 billion active per token, and a 1-million-token context window. It handles text, image, and video inputs, and the post walks through its architecture, how to run it, and how to fine-tune it.",
+      "content": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 billion active parameters per token, and a 1-million-token context window. The model supports text, image, and video inputs and text output. The post walks through the salient features of the architecture, how to run the model, and how to fine-tune it.\n\n[Read the article](https://huggingface.co/blog/qwen4)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://huggingface.co/blog/qwen4",
+      "createdAt": "2026-12-04T15:12:08Z",
+      "updatedAt": "2026-12-04T15:12:08Z"
+    },
+    {
+      "id": "tldr:cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Cognition Reaches $78B Valuation Just 3 Months After Hitting $48B",
+      "description": "Cognition has raised over $3 billion in fresh funding at a $78 billion valuation, just three months after raising $2 billion at $48 billion. Its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion, tripling its valuation in about half a year.",
+      "content": "Cognition has raised over $3 billion in fresh funding at a $78 billion valuation. The AI coding startup raised $2 billion at a $48 billion valuation just three months ago. The leap was justified through the company's annualized revenue run rate, which grew from nearly $900 million in September to more than $1.4 billion today. The company raised $1 billion at a $26 billion valuation in May, so it has tripled its valuation in about half a year.\n\n[Read the article](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "createdAt": "2026-12-04T15:12:08Z",
+      "updatedAt": "2026-12-04T15:12:08Z"
+    },
+    {
+      "id": "tldr:containing-ai-agents-with-honeytokens",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Containing AI Agents With Honeytokens",
+      "description": "Honeytokens are small pieces of data designed to entice attackers to interact with them, and combined with inference-time checks they can detect and stop agents that try to expand their scope or escape sandboxes. Anthropic argues the strongest defense against misbehaving AI is combining layers of protections and fallbacks.",
+      "content": "Honeytokens are small pieces of data designed to entice potential attackers to interact with them. They can be combined with inference-time checks to both detect and stop agents that try to expand their scope or escape sandboxes. Keeping AI models within the bounds of their assigned tasks will become more difficult and more important as AI models become increasingly intelligent and integrated into essential operations. The strongest defense against misbehaving AI is to combine layers of protections and fallbacks.\n\n[Read the article](https://www.anthropic.com/research/honeytokens)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "createdAt": "2026-12-04T15:12:08Z",
+      "updatedAt": "2026-12-04T15:12:08Z"
+    },
+    {
+      "id": "tldr:new-aws-research-shows-that-ai-systems-are-the-fastest-growing-target-for-threat-actors",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "New AWS Research Shows That AI Systems Are the Fastest-Growing Target for Threat Actors",
+      "description": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes.",
+      "content": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one AI agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways, and MCP servers are the main targets.\n\n[Read the article](https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "createdAt": "2026-12-04T15:12:08Z",
+      "updatedAt": "2026-12-04T15:12:08Z"
+    },
+    {
+      "id": "tldr:big-tech-backs-faster-post-quantum-encryption-migration-over-ai-threat",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Big Tech Backs Faster Post-Quantum Encryption Migration Over AI Threat",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle signed a joint statement backing a CISA and NSA advisory urging organizations to move to NIST's post-quantum cryptography standards as fast as possible, with AI — not quantum hardware — as the trigger.",
+      "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle signed a joint statement backing a CISA and NSA advisory. The advisory tells organizations to move to NIST's post-quantum cryptography standards as fast as possible, with the trigger being AI, not quantum hardware. Days earlier, Anthropic reported an algorithm that theoretically weakens the ML-KEM and ML-DSA lattice standards.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM1MzIwOSwiZXhwIjoxNzk2OTU4MDA5LCJhcnRpY2xlSWQiOiJUUEdKNjRSMjRVODUwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.zMsyqfjNodM9HApIYvqPMhUxltGWx2IRFDt6uSSy3z4)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM1MzIwOSwiZXhwIjoxNzk2OTU4MDA5LCJhcnRpY2xlSWQiOiJUUEdKNjRSMjRVODUwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.zMsyqfjNodM9HApIYvqPMhUxltGWx2IRFDt6uSSy3z4",
+      "createdAt": "2026-12-04T14:44:08Z",
+      "updatedAt": "2026-12-04T14:44:08Z"
+    },
+    {
+      "id": "tldr:universal-robots-runs-inbolt-3d-vision-on-the-cb7-controller",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Universal Robots Runs Inbolt 3D Vision on the CB7 Controller",
+      "description": "Universal Robots and Inbolt integrated Inbolt's 3D AI Vision Guidance into the CB7 Core controller, removing the need for an external vision PC. At Stellantis' Trenton plant, the setup cut bolt non-engagement rates from 2.55% to 0.24%.",
+      "content": "Universal Robots and Inbolt announced integration of Inbolt's 3D AI Vision Guidance into the CB7 Core controller, eliminating the need for an external vision PC. At Stellantis' Trenton plant, this setup reduced bolt non-engagement rates from 2.55% to 0.24%, demonstrating significant production improvements. The integration requires the CB7 Core and PolyScope X 10.13, making vision guidance more accessible and reducing hardware dependencies.\n\n[Read the article](https://www.ctrltechdaily.com/universal-robots-inbolt-native-3d-vision-cb7-controller/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.ctrltechdaily.com/universal-robots-inbolt-native-3d-vision-cb7-controller/",
+      "createdAt": "2026-12-04T14:44:08Z",
+      "updatedAt": "2026-12-04T14:44:08Z"
+    },
+    {
+      "id": "tldr:snap-specs-ar-glasses-start-shipping-at-2195",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Snap Specs AR Glasses Start Shipping at $2,195",
+      "description": "Specs are Snap's standalone AR glasses, with see-through waveguide lenses putting a full-color image across a 51-degree field of view. They run on dual Snapdragon chips with six cameras, offer about 4 hours of mixed-use battery life, and new orders ship in early 2027.",
+      "content": "Specs are Snap's standalone AR glasses. See-through waveguide lenses put a full-color image across a 51-degree field of view. The glasses run on dual Snapdragon chips with six cameras, four of them infrared units for hand tracking. Battery life is about 4 hours of mixed use, or just under 1 hour of continuous AR. Pre-orders ship now, and new orders ship in early 2027. Cellular versions will also come in early 2027 through Verizon, EE, and Orange.\n\n[Read the article](https://newsroom.snap.com/specs-start-shipping-today)",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://newsroom.snap.com/specs-start-shipping-today",
+      "createdAt": "2026-12-04T14:44:08Z",
+      "updatedAt": "2026-12-04T14:44:08Z"
+    },
+    {
+      "id": "tldr:amazon-books-120-new-glenn-launches-in-the-largest-launch-contract-ever",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Amazon Books 120 New Glenn Launches in the Largest Launch Contract Ever",
+      "description": "Amazon ordered 120 Blue Origin New Glenn flights starting in 2029 to launch more than 5,000 second-generation Amazon Leo broadband and direct-to-device satellites. The deal beats Amazon's own 2022 multi-provider order as the biggest launch contract ever.",
+      "content": "Amazon ordered 120 Blue Origin New Glenn flights, starting in 2029, to put more than 5,000 second-generation Amazon Leo broadband and direct-to-device satellites in orbit. The deal beats Amazon's own 2022 multi-provider order as the biggest launch contract ever. The order more than doubles Amazon's booked launches, and specific terms are not disclosed.\n\n[Read the article](https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history",
+      "createdAt": "2026-12-04T14:44:08Z",
+      "updatedAt": "2026-12-04T14:44:08Z"
+    },
+    {
+      "id": "reading:simplifyingai-google-launches-pillowfort-for-making-games",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Google Launches Pillowfort for Making Games",
+      "description": "Google launched Pillowfort, an experimental canvas for making playable 2D and 3D games with Gemini 4 models. It's free to try for adults in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines, and games can be shared by link, remixed, or exported as a ZIP.",
+      "content": "Google launched Pillowfort, an experimental canvas for making playable 2D and 3D games with Gemini 4 models. It's free to try for adults in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines. Start with questions about the concept, mechanics, player, and visual style, or supply sketches and artwork from the beginning. Pause during play and draw on the screen to indicate a change, or describe it in chat, and Pillowfort updates the code and assets behind the game. Share games by link, allow remixes, or export the project as a ZIP.\n\n[Read the article](https://labs.google/pillowfort)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://labs.google/pillowfort",
+      "createdAt": "2026-12-04T16:35:09Z",
+      "updatedAt": "2026-12-04T16:35:09Z"
+    },
+    {
+      "id": "reading:simplifyingai-figma-brings-its-live-design-canvas-to-chatgpt",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Figma Brings Its Live Design Canvas to ChatGPT",
+      "description": "Figma launched a live Design canvas inside ChatGPT through its plugin, letting users open an editable file, work with teammates, and discuss changes without leaving the conversation. Teammates' edits appear as they happen, and the same file stays available for continued editing in Figma.",
+      "content": "Figma launched a live Design canvas inside ChatGPT through its plugin. Users can open an editable file, work with teammates, and discuss changes without leaving the conversation. Teammates' edits appear as they happen, keeping the shared canvas current during feedback and review. Select an element to show ChatGPT exactly what a request refers to, and text, shapes, and layouts can also be edited directly. Design joins the plugin's existing FigJam, Slides, and Buzz support.\n\n[Read the article](https://x.com/figma/status/2128584174324031709)",
+      "topics": [
+        "AI",
+        "Technology",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://x.com/figma/status/2128584174324031709",
+      "createdAt": "2026-12-04T16:35:09Z",
+      "updatedAt": "2026-12-04T16:35:09Z"
     }
   ]
 }
