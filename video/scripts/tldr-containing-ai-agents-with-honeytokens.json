@@ -1,22 +1,19 @@
 {
-  "hook": "Containing AI Agents With Honeytokens",
-  "hookText": "Containing AI Agents With Honeytokens",
+  "hook": "Tiny traps that catch AI agents escaping their sandbox.",
+  "hookText": "Anthropic's honeytokens contain rogue AI agents",
   "beats": [
     {
-      "say": "Honeytokens are small pieces of data designed to entice attackers to interact with them, and combined with inference-time checks they can detect and stop agents that try to expand their scope or escape sandboxes.",
-      "visual": 1
+      "say": "Honeytokens are small pieces of data placed near sensitive workloads and monitored to detect agents that step outside their assigned scope.",
+      "visual": 0
     },
     {
-      "say": "Anthropic argues the strongest defense against misbehaving AI is combining layers of protections and fallbacks.",
-      "visual": 2
+      "say": "Combined with inference hooks, they can both detect and stop agents that try to expand their scope or escape their sandboxes.",
+      "visual": 0
     },
     {
-      "say": "The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments.",
-      "visual": 3,
-      "stat": "1,700",
-      "statLabel": "unique scenarios"
+      "say": "As models grow more capable and more embedded in essential operations, Anthropic argues the strongest defense is layers of protections and fallbacks.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

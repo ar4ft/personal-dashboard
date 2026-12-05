@@ -1,20 +1,23 @@
 {
-  "hook": "Universal Robots Runs Inbolt 3D Vision on the CB7 Controller",
-  "hookText": "Universal Robots Runs Inbolt 3D Vision on the CB7 Controller",
+  "hook": "Bolt failures fell ninety-one percent on the factory floor.",
+  "hookText": "3D AI vision now runs on the robot controller",
   "beats": [
     {
-      "say": "At Stellantis' Trenton plant, the setup cut bolt non-engagement rates from 2.55% to 0.24%.",
-      "visual": 1
+      "say": "Universal Robots and Inbolt put Inbolt's 3D AI Vision Guidance directly on the CB7 Core controller, with no external vision PC needed.",
+      "visual": 0
     },
     {
-      "say": "The integration requires the CB7 Core and PolyScope X 10.13, making vision guidance more accessible and reducing hardware dependencies.",
-      "visual": 2
+      "say": "At Stellantis' Trenton plant, bolt non-engagement dropped from two point five five percent to zero point two four percent.",
+      "visual": 1,
+      "stat": "0.24%",
+      "statLabel": "bolt non-engagement rate"
     },
     {
-      "say": "Universal Robots and Inbolt announced on 24 November 2026, at SPS Nuremberg, that Inbolt Standard now runs natively on the Gen 7 CB7 Core controller as a UR+ URCap on PolyScope X.",
-      "visual": 3
+      "say": "It runs on the g-Series arms with PolyScope X ten point one three or later, with zero point five to zero point seven millimeter repeatability.",
+      "visual": 2,
+      "stat": "0.5-0.7 mm",
+      "statLabel": "repeatability"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

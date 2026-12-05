@@ -1,20 +1,21 @@
 {
-  "hook": "Amazon Books 120 New Glenn Launches",
-  "hookText": "Amazon Books 120 New Glenn Launches",
+  "hook": "One hundred twenty rocket launches in a single order.",
+  "hookText": "Amazon's record-breaking launch contract",
   "beats": [
     {
-      "say": "Amazon ordered 120 Blue Origin New Glenn flights starting in 2029 to launch more than 5,000 second-generation Amazon Leo broadband and direct-to-device satellites.",
-      "visual": 1
+      "say": "Amazon ordered one hundred twenty Blue Origin New Glenn flights, starting in twenty twenty-nine, to launch more than five thousand second-generation Amazon Leo broadband and direct-to-device satellites.",
+      "visual": 0,
+      "stat": "120",
+      "statLabel": "New Glenn flights ordered"
     },
     {
-      "say": "The deal beats Amazon's own 2022 multi-provider order as the biggest launch contract ever. The launches are set to begin in 2029, with 50 flights on Blue Origin’s existing New Glenn 7×2 rocket and 70 missions on the supercharged, yet-to-fly New Glenn 9×4.",
-      "visual": 2
+      "say": "The deal beats Amazon's own twenty twenty-two multi-provider order as the biggest launch contract ever.",
+      "visual": 0
     },
     {
-      "say": "The order more than doubles Amazon's booked launches, and specific terms are not disclosed.",
-      "visual": 3
+      "say": "The order more than doubles Amazon's booked launches, and the satellites will provide broadband and direct-to-device service, though specific terms were not disclosed.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

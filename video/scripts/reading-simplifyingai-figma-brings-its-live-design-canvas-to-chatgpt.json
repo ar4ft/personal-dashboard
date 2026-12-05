@@ -1,20 +1,19 @@
 {
-  "hook": "Figma Brings Its Live Design Canvas to ChatGPT",
-  "hookText": "Figma Brings Its Live Design Canvas to ChatGPT",
+  "hook": "Figma's canvas now lives inside ChatGPT.",
+  "hookText": "Design and chat in the same window",
   "beats": [
     {
-      "say": "Figma launched a live Design canvas inside ChatGPT through its plugin, letting users open an editable file, work with teammates, and discuss changes without leaving the conversation.",
-      "visual": 1
+      "say": "Figma launched a live Design canvas inside ChatGPT through its plugin, so you can open an editable file without leaving the conversation.",
+      "visual": 0
     },
     {
-      "say": "Teammates' edits appear as they happen, and the same file stays available for continued editing in Figma.",
-      "visual": 2
+      "say": "Teammates' edits appear as they happen, and you can select any element to show ChatGPT exactly what a request refers to.",
+      "visual": 0
     },
     {
-      "say": "Select an element to show ChatGPT exactly what a request refers to, and text, shapes, and layouts can also be edited directly.",
+      "say": "Design joins FigJam, Slides, and Buzz in the plugin, and the same file stays available for continued editing in Figma.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

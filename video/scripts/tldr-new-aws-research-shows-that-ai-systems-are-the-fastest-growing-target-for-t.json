@@ -1,20 +1,23 @@
 {
-  "hook": "New AWS Research Shows That AI Systems Are the Fastest-Growing",
-  "hookText": "New AWS Research Shows That AI Systems Are the Fastest-Growing",
+  "hook": "Attacks on AI systems grew eight hundred percent this year.",
+  "hookText": "AI is now the fastest-growing target for attackers",
   "beats": [
     {
-      "say": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies.",
-      "visual": 1
+      "say": "AWS's MadPot honeypot network recorded about eight hundred percent growth in exploit attempts against known AI vulnerabilities between the first and third quarters of twenty twenty-six.",
+      "visual": 0,
+      "stat": "800%",
+      "statLabel": "growth in AI exploit attempts"
     },
     {
-      "say": "The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes.",
-      "visual": 2
+      "say": "Other technologies grew only about eighty percent over the same period, making AI systems the fastest-growing target by far.",
+      "visual": 0
     },
     {
-      "say": "Inference servers, model gateways, and MCP servers are the main targets.",
-      "visual": 3
+      "say": "The median time for an exploit to reach a new AI sensor fell from nineteen point five hours in twenty twenty-four to just one hundred seven minutes.",
+      "visual": 0,
+      "stat": "107 min",
+      "statLabel": "median time to exploit"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
