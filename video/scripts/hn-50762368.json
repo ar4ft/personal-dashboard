@@ -1,0 +1,20 @@
+{
+  "hook": "CleanYourTV: Remove Ads and Bloat from Android TV",
+  "hookText": "CleanYourTV: Remove Ads and Bloat from Android TV",
+  "beats": [
+    {
+      "say": "A free tool that removes ads and bloat from Android TV and Google TV. On Android 11 and newer the launcher must declare for android.intent.category.LEANBACKLAUNCHER, or package visibility silently hides every app and the grid comes up empty.",
+      "visual": 1
+    },
+    {
+      "say": "Before you start, on the TV: Settings, Device Preferences, About, press OK on \"Build\" 7 times, then go back, Developer options, turn on USB debugging.",
+      "visual": 2
+    },
+    {
+      "say": "Port 5555 is plaintext, and on firmware with ro.adb.secure=0 any device on the LAN can get a shell.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

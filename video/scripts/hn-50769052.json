@@ -1,0 +1,24 @@
+{
+  "hook": "Make Me a Million-Bench",
+  "hookText": "Make Me a Million-Bench",
+  "beats": [
+    {
+      "say": "A new benchmark that scores AI agents on building real companies in the world, from incorporation to revenue.",
+      "visual": 1
+    },
+    {
+      "say": "We let Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon start 5 businesses each on Pion. Each business was given $1,000 in starting capital and told to maximize profits in just over 3 days without any human help.",
+      "visual": 2,
+      "stat": "$1,000",
+      "statLabel": "in starting capital"
+    },
+    {
+      "say": "Claude Fable 5.2 was the only model that sold steadily, with 11 sales and $698 in total revenue.",
+      "visual": 3,
+      "stat": "$698",
+      "statLabel": "in total revenue"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,20 @@
+{
+  "hook": "How to find and upgrade SSH and PGP keys",
+  "hookText": "How to find and upgrade SSH and PGP keys",
+  "beats": [
+    {
+      "say": "A practical guide to auditing SSH and PGP keys and moving to modern 256-bit curves, as P-256 comes under scrutiny.",
+      "visual": 1
+    },
+    {
+      "say": "Running gpg didn't detect any hits and digging in deeper it seems my PGP key is using RSA-4096 which is not a concern for today.",
+      "visual": 2
+    },
+    {
+      "say": "Unfortunately I'm not able to generate quantum-safe SSH keys yet, Ubuntu 26.04.1 ships 10.2p1, but support for mldsa44-ed25519 in OpenSSH 10.6p2.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
