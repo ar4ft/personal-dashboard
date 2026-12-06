@@ -1,0 +1,22 @@
+{
+  "hook": "Plato's Key-a rotation and a global scale let",
+  "hookText": "Plato's Key-a rotation and a global scale let",
+  "beats": [
+    {
+      "say": "A rotation and a global scale that let one LLM reuse another model's representations..",
+      "visual": 1
+    },
+    {
+      "say": "Across model pairs, our rotation retains a median 73% of self-swap accuracy. mKNN usually peaks within the first 5% of the recipient’s depth, while transfer accuracy peaks at 22-38% of the depth.",
+      "visual": 2,
+      "stat": "73%",
+      "statLabel": "self-swap accuracy"
+    },
+    {
+      "say": "Of the 47 chains, 40 retain at least 95% of the direct rotation’s accuracy, and none falls below 92%.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

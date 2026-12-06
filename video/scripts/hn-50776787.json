@@ -1,0 +1,22 @@
+{
+  "hook": "DKIM was introduced at a unlucky time; or, happy 20",
+  "hookText": "DKIM was introduced at a unlucky time; or, happy 20",
+  "beats": [
+    {
+      "say": "DKIM turns twenty, and the story of CVE-2008-0166, the Debian OpenSSL flaw that arrived at an unlucky time.",
+      "visual": 1
+    },
+    {
+      "say": "After the patch, the only varying input into the RNG was the PID, for which there are only 32,768 possible values.",
+      "visual": 0,
+      "stat": "32,768",
+      "statLabel": "possible values"
+    },
+    {
+      "say": "In 2007, the first DKIM standard compatible with the modern one was introduced as an IETF Proposed Standard, and some early adopters implemented it on their mail servers.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
