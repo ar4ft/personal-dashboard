@@ -1,20 +1,19 @@
 {
-  "hook": "Mid-conversation system instructions in the Gemini API",
-  "hookText": "Mid-conversation system instructions in the Gemini API",
-  "beats": [
-    {
-      "say": "The Interactions API now allows you to send a systeminput step at any turn with system instruction or tool changes.",
-      "visual": 1
-    },
-    {
-      "say": "What should I check first?\", ) turn2 = client.interactions.create( model=\"gemini-4-neon\", previousinteractionid=turn1.id, systeminstruction=systeminstruction, input=[ { \"type\": \"systeminput\", \"content\": [ { \"type\": \"text\", \"text\": ( \"A production deployment freeze is now active.",
-      "visual": 2
-    },
-    {
-      "say": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API, in the Gemini API.",
-      "visual": 3
-    }
-  ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+ "hook": "Gemini can change its own rules mid-chat.",
+ "hookText": "Gemini can change its own rules mid-chat.",
+ "beats": [
+  {
+   "say": "The Gemini API now lets agents change system instructions and tools mid-conversation, in preview through the Interactions API.",
+   "visual": 0
+  },
+  {
+   "say": "Long-running agents span dozens or hundreds of turns, and until now a rule change meant either a weaker user message or invalidating the cache and reprocessing everything.",
+   "visual": 1
+  },
+  {
+   "say": "A system input step at any turn carries the same authority as the top-level instruction, while earlier turns stay cached.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
 }

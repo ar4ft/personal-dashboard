@@ -1,0 +1,19 @@
+{
+ "hook": "Why some SwiftUI changes refuse to animate.",
+ "hookText": "Why some SwiftUI changes refuse to animate.",
+ "beats": [
+  {
+   "say": "SwiftUI animation looks declarative, but the trouble starts at the edges: a change that cuts instead of animating, a spring that fights a gesture, or an animation leaking into a child you never touched.",
+   "visual": 0
+  },
+  {
+   "say": "The rule is simple: animation attaches to a transaction and can only interpolate values that are animatable.",
+   "visual": 0
+  },
+  {
+   "say": "Get the transaction, the animatable data and the animators straight, and the edges stop being edges.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

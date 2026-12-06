@@ -1,20 +1,21 @@
 {
-  "hook": "Cracking the cryptogram in a Zürich law firm's window",
-  "hookText": "Cracking the cryptogram in a Zürich law firm's window",
-  "beats": [
-    {
-      "say": "The story of cracking a cryptogram displayed in a Zürich law firm's window. Specifically, they contain the passages on the four ages from verses 89 to 150, starting with “Aurea prima sata est aetas.",
-      "visual": 1
-    },
-    {
-      "say": "If you instead want to try your hand at cracking it yourself, you can find the pictures of the 6 panels below, before the spoilers start!",
-      "visual": 2
-    },
-    {
-      "say": "Under this assumption, Panel 6 is the start and Panel 1 is the end.",
-      "visual": 3
-    }
-  ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+ "hook": "A secret code in a law firm's window.",
+ "hookText": "A secret code in a law firm's window.",
+ "beats": [
+  {
+   "say": "At the Höschgasse tram stop in Zürich, strange symbols fill the windows of the law firm Walder Wyss, grouped like words, repeating like letters.",
+   "visual": 0
+  },
+  {
+   "say": "The panels read right to left, and the code turns out to be Ovid: passages on the four ages, from verse eighty-nine to verse one hundred fifty.",
+   "visual": 1
+  },
+  {
+   "say": "With four heights, four widths and three shapes, the code offers forty-eight symbols, more than enough for a human alphabet.",
+   "visual": 2,
+   "stat": "48",
+   "statLabel": "possible symbols"
+  }
+ ],
+ "outro": "Full story on the dashboard."
 }

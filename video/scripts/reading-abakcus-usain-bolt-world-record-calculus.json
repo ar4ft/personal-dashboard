@@ -1,22 +1,23 @@
 {
-  "hook": "Usain Bolt's 9.58 World Record, Explained with Calculus",
-  "hookText": "Usain Bolt's 9.58 World Record, Explained with Calculus",
-  "beats": [
-    {
-      "say": "The world record since 16 August 2009, and nobody has come within a tenth of it.",
-      "visual": 1
-    },
-    {
-      "say": "0.0metres 0.0km/h right now 0.0m/s² acceleration. The cameras timed him at 60 metres in 6.31 seconds and at 80 metres in 7.92.",
-      "visual": 2
-    },
-    {
-      "say": "How Usain Bolt's 9.58 s 100 m world record is timed, and what calculus reveals: his real top speed, a 1 g start, peak power and where 92% of his effort went.",
-      "visual": 3,
-      "stat": "92%",
-      "statLabel": "his effort went"
-    }
-  ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+ "hook": "Nine point five eight seconds, explained by calculus.",
+ "hookText": "Nine point five eight seconds, explained by calculus.",
+ "beats": [
+  {
+   "say": "Usain Bolt ran one hundred metres in nine point five eight seconds in Berlin, a world record since August two thousand nine that nobody has come within a tenth of.",
+   "visual": 0,
+   "stat": "9.58",
+   "statLabel": "seconds for 100 metres"
+  },
+  {
+   "say": "Nine point five eight seconds over one hundred metres works out at ten point four four metres per second, or thirty-seven point five eight kilometres an hour.",
+   "visual": 1
+  },
+  {
+   "say": "The cameras timed him at sixty metres in six point three one seconds and at eighty in seven point nine two.",
+   "visual": 2,
+   "stat": "92%",
+   "statLabel": "of his work fought the air"
+  }
+ ],
+ "outro": "Full story on the dashboard."
 }

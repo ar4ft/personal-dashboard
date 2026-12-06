@@ -1,0 +1,21 @@
+{
+ "hook": "TorchCodec 1.0 gives PyTorch a media layer.",
+ "hookText": "TorchCodec 1.0 gives PyTorch a media layer.",
+ "beats": [
+  {
+   "say": "TorchCodec has reached version one point zero, with stable low-level APIs that have already been used in production for more than two years.",
+   "visual": 0,
+   "stat": "2+",
+   "statLabel": "years in production"
+  },
+  {
+   "say": "It decodes video, audio and images, encodes them too, and runs on CPU and NVIDIA graphics cards using the FFmpeg already on your system.",
+   "visual": 0
+  },
+  {
+   "say": "It needs Torch 2.11 or newer and Python 3.11 or newer, and tools you may already use, from Hugging Face to vLLM, rely on it.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

@@ -1,20 +1,21 @@
 {
-  "hook": "50 Real-Life Applications of Calculus in Everyday Life",
-  "hookText": "50 Real-Life Applications of Calculus in Everyday Life",
-  "beats": [
-    {
-      "say": "Fifty real-life applications of calculus in everyday life, from the everyday to the surprising. Examples 1-8 · Coffee, driving, braking, GPS, cooking, cruise control.",
-      "visual": 1
-    },
-    {
-      "say": "A quarter of the 3 pm cup is still with you at 1 am. 50 real-life applications of calculus by field, from everyday life to engineering, medicine, finance and AI, each with a figure and a worked example.",
-      "visual": 2
-    },
-    {
-      "say": "A cup at 85 °C in a 21 °C kitchen is 64 degrees too hot and cools quickly.",
-      "visual": 3
-    }
-  ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+ "hook": "Fifty ways calculus runs your everyday life.",
+ "hookText": "Fifty ways calculus runs your everyday life.",
+ "beats": [
+  {
+   "say": "Calculus is used wherever something changes, and this page lists fifty applications, each with the formula, a plain explanation and a worked example.",
+   "visual": 0
+  },
+  {
+   "say": "Double your speed and your braking distance quadruples: from fifty kilometres an hour, a full stop takes thirty-five metres, about eight car lengths.",
+   "visual": 1,
+   "stat": "35 m",
+   "statLabel": "to stop from 50 km/h"
+  },
+  {
+   "say": "And your three p.m. coffee is still a quarter with you at one a.m.: caffeine's half-life is about five hours.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
 }

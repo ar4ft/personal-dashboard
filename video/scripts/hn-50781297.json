@@ -1,0 +1,19 @@
+{
+ "hook": "OpenSSH goes post-quantum, hybrid style.",
+ "hookText": "OpenSSH goes post-quantum, hybrid style.",
+ "beats": [
+  {
+   "say": "OpenSSH now supports composite ML-DSA 87 with ECDSA P-384, a hybrid signature that pairs a post-quantum algorithm with a classical one.",
+   "visual": 0
+  },
+  {
+   "say": "The signatures follow the draft standard for composite signatures in SSH, and ship under a new signature name with a matching certificate type.",
+   "visual": 0
+  },
+  {
+   "say": "That means servers and clients can negotiate the hybrid scheme just like any other SSH signature, with no special setup or configuration.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
