@@ -1,0 +1,20 @@
+{
+  "hook": "Intel confirms Hyper-Threading flaw in several CPUs",
+  "hookText": "Intel confirms Hyper-Threading flaw in several CPUs",
+  "beats": [
+    {
+      "say": "Intel confirms a Hyper-Threading flaw affecting several of its CPUs. The real-world performance impact remains unclear, as Intel has not disclosed which instructions trigger the bug or how frequently it occurs.",
+      "visual": 1
+    },
+    {
+      "say": "Intel lists the issue as 'No Fix' for silicon, though it notes that motherboard firmware updates may mitigate the problem.",
+      "visual": 2
+    },
+    {
+      "say": "Intel's future processor architectures, including Coral Rapids in 2028, are expected to reintroduce Hyper-Threading, potentially with fixes for this and other SMT-related issues.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

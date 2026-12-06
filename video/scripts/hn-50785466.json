@@ -1,0 +1,20 @@
+{
+  "hook": "Mid-conversation system instructions in the Gemini API",
+  "hookText": "Mid-conversation system instructions in the Gemini API",
+  "beats": [
+    {
+      "say": "The Interactions API now allows you to send a systeminput step at any turn with system instruction or tool changes.",
+      "visual": 1
+    },
+    {
+      "say": "What should I check first?\", ) turn2 = client.interactions.create( model=\"gemini-4-neon\", previousinteractionid=turn1.id, systeminstruction=systeminstruction, input=[ { \"type\": \"systeminput\", \"content\": [ { \"type\": \"text\", \"text\": ( \"A production deployment freeze is now active.",
+      "visual": 2
+    },
+    {
+      "say": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API, in the Gemini API.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

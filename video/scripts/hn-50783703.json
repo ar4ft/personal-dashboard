@@ -1,0 +1,22 @@
+{
+  "hook": "LLM UI smells and how to avoid them",
+  "hookText": "LLM UI smells and how to avoid them",
+  "beats": [
+    {
+      "say": "A guide to the common design mistakes in LLM interfaces, the smells that make AI products confusing, and how to avoid them.",
+      "visual": 1
+    },
+    {
+      "say": "A developer says \"Make this run client-side in the browser\", and the LLM plasters \"100% Cli.",
+      "visual": 2,
+      "stat": "100%",
+      "statLabel": "cli"
+    },
+    {
+      "say": "The Smell: A tiny, uppercase, tracking-spaced, monospace label stamped above every single header or card: 01, FUNCTION, NOT FORM // ACTIVE 37 UNITS or // SYSTEM STATUS.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
