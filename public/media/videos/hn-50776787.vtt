@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.024
+Ninety-six big websites
+
+00:00:02.083 --> 00:00:02.814
+still use a
+
+00:00:02.626 --> 00:00:04.371
+broken 2008 key
+
+00:00:04.902 --> 00:00:07.142
+From 2006 to 2008
+
+00:00:07.331 --> 00:00:08.935
+Debian's OpenSSL had
+
+00:00:08.746 --> 00:00:09.536
+a bug that
+
+00:00:09.348 --> 00:00:10.420
+starved its random
+
+00:00:10.232 --> 00:00:11.222
+number generator
+
+00:00:11.459 --> 00:00:12.366
+leaving only the
+
+00:00:12.178 --> 00:00:13.498
+process ID as
+
+00:00:13.310 --> 00:00:14.359
+varying input
+
+00:00:14.878 --> 00:00:15.939
+That meant only
+
+00:00:15.762 --> 00:00:16.906
+thirty-two thousand
+
+00:00:16.718 --> 00:00:18.144
+seven hundred sixty-eight
+
+00:00:17.956 --> 00:00:19.028
+possible keys per
+
+00:00:18.840 --> 00:00:19.724
+architecture
+
+00:00:19.831 --> 00:00:21.151
+and attackers quickly
+
+00:00:20.963 --> 00:00:22.378
+enumerated every one
+
+00:00:22.910 --> 00:00:24.384
+DKIM email signing
+
+00:00:24.195 --> 00:00:25.044
+emerged at the
+
+00:00:24.856 --> 00:00:26.459
+same unlucky moment
+
+00:00:26.518 --> 00:00:27.308
+and a recent
+
+00:00:27.120 --> 00:00:27.839
+scan of the
+
+00:00:27.651 --> 00:00:29.101
+top million domains
+
+00:00:28.912 --> 00:00:30.575
+found ninety-six still
+
+00:00:30.386 --> 00:00:31.353
+shipping those weak
+
+00:00:31.165 --> 00:00:31.825
+keys
+
+00:00:32.358 --> 00:00:33.372
+Full story on
+
+00:00:33.183 --> 00:00:34.079
+the dashboard

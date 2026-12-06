@@ -2,6 +2,251 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50755200",
+      "feedId": "hn:50755200",
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eb36ba98e07d4ecbbc329b79b9deaa8832377121/hn-50755200.mp4",
+      "poster": "media/videos/hn-50755200.jpg",
+      "captions": "media/videos/hn-50755200.vtt",
+      "duration": 30.26,
+      "transcript": "Donald Knuth on Claude and the art of programming. In a Stanford lecture, Donald Knuth talks about Claude and the Art of Computer Programming, the work he has spent decades writing. The lecture brings together the field's most famous author and its most talked-about coding assistant, for a conversation about how programs are really made. It is a rare chance to hear Knuth reflect on the craft of programming now that AI can write code alongside us. Full story on the dashboard.",
+      "createdAt": "2026-12-06T14:00:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50772169",
+      "feedId": "hn:50772169",
+      "title": "Your Attention Costs $100k",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7e6ccf1a0ca5262cc1056cc611dc3c4b1c011d2d/hn-50772169.mp4",
+      "poster": "media/videos/hn-50772169.jpg",
+      "captions": "media/videos/hn-50772169.vtt",
+      "duration": 35.03,
+      "transcript": "Your favourite viral launch cost two hundred thousand dollars. Those viral launch posts at the top of your feed are often bought, not earned. One agency, Doomers AI, charges one hundred thousand dollars to stage one. After TypeSafe AI announced an eight hundred seventy million dollar raise, it paid at least one hundred thousand for the launch buzz. Creators charge forty to fifty dollars per thousand views, and the platform's ranker pushes posts that gain fast engagement in the first thirty to sixty minutes. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:59:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50776787",
+      "feedId": "hn:50776787",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2db716e120a6cce68b599f7d991ec07560069b52/hn-50776787.mp4",
+      "poster": "media/videos/hn-50776787.jpg",
+      "captions": "media/videos/hn-50776787.vtt",
+      "duration": 35.11,
+      "transcript": "Ninety-six big websites still use a broken 2008 key. From 2006 to 2008, Debian's OpenSSL had a bug that starved its random number generator, leaving only the process ID as varying input. That meant only thirty-two thousand seven hundred sixty-eight possible keys per architecture, and attackers quickly enumerated every one. DKIM email signing emerged at the same unlucky moment, and a recent scan of the top million domains found ninety-six still shipping those weak keys. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:59:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50776982",
+      "feedId": "hn:50776982",
+      "title": "The need for at least a third mobile OS option",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d1f952054716cd92995d0d27337b2199ee6f5561/hn-50776982.mp4",
+      "poster": "media/videos/hn-50776982.jpg",
+      "captions": "media/videos/hn-50776982.vtt",
+      "duration": 34.12,
+      "transcript": "Two companies control your phone. That needs to change. The author spent years trusting de-Googled Android ROMs like LineageOS and GrapheneOS, but Google keeps closing the gaps that made Android the open alternative. Running software on your own device increasingly needs Google's permission, and alternative ROMs are being blocked, leaving users and developers with less control. So the author is now exploring Ubuntu Touch and testing other mobile systems, arguing we need a real third option. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:58:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50778049",
+      "feedId": "hn:50778049",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.openbridge.no",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9d57ede64df9c1a26d2ec98f4eb2364b346855df/hn-50778049.mp4",
+      "poster": "media/videos/hn-50778049.jpg",
+      "captions": "media/videos/hn-50778049.vtt",
+      "duration": 34.24,
+      "transcript": "Ships and factories are getting a shared design language. OpenBridge is an open-source design system for safe, efficient interfaces in maritime and industrial workplaces, built through research since twenty seventeen. It gives designers a full toolkit and developers structured code libraries, plus a dedicated icon set made for clarity at sea. The project is funded by the Norwegian Research Council and the European Union, and its design cases show real workplace problems solved with the system. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:57:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50778976",
+      "feedId": "hn:50778976",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bbc5e61ec40eb3fd23b8f61d2613d728fe4d690e/hn-50778976.mp4",
+      "poster": "media/videos/hn-50778976.jpg",
+      "captions": "media/videos/hn-50778976.vtt",
+      "duration": 31.55,
+      "transcript": "Claude flew a hundred-dollar drone all by itself. The author handed Claude the controls of a cheap drone and simple instructions, as a proof of concept for autonomous flying machines. Commands, telemetry and video each travel over plain UDP, and decoding a frame takes about half a millisecond on an M3 Pro. From picture to decision takes a little over six seconds, most of it Claude thinking, then two to three seconds for the drone to act. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:56:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50779419",
+      "feedId": "hn:50779419",
+      "title": "The bitter lesson for agent memory",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@716ad20bb450fd152e2c3ddd419de076301cf372/hn-50779419.mp4",
+      "poster": "media/videos/hn-50779419.jpg",
+      "captions": "media/videos/hn-50779419.vtt",
+      "duration": 36.31,
+      "transcript": "The best agent memory might be no memory system. Models forget everything between sessions, so engineers build memory systems that compress and retrieve the past. But compression throws away details the agent later needs. Letting the agent search its own event log with SQL beats or matches specialised memory systems on every major benchmark, and it scales with smarter models. On DolphinBench it scored eighty-five point seven percent for four dollars seventy-three, beating Graphon and Mem0 at a fraction of their cost. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:56:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50779630",
+      "feedId": "hn:50779630",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@43571fff92ac20bac7d24010128116a60bec11d1/hn-50779630.mp4",
+      "poster": "media/videos/hn-50779630.jpg",
+      "captions": "media/videos/hn-50779630.vtt",
+      "duration": 37.43,
+      "transcript": "Linux now runs on a forty-year-old Macintosh Plus. Mainline Linux boots on a stock Macintosh Plus: a 68000 processor at seven point eight three megahertz, no memory management unit, and four megabytes of RAM. It boots from eight hundred kilobyte floppies and still gives you a shell, networking, and a small desktop mixing Mac, Lisa and NeXT styling. Networking works through a SCSI Ethernet adapter or SLIP over a serial cable, and the project builds on Colin Maykish's Mackerel-08 port. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:55:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50780294",
+      "feedId": "hn:50780294",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a127ef17fb3e8c8e01b0106f5eb05d43460979c0/hn-50780294.mp4",
+      "poster": "media/videos/hn-50780294.jpg",
+      "captions": "media/videos/hn-50780294.vtt",
+      "duration": 36.28,
+      "transcript": "One AI can now borrow another AI's thoughts. The Platonic Representation Hypothesis says separately trained networks converge on a shared picture of reality. A rotation and one global scale now make that sharing real. Tested on twelve base models from eight families, the map reached a median transfer accuracy of forty-one percent, keeping seventy-three percent of self-swap accuracy. Ask the recipient the capital of Germany, swap in the donor's state for France, and the answer flips from Berlin to Paris. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:54:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50780836",
+      "feedId": "hn:50780836",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6af1e4a5f10190b0aaa557d926920c11ff263c93/hn-50780836.mp4",
+      "poster": "media/videos/hn-50780836.jpg",
+      "captions": "media/videos/hn-50780836.vtt",
+      "duration": 39.93,
+      "transcript": "An hour of audio, transcribed in under six seconds. Microsoft's MAI Transcribe 2.5 is faster and more accurate than its predecessor at transcription and diarization, covering sixty-five languages at ten cents per hour of audio. It ranks first on FLEURS across sixty-four languages with an average word error rate of four point five percent, ahead of Scribe, Gemini and GPT transcription. Speaker diarization leaps forward too, cutting the word diarization error rate by sixty-six percent in complex meetings, with support for up to ten thousand keywords. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:53:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-man-behind-liquid-glass-just-defended-it-heres-what-comes-nex",
+      "feedId": "reading:medium-the-man-behind-liquid-glass-just-defended-it-heres-what-comes-next-for-your-mac-and-iphone-58b117ac007f",
+      "title": "The Man Behind Liquid Glass Just Defended It. Here’s What Comes Next for Your Mac and iPhone",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@applescope/the-man-behind-liquid-glass-just-defended-it-heres-what-comes-next-for-your-mac-and-iphone-58b117ac007f?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c9cbb8e66bf3a60af6224e4b7edf83b8f09ef8c6/reading-medium-the-man-behind-liquid-glass-just-defended-it-heres-what-comes-nex.mp4",
+      "poster": "media/videos/reading-medium-the-man-behind-liquid-glass-just-defended-it-heres-what-comes-nex.jpg",
+      "captions": "media/videos/reading-medium-the-man-behind-liquid-glass-just-defended-it-heres-what-comes-nex.vtt",
+      "duration": 34.79,
+      "transcript": "Apple's design chief left. He still defends Liquid Glass. Alan Dye led Apple’s interface design from twenty fifteen, presented Liquid Glass in June twenty twenty-five, then left for Meta at the end of the year. On Bloomberg's Power On podcast he said today's version is largely what his team wanted from day one, and big redesigns take a couple of years to settle. He says the glass was shaped for hardware Apple had not yet released, like the foldable iPhone Duo and the touchscreen MacBook Pro. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:52:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-compose-can-now-emit-real-swiftui-views-an-old-fight-is-back-7726",
+      "feedId": "reading:medium-compose-can-now-emit-real-swiftui-views-an-old-fight-is-back-7726480a6a02",
+      "title": "Compose Can Now Emit Real SwiftUI Views. An Old Fight Is Back",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://chetan-garg36.medium.com/compose-can-now-emit-real-swiftui-views-an-old-fight-is-back-7726480a6a02?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6c8e8abc3fee47b48314ed0c3bb2890f0e8ae175/reading-medium-compose-can-now-emit-real-swiftui-views-an-old-fight-is-back-7726.mp4",
+      "poster": "media/videos/reading-medium-compose-can-now-emit-real-swiftui-views-an-old-fight-is-back-7726.jpg",
+      "captions": "media/videos/reading-medium-compose-can-now-emit-real-swiftui-views-an-old-fight-is-back-7726.vtt",
+      "duration": 39.45,
+      "transcript": "Write once in Kotlin, get real SwiftUI views. Mobile teams have argued for years: share one UI everywhere, or build native views per platform. Compose SwiftUI, an open-source project from NucleusFramework, offers a third way. It keeps the Compose runtime but swaps the drawing backend for an adapter that emits authentic SwiftUI views, so accessibility and system animations just work. Across fifty sample screens, forty-eight matched pixel-for-pixel on iOS and all fifty on macOS, with updates faster than plain SwiftUI. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:52:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-67-of-open-source-ai-agent-systems-arent-really-multi-agent-most-",
+      "feedId": "reading:medium-67-of-open-source-ai-agent-systems-arent-really-multi-agent-most-shouldn-t-be-060ceb95422a",
+      "title": "67% of Open-Source AI Agent Systems Aren’t Really Multi-Agent. Most Shouldn’t Be.",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://medium.com/@mevil_bhojani/67-of-open-source-ai-agent-systems-arent-really-multi-agent-most-shouldn-t-be-060ceb95422a?source=rss------artificial_intelligence-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@79088cfd987dabf6e17afcfacf610418b8e1014e/reading-medium-67-of-open-source-ai-agent-systems-arent-really-multi-agent-most-.mp4",
+      "poster": "media/videos/reading-medium-67-of-open-source-ai-agent-systems-arent-really-multi-agent-most-.jpg",
+      "captions": "media/videos/reading-medium-67-of-open-source-ai-agent-systems-arent-really-multi-agent-most-.vtt",
+      "duration": 34.55,
+      "transcript": "Two thirds of multi-agent systems are not multi-agent. Researchers read the code of four hundred forty-three open-source LangGraph systems by hand and found sixty-seven point three percent are fixed workflows or single-agent apps. Five prompts with five role names in a fixed line is not five agents. It is a pipeline, and model calls are not agents. The real worry is safety: forty-five percent of multi-agent systems run model-written code, and about thirty-one percent do it without isolation. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:51:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-history-of-calculus",
+      "feedId": "reading:abakcus-history-of-calculus",
+      "title": "The History of Calculus: Who Invented It and How",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/history-of-calculus",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@45cccd27d407af557158368dfd9fedd3d0a0747e/reading-abakcus-history-of-calculus.mp4",
+      "poster": "media/videos/reading-abakcus-history-of-calculus.jpg",
+      "captions": "media/videos/reading-abakcus-history-of-calculus.vtt",
+      "duration": 35.39,
+      "transcript": "Two thousand years to invent the mathematics of change. Newton and Leibniz invented calculus independently, Newton in sixteen sixty-five and Leibniz in sixteen seventy-five, and historians today credit both. The ideas had grown for two thousand years, from Zeno's paradoxes and Archimedes trapping pi with a ninety-six-sided polygon to Fermat's tangents. Leibniz published first, in sixteen eighty-four, and his notation, dx and the integral sign, is the one we still use today. Full story on the dashboard.",
+      "createdAt": "2026-12-06T13:50:54Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50771319",
       "feedId": "hn:50771319",
       "title": "California to require businesses to provide customers with human support",
