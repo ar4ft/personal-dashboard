@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.647
+Gemini can change
+
+00:00:01.458 --> 00:00:02.319
+its own rules
+
+00:00:02.131 --> 00:00:02.885
+mid-chat
+
+00:00:03.414 --> 00:00:04.817
+The Gemini API
+
+00:00:04.652 --> 00:00:05.878
+now lets agents
+
+00:00:05.690 --> 00:00:07.211
+change system instructions
+
+00:00:07.022 --> 00:00:08.779
+and tools mid-conversation
+
+00:00:08.933 --> 00:00:09.958
+in preview through
+
+00:00:09.770 --> 00:00:11.314
+the Interactions API
+
+00:00:11.854 --> 00:00:13.033
+Long-running agents
+
+00:00:12.845 --> 00:00:14.047
+span dozens or
+
+00:00:13.859 --> 00:00:14.990
+hundreds of turns
+
+00:00:15.109 --> 00:00:16.004
+and until now
+
+00:00:15.816 --> 00:00:16.806
+a rule change
+
+00:00:16.630 --> 00:00:17.420
+meant either a
+
+00:00:17.231 --> 00:00:18.457
+weaker user message
+
+00:00:18.375 --> 00:00:19.507
+or invalidating the
+
+00:00:19.319 --> 00:00:21.323
+cache and reprocessing
+
+00:00:21.146 --> 00:00:21.889
+everything
+
+00:00:22.406 --> 00:00:23.490
+A system input
+
+00:00:23.302 --> 00:00:24.339
+step at any
+
+00:00:24.151 --> 00:00:25.236
+turn carries the
+
+00:00:25.047 --> 00:00:26.368
+same authority as
+
+00:00:26.180 --> 00:00:27.641
+the top-level instruction
+
+00:00:27.795 --> 00:00:29.009
+while earlier turns
+
+00:00:28.821 --> 00:00:29.811
+stay cached
+
+00:00:30.342 --> 00:00:31.356
+Full story on
+
+00:00:31.167 --> 00:00:32.063
+the dashboard

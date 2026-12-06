@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+Intel's Hyper-Threading
+
+00:00:01.435 --> 00:00:02.449
+flaw has no
+
+00:00:02.260 --> 00:00:03.357
+silicon fix
+
+00:00:03.894 --> 00:00:05.309
+Intel has documented
+
+00:00:05.120 --> 00:00:06.452
+a Hyper-Threading flaw
+
+00:00:06.264 --> 00:00:07.219
+in its November
+
+00:00:07.031 --> 00:00:08.846
+twenty twenty-six specification
+
+00:00:08.658 --> 00:00:09.271
+updates
+
+00:00:09.377 --> 00:00:10.651
+affecting Alder Lake
+
+00:00:10.875 --> 00:00:11.948
+Raptor Lake and
+
+00:00:11.771 --> 00:00:12.985
+Meteor Lake chips
+
+00:00:13.510 --> 00:00:14.771
+One logical thread
+
+00:00:14.583 --> 00:00:15.821
+can delay instruction
+
+00:00:15.644 --> 00:00:16.717
+execution on the
+
+00:00:16.529 --> 00:00:17.708
+other thread sharing
+
+00:00:17.519 --> 00:00:18.580
+the same physical
+
+00:00:18.392 --> 00:00:18.958
+core
+
+00:00:19.147 --> 00:00:20.267
+and Intel lists
+
+00:00:20.078 --> 00:00:21.033
+the issue as
+
+00:00:20.845 --> 00:00:21.800
+no fix for
+
+00:00:21.611 --> 00:00:22.330
+silicon
+
+00:00:22.862 --> 00:00:24.064
+Firmware updates may
+
+00:00:23.876 --> 00:00:24.630
+mitigate it
+
+00:00:24.666 --> 00:00:25.633
+but Intel has
+
+00:00:25.445 --> 00:00:26.399
+not said which
+
+00:00:26.211 --> 00:00:27.354
+instructions trigger
+
+00:00:27.166 --> 00:00:27.508
+it
+
+00:00:27.603 --> 00:00:28.510
+or how much
+
+00:00:28.322 --> 00:00:29.135
+it matters in
+
+00:00:28.947 --> 00:00:29.772
+practice
+
+00:00:30.294 --> 00:00:31.308
+Full story on
+
+00:00:31.119 --> 00:00:32.015
+the dashboard

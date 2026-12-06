@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.472
+OpenSSH goes post-quantum
+
+00:00:02.532 --> 00:00:03.628
+hybrid style
+
+00:00:04.158 --> 00:00:05.997
+OpenSSH now supports
+
+00:00:05.809 --> 00:00:08.273
+composite ML-DSA 87
+
+00:00:08.085 --> 00:00:10.655
+with ECDSA P-384
+
+00:00:10.892 --> 00:00:11.139
+a
+
+00:00:11.281 --> 00:00:12.742
+hybrid signature that
+
+00:00:12.554 --> 00:00:13.804
+pairs a post-quantum
+
+00:00:13.651 --> 00:00:14.688
+algorithm with a
+
+00:00:14.500 --> 00:00:15.502
+classical one
+
+00:00:16.030 --> 00:00:17.409
+The signatures follow
+
+00:00:17.221 --> 00:00:18.388
+the draft standard
+
+00:00:18.200 --> 00:00:19.650
+for composite signatures
+
+00:00:19.462 --> 00:00:20.487
+in SSH
+
+00:00:20.653 --> 00:00:21.631
+and ship under
+
+00:00:21.443 --> 00:00:22.456
+a new signature
+
+00:00:22.268 --> 00:00:22.987
+name with a
+
+00:00:22.799 --> 00:00:24.143
+matching certificate
+
+00:00:23.955 --> 00:00:24.544
+type
+
+00:00:25.070 --> 00:00:26.178
+That means servers
+
+00:00:25.990 --> 00:00:27.027
+and clients can
+
+00:00:26.839 --> 00:00:28.171
+negotiate the hybrid
+
+00:00:27.983 --> 00:00:29.103
+scheme just like
+
+00:00:29.091 --> 00:00:30.376
+any other SSH
+
+00:00:30.188 --> 00:00:30.919
+signature
+
+00:00:30.990 --> 00:00:32.074
+with no special
+
+00:00:31.886 --> 00:00:33.595
+setup or configuration
+
+00:00:34.134 --> 00:00:35.148
+Full story on
+
+00:00:34.959 --> 00:00:35.855
+the dashboard

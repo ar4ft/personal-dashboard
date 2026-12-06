@@ -2,6 +2,267 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50781297",
+      "feedId": "hn:50781297",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9398f4856f56c6fae4e3c4bcf6d2e0981ac4c670/hn-50781297.mp4",
+      "poster": "media/videos/hn-50781297.jpg",
+      "captions": "media/videos/hn-50781297.vtt",
+      "duration": 36.88,
+      "transcript": "OpenSSH goes post-quantum, hybrid style. OpenSSH now supports composite ML-DSA 87 with ECDSA P-384, a hybrid signature that pairs a post-quantum algorithm with a classical one. The signatures follow the draft standard for composite signatures in SSH, and ship under a new signature name with a matching certificate type. That means servers and clients can negotiate the hybrid scheme just like any other SSH signature, with no special setup or configuration. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:56:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50781892",
+      "feedId": "hn:50781892",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4110d7cb73245c4b0df127afb123d4fe489a83e6/hn-50781892.mp4",
+      "poster": "media/videos/hn-50781892.jpg",
+      "captions": "media/videos/hn-50781892.vtt",
+      "duration": 33.04,
+      "transcript": "Intel's Hyper-Threading flaw has no silicon fix. Intel has documented a Hyper-Threading flaw in its November twenty twenty-six specification updates, affecting Alder Lake, Raptor Lake and Meteor Lake chips. One logical thread can delay instruction execution on the other thread sharing the same physical core, and Intel lists the issue as no fix for silicon. Firmware updates may mitigate it, but Intel has not said which instructions trigger it, or how much it matters in practice. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:55:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91445177",
+      "feedId": "reading:inc-91445177",
+      "title": "The Best Wearables Aren’t Just Tracking Fitness or Selling Data—They’re Building Community",
+      "source": "Reading",
+      "topics": [
+        "Wearables"
+      ],
+      "url": "https://www.inc.com/jason-mitchell/wearables-building-community-beyond-fitness-tracking/91445177",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6cba4bce458f927b3ba54ce450d796025522bfe1/reading-inc-91445177.mp4",
+      "poster": "media/videos/reading-inc-91445177.jpg",
+      "captions": "media/videos/reading-inc-91445177.vtt",
+      "duration": 30.16,
+      "transcript": "The best wearables build community, not just data. As wearable hardware commoditizes, the brands that build community, embrace off-days and spark real-world connection will be the ones that retain their members. The best wearables are not just tracking fitness or selling data. They are building real community. In a market where the hardware all looks the same, real-world connection is the feature that keeps members around. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:55:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50783316",
+      "feedId": "hn:50783316",
+      "title": "Local models are good enough now",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f0a2d79256a36b9cc7a4603a54e176d01a482e8b/hn-50783316.mp4",
+      "poster": "media/videos/hn-50783316.jpg",
+      "captions": "media/videos/hn-50783316.vtt",
+      "duration": 36.09,
+      "transcript": "Local models are finally good enough. The author dropped his Claude subscription after Qwen 3.8 27B, the first open-weight model that, anecdotally, solves nearly every task he encounters. Quantized, these models run on a 24-gigabyte graphics card, take image and vision input, and fit an eight-bit quantized cache for over two hundred thousand tokens. A card in that class costs around a thousand dollars, and with a gaming rig already at home, the compute is yours, not rented. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:54:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-usain-bolt-world-record-calculus",
+      "feedId": "reading:abakcus-usain-bolt-world-record-calculus",
+      "title": "Usain Bolt's 9.58 World Record, Explained with Calculus",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/usain-bolt-world-record-calculus",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a05c8e7a86cec1dd40b05eeba7ae36451d6f3a88/reading-abakcus-usain-bolt-world-record-calculus.mp4",
+      "poster": "media/videos/reading-abakcus-usain-bolt-world-record-calculus.jpg",
+      "captions": "media/videos/reading-abakcus-usain-bolt-world-record-calculus.vtt",
+      "duration": 34.03,
+      "transcript": "Nine point five eight seconds, explained by calculus. Usain Bolt ran one hundred metres in nine point five eight seconds in Berlin, a world record since August two thousand nine that nobody has come within a tenth of. Nine point five eight seconds over one hundred metres works out at ten point four four metres per second, or thirty-seven point five eight kilometres an hour. The cameras timed him at sixty metres in six point three one seconds and at eighty in seven point nine two. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:54:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-calculus-in-everyday-life",
+      "feedId": "reading:abakcus-calculus-in-everyday-life",
+      "title": "50 Real-Life Applications of Calculus in Everyday Life",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/calculus-in-everyday-life",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ba97b02e7f3fbacac70fa76bc292bfcd107c7909/reading-abakcus-calculus-in-everyday-life.mp4",
+      "poster": "media/videos/reading-abakcus-calculus-in-everyday-life.jpg",
+      "captions": "media/videos/reading-abakcus-calculus-in-everyday-life.vtt",
+      "duration": 33.04,
+      "transcript": "Fifty ways calculus runs your everyday life. Calculus is used wherever something changes, and this page lists fifty applications, each with the formula, a plain explanation and a worked example. Double your speed and your braking distance quadruples: from fifty kilometres an hour, a full stop takes thirty-five metres, about eight car lengths. And your three p.m. coffee is still a quarter with you at one a.m.: caffeine's half-life is about five hours. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:53:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50783703",
+      "feedId": "hn:50783703",
+      "title": "LLM UI smells and how to avoid them",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c4b6ab846f7943fa0745e7a745b700e34705340/hn-50783703.mp4",
+      "poster": "media/videos/hn-50783703.jpg",
+      "captions": "media/videos/hn-50783703.vtt",
+      "duration": 37.87,
+      "transcript": "Why every AI app looks exactly the same. Unconstrained, a language model converges on the statistical average of every generic page scraped between twenty nineteen and twenty twenty-four: purple gradients, rounded cards, and three-column grids. The guide calls these unmotivated camera moves: decoration that does not orient the user, communicate state, or guide attention to what matters. The fix is a simple test: badges only for exceptional states like disconnected or syncing, and cut any flourish that communicates nothing. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:52:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-advanced-swiftui-part-4-animation-in-depth-a99ee8c35ba5",
+      "feedId": "reading:medium-advanced-swiftui-part-4-animation-in-depth-a99ee8c35ba5",
+      "title": "Advanced SwiftUI Part 4: Animation in Depth",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@ramadan123sayed/advanced-swiftui-part-4-animation-in-depth-a99ee8c35ba5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c74e1558d8f25bf1db054d5dec716add2f277916/reading-medium-advanced-swiftui-part-4-animation-in-depth-a99ee8c35ba5.mp4",
+      "poster": "media/videos/reading-medium-advanced-swiftui-part-4-animation-in-depth-a99ee8c35ba5.jpg",
+      "captions": "media/videos/reading-medium-advanced-swiftui-part-4-animation-in-depth-a99ee8c35ba5.vtt",
+      "duration": 32.73,
+      "transcript": "Why some SwiftUI changes refuse to animate. SwiftUI animation looks declarative, but the trouble starts at the edges: a change that cuts instead of animating, a spring that fights a gesture, or an animation leaking into a child you never touched. The rule is simple: animation attaches to a transaction and can only interpolate values that are animatable. Get the transaction, the animatable data and the animators straight, and the edges stop being edges. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:52:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50784883",
+      "feedId": "hn:50784883",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7d2079e9740cb67aaa8462a2f7c8cd7c876289b7/hn-50784883.mp4",
+      "poster": "media/videos/hn-50784883.jpg",
+      "captions": "media/videos/hn-50784883.vtt",
+      "duration": 31.48,
+      "transcript": "Open-source models as maths research assistants. Tencent's HyMath aims to make open-source models reliable research assistants for mathematicians, tackling research-level mathematics with open tools. The idea is a research assistant a mathematician can actually rely on, built on open models anyone can inspect, run and improve. It is aimed at real mathematical research, with the openness that lets the community check the work and build on it. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:51:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50785014",
+      "feedId": "hn:50785014",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5392c7bef8e4fc5e4b45b3f7d4d58c284c20ef75/hn-50785014.mp4",
+      "poster": "media/videos/hn-50785014.jpg",
+      "captions": "media/videos/hn-50785014.vtt",
+      "duration": 31.84,
+      "transcript": "A secret code in a law firm's window. At the Höschgasse tram stop in Zürich, strange symbols fill the windows of the law firm Walder Wyss, grouped like words, repeating like letters. The panels read right to left, and the code turns out to be Ovid: passages on the four ages, from verse eighty-nine to verse one hundred fifty. With four heights, four widths and three shapes, the code offers forty-eight symbols, more than enough for a human alphabet. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:51:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50785118",
+      "feedId": "hn:50785118",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4ad40b79c4aaf17bd409897e0914eaee852d6c06/hn-50785118.mp4",
+      "poster": "media/videos/hn-50785118.jpg",
+      "captions": "media/videos/hn-50785118.vtt",
+      "duration": 35.23,
+      "transcript": "The oldest digital library, knocked offline. Project Gutenberg has been offline for more than two weeks after an intruder used its late chief executive's credentials to pepper popular book pages with links to porn sites. The site was ready to return three days after the November fifteenth incident, but its host, the University of North Carolina, has yet to sign off. Founded in nineteen seventy-one, it is the oldest digital library, offering tens of thousands of free ebooks, and its director blames so-called Claude kiddies. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:50:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50785466",
+      "feedId": "hn:50785466",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@335cfb1731a3f19cd30101836d7115e82dfd9d15/hn-50785466.mp4",
+      "poster": "media/videos/hn-50785466.jpg",
+      "captions": "media/videos/hn-50785466.vtt",
+      "duration": 33.09,
+      "transcript": "Gemini can change its own rules mid-chat. The Gemini API now lets agents change system instructions and tools mid-conversation, in preview through the Interactions API. Long-running agents span dozens or hundreds of turns, and until now a rule change meant either a weaker user message or invalidating the cache and reprocessing everything. A system input step at any turn carries the same authority as the top-level instruction, while earlier turns stay cached. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:49:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-apple-watch-screenshot-sizes-pick-one-canvas-then-translate-0a0cf",
+      "feedId": "reading:medium-apple-watch-screenshot-sizes-pick-one-canvas-then-translate-0a0cf7d9fdbc",
+      "title": "Apple Watch screenshot sizes: pick one canvas, then translate",
+      "source": "Reading",
+      "topics": [
+        "Wearables"
+      ],
+      "url": "https://medium.com/@keymakertechnologies/apple-watch-screenshot-sizes-pick-one-canvas-then-translate-0a0cf7d9fdbc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@11cf0b2b8bc27ecd6e411736ef4072f5ad398c27/reading-medium-apple-watch-screenshot-sizes-pick-one-canvas-then-translate-0a0cf.mp4",
+      "poster": "media/videos/reading-medium-apple-watch-screenshot-sizes-pick-one-canvas-then-translate-0a0cf.jpg",
+      "captions": "media/videos/reading-medium-apple-watch-screenshot-sizes-pick-one-canvas-then-translate-0a0cf.vtt",
+      "duration": 40.51,
+      "transcript": "Six canvases, one for every Apple Watch. Apple Watch screenshot sizes resolve to six canvases, from 422 by 514 on the Ultra 4 and Ultra 3 down to 312 by 390 on Series 3 and older. Each canvas belongs to a hardware family, and a listing picks one and keeps it in every language, because size belongs to the listing, not the locale. Stretching one canvas into another distorts the bezel: Ultra 4 against Series 11 grows one point four percent in width and three point six percent in height. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:49:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-what-a-tiny-kitchen-can-teach-you-about-flashattention-7815efaf5d",
+      "feedId": "reading:medium-what-a-tiny-kitchen-can-teach-you-about-flashattention-7815efaf5d38",
+      "title": "What a Tiny Kitchen Can Teach You About FlashAttention",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://pub.towardsai.net/what-a-tiny-kitchen-can-teach-you-about-flashattention-7815efaf5d38",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e67330ad29d83830088db40c9ff73cf6e6ba884c/reading-medium-what-a-tiny-kitchen-can-teach-you-about-flashattention-7815efaf5d.mp4",
+      "poster": "media/videos/reading-medium-what-a-tiny-kitchen-can-teach-you-about-flashattention-7815efaf5d.jpg",
+      "captions": "media/videos/reading-medium-what-a-tiny-kitchen-can-teach-you-about-flashattention-7815efaf5d.vtt",
+      "duration": 34.82,
+      "transcript": "A tiny kitchen explains faster language models. FlashAttention, introduced in twenty twenty-two, does not replace the attention formula with a cheaper approximation. It reorganizes the computation so the GPU spends less time moving information around. The article pictures a brilliant chef with a tiny kitchen counter: every ingredient means a trip to the warehouse, and the chef ends up waiting more than cooking. The same thing happens inside language models, where moving data can cost as much as the maths itself. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:48:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-torchcodec-1-0-is-finally-here-what-ai-developers-need-to-know-10",
+      "feedId": "reading:medium-torchcodec-1-0-is-finally-here-what-ai-developers-need-to-know-10835b997005",
+      "title": "TorchCodec 1.0 Is Finally Here. What AI Developers Need to Know",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://pub.towardsai.net/torchcodec-1-0-is-finally-here-what-ai-developers-need-to-know-10835b997005",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@305e7406c4bfd511efc00705297570f86bbf6669/reading-medium-torchcodec-1-0-is-finally-here-what-ai-developers-need-to-know-10.mp4",
+      "poster": "media/videos/reading-medium-torchcodec-1-0-is-finally-here-what-ai-developers-need-to-know-10.jpg",
+      "captions": "media/videos/reading-medium-torchcodec-1-0-is-finally-here-what-ai-developers-need-to-know-10.vtt",
+      "duration": 35.44,
+      "transcript": "TorchCodec 1.0 gives PyTorch a media layer. TorchCodec has reached version one point zero, with stable low-level APIs that have already been used in production for more than two years. It decodes video, audio and images, encodes them too, and runs on CPU and NVIDIA graphics cards using the FFmpeg already on your system. It needs Torch 2.11 or newer and Python 3.11 or newer, and tools you may already use, from Hugging Face to vLLM, rely on it. Full story on the dashboard.",
+      "createdAt": "2026-12-06T23:48:04Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50755200",
       "feedId": "hn:50755200",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
