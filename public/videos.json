@@ -2,6 +2,126 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50792971",
+      "feedId": "hn:50792971",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://wasmdroid.dev/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fabbaacfcd401c16461cc29334427e18ee2f831a/hn-50792971.mp4",
+      "poster": "media/videos/hn-50792971.jpg",
+      "captions": "media/videos/hn-50792971.vtt",
+      "duration": 33.21,
+      "transcript": "Android Seventeen is running inside a browser tab. A real Android Seventeen phone, LineageOS twenty-four, runs entirely in a browser tab on a Linux machine, with no phone attached and no emulator in sight. The whole system boots on a Linux kernel compiled to WebAssembly, built on a project called unkernel, and it actually works. That means a full mobile operating system, phone interface and all, running inside an ordinary browser tab. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:42:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50795676",
+      "feedId": "hn:50795676",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.materia-ui.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0965b727e4eba369094e1d1f7c787e5aedf0241f/hn-50795676.mp4",
+      "poster": "media/videos/hn-50795676.jpg",
+      "captions": "media/videos/hn-50795676.vtt",
+      "duration": 30.43,
+      "transcript": "Final Fantasy Seven menus, now in React. Materia-UI ships forty-five pixel-accurate Final Fantasy Seven components for React, from menus and dialog boxes to the classic blue windows. It comes with six classic window color themes, so you can pick the exact look you remember from the game. Bundled Web Audio menu sound effects complete the illusion, bringing the game's distinctive interface style to any React app anywhere on the web. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:41:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-0835c509-4463-4243-8a7c-4fa95bb553a7",
+      "feedId": "reading:ft-0835c509-4463-4243-8a7c-4fa95bb553a7",
+      "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@39e99e64ed9498ed14708c4c06446a3f46e7f0f6/reading-ft-0835c509-4463-4243-8a7c-4fa95bb553a7.mp4",
+      "poster": "media/videos/reading-ft-0835c509-4463-4243-8a7c-4fa95bb553a7.jpg",
+      "captions": "media/videos/reading-ft-0835c509-4463-4243-8a7c-4fa95bb553a7.vtt",
+      "duration": 35.42,
+      "transcript": "AI could break NATO's encryption sooner than feared. NATO takes extremely seriously the threat that rapid AI advances could compromise the encryption underpinning the thirty-two member alliance. The US National Security Agency warned that AI labs disclosed new discoveries posing a significant threat, urging an immediate transition to new encryption technology. Adversaries are already collecting encrypted information to decrypt once the capabilities arrive, so failing to upgrade risks persistent vulnerabilities. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:41:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91448280",
+      "feedId": "reading:inc-91448280",
+      "title": "Mark Cuban Says AI Agents Are Creating More Work. His Fix Isn’t More Technology",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.inc.com/kevin-haynes/mark-cuban-says-ai-agents-creating-more-work/91448280",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f6e77d2b730c7e1168c4ab521093b5272a496ac9/reading-inc-91448280.mp4",
+      "poster": "media/videos/reading-inc-91448280.jpg",
+      "captions": "media/videos/reading-inc-91448280.vtt",
+      "duration": 28.39,
+      "transcript": "AI agents gave Mark Cuban more work, not less. Mark Cuban says AI agents are creating more work, not less, and his proposed fix is not more technology at all. At first the agents were a gift, clearing a backlog of administrivia and tasks he had been putting off forever. But as the agents dug in, they piled up more and more material for him to sort through, leaving him anxious. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:40:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-infinite-features-in-a-finite-computer-building-support-vector-ma",
+      "feedId": "reading:medium-infinite-features-in-a-finite-computer-building-support-vector-machines-from-the-maximal-margin-up-91431e632707",
+      "title": "Infinite Features in a Finite Computer: Building Support Vector Machines from the Maximal Margin Up",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@matnogueira/infinite-features-in-a-finite-computer-building-support-vector-machines-from-the-maximal-margin-up-91431e632707",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@348bca4fe5105840a19d08af771acb059dee8a49/reading-medium-infinite-features-in-a-finite-computer-building-support-vector-ma.mp4",
+      "poster": "media/videos/reading-medium-infinite-features-in-a-finite-computer-building-support-vector-ma.jpg",
+      "captions": "media/videos/reading-medium-infinite-features-in-a-finite-computer-building-support-vector-ma.vtt",
+      "duration": 33.02,
+      "transcript": "Infinite features, in a finite computer. These lecture notes build support vector machines in four steps, from the maximal margin classifier to kernels and infinite features. The margin picks the safest separating line, and only the points on it, the support vectors, decide where it goes; in the drawing, only about five points matter. In the lecturer's words, SVMs were the neural network of the nineteen-nineties, the first nonlinear model that is still convex. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:39:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-maestro-how-faire-personalizes-in-app-banners-with-a-real-time-co",
+      "feedId": "reading:medium-maestro-how-faire-personalizes-in-app-banners-with-a-real-time-contextual-bandit-67703933ad08",
+      "title": "Maestro: How Faire personalizes in-app banners with a real-time contextual bandit",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://craft.faire.com/maestro-how-faire-personalizes-in-app-banners-with-a-real-time-contextual-bandit-67703933ad08",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e133b9c5ca0360e60ed3c13b29f2ed8b69f0d7aa/reading-medium-maestro-how-faire-personalizes-in-app-banners-with-a-real-time-co.mp4",
+      "poster": "media/videos/reading-medium-maestro-how-faire-personalizes-in-app-banners-with-a-real-time-co.jpg",
+      "captions": "media/videos/reading-medium-maestro-how-faire-personalizes-in-app-banners-with-a-real-time-co.vtt",
+      "duration": 33.74,
+      "transcript": "The right banner, for the right shop, right now. Faire's Maestro ranks in-app banners with a contextual bandit, scoring each one by its chance of adoption times the value of that adoption. It balances exploration and exploitation with epsilon-greedy picks, and ninety-five percent of slots use the learned model while five percent test new banners. Serving runs in under five hundred milliseconds on about two hundred features, and A/B tests lifted sales and brand orders on every page tested. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:39:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-noclassdeffounderror-vs-classnotfoundexception-what-each-one-is-r",
+      "feedId": "reading:medium-noclassdeffounderror-vs-classnotfoundexception-what-each-one-is-really-telling-you-b8c4c49e068a",
+      "title": "NoClassDefFoundError vs ClassNotFoundException: What Each One Is Really Telling You",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@contactsogi/noclassdeffounderror-vs-classnotfoundexception-what-each-one-is-really-telling-you-b8c4c49e068a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@456d1cb0a8c42a4553124ea71d1a54971d8b2306/reading-medium-noclassdeffounderror-vs-classnotfoundexception-what-each-one-is-r.mp4",
+      "poster": "media/videos/reading-medium-noclassdeffounderror-vs-classnotfoundexception-what-each-one-is-r.jpg",
+      "captions": "media/videos/reading-medium-noclassdeffounderror-vs-classnotfoundexception-what-each-one-is-r.vtt",
+      "duration": 34.39,
+      "transcript": "Two Java errors that look identical, but aren't. ClassNotFoundException means your code asked for a class by name and it was not there, while NoClassDefFoundError means a link the compiler already checked has failed. The article reproduces five real causes on JDK twenty-one, from a missing jar to a static initializer that failed once and broke the class for good. The diagnosis routine starts with the exact error and its Caused by line, then asks the JVM which jar actually won. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:38:46Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50793627",
       "feedId": "hn:50793627",
       "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",

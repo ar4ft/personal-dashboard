@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.529
+Two Java errors
+
+00:00:01.341 --> 00:00:02.484
+that look identical
+
+00:00:02.402 --> 00:00:03.215
+but aren't
+
+00:00:03.750 --> 00:00:05.306
+ClassNotFoundException
+
+00:00:05.177 --> 00:00:06.084
+means your code
+
+00:00:05.896 --> 00:00:06.639
+asked for a
+
+00:00:06.450 --> 00:00:07.641
+class by name
+
+00:00:07.677 --> 00:00:08.207
+and it was
+
+00:00:08.019 --> 00:00:08.785
+not there
+
+00:00:08.986 --> 00:00:10.672
+while NoClassDefFoundError
+
+00:00:10.684 --> 00:00:11.462
+means a link
+
+00:00:11.274 --> 00:00:12.759
+the compiler already
+
+00:00:12.571 --> 00:00:13.773
+checked has failed
+
+00:00:14.302 --> 00:00:15.787
+The article reproduces
+
+00:00:15.599 --> 00:00:16.837
+five real causes
+
+00:00:16.649 --> 00:00:18.158
+on JDK twenty-one
+
+00:00:18.311 --> 00:00:19.125
+from a missing
+
+00:00:18.936 --> 00:00:19.691
+jar to a
+
+00:00:19.502 --> 00:00:20.776
+static initializer
+
+00:00:20.587 --> 00:00:21.707
+that failed once
+
+00:00:21.519 --> 00:00:22.438
+and broke the
+
+00:00:22.250 --> 00:00:23.217
+class for good
+
+00:00:23.750 --> 00:00:25.283
+The diagnosis routine
+
+00:00:25.094 --> 00:00:25.884
+starts with the
+
+00:00:25.696 --> 00:00:27.028
+exact error and
+
+00:00:26.840 --> 00:00:27.676
+its Caused by
+
+00:00:27.488 --> 00:00:28.054
+line
+
+00:00:28.267 --> 00:00:29.080
+then asks the
+
+00:00:28.892 --> 00:00:30.283
+JVM which jar
+
+00:00:30.094 --> 00:00:31.120
+actually won
+
+00:00:31.638 --> 00:00:32.652
+Full story on
+
+00:00:32.463 --> 00:00:33.359
+the dashboard
