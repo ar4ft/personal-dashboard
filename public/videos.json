@@ -2,6 +2,267 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50785772",
+      "feedId": "hn:50785772",
+      "title": "How fast can you break an elliptic curve?",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://ecdlp.live/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bb942556f0fe60e786b3ba1defc71a01e65f6867/hn-50785772.mp4",
+      "poster": "media/videos/hn-50785772.jpg",
+      "captions": "media/videos/hn-50785772.vtt",
+      "duration": 32.75,
+      "transcript": "How fast can you really break an elliptic curve? This site runs a daily speedrun tracking how fast elliptic curves can actually be broken, from small browser solvers to the curves behind TLS, Bitcoin and Ethereum. It covers thirteen prime curves and nine pairing-friendly curves, including BLS12-381, with a live canary watching for progress. The point is to replace guesswork with measurement, so the cryptography we rely on is tested in the open. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:28:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50787943",
+      "feedId": "hn:50787943",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4127c368b1398e9fef5d423dc687aaf9ad0fbf9d/hn-50787943.mp4",
+      "poster": "media/videos/hn-50787943.jpg",
+      "captions": "media/videos/hn-50787943.vtt",
+      "duration": 38.44,
+      "transcript": "Your family's health records, kept entirely on your Mac. This guide builds a medical companion that runs Google's MedGemma 2 model completely offline on Apple Silicon, sized for 16, 32 or 64 gigabyte Macs. It reads password-protected lab PDFs in memory, normalizes results against 88 LOINC codes and exports standard FHIR health bundles. Everything stays on local network address 127.0.0.1, packaged as a native Mac app under two megabytes, with no cloud chatbot involved. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:27:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50788025",
+      "feedId": "hn:50788025",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e7ad4b3d88d855d60eca4e92d0dc985cd7ef812a/hn-50788025.mp4",
+      "poster": "media/videos/hn-50788025.jpg",
+      "captions": "media/videos/hn-50788025.vtt",
+      "duration": 36.91,
+      "transcript": "Open firmware for a tiny Wi-Fi dongle. This project writes open-source RAM firmware for MediaTek MT7601U USB Wi-Fi adapters, built to work with the driver already in the Linux kernel. The firmware handles device startup, USB and DMA, radio calibration and hardware cipher work, while Linux manages association, keys and channel selection. It even builds its own cross compiler from local source trees, GCC 16 and binutils 2.47, downloading nothing at all. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:26:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50788058",
+      "feedId": "hn:50788058",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://raemond.com/enigma/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4479a8f68af89b76bcf3ab9391aa0a6bd4496db3/hn-50788058.mp4",
+      "poster": "media/videos/hn-50788058.jpg",
+      "captions": "media/videos/hn-50788058.vtt",
+      "duration": 35.27,
+      "transcript": "Take the Enigma machine apart, piece by piece. Between 1932 and the end of the Second World War, German forces sent most secret radio traffic through a wooden box about the size of a typewriter. An operator typed a letter and a lamp lit up with a different one, while rotors, a reflector and a plugboard scrambled the signal. The walkthrough rebuilds the machine from a single battery and bulb up to the full set of rotors, and the rotors cycle through 16,900 positions before repeating. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:26:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-golden-ratio",
+      "feedId": "reading:abakcus-golden-ratio",
+      "title": "The Golden Ratio: What It Is, Formula, Examples and Myths",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/golden-ratio",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a02644b9f7c57fca96772b626d1de758906ca787/reading-abakcus-golden-ratio.mp4",
+      "poster": "media/videos/reading-abakcus-golden-ratio.jpg",
+      "captions": "media/videos/reading-abakcus-golden-ratio.vtt",
+      "duration": 35.13,
+      "transcript": "Phi is 1.618, but the myths are not golden. The golden ratio is phi, about 1.618: cut a line so the long piece is to the short as the whole is to the long, and the long piece is 61.8 percent. Its reciprocal is 0.618, the same digits, and the golden angle between sunflower seeds is 137.5 degrees. But not every famous claim holds up: nautilus shells grow at 1.33, not the golden ratio at all. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:25:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50790089",
+      "feedId": "hn:50790089",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ce3bfa8657c915a06a6f096a2b3bb6a6862d0995/hn-50790089.mp4",
+      "poster": "media/videos/hn-50790089.jpg",
+      "captions": "media/videos/hn-50790089.vtt",
+      "duration": 30.69,
+      "transcript": "A landmark maths proof, now fully checked by machine. An anonymous contributor has formalized a proof of resolution of singularities in the Lean proof assistant. Resolution of singularities is a deep result about smoothing out the rough points of geometric shapes, so they can be studied with clean tools. Having the proof machine-checked means every single step of the argument has been verified, with no gaps left for a reader to take on trust. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:24:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50790598",
+      "feedId": "hn:50790598",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ed26994fff87ce29396eece46bbebb7d026b0a2d/hn-50790598.mp4",
+      "poster": "media/videos/hn-50790598.jpg",
+      "captions": "media/videos/hn-50790598.vtt",
+      "duration": 30.45,
+      "transcript": "Seven hundred and fifteen dollars chasing an AI detector bounty. One writer spent 715 dollars in compute trying to claim Pangram's bounty, testing its AI detector against the LessWrong corpus. The verdict is in the title: they failed, even though the bounty was one they really earnestly wanted to win. The write-up documents the whole attempt, cost and all, as a frank lesson in how hard these detectors are to beat. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:24:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50790663",
+      "feedId": "hn:50790663",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ca5471011c8c50c216e9f98721215ee185647ed1/hn-50790663.mp4",
+      "poster": "media/videos/hn-50790663.jpg",
+      "captions": "media/videos/hn-50790663.vtt",
+      "duration": 36.35,
+      "transcript": "FreeCAD 26.3 is out, with a faster release rhythm. This is the first release on a new schedule of three releases a year with calendar version numbers, so 26.3 follows 1.1 and the next will be 27.1. You can now edit several documents at once, each with its own undo stack, while recomputes run in the background to keep large models responsive. There is also a new Mass Properties command for volume, mass and inertia, plus better CAM machining and a redesigned job panel. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:23:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50790743",
+      "feedId": "hn:50790743",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6dffff61b482d8cf76f42ce4fb8d09e218a8a063/hn-50790743.mp4",
+      "poster": "media/videos/hn-50790743.jpg",
+      "captions": "media/videos/hn-50790743.vtt",
+      "duration": 31.53,
+      "transcript": "A pelican on a bicycle, drawn entirely in ASCII. Someone rendered a three-dimensional pelican riding a bicycle using nothing but ASCII characters, frame by frame. The whole scene lives inside a single HTML pre element, with no images and no canvas, just characters arranged on a page. It is a small piece of web craft that turns plain text into a moving picture, and a reminder of how much a browser can do with almost nothing. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:22:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50792109",
+      "feedId": "hn:50792109",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@474ec71682b004ff4d29bf013de2c8333206ce1f/hn-50792109.mp4",
+      "poster": "media/videos/hn-50792109.jpg",
+      "captions": "media/videos/hn-50792109.vtt",
+      "duration": 34.12,
+      "transcript": "AI is discovering new mathematics. What does that look like? AI systems have recently made a string of real algorithmic discoveries, including sub-n-log-n integer multiplication and faster matrix multiplication. The most feared is a rumored attack on elliptic curves that would move some existing real-world cryptography into the realm of practical attack. But most of these results look galactic: impressive asymptotic runtimes with constant factors so large they do not matter at any practical size. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:22:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-most-detailed-3d-milky-way-map",
+      "feedId": "reading:wired-most-detailed-3d-milky-way-map",
+      "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f04dbce448b063f295fafd30974d10c16f92b6f3/reading-wired-most-detailed-3d-milky-way-map.mp4",
+      "poster": "media/videos/reading-wired-most-detailed-3d-milky-way-map.jpg",
+      "captions": "media/videos/reading-wired-most-detailed-3d-milky-way-map.vtt",
+      "duration": 36.93,
+      "transcript": "The most detailed map of the Milky Way ever made. The European Space Agency's Gaia mission has released the most detailed three-dimensional map of our galaxy and its surroundings. It rests on 1.5 trillion observations of 2.8 billion stars, gathered over 66 months, between July 2014 and January 2020, and more than 400 terabytes of data. The haul includes thousands of potential new exoplanets and 23 dormant black holes, the closest just 650 light-years away. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:21:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50793983",
+      "feedId": "hn:50793983",
+      "title": "RCE Exploit in TeamViewer",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@89579c5ec73af60beac8c64bae4d0b77050686c0/hn-50793983.mp4",
+      "poster": "media/videos/hn-50793983.jpg",
+      "captions": "media/videos/hn-50793983.vtt",
+      "duration": 31.72,
+      "transcript": "A remote code flaw in TeamViewer, now fixed. A vulnerability chain in TeamViewer clients could let an attacker execute code over the network, though there is no sign it has been exploited. Fixed versions are available for all supported platforms, and TeamViewer strongly urges all users to update immediately. Three products are not affected at all: TeamViewer DEX, Frontline and Engage, but if you cannot update right away, stopping the app is advised. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:20:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-106d0898-d734-4ece-973d-621cdd721324",
+      "feedId": "reading:ft-106d0898-d734-4ece-973d-621cdd721324",
+      "title": "How US-China rivalry makes AI more dangerous",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@57098d2989b1579b2f4ebc15638f3fb3f4f4fb89/reading-ft-106d0898-d734-4ece-973d-621cdd721324.mp4",
+      "poster": "media/videos/reading-ft-106d0898-d734-4ece-973d-621cdd721324.jpg",
+      "captions": "media/videos/reading-ft-106d0898-d734-4ece-973d-621cdd721324.vtt",
+      "duration": 32.59,
+      "transcript": "The AI race is making AI more dangerous. AI development is now two races at once: one between frontier labs like OpenAI and Anthropic, and one between the United States and China. The labs themselves are calling for regulation, but the US-China contest makes any meaningful international agreement very unlikely. With both sides preparing for possible conflict, neither will share progress on a technology that would be fundamental to any war. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:20:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-atomiclong-vs-longadder-vs-locks-a-contended-counter-measured-d22",
+      "feedId": "reading:medium-atomiclong-vs-longadder-vs-locks-a-contended-counter-measured-d22a960d21d6",
+      "title": "AtomicLong vs LongAdder vs Locks: A Contended Counter, Measured",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@contactsogi/atomiclong-vs-longadder-vs-locks-a-contended-counter-measured-d22a960d21d6",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d4a2fb5a8309471ed89dec831be78d051f31ba57/reading-medium-atomiclong-vs-longadder-vs-locks-a-contended-counter-measured-d22.mp4",
+      "poster": "media/videos/reading-medium-atomiclong-vs-longadder-vs-locks-a-contended-counter-measured-d22.jpg",
+      "captions": "media/videos/reading-medium-atomiclong-vs-longadder-vs-locks-a-contended-counter-measured-d22.vtt",
+      "duration": 35.32,
+      "transcript": "Your free counter is costing you throughput. A single AtomicLong looks lock-free and cheap, until more threads hit the same counter and throughput starts to fall. Measured on JDK 21, a synchronized counter hit 169 million increments a second with one thread, then fell to about 10 million with two. LongAdder spreads the writes instead, holding around 169 million a second even with eight threads, while a plain volatile counter silently lost nearly half its updates. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:19:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-post-transformer-architectures-a-field-guide-to-frontier-ai-in-20",
+      "feedId": "reading:medium-post-transformer-architectures-a-field-guide-to-frontier-ai-in-2026-16f576a1bdb4",
+      "title": "Post-Transformer Architectures: A Field Guide to Frontier AI in 2026",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://pub.towardsai.net/post-transformer-architectures-a-field-guide-to-frontier-ai-in-2026-16f576a1bdb4",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@72c67f3541046e3125891837fd8ca6661b505649/reading-medium-post-transformer-architectures-a-field-guide-to-frontier-ai-in-20.mp4",
+      "poster": "media/videos/reading-medium-post-transformer-architectures-a-field-guide-to-frontier-ai-in-20.jpg",
+      "captions": "media/videos/reading-medium-post-transformer-architectures-a-field-guide-to-frontier-ai-in-20.vtt",
+      "duration": 31.72,
+      "transcript": "What comes after the transformer in AI? Everyday AI runs on attention, but longer contexts cost more memory and compute, so the field is hunting for architectures that do more with less. Mamba keeps a fixed-size evolving state instead of looking back at every token, giving linear-time processing with no growing memory cache. Then there is BDH, a brain-inspired design where attention-like behavior emerges from tiny neurons passing signals to their neighbors. Full story on the dashboard.",
+      "createdAt": "2026-12-07T13:18:58Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50781297",
       "feedId": "hn:50781297",
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",

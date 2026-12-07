@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.222
+What comes after
+
+00:00:01.034 --> 00:00:02.012
+the transformer in
+
+00:00:01.824 --> 00:00:02.413
+AI
+
+00:00:02.934 --> 00:00:04.337
+Everyday AI runs
+
+00:00:04.149 --> 00:00:05.021
+on attention
+
+00:00:05.116 --> 00:00:06.448
+but longer contexts
+
+00:00:06.259 --> 00:00:07.698
+cost more memory
+
+00:00:07.509 --> 00:00:08.323
+and compute
+
+00:00:08.500 --> 00:00:09.325
+so the field
+
+00:00:09.137 --> 00:00:09.974
+is hunting for
+
+00:00:09.785 --> 00:00:10.893
+architectures that
+
+00:00:10.705 --> 00:00:11.412
+do more with
+
+00:00:11.224 --> 00:00:11.849
+less
+
+00:00:12.382 --> 00:00:13.384
+Mamba keeps a
+
+00:00:13.196 --> 00:00:14.445
+fixed-size evolving
+
+00:00:14.257 --> 00:00:15.318
+state instead of
+
+00:00:15.130 --> 00:00:16.025
+looking back at
+
+00:00:15.873 --> 00:00:16.780
+every token
+
+00:00:16.946 --> 00:00:18.077
+giving linear-time
+
+00:00:17.889 --> 00:00:19.186
+processing with no
+
+00:00:18.998 --> 00:00:20.294
+growing memory cache
+
+00:00:20.822 --> 00:00:21.553
+Then there is
+
+00:00:21.364 --> 00:00:23.251
+BDH a brain-inspired
+
+00:00:23.063 --> 00:00:24.630
+design where attention-like
+
+00:00:24.442 --> 00:00:25.798
+behavior emerges from
+
+00:00:25.610 --> 00:00:27.119
+tiny neurons passing
+
+00:00:26.930 --> 00:00:27.873
+signals to their
+
+00:00:27.685 --> 00:00:28.439
+neighbors
+
+00:00:28.974 --> 00:00:29.988
+Full story on
+
+00:00:29.799 --> 00:00:30.695
+the dashboard
