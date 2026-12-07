@@ -2,6 +2,126 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50793627",
+      "feedId": "hn:50793627",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@162934a0c6e004096009ff60158eecc255215de0/hn-50793627.mp4",
+      "poster": "media/videos/hn-50793627.jpg",
+      "captions": "media/videos/hn-50793627.vtt",
+      "duration": 33.5,
+      "transcript": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut A LoRa radio link keeps an off-grid alpine hut connected with no internet at all, showing how long-range low-power radio covers remote places. Luckily, my parents’ house is only around 3 km from the hut in a straight line. I chose the EBYTE E32 868 MHz module, which allows communication at a range of up to about 3 km according to the manufacturer. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:08:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50794739",
+      "feedId": "hn:50794739",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8e701e919a361cf2fd45234d5b7e02b2610a53ff/hn-50794739.mp4",
+      "poster": "media/videos/hn-50794739.jpg",
+      "captions": "media/videos/hn-50794739.vtt",
+      "duration": 42.31,
+      "transcript": "P-256, Workhorse Elliptic Curve, Dies at 29 An obituary for P-256, the elliptic curve that has underpinned much of the internet's cryptography for 29 years, and what comes next. P-256, the elliptic curve that authenticated a large share of the world’s TLS handshakes, passkeys, and software updates, died on December 2 after a short illness. P-256 bore this with the composure of a curve whose cofactor is 1. The NSA trusted P-256 with its lesser secrets and saved the important ones for its larger sibling, P-384. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:08:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50797207",
+      "feedId": "hn:50797207",
+      "title": "Little Snitch 7 is available",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@63e21757a2352970e495a473c98b8c8a95fb5e44/hn-50797207.mp4",
+      "poster": "media/videos/hn-50797207.jpg",
+      "captions": "media/videos/hn-50797207.vtt",
+      "duration": 29.61,
+      "transcript": "Little Snitch 7 is available Little Snitch 7, the macOS network monitor and firewall, is now available with its latest round of updates. For more than 20 years, Little Snitch has been keeping a watchful eye on your privacy, letting you know whenever an app wants to connect to the Internet. Redesigned from the ground up, the Control Center lets you control Little Snitch and manage your Mac’s network right from the menu bar. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:07:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50797440",
+      "feedId": "hn:50797440",
+      "title": "GitHub needs collective moderation primitives",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2f698098ff5798631eb11797b755fd754503ea33/hn-50797440.mp4",
+      "poster": "media/videos/hn-50797440.jpg",
+      "captions": "media/videos/hn-50797440.vtt",
+      "duration": 41.18,
+      "transcript": "GitHub needs collective moderation primitives GitHub's moderation tools are built for individual repos, and the author argues the platform needs collective, community-level moderation primitives. TL;DR: GitHub currently makes it difficult for open source maintainers to collectively moderate the open source commons, in part because GitHub’s moderation primitives operate at the scope of individual accounts and organizations. GitHub is in the midst of a significant spam problem. GitHub already provides each of the moving parts for this6, just not in a shape or configuration that makes collaborative moderation presently feasible. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:06:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50797510",
+      "feedId": "hn:50797510",
+      "title": "They are vibecoding in the field",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ba0a62b844477592c0871529a770bc1e458c642a/hn-50797510.mp4",
+      "poster": "media/videos/hn-50797510.jpg",
+      "captions": "media/videos/hn-50797510.vtt",
+      "duration": 29.97,
+      "transcript": "They are vibecoding in the field A field report on people vibecoding, building software with AI assistance, outside the usual tech bubble. Most have never written a line of code in their life and have zero support staff. (Seriously, they are like surgeons stepping out of the operating room for a break, trying to figure out how the hell to save their patients. You have to understand that many of these people barely have electricity where they live and work. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:06:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50799662",
+      "feedId": "hn:50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://cohere.com/blog/transcribe-2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@548a55116b828c86a765bfd3d7ea3d77190704a7/hn-50799662.mp4",
+      "poster": "media/videos/hn-50799662.jpg",
+      "captions": "media/videos/hn-50799662.vtt",
+      "duration": 44.71,
+      "transcript": "Cohere Transcribe 2: Open-Weight Speech Recognition Cohere's Transcribe 2 is a new open-weight speech recognition model, aimed at accurate transcription you can run yourself. Transcribe 2 Nano also manages to outperform commercial APIs including ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English, with a WER of 5.22%. On FLEURS, Transcribe 2 averages 2.99% WER across 14 languages, more than 40% lower than both OpenAI Whisper large-v3 and NVIDIA Nemotron 3.5 Transcribe, and within just 0.3 perc. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:05:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50800677",
+      "feedId": "hn:50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@afbd49cdbfbd77a9dae4770881513797841a94cb/hn-50800677.mp4",
+      "poster": "media/videos/hn-50800677.jpg",
+      "captions": "media/videos/hn-50800677.vtt",
+      "duration": 58.65,
+      "transcript": "Unprivileged users can hijack TCP ports A Linux kernel flaw present since 4.11 lets unprivileged users hijack TCP ports, with security implications for shared systems. An unprivileged user, process, or sandboxed app can hijack a port in use by another process and get all of its traffic. Subject: CVE-2026-143532: Linux TCP port hijack by unprivileged users Hello everyone, I am writing to inform you about CVE-2026-143532, a vulnerability in the. The fix is available in the following stable releases: 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8 Source: kernel CNA -. Full story on the dashboard.",
+      "createdAt": "2026-12-07T23:04:45Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands",
       "feedId": "reading:simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands-3d-space",
       "title": "Ai2 releases Molmo 3, an open vision model that understands 3D space",

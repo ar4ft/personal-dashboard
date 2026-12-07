@@ -1,0 +1,20 @@
+{
+  "hook": "P-256, Workhorse Elliptic Curve, Dies at 29",
+  "hookText": "P-256, Workhorse Elliptic Curve, Dies at 29",
+  "beats": [
+    {
+      "say": "An obituary for P-256, the elliptic curve that has underpinned much of the internet's cryptography for 29 years, and what comes next.",
+      "visual": 1
+    },
+    {
+      "say": "P-256, the elliptic curve that authenticated a large share of the world’s TLS handshakes, passkeys, and software updates, died on December 2 after a short illness.",
+      "visual": 2
+    },
+    {
+      "say": "P-256 bore this with the composure of a curve whose cofactor is 1. The NSA trusted P-256 with its lesser secrets and saved the important ones for its larger sibling, P-384.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

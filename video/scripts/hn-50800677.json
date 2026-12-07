@@ -1,0 +1,20 @@
+{
+  "hook": "Unprivileged users can hijack TCP ports",
+  "hookText": "Unprivileged users can hijack TCP ports",
+  "beats": [
+    {
+      "say": "A Linux kernel flaw present since 4.11 lets unprivileged users hijack TCP ports, with security implications for shared systems. An unprivileged user, process, or sandboxed app can hijack a port in use by another process and get all of its traffic.",
+      "visual": 1
+    },
+    {
+      "say": "Subject: CVE-2026-143532: Linux TCP port hijack by unprivileged users Hello everyone, I am writing to inform you about CVE-2026-143532, a vulnerability in the.",
+      "visual": 0
+    },
+    {
+      "say": "The fix is available in the following stable releases: 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8 Source: kernel CNA -.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
