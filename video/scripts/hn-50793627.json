@@ -1,20 +1,21 @@
 {
-  "hook": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-  "hookText": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-  "beats": [
-    {
-      "say": "A LoRa radio link keeps an off-grid alpine hut connected with no internet at all, showing how long-range low-power radio covers remote places.",
-      "visual": 1
-    },
-    {
-      "say": "Luckily, my parents’ house is only around 3 km from the hut in a straight line.",
-      "visual": 2
-    },
-    {
-      "say": "I chose the EBYTE E32 868 MHz module, which allows communication at a range of up to about 3 km according to the manufacturer.",
-      "visual": 0
-    }
-  ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+ "hook": "No internet? A radio link reaches the hut.",
+ "hookText": "No internet? A radio link reaches the hut.",
+ "beats": [
+  {
+   "say": "A family hut in the Austrian Alps has no internet and runs only on solar panels, so its owner built a LoRa radio link to the house.",
+   "visual": 0
+  },
+  {
+   "say": "Sensors report temperature, solar output, and battery status to a dashboard, three kilometers away in a straight line.",
+   "visual": 0,
+   "stat": "3 km",
+   "statLabel": "from hut to house, in a straight line"
+  },
+  {
+   "say": "A small Python script and a digital elevation model confirmed direct line of sight, ideal for radio.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
 }

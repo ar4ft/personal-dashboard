@@ -1,22 +1,21 @@
 {
-  "hook": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-  "hookText": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-  "beats": [
-    {
-      "say": "Cohere's Transcribe 2 is a new open-weight speech recognition model, aimed at accurate transcription you can run yourself.",
-      "visual": 1
-    },
-    {
-      "say": "Transcribe 2 Nano also manages to outperform commercial APIs including ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English, with a WER of 5.22%.",
-      "visual": 2
-    },
-    {
-      "say": "On FLEURS, Transcribe 2 averages 2.99% WER across 14 languages, more than 40% lower than both OpenAI Whisper large-v3 and NVIDIA Nemotron 3.5 Transcribe, and within just 0.3 perc.",
-      "visual": 3,
-      "stat": "40%",
-      "statLabel": "lower"
-    }
-  ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+ "hook": "Open-weight speech recognition just got much sharper.",
+ "hookText": "Open-weight speech recognition just got much sharper.",
+ "beats": [
+  {
+   "say": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026, at four point three nine percent.",
+   "visual": 0,
+   "stat": "4.39%",
+   "statLabel": "English word error rate"
+  },
+  {
+   "say": "That is nearly two percentage points better than the original Transcribe, and three point four five better than OpenAI Whisper large-v3.",
+   "visual": 1
+  },
+  {
+   "say": "It also ships a four-hundred-fifty-million parameter Nano model, with word-level timestamps for every transcript, alongside the full-size model.",
+   "visual": 3
+  }
+ ],
+ "outro": "Full story on the dashboard."
 }

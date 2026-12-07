@@ -1,0 +1,21 @@
+{
+ "hook": "One broken rule can burn your product down.",
+ "hookText": "One broken rule can burn your product down.",
+ "beats": [
+  {
+   "say": "The guide lists twenty-one hardware design rules you should never break, covering schematics, PCB layout, power, firmware, and enclosures.",
+   "visual": 0,
+   "stat": "21",
+   "statLabel": "hardware rules never to break"
+  },
+  {
+   "say": "Break just one and you can fail a certification test, face a pile of returns, or even start a battery fire in a customer's home.",
+   "visual": 1
+  },
+  {
+   "say": "One chip can draw around five milliamps just sitting there, draining a thousand milliamp-hour battery in about eight days.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

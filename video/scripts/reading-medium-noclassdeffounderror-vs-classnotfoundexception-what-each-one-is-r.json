@@ -1,0 +1,21 @@
+{
+ "hook": "Two Java errors that look identical, but aren't.",
+ "hookText": "Two Java errors that look identical, but aren't.",
+ "beats": [
+  {
+   "say": "ClassNotFoundException means your code asked for a class by name and it was not there, while NoClassDefFoundError means a link the compiler already checked has failed.",
+   "visual": 0
+  },
+  {
+   "say": "The article reproduces five real causes on JDK twenty-one, from a missing jar to a static initializer that failed once and broke the class for good.",
+   "visual": 0,
+   "stat": "5",
+   "statLabel": "real causes reproduced on JDK 21"
+  },
+  {
+   "say": "The diagnosis routine starts with the exact error and its Caused by line, then asks the JVM which jar actually won.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
