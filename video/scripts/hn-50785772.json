@@ -1,0 +1,21 @@
+{
+ "hook": "How fast can you really break an elliptic curve?",
+ "hookText": "How fast can you really break an elliptic curve?",
+ "beats": [
+  {
+   "say": "This site runs a daily speedrun tracking how fast elliptic curves can actually be broken, from small browser solvers to the curves behind TLS, Bitcoin and Ethereum.",
+   "visual": 0
+  },
+  {
+   "say": "It covers thirteen prime curves and nine pairing-friendly curves, including BLS12-381, with a live canary watching for progress.",
+   "visual": 0,
+   "stat": "13",
+   "statLabel": "prime curves tracked"
+  },
+  {
+   "say": "The point is to replace guesswork with measurement, so the cryptography we rely on is tested in the open.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+ "hook": "FreeCAD 26.3 is out, with a faster release rhythm.",
+ "hookText": "FreeCAD 26.3 is out, with a faster release rhythm.",
+ "beats": [
+  {
+   "say": "This is the first release on a new schedule of three releases a year with calendar version numbers, so 26.3 follows 1.1 and the next will be 27.1.",
+   "visual": 0,
+   "stat": "3",
+   "statLabel": "releases per year"
+  },
+  {
+   "say": "You can now edit several documents at once, each with its own undo stack, while recomputes run in the background to keep large models responsive.",
+   "visual": 0
+  },
+  {
+   "say": "There is also a new Mass Properties command for volume, mass and inertia, plus better CAM machining and a redesigned job panel.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+ "hook": "Your free counter is costing you throughput.",
+ "hookText": "Your free counter is costing you throughput.",
+ "beats": [
+  {
+   "say": "A single AtomicLong looks lock-free and cheap, until more threads hit the same counter and throughput starts to fall.",
+   "visual": 0
+  },
+  {
+   "say": "Measured on JDK 21, a synchronized counter hit 169 million increments a second with one thread, then fell to about 10 million with two.",
+   "visual": 0,
+   "stat": "169",
+   "statLabel": "million increments per second, one thread"
+  },
+  {
+   "say": "LongAdder spreads the writes instead, holding around 169 million a second even with eight threads, while a plain volatile counter silently lost nearly half its updates.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+ "hook": "Open firmware for a tiny Wi-Fi dongle.",
+ "hookText": "Open firmware for a tiny Wi-Fi dongle.",
+ "beats": [
+  {
+   "say": "This project writes open-source RAM firmware for MediaTek MT7601U USB Wi-Fi adapters, built to work with the driver already in the Linux kernel.",
+   "visual": 0
+  },
+  {
+   "say": "The firmware handles device startup, USB and DMA, radio calibration and hardware cipher work, while Linux manages association, keys and channel selection.",
+   "visual": 0
+  },
+  {
+   "say": "It even builds its own cross compiler from local source trees, GCC 16 and binutils 2.47, downloading nothing at all.",
+   "visual": 0,
+   "stat": "16",
+   "statLabel": "GCC version built from source"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

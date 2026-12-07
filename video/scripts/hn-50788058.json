@@ -1,0 +1,21 @@
+{
+ "hook": "Take the Enigma machine apart, piece by piece.",
+ "hookText": "Take the Enigma machine apart, piece by piece.",
+ "beats": [
+  {
+   "say": "Between 1932 and the end of the Second World War, German forces sent most secret radio traffic through a wooden box about the size of a typewriter.",
+   "visual": 0
+  },
+  {
+   "say": "An operator typed a letter and a lamp lit up with a different one, while rotors, a reflector and a plugboard scrambled the signal.",
+   "visual": 0
+  },
+  {
+   "say": "The walkthrough rebuilds the machine from a single battery and bulb up to the full set of rotors, and the rotors cycle through 16,900 positions before repeating.",
+   "visual": 0,
+   "stat": "16,900",
+   "statLabel": "rotor positions before repeating"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

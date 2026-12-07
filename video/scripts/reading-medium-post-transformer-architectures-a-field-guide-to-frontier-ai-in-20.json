@@ -1,0 +1,19 @@
+{
+ "hook": "What comes after the transformer in AI?",
+ "hookText": "What comes after the transformer in AI?",
+ "beats": [
+  {
+   "say": "Everyday AI runs on attention, but longer contexts cost more memory and compute, so the field is hunting for architectures that do more with less.",
+   "visual": 0
+  },
+  {
+   "say": "Mamba keeps a fixed-size evolving state instead of looking back at every token, giving linear-time processing with no growing memory cache.",
+   "visual": 0
+  },
+  {
+   "say": "Then there is BDH, a brain-inspired design where attention-like behavior emerges from tiny neurons passing signals to their neighbors.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

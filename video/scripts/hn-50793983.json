@@ -1,0 +1,19 @@
+{
+ "hook": "A remote code flaw in TeamViewer, now fixed.",
+ "hookText": "A remote code flaw in TeamViewer, now fixed.",
+ "beats": [
+  {
+   "say": "A vulnerability chain in TeamViewer clients could let an attacker execute code over the network, though there is no sign it has been exploited.",
+   "visual": 0
+  },
+  {
+   "say": "Fixed versions are available for all supported platforms, and TeamViewer strongly urges all users to update immediately.",
+   "visual": 1
+  },
+  {
+   "say": "Three products are not affected at all: TeamViewer DEX, Frontline and Engage, but if you cannot update right away, stopping the app is advised.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

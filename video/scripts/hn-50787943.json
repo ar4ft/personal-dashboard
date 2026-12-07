@@ -1,0 +1,21 @@
+{
+ "hook": "Your family's health records, kept entirely on your Mac.",
+ "hookText": "Your family's health records, kept entirely on your Mac.",
+ "beats": [
+  {
+   "say": "This guide builds a medical companion that runs Google's MedGemma 2 model completely offline on Apple Silicon, sized for 16, 32 or 64 gigabyte Macs.",
+   "visual": 0
+  },
+  {
+   "say": "It reads password-protected lab PDFs in memory, normalizes results against 88 LOINC codes and exports standard FHIR health bundles.",
+   "visual": 1,
+   "stat": "88",
+   "statLabel": "LOINC codes supported"
+  },
+  {
+   "say": "Everything stays on local network address 127.0.0.1, packaged as a native Mac app under two megabytes, with no cloud chatbot involved.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
