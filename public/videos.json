@@ -2,6 +2,268 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands",
+      "feedId": "reading:simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands-3d-space",
+      "title": "Ai2 releases Molmo 3, an open vision model that understands 3D space",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://allenai.org/blog/molmo3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@62ef716acdbdb4d8353cec017f4d68ebe4092f3d/reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands.mp4",
+      "poster": "media/videos/reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands.jpg",
+      "captions": "media/videos/reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands.vtt",
+      "duration": 40.07,
+      "transcript": "An open AI model that sees in 3D Ai2 released Molmo 3 on December 3, an open model family in 4B and 8B sizes that understands images and video, and can estimate depth and distance. On Ai2's Depth-Eval test, Molmo 3 8B scores 83.0 against 62.0 for Gemini 4 Argon, and it can outline objects and place 3D boxes around them. The weights are released under Apache 2.0, along with the training data and code, and the 4B model needs a GPU with about 16 gigabytes of memory. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:53:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-reactdigest-next-js-16-5-released",
+      "feedId": "reading:reactdigest-next-js-16-5-released",
+      "title": "Next.js 16.5 released",
+      "source": "React Digest",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://nextjs.org/blog/next-16-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2853625a8d4ff13f50f792654b8b79520f3cfb27/reading-reactdigest-next-js-16-5-released.mp4",
+      "poster": "media/videos/reading-reactdigest-next-js-16-5-released.jpg",
+      "captions": "media/videos/reading-reactdigest-next-js-16-5-released.vtt",
+      "duration": 40.22,
+      "transcript": "Next.js 16.5 makes builds much faster Next.js 16.5 speeds up production builds with Turbopack, lets unchanged remote caches carry over across deployments, and improves bundle analysis and partial prefetching. In Vercel's dashboard benchmarks, cold compilation is about 4.2 times faster, uses 38 percent less memory, and the on-disk cache is 14 percent smaller. The release also adds bundle reports during production builds, a per-link prefetch option, experimental Go route handlers, and a safer image optimization mode. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:53:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-the-last-human-release-of-sqlite",
+      "feedId": "tldr:the-last-human-release-of-sqlite",
+      "title": "The last human release of SQLite",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0a5f14b048187c0c3958d3d8bb18ff4e10c479a1/tldr-the-last-human-release-of-sqlite.mp4",
+      "poster": "media/videos/tldr-the-last-human-release-of-sqlite.jpg",
+      "captions": "media/videos/tldr-the-last-human-release-of-sqlite.vtt",
+      "duration": 33.91,
+      "transcript": "SQLite's last fully human-written release SQLite version 3.54.1 is the last entirely human-written release of the world's most widely deployed database, according to its creator, Richard Hipp. His small team now faces up to 40 AI-generated bug reports a day, with thirteen already in on the morning of December 3. Decades of disciplined engineering, minimal dependencies, and aviation-grade test coverage are what let the tiny team keep up with the flood. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:52:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-the-first-beta-of-android-18",
+      "feedId": "tldr:the-first-beta-of-android-18",
+      "title": "The first beta of Android 18",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@31a8351079e6f1bf4cba8fa25b3c4b34affd6db5/tldr-the-first-beta-of-android-18.mp4",
+      "poster": "media/videos/tldr-the-first-beta-of-android-18.jpg",
+      "captions": "media/videos/tldr-the-first-beta-of-android-18.vtt",
+      "duration": 34.03,
+      "transcript": "Android 18 beta is here The first beta of Android 18 is now available, kicking off a new biweekly beta release cycle, running alongside the end of the Android 17 QPR3 beta program. Beta 1 extends the memory management foundation built across Android 17, with per-process soft memory limits for background services. You can enroll an eligible Pixel device today to receive Android 18 Beta 1 and upcoming biweekly updates over the air. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:51:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-the-smooth-4d-poincare-conjecture-is-apparently-false",
+      "feedId": "tldr:the-smooth-4d-poincare-conjecture-is-apparently-false",
+      "title": "The smooth 4D Poincaré conjecture is apparently false!",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e812243a7c94343df8aac4bc0e254dc1d62d84e3/tldr-the-smooth-4d-poincare-conjecture-is-apparently-false.mp4",
+      "poster": "media/videos/tldr-the-smooth-4d-poincare-conjecture-is-apparently-false.jpg",
+      "captions": "media/videos/tldr-the-smooth-4d-poincare-conjecture-is-apparently-false.vtt",
+      "duration": 33.02,
+      "transcript": "Has AI disproved a famous math conjecture? OpenAI has released a paper that apparently proves the smooth four-dimensional Poincaré conjecture is false, the last great problem of geometric topology. The conjecture concerns spaces that locally look like ordinary three-dimensional space but are finite in extent, and it was proved in four dimensions in 1982. OpenAI released two proofs, but only a Lean proof for one of the routes, so mathematicians are now checking the details. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:51:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ai-makes-breakthroughs-in-cryptography",
+      "feedId": "tldr:ai-makes-breakthroughs-in-cryptography",
+      "title": "AI makes breakthroughs in cryptography",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@01626947e076e12a213c3a18f1fbb49f7c85c184/tldr-ai-makes-breakthroughs-in-cryptography.mp4",
+      "poster": "media/videos/tldr-ai-makes-breakthroughs-in-cryptography.jpg",
+      "captions": "media/videos/tldr-ai-makes-breakthroughs-in-cryptography.vtt",
+      "duration": 32.61,
+      "transcript": "AI may already break encryption For a while there were rumors that AI companies were sitting on discoveries that could compromise encryption. Then it turned out these were more than rumors. On December 2, the NSA advisory and joint statements went out, and by December 3, Google and Mozilla announced they would move away from P-256. The coverage looks overblown: our systems are less secure than expected, yet currently deployed algorithms have not yet been cracked. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:50:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+      "feedId": "tldr:openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+      "title": "OpenAI tells staff to target revenue as 'north star' before IPO",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5790c23e870ba430f4fa61b11ca1ff6e8b108502/tldr-openai-tells-staff-to-target-revenue-as-north-star-before-ipo.mp4",
+      "poster": "media/videos/tldr-openai-tells-staff-to-target-revenue-as-north-star-before-ipo.jpg",
+      "captions": "media/videos/tldr-openai-tells-staff-to-target-revenue-as-north-star-before-ipo.vtt",
+      "duration": 31.39,
+      "transcript": "OpenAI puts revenue before user growth OpenAI is pushing staff to prioritize efforts that grow revenue in the near term rather than increasing its user base, in the lead-up to its IPO. The company will use time-discounted revenue instead of user numbers as its most important metric, a measure of the present value of future revenue. The shift hints at heightened pressure for OpenAI to boost sales momentum amid fierce competition, as the IPO approaches. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:50:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-apple-needs-to-reinvent-ios-for-ai-not-replace-the-iphone",
+      "feedId": "tldr:apple-needs-to-reinvent-ios-for-ai-not-replace-the-iphone",
+      "title": "Apple needs to reinvent iOS for AI, not replace the iPhone",
+      "source": "TLDR",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7137aa6bf71efe3a71c3fd7c7647d73b45529351/tldr-apple-needs-to-reinvent-ios-for-ai-not-replace-the-iphone.mp4",
+      "poster": "media/videos/tldr-apple-needs-to-reinvent-ios-for-ai-not-replace-the-iphone.jpg",
+      "captions": "media/videos/tldr-apple-needs-to-reinvent-ios-for-ai-not-replace-the-iphone.vtt",
+      "duration": 30.45,
+      "transcript": "Apple must reinvent iOS for AI Apple needs to reinvent its core software platform for AI, but doing so could cost enormously in the short term and alienate loyal users. Failing to cannibalize its own business would cost even more over the long term, and Apple risks becoming obsolete like so many companies before it. Reinventing the platform is expensive and risky, yet standing still could cost Apple far more in the long run. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:49:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-docker-and-the-move-to-post-quantum-cryptography",
+      "feedId": "tldr:docker-and-the-move-to-post-quantum-cryptography",
+      "title": "Docker and the move to post-quantum cryptography",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@992d6c4757fe168835bb07ac0fb532f7e12d28cb/tldr-docker-and-the-move-to-post-quantum-cryptography.mp4",
+      "poster": "media/videos/tldr-docker-and-the-move-to-post-quantum-cryptography.jpg",
+      "captions": "media/videos/tldr-docker-and-the-move-to-post-quantum-cryptography.vtt",
+      "duration": 33.55,
+      "transcript": "Docker speeds up its post-quantum move On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography, and Docker says it is speeding up its own work. Hybrid key exchange already protects several Docker services, but Docker Hub image pulls do not use it yet, and the company targets all endpoints from early 2027. Docker says to keep using current Docker Hardened Images and rebuild regularly, so you receive TLS library updates. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:48:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-how-react-fiber-works",
+      "feedId": "tldr:how-react-fiber-works",
+      "title": "How React Fiber works",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.bengubler.com/posts/2026-12-05-react-fiber-architecture",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c7110db75be6ff78e18e5194fb1529824aeacd8/tldr-how-react-fiber-works.mp4",
+      "poster": "media/videos/tldr-how-react-fiber-works.jpg",
+      "captions": "media/videos/tldr-how-react-fiber-works.vtt",
+      "duration": 33.26,
+      "transcript": "How React Fiber really works Each React update moves through three phases: trigger, render, and commit. Render builds a work-in-progress fiber tree depth-first, and commit applies the result to the DOM synchronously. Fiber's key addition is interruptible rendering, so React can pause, resume, or discard a render when higher-priority work arrives. Lanes and a base queue replay skipped updates, so the final state still follows the order the updates were dispatched. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:48:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-how-to-build-a-claude-code-harness-with-hooks-and-tests",
+      "feedId": "tldr:how-to-build-a-claude-code-harness-with-hooks-and-tests",
+      "title": "How to build a Claude Code harness with hooks and tests",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e4c09e2735e9d44bb7d4ce3526a597a2030b5d7d/tldr-how-to-build-a-claude-code-harness-with-hooks-and-tests.mp4",
+      "poster": "media/videos/tldr-how-to-build-a-claude-code-harness-with-hooks-and-tests.jpg",
+      "captions": "media/videos/tldr-how-to-build-a-claude-code-harness-with-hooks-and-tests.vtt",
+      "duration": 39.35,
+      "transcript": "Stop your coding agent losing the plot In long, multi-session coding tasks, Claude Code can lose track of requirements, claim success without running tests, or hand off poorly. The fix is a seven-layer harness: a saved plan, project rules, formatting and edit-guard hooks, a milestone check table, a stop hook, a verifier subagent, and human acceptance. In one comparison, the harness left no untranslated routes but took about 6.5 hours versus 4, so it suits repetitive, cross-file changes more than small tasks. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:47:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-solana-sets-march-31-2027-deadline-for-post-quantum-asset-security",
+      "feedId": "tldr:solana-sets-march-31-2027-deadline-for-post-quantum-asset-security",
+      "title": "Solana sets March 31, 2027 deadline for post-quantum asset security",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://threadreaderapp.com/thread/2128392754850054634.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c7c47776e36e7eb18ec71b28e290c0ee83ad2267/tldr-solana-sets-march-31-2027-deadline-for-post-quantum-asset-security.mp4",
+      "poster": "media/videos/tldr-solana-sets-march-31-2027-deadline-for-post-quantum-asset-security.jpg",
+      "captions": "media/videos/tldr-solana-sets-march-31-2027-deadline-for-post-quantum-asset-security.vtt",
+      "duration": 36.07,
+      "transcript": "Solana sets a post-quantum deadline Solana protocol developers will bring post-quantum asset security to mainnet by March 31, 2027, after the NSA's call to speed up migration. Anza's prototype cluster already uses post-quantum cryptography for all signatures while landing about 18,500 transactions per second. Assets on the network are safe today against known attacks, and phase one, which secures assets, ships by the end of the first quarter of 2027. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:47:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-bn254-is-broken-ef-urges-tornado-cash-withdrawal",
+      "feedId": "tldr:bn254-is-broken-ef-urges-tornado-cash-withdrawal",
+      "title": "BN254 is broken, EF urges Tornado Cash withdrawal",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@828a95fb61e2e50e2a3b3271cb7e5b11512a6dda/tldr-bn254-is-broken-ef-urges-tornado-cash-withdrawal.mp4",
+      "poster": "media/videos/tldr-bn254-is-broken-ef-urges-tornado-cash-withdrawal.jpg",
+      "captions": "media/videos/tldr-bn254-is-broken-ef-urges-tornado-cash-withdrawal.vtt",
+      "duration": 37.17,
+      "transcript": "A widely used crypto curve is broken Ethereum Foundation researchers say BN254, the curve Tornado Cash uses to verify zero-knowledge proofs, can now be broken with ordinary computers. They urge users to withdraw calmly over the coming weeks to fresh addresses, and to watch for scam sites. Tornado Cash held 306,483 ETH, about 444 million dollars, and cannot upgrade because the curve is hardcoded in its contracts, so one forged proof could drain it. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:46:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-nsa-weighs-limits-on-ai-cryptography-research",
+      "feedId": "tldr:nsa-weighs-limits-on-ai-cryptography-research",
+      "title": "NSA weighs limits on AI cryptography research",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@21233595b201d7c39bed71e1a5ccb155d3b51370/tldr-nsa-weighs-limits-on-ai-cryptography-research.mp4",
+      "poster": "media/videos/tldr-nsa-weighs-limits-on-ai-cryptography-research.jpg",
+      "captions": "media/videos/tldr-nsa-weighs-limits-on-ai-cryptography-research.vtt",
+      "duration": 32.95,
+      "transcript": "The NSA wants limits on AI cryptography research The NSA has shared proposed rules with AI companies that would require security clearances for staff doing sensitive cryptography work. The rules would also limit commercial models' ability to find weaknesses in algorithms, and give the agency a first look at major code-breaking findings. Google halted cryptography research in November, and OpenAI and Anthropic also paused similar work, reportedly at the NSA's request. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:45:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-stripe-launches-managed-stablecoin-card-programme",
+      "feedId": "tldr:stripe-launches-managed-stablecoin-card-programme",
+      "title": "Stripe launches managed stablecoin card programme",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@69804f23f1788c7d0c98ed1cb291c8f8db9b72d5/tldr-stripe-launches-managed-stablecoin-card-programme.mp4",
+      "poster": "media/videos/tldr-stripe-launches-managed-stablecoin-card-programme.jpg",
+      "captions": "media/videos/tldr-stripe-launches-managed-stablecoin-card-programme.vtt",
+      "duration": 32.56,
+      "transcript": "Stripe turns stablecoins into spendable cards Stripe has launched a managed programme that lets neobanks and fintechs issue branded virtual cards linked to customers' stablecoin balances. Stripe says stablecoin payments doubled to around 400 billion dollars last year, and the cards work in more than 30 markets. Prebuilt components for identity checks and transaction history aim to cut launch time from months to weeks, and issuers keep all of the interchange on eligible purchases. Full story on the dashboard.",
+      "createdAt": "2026-12-07T14:44:55Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50785772",
       "feedId": "hn:50785772",
       "title": "How fast can you break an elliptic curve?",

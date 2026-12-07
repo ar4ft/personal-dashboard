@@ -1,0 +1,22 @@
+{
+  "hook": "Ai2 releases Molmo 3, an open vision model",
+  "hookText": "Ai2 releases Molmo 3, an open vision model",
+  "beats": [
+    {
+      "say": "Ai2 released Molmo 3 on December 3, an open model family in 4B and 8B sizes that understands images and video.",
+      "visual": 0
+    },
+    {
+      "say": "On Ai2's Depth-Eval test, Molmo 3 8B scores 83.0 against 62.0 for Gemini 4 Argon. Ai2 is releasing the weights under Apache 2.0, plus the training data and the training code.",
+      "visual": 0
+    },
+    {
+      "say": "The 4B model needs a GPU with about 16 GB of memory, and the 8B about 24 GB.",
+      "visual": 0,
+      "stat": "4B",
+      "statLabel": "model needs"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
