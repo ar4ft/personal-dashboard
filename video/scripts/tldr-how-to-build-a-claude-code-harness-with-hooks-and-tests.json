@@ -1,0 +1,21 @@
+{
+ "hook": "Stop your coding agent losing the plot",
+ "hookText": "Stop your coding agent losing the plot",
+ "beats": [
+  {
+   "say": "In long, multi-session coding tasks, Claude Code can lose track of requirements, claim success without running tests, or hand off poorly.",
+   "visual": 0
+  },
+  {
+   "say": "The fix is a seven-layer harness: a saved plan, project rules, formatting and edit-guard hooks, a milestone check table, a stop hook, a verifier subagent, and human acceptance.",
+   "visual": 1,
+   "stat": "7",
+   "statLabel": "layers in the harness"
+  },
+  {
+   "say": "In one comparison, the harness left no untranslated routes but took about 6.5 hours versus 4, so it suits repetitive, cross-file changes more than small tasks.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+ "hook": "Next.js 16.5 makes builds much faster",
+ "hookText": "Next.js 16.5 makes builds much faster",
+ "beats": [
+  {
+   "say": "Next.js 16.5 speeds up production builds with Turbopack, lets unchanged remote caches carry over across deployments, and improves bundle analysis and partial prefetching.",
+   "visual": 0
+  },
+  {
+   "say": "In Vercel's dashboard benchmarks, cold compilation is about 4.2 times faster, uses 38 percent less memory, and the on-disk cache is 14 percent smaller.",
+   "visual": 0,
+   "stat": "4.2×",
+   "statLabel": "faster cold compilation"
+  },
+  {
+   "say": "The release also adds bundle reports during production builds, a per-link prefetch option, experimental Go route handlers, and a safer image optimization mode.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

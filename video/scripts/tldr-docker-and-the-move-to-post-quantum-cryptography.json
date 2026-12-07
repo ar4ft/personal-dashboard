@@ -1,0 +1,19 @@
+{
+ "hook": "Docker speeds up its post-quantum move",
+ "hookText": "Docker speeds up its post-quantum move",
+ "beats": [
+  {
+   "say": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography, and Docker says it is speeding up its own work.",
+   "visual": 0
+  },
+  {
+   "say": "Hybrid key exchange already protects several Docker services, but Docker Hub image pulls do not use it yet, and the company targets all endpoints from early 2027.",
+   "visual": 1
+  },
+  {
+   "say": "Docker says to keep using current Docker Hardened Images and rebuild regularly, so you receive TLS library updates.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

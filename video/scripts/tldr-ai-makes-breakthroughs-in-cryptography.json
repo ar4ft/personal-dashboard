@@ -1,0 +1,19 @@
+{
+ "hook": "AI may already break encryption",
+ "hookText": "AI may already break encryption",
+ "beats": [
+  {
+   "say": "For a while there were rumors that AI companies were sitting on discoveries that could compromise encryption. Then it turned out these were more than rumors.",
+   "visual": 0
+  },
+  {
+   "say": "On December 2, the NSA advisory and joint statements went out, and by December 3, Google and Mozilla announced they would move away from P-256.",
+   "visual": 1
+  },
+  {
+   "say": "The coverage looks overblown: our systems are less secure than expected, yet currently deployed algorithms have not yet been cracked.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

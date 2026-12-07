@@ -1,0 +1,21 @@
+{
+ "hook": "How React Fiber really works",
+ "hookText": "How React Fiber really works",
+ "beats": [
+  {
+   "say": "Each React update moves through three phases: trigger, render, and commit. Render builds a work-in-progress fiber tree depth-first, and commit applies the result to the DOM synchronously.",
+   "visual": 0,
+   "stat": "3",
+   "statLabel": "phases of a React update"
+  },
+  {
+   "say": "Fiber's key addition is interruptible rendering, so React can pause, resume, or discard a render when higher-priority work arrives.",
+   "visual": 0
+  },
+  {
+   "say": "Lanes and a base queue replay skipped updates, so the final state still follows the order the updates were dispatched.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

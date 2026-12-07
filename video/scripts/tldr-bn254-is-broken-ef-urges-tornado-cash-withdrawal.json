@@ -1,0 +1,21 @@
+{
+ "hook": "A widely used crypto curve is broken",
+ "hookText": "A widely used crypto curve is broken",
+ "beats": [
+  {
+   "say": "Ethereum Foundation researchers say BN254, the curve Tornado Cash uses to verify zero-knowledge proofs, can now be broken with ordinary computers.",
+   "visual": 0
+  },
+  {
+   "say": "They urge users to withdraw calmly over the coming weeks to fresh addresses, and to watch for scam sites.",
+   "visual": 0
+  },
+  {
+   "say": "Tornado Cash held 306,483 ETH, about 444 million dollars, and cannot upgrade because the curve is hardcoded in its contracts, so one forged proof could drain it.",
+   "visual": 0,
+   "stat": "306,483 ETH",
+   "statLabel": "held by Tornado Cash"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

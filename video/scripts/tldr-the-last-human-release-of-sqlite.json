@@ -1,0 +1,21 @@
+{
+ "hook": "SQLite's last fully human-written release",
+ "hookText": "SQLite's last fully human-written release",
+ "beats": [
+  {
+   "say": "SQLite version 3.54.1 is the last entirely human-written release of the world's most widely deployed database, according to its creator, Richard Hipp.",
+   "visual": 0
+  },
+  {
+   "say": "His small team now faces up to 40 AI-generated bug reports a day, with thirteen already in on the morning of December 3.",
+   "visual": 1,
+   "stat": "40",
+   "statLabel": "AI-generated bug reports per day"
+  },
+  {
+   "say": "Decades of disciplined engineering, minimal dependencies, and aviation-grade test coverage are what let the tiny team keep up with the flood.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

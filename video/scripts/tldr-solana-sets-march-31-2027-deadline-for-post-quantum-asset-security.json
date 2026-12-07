@@ -1,0 +1,21 @@
+{
+ "hook": "Solana sets a post-quantum deadline",
+ "hookText": "Solana sets a post-quantum deadline",
+ "beats": [
+  {
+   "say": "Solana protocol developers will bring post-quantum asset security to mainnet by March 31, 2027, after the NSA's call to speed up migration.",
+   "visual": 0
+  },
+  {
+   "say": "Anza's prototype cluster already uses post-quantum cryptography for all signatures while landing about 18,500 transactions per second.",
+   "visual": 1,
+   "stat": "18,500 TPS",
+   "statLabel": "prototype cluster throughput"
+  },
+  {
+   "say": "Assets on the network are safe today against known attacks, and phase one, which secures assets, ships by the end of the first quarter of 2027.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

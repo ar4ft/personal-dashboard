@@ -1,0 +1,21 @@
+{
+ "hook": "An open AI model that sees in 3D",
+ "hookText": "An open AI model that sees in 3D",
+ "beats": [
+  {
+   "say": "Ai2 released Molmo 3 on December 3, an open model family in 4B and 8B sizes that understands images and video, and can estimate depth and distance.",
+   "visual": 0
+  },
+  {
+   "say": "On Ai2's Depth-Eval test, Molmo 3 8B scores 83.0 against 62.0 for Gemini 4 Argon, and it can outline objects and place 3D boxes around them.",
+   "visual": 1,
+   "stat": "83.0",
+   "statLabel": "Molmo 3 8B on Depth-Eval"
+  },
+  {
+   "say": "The weights are released under Apache 2.0, along with the training data and code, and the 4B model needs a GPU with about 16 gigabytes of memory.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
