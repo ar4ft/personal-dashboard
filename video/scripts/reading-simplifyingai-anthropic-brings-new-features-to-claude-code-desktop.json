@@ -1,0 +1,22 @@
+{
+  "hook": "Anthropic Brings New Features To Claude Code Desktop",
+  "hookText": "Anthropic Brings New Features To Claude Code Desktop",
+  "beats": [
+    {
+      "say": "Anthropic updated Claude Code desktop with tools for directing agents and managing project instructions.",
+      "visual": 1
+    },
+    {
+      "say": "You can now message a running subagent to change its direction, jump to the next session waiting for input with Cmd+Shift+J, and use a compact mini-view and customizable keyboard shortcuts.",
+      "visual": 2
+    },
+    {
+      "say": "Anthropic also reports roughly 35% faster worktree performance on Windows. Claude can now draft a CLAUDE.md file, which users can edit alongside memory and settings inside the app.",
+      "visual": 0,
+      "stat": "35%",
+      "statLabel": "faster worktree performance"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,20 @@
+{
+  "hook": "Baidu Releases PaddleOCR-VL-1.8 Document Parser",
+  "hookText": "Baidu Releases PaddleOCR-VL-1.8 Document Parser",
+  "beats": [
+    {
+      "say": "Baidu released PaddleOCR-VL-1.8, a 0.9B open-weight model that reads and parses documents, built for messy real-world photos including rare characters and low-resource scripts.",
+      "visual": 1
+    },
+    {
+      "say": "Weights and code are on Hugging Face under the Apache 2.0 license.",
+      "visual": 2
+    },
+    {
+      "say": "PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

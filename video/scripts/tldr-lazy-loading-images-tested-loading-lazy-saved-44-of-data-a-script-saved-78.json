@@ -1,0 +1,22 @@
+{
+  "hook": "Lazy loading images tested",
+  "hookText": "Lazy loading images tested",
+  "beats": [
+    {
+      "say": "The author loaded one 24-photo gallery five ways in Chrome. The page: a header, one hero image and a grid of 24 photos in 3 columns.",
+      "visual": 1
+    },
+    {
+      "say": "A small script that loads images 200 px early cut data by 78% and made LCP 2.3 times faster on slow 4G.",
+      "visual": 2,
+      "stat": "78%",
+      "statLabel": "and made lcp"
+    },
+    {
+      "say": "Without width and height it saved nothing, because all 25 images loaded at once and the page shifted by 0.31.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

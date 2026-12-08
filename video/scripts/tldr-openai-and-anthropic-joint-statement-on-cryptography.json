@@ -1,0 +1,20 @@
+{
+  "hook": "OpenAI and Anthropic Joint Statement on Cryptography",
+  "hookText": "OpenAI and Anthropic Joint Statement on Cryptography",
+  "beats": [
+    {
+      "say": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models.",
+      "visual": 1
+    },
+    {
+      "say": "The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.",
+      "visual": 2
+    },
+    {
+      "say": "The government referred to these discoveries in its December 2 announcement. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

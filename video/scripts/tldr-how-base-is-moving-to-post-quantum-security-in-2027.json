@@ -1,0 +1,20 @@
+{
+  "hook": "How Base Is Moving to Post-Quantum Security in 2027",
+  "hookText": "How Base Is Moving to Post-Quantum Security in 2027",
+  "beats": [
+    {
+      "say": "Base published a two-phase post-quantum cryptography migration roadmap: Q1 2027 for NIST-standardized signature verification and account migration paths plus a deprecation timeline for ecrecover.",
+      "visual": 1
+    },
+    {
+      "say": "The plan follows a December 2 NSA statement urging accelerated PQC adoption and builds on a completed full-stack cryptographic inventory Base ran across accounts, operational keys, proving systems.",
+      "visual": 2
+    },
+    {
+      "say": "Enable native post-quantum signature verification on Base starting with NIST-standardized post-quantum signatures,, along with an upgrade path.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
