@@ -1,20 +1,19 @@
 {
-  "hook": "What if your SVG could take arguments?",
-  "hookText": "What if your SVG could take arguments?",
+  "hook": "Your SVG can finally take arguments from the page.",
+  "hookText": "SVGs that take arguments",
   "beats": [
     {
-      "say": "An SVG used in an img tag or a CSS background-image can't be styled from the page.",
-      "visual": 1
+      "say": "An SVG used in an image tag or a CSS background image is a black box: the page cannot style it at all.",
+      "visual": 0
     },
     {
-      "say": "Link parameters change that by passing CSS environment variables into the external SVG. Suddenly, your SVG is a black box, a static image which you can't style anymore.",
-      "visual": 2
+      "say": "CSS link parameters change that by passing environment variables into the external SVG, for themes, sprite sheets, and weather icons.",
+      "visual": 0
     },
     {
-      "say": "Support is early, with Firefox Nightly ahead and WebKit and Chromium still working on it. You have the image as an SVG file and, to display it, you have several options.",
+      "say": "Support is early, with Firefox Nightly ahead, Chromium Canary already trying the new colon syntax, and WebKit still working on it.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,22 +1,21 @@
 {
-  "hook": "Lazy loading images tested",
-  "hookText": "Lazy loading images tested",
+  "hook": "Native lazy loading saved less than a small script.",
+  "hookText": "Lazy loading images, tested five ways",
   "beats": [
     {
-      "say": "The author loaded one 24-photo gallery five ways in Chrome. The page: a header, one hero image and a grid of 24 photos in 3 columns.",
+      "say": "The author loaded one twenty-four-photo gallery five ways in Chrome, and native loading lazy cut first-load image data by forty-four percent.",
+      "visual": 0,
+      "stat": "44%",
+      "statLabel": "less data with loading lazy"
+    },
+    {
+      "say": "But without width and height it saved nothing and caused a zero point three one layout shift.",
       "visual": 1
     },
     {
-      "say": "A small script that loads images 200 px early cut data by 78% and made LCP 2.3 times faster on slow 4G.",
-      "visual": 2,
-      "stat": "78%",
-      "statLabel": "and made lcp"
-    },
-    {
-      "say": "Without width and height it saved nothing, because all 25 images loaded at once and the page shifted by 0.31.",
-      "visual": 3
+      "say": "A small script loading images two hundred pixels early cut data by seventy-eight percent and made the main image paint two point three times faster on slow 4G.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

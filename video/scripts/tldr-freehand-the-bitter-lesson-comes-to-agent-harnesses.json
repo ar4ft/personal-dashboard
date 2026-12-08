@@ -1,22 +1,21 @@
 {
-  "hook": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-  "hookText": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  "hook": "Less harness, smarter agent: the Bitter Lesson strikes again.",
+  "hookText": "Freehand: the Bitter Lesson for harnesses",
   "beats": [
     {
-      "say": "Freehand is a general-purpose agent harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else.",
-      "visual": 1
+      "say": "Freehand is a general-purpose agent harness that gives a model a shell, its own memory, and a meter, then lets the model decide everything else.",
+      "visual": 0
     },
     {
-      "say": "Freehand outscores the first-party harnesses of every model in tests and runs fastest on average.",
+      "say": "On frontier models it beats every first-party harness on score, cost, and speed, leading by two and a half to seven point six points.",
+      "visual": 1,
+      "stat": "2.5 to 7.6",
+      "statLabel": "point lead on frontier models"
+    },
+    {
+      "say": "On lower-tier models the first-party harness still helps, so the lesson is simple: get out of the model's way.",
       "visual": 2
-    },
-    {
-      "say": "Frontier models across five domains 11 / 11highest score11 / 11lowest cost+5.1 pointsvs. first-party, on average−49% costvs. first-party, on average From crutch to cage.",
-      "visual": 3,
-      "stat": "49%",
-      "statLabel": "costvs"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

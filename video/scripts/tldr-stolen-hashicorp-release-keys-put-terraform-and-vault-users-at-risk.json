@@ -1,20 +1,21 @@
 {
-  "hook": "Stolen HashiCorp release keys put Terraform and Vault users",
-  "hookText": "Stolen HashiCorp release keys put Terraform and Vault users",
+  "hook": "Stolen keys put Terraform and Vault releases at risk.",
+  "hookText": "HashiCorp release keys stolen",
   "beats": [
     {
-      "say": "On December 5, two HashiCorp bot accounts pushed malicious branches to 12 repositories, including Vault, Packer, and the AWS, Google, and Azure Terraform providers.",
+      "say": "On December fifth, two HashiCorp bot accounts pushed malicious branches to twelve repositories, including Vault, Packer, and the AWS, Google, and Azure Terraform providers.",
+      "visual": 0,
+      "stat": "12",
+      "statLabel": "repositories hit"
+    },
+    {
+      "say": "GitHub Actions workflows and Go tests stole CI secrets and cloud identity tokens, including release keys and signing credentials.",
       "visual": 1
     },
     {
-      "say": "GitHub Actions workflows and Go tests stole CI/CD secrets and cloud identity tokens, including release keys. Exposed credentials include release keys and Signore signing credentials.",
+      "say": "No malicious code reached default branches or releases, but HashiCorp says every exposed credential, token, and key must be rotated.",
       "visual": 2
-    },
-    {
-      "say": "At 13:59 UTC on 5 December, hc-github-team-secure-vault-core pushed probe-6223-vault-31 to hashicorp/vault. No malicious code reached default branches or releases.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

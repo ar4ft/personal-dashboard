@@ -1,22 +1,21 @@
 {
-  "hook": "Chrome will stop trusting popular HTTPS certificates in March",
-  "hookText": "Chrome will stop trusting popular HTTPS certificates in March",
+  "hook": "Chrome will soon distrust a quarter of the web's certificates.",
+  "hookText": "Chrome to distrust P-256 certificates",
   "beats": [
     {
-      "say": "Google will stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027, triggering a full-page warning for sites whose chains contain one.",
-      "visual": 1
+      "say": "Google says Chrome will stop trusting the popular ECDSA P-256 certificate authority keys on March fifteenth, twenty twenty-seven.",
+      "visual": 0
     },
     {
-      "say": "In November, 27.5% of new TLS certificates were signed by P-256-issuing CAs. Any site still using HTTPS certificate chains.",
-      "visual": 2,
+      "say": "Any site still using a P-256 chain after the cutoff gets a full-page warning in Chrome.",
+      "visual": 1,
       "stat": "27.5%",
-      "statLabel": "new tls certificates"
+      "statLabel": "of new TLS certificates used P-256"
     },
     {
-      "say": "Google tells authorities to move to CNSA 1.0 keys as HSTS sites with unupdated certificates will become unreachable in Chrome.",
-      "visual": 3
+      "say": "Google is telling certificate authorities to start issuing new keys right now, because more than a quarter of new certificates issued in November still relied on P-256.",
+      "visual": 2
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

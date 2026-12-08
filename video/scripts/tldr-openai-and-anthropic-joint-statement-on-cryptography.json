@@ -1,20 +1,19 @@
 {
-  "hook": "OpenAI and Anthropic Joint Statement on Cryptography",
-  "hookText": "OpenAI and Anthropic Joint Statement on Cryptography",
+  "hook": "AI labs found cracks in the internet's cryptography.",
+  "hookText": "OpenAI and Anthropic on cryptography flaws",
   "beats": [
     {
-      "say": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models.",
-      "visual": 1
+      "say": "While testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography protecting the internet.",
+      "visual": 0
     },
     {
-      "say": "The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.",
-      "visual": 2
+      "say": "Both companies say the flaws are in longstanding mathematics, pose no immediate public threat, and do not affect post-quantum standards.",
+      "visual": 0
     },
     {
-      "say": "The government referred to these discoveries in its December 2 announcement. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
+      "say": "They reported the findings to the US government and are pulling their own migration to post-quantum cryptography forward to the first half of twenty twenty-seven.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

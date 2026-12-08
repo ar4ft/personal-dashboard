@@ -1,20 +1,21 @@
 {
-  "hook": "Copilot Fusion: 1 among coding agents, at one-third the cost",
-  "hookText": "Copilot Fusion: 1 among coding agents, at one-third the cost",
+  "hook": "GitHub's new coding agent picks the model for you.",
+  "hookText": "Copilot Fusion tops coding agent rankings",
   "beats": [
     {
-      "say": "GitHub Copilot Fusion is now generally available on all Copilot plans.",
-      "visual": 1
+      "say": "Copilot Fusion is now generally available on all Copilot plans, and for every turn of a coding task it chooses the models, the workflow, and how hard each one thinks.",
+      "visual": 0
     },
     {
-      "say": "For every turn of a coding task it decides which models to use, how they work together, and how hard each one thinks.",
+      "say": "Fusion Max ranks first on the Artificial Analysis Coding Agent Index, scoring seventy-one point two percent on Terminal-Bench four point one.",
+      "visual": 1,
+      "stat": "71.2%",
+      "statLabel": "Terminal-Bench 4.1 score"
+    },
+    {
+      "say": "GitHub says it costs about a third as much as Claude Code with Opus five point five, and paid plans get thirty percent off model costs until December thirty-first.",
       "visual": 2
-    },
-    {
-      "say": "GitHub says Fusion Max ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost of Claude Code with Claude Opus 5.5.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

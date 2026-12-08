@@ -1,24 +1,21 @@
 {
-  "hook": "Sparrow Quantum's Spin-Photon Chip Clears 90% on Every Key Metric",
-  "hookText": "Sparrow Quantum's Spin-Photon Chip Clears 90% on Every Key Metric",
+  "hook": "One quantum chip cleared ninety percent on every metric.",
+  "hookText": "Sparrow's spin-photon chip clears 90 percent",
   "beats": [
     {
-      "say": "Sparrow's chip traps a single electron in a semiconductor quantum emitter, and its spin works as reusable quantum memory that entangles each photon it emits with the next.",
-      "visual": 1
+      "say": "Sparrow's chip traps a single electron in a semiconductor emitter, and its spin works as reusable memory that entangles each photon it emits with the next.",
+      "visual": 0
     },
     {
-      "say": "Every spin-control and emission metric cleared 90% in one planar device, including 99.0% spin-flip fidelity.",
-      "visual": 2,
-      "stat": "90%",
-      "statLabel": "in one planar"
-    },
-    {
-      "say": "Sparrow says one chip could replace 100 to 1,000 conventional photon sources. We demonstrate deterministic generation of indistinguishable many-photon entangled states, directly validated up to 4 qubits and projected entanglement across 12 qubits.",
+      "say": "Every spin-control and emission metric cleared ninety percent at once, including ninety-nine percent spin-flip fidelity and ninety percent Bell-state fidelity.",
       "visual": 0,
-      "stat": "1,000",
-      "statLabel": "conventional photon sources"
+      "stat": "99.0%",
+      "statLabel": "spin-flip fidelity"
+    },
+    {
+      "say": "Sparrow says one chip could replace one hundred to one thousand conventional photon sources, a step toward practical photonic quantum computing.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
