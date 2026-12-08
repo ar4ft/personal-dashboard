@@ -2,6 +2,126 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50793627",
+      "feedId": "hn:50793627",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ccdb70f609d093a3f99fd6de071c1fa1e58fb6ff/hn-50793627.mp4",
+      "poster": "media/videos/hn-50793627.jpg",
+      "captions": "media/videos/hn-50793627.vtt",
+      "duration": 29.78,
+      "transcript": "No internet? A radio link reaches the hut. A family hut in the Austrian Alps has no internet and runs only on solar panels, so its owner built a LoRa radio link to the house. Sensors report temperature, solar output, and battery status to a dashboard, three kilometers away in a straight line. A small Python script and a digital elevation model confirmed direct line of sight, ideal for radio. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:57:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50794739",
+      "feedId": "hn:50794739",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.int08h.com/post/p-256-obituary/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4f7585874cef38535e5291d4a33be39957dfe0f3/hn-50794739.mp4",
+      "poster": "media/videos/hn-50794739.jpg",
+      "captions": "media/videos/hn-50794739.vtt",
+      "duration": 34.27,
+      "transcript": "The curve that secured the internet died at twenty-nine. P-256, the elliptic curve that authenticated a large share of the world's TLS handshakes, passkeys, and software updates, died on December second after a short illness. Born on August sixteenth, nineteen ninety-seven, it was also known as secp256r1 and prime256v1. It secured much of the internet for twenty-nine years, including the parts that distrusted it, and the family has not disclosed the cause. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:57:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50797207",
+      "feedId": "hn:50797207",
+      "title": "Little Snitch 7 is available",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e57e7aea75c5e1dc1cce76ca30b39d418ec20112/hn-50797207.mp4",
+      "poster": "media/videos/hn-50797207.jpg",
+      "captions": "media/videos/hn-50797207.vtt",
+      "duration": 28.72,
+      "transcript": "Your Mac is talkative. Little Snitch listens back. For more than twenty years, Little Snitch has watched your privacy, flagging whenever an app wants to connect to the internet. Version seven is out now, keeping its spot as the number one network monitor and personal application firewall for the Mac. It also encrypts your DNS requests and stops private data from being sent out to the internet without your knowledge. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:56:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50797440",
+      "feedId": "hn:50797440",
+      "title": "GitHub needs collective moderation primitives",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0e377f9f4173da24b108e042cbb64cc23702c5a4/hn-50797440.mp4",
+      "poster": "media/videos/hn-50797440.jpg",
+      "captions": "media/videos/hn-50797440.vtt",
+      "duration": 30.91,
+      "transcript": "GitHub's spam problem needs collective moderation. GitHub is in the midst of a significant spam problem, and open source maintainers are struggling to fight it together. The trouble is that GitHub's moderation primitives operate at the scope of individual accounts and organizations, not the shared commons they all rely on. The fix, the author argues, is better tools for maintainers to collaborate on moderation decisions and mass-apply them across repos. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:56:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50797510",
+      "feedId": "hn:50797510",
+      "title": "They are vibecoding in the field",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@70d83751d17c09c7b129e068ab713b2eba92273e/hn-50797510.mp4",
+      "poster": "media/videos/hn-50797510.jpg",
+      "captions": "media/videos/hn-50797510.vtt",
+      "duration": 27.76,
+      "transcript": "Vibecoding has reached the coral reefs. At Reef Futures, reef conservationists from around the world hung up their wetsuits to share grief and swap notes on what to try next. The author's day job is helping ocean scientists see the ocean better, and now they are vibecoding in the field with them. It is a human-written field report on building software with AI assistance, far from the usual tech bubble. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:55:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50799662",
+      "feedId": "hn:50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://cohere.com/blog/transcribe-2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@efa659b7dec5888f52db1437540234f92ac2edac/hn-50799662.mp4",
+      "poster": "media/videos/hn-50799662.jpg",
+      "captions": "media/videos/hn-50799662.vtt",
+      "duration": 34.07,
+      "transcript": "Open-weight speech recognition just got much sharper. Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026, at four point three nine percent. That is nearly two percentage points better than the original Transcribe, and three point four five better than OpenAI Whisper large-v3. It also ships a four-hundred-fifty-million parameter Nano model, with word-level timestamps for every transcript, alongside the full-size model. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:55:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50800677",
+      "feedId": "hn:50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2884cece9ebf994672bf6f203ff9128dc85b7908/hn-50800677.mp4",
+      "poster": "media/videos/hn-50800677.jpg",
+      "captions": "media/videos/hn-50800677.vtt",
+      "duration": 38.61,
+      "transcript": "Unprivileged users can hijack Linux TCP ports. A flaw tracked as CVE-2026-143532 lets unprivileged users hijack TCP ports on Linux kernels from version 4.11 to 7.4 release candidate 3. It was introduced in 4.11, back in 2017, by a performance optimization that skipped conflict checks in some cases. All unpatched kernels are affected no matter the configuration, but the fix keeps the optimization and is on all supported stable releases. Full story on the dashboard.",
+      "createdAt": "2026-12-08T10:54:54Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50792971",
       "feedId": "hn:50792971",
       "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
