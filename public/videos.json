@@ -2,6 +2,252 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50806994",
+      "feedId": "hn:50806994",
+      "title": "Local LLM development is here?",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ec01d0705eb57de3a5296ae7b9f767cdb6d645c1/hn-50806994.mp4",
+      "poster": "media/videos/hn-50806994.jpg",
+      "captions": "media/videos/hn-50806994.vtt",
+      "duration": 33.45,
+      "transcript": "Ditch the cloud? A local model nearly matches GPT. On December 4th, Qwen4 arrived, a 35-billion-parameter model with 3 billion active per prompt, and the author put it through real coding work. His code review found zero issues in GPT's code and two security issues in Qwen4's, while the local model ran free on his own laptop. His verdict: use GPT for planning and Qwen4 for implementation, and keep your code off someone else's servers. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:26:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50807594",
+      "feedId": "hn:50807594",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2956234969418880b7fec9195f60aee931d1c067/hn-50807594.mp4",
+      "poster": "media/videos/hn-50807594.jpg",
+      "captions": "media/videos/hn-50807594.vtt",
+      "duration": 36.86,
+      "transcript": "HashiCorp's build systems were breached releases are safe. On December 5th, HashiCorp found malicious activity in its continuous integration systems, started an investigation, and moved to contain it. The probe is checking whether credentials for building, signing and distributing software were accessed, and whether published releases were affected. So far, no evidence that any published release was compromised, and the signing key was not compromised or taken. No unauthorized release signing was found between December 4th and 8th. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:25:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50809071",
+      "feedId": "hn:50809071",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5e4aeb6cbf67c340dcd5e617c73f5f7af3190c2d/hn-50809071.mp4",
+      "poster": "media/videos/hn-50809071.jpg",
+      "captions": "media/videos/hn-50809071.vtt",
+      "duration": 29.54,
+      "transcript": "Knuth lectured on Claude and the Art of Programming. Donald Knuth, author of The Art of Computer Programming, gave his annual Christmas lecture on Claude and the Art of Computer Programming. The lecture given today asks what AI-assisted programming means for the classic text and the craft of programming itself. Knuth has spent decades writing the definitive work on programming, and now he is reflecting on machines that write code too. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:25:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50810109",
+      "feedId": "hn:50810109",
+      "title": "Plasma physics progress towards fusion energy",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@052258946e54f23aa1448182ed7777c06d4baee3/hn-50810109.mp4",
+      "poster": "media/videos/hn-50810109.jpg",
+      "captions": "media/videos/hn-50810109.vtt",
+      "duration": 33.04,
+      "transcript": "Fusion's ignition point: 50 million degrees. This interactive, math-free walkthrough goes inside a plasma to show how close a fusion experiment is to the physics needed for useful energy. Self-heating overtakes X-ray cooling at 4.3 keV, about 50 million degrees, and the high temperature then sustains itself. The NIF shot of August 8th, 2021 achieved ignition in its central hot spot, capping more than 70 years of progress toward high gain. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:24:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-l",
+      "feedId": "reading:wired-google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort",
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7c66d24f0e4638ed097767e23cb313b1ba58f997/reading-wired-google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-l.mp4",
+      "poster": "media/videos/reading-wired-google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-l.jpg",
+      "captions": "media/videos/reading-wired-google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-l.vtt",
+      "duration": 31.94,
+      "transcript": "AI art needs to grow up, says Apple's ex-camera chief. Google has debuted a new interface for making higher-quality images, alongside Nano Banana 3, its next image model. Johnnie Manzari helmed the interface: he spent 16 years at Apple, leading the iPhone camera app's design for more than a decade. He says image generation should go beyond text prompts, and Nano Banana 3 adds color accuracy and better transparency effects to images. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:23:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50810899",
+      "feedId": "hn:50810899",
+      "title": "State of AI, 2026",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3b5eea78b054b6f4ffe7191f9f9357716d5066df/hn-50810899.mp4",
+      "poster": "media/videos/hn-50810899.jpg",
+      "captions": "media/videos/hn-50810899.vtt",
+      "duration": 35.73,
+      "transcript": "AI tokens exploded: 250 trillion in a single week. In the last full week of November 2026, 250 trillion tokens flowed through OpenRouter, driven by truly autonomous agents. That is more than the platform processed in the entire year from December 2024 through November 2025, every week since late September. Open-weight models now handle 78 percent of tokens, up from 31 percent a year ago, in a study of 3.1 quadrillion tokens. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:22:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50810966",
+      "feedId": "hn:50810966",
+      "title": "Nano Banana 3",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@15e7d3ab68cfb1b48e196369367384824878a230/hn-50810966.mp4",
+      "poster": "media/videos/hn-50810966.jpg",
+      "captions": "media/videos/hn-50810966.vtt",
+      "duration": 33.45,
+      "transcript": "Google's new image model edits one piece at a time. Nano Banana 3 is Google's most precise image model yet, built for creative control, with transparent backgrounds, consistent characters, and durable multi-turn edits. It can isolate a single object with a tap, split a flat image into layers, and recolor assets with exact hex codes. Images upscale to 4K and 8K, and every one carries an invisible SynthID watermark and content credentials. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:22:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-fee70276-92d9-4a2d-a028-aa1a07c632df",
+      "feedId": "reading:ft-fee70276-92d9-4a2d-a028-aa1a07c632df",
+      "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a5d65b6cd4a1704ac4143d803d8d4307e160f44a/reading-ft-fee70276-92d9-4a2d-a028-aa1a07c632df.mp4",
+      "poster": "media/videos/reading-ft-fee70276-92d9-4a2d-a028-aa1a07c632df.jpg",
+      "captions": "media/videos/reading-ft-fee70276-92d9-4a2d-a028-aa1a07c632df.vtt",
+      "duration": 32.56,
+      "transcript": "Foreign spies are targeting AI labs, the NSA warns. The NSA said on Tuesday that foreign intelligence services are actively targeting leading AI companies' models, research and people. The agency says it is collaborating with AI labs to fend off attacks while advancing research that improves national security. It denied reports that it asked OpenAI and Anthropic to slow cryptography research, after last week urging an immediate switch to new encryption. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:21:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50813095",
+      "feedId": "hn:50813095",
+      "title": "Vega",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0f11c174183eb69925b62cc94f86ffcbb3050495/hn-50813095.mp4",
+      "poster": "media/videos/hn-50813095.jpg",
+      "captions": "media/videos/hn-50813095.vtt",
+      "duration": 37.1,
+      "transcript": "Vega maps the real world for machines, 15 times faster. Niantic Spatial has introduced Vega, a foundation model for physical AI that reconstructs real places at metric scale and locates machines inside them. It rebuilds spaces 15 times faster than before: a minute of 360-degree video in one minute, a 25-acre drone survey in under two. It can map a whole city with street-level detail more than 500 times faster, and handle a large underwater site in under three minutes. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:20:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50813672",
+      "feedId": "hn:50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d20f72f75e4bccc65561d3a4130a05d8c1fba3b1/hn-50813672.mp4",
+      "poster": "media/videos/hn-50813672.jpg",
+      "captions": "media/videos/hn-50813672.vtt",
+      "duration": 34.22,
+      "transcript": "Don't ban AI from breaking codes, a cryptographer warns. AI-assisted discoveries in cryptanalysis have already pushed the US government to call for migration away from widely deployed cryptography. Paul Grubbs argues the restrictions would do more harm than good. Now proposals to restrict LLMs for cryptography research are spreading, from frontier labs to government involvement. On December 8th, Microsoft's president proposed reserving the ability to break encryption for governments and national labs. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:19:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-kept-losing-bookmarked-pages-so-i-built-an-offline-web-archive-",
+      "feedId": "reading:medium-i-kept-losing-bookmarked-pages-so-i-built-an-offline-web-archive-for-iphone-629850127c49",
+      "title": "I kept losing bookmarked pages, so I built an offline web archive for iPhone",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@himmetaga/i-kept-losing-bookmarked-pages-so-i-built-an-offline-web-archive-for-iphone-629850127c49",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0f865a285cba3ad4f3b6b878d0ebc9a4ab41d4c3/reading-medium-i-kept-losing-bookmarked-pages-so-i-built-an-offline-web-archive-.mp4",
+      "poster": "media/videos/reading-medium-i-kept-losing-bookmarked-pages-so-i-built-an-offline-web-archive-.jpg",
+      "captions": "media/videos/reading-medium-i-kept-losing-bookmarked-pages-so-i-built-an-offline-web-archive-.vtt",
+      "duration": 34.48,
+      "transcript": "Bookmarks rot. This iPhone app keeps real copies. A bookmark is a promise a page will still be there, but articles get rewritten, docs move, and small blogs disappear when hosting shuts down. Ambery, from a solo iOS developer, saves full offline copies of pages and rechecks them, showing which paragraphs changed, were added or removed. When the original page goes away, your copy is still there, everything stays on the device, and the base tier keeps 50 full copies. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:19:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-7-mac-apps-every-indie-ios-developer-should-install-in-2026-cbd8e",
+      "feedId": "reading:medium-7-mac-apps-every-indie-ios-developer-should-install-in-2026-cbd8e8187776",
+      "title": "7 Mac Apps Every Indie iOS Developer Should Install in 2026",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@dikshitmahanot2005/7-mac-apps-every-indie-ios-developer-should-install-in-2026-cbd8e8187776",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4ff2c087c9d6f604ea6d13503f83533651ad28d1/reading-medium-7-mac-apps-every-indie-ios-developer-should-install-in-2026-cbd8e.mp4",
+      "poster": "media/videos/reading-medium-7-mac-apps-every-indie-ios-developer-should-install-in-2026-cbd8e.jpg",
+      "captions": "media/videos/reading-medium-7-mac-apps-every-indie-ios-developer-should-install-in-2026-cbd8e.vtt",
+      "duration": 31.22,
+      "transcript": "Seven Mac apps that replace a whole team. If you ship iOS apps alone, your Mac is your team: design studio, QA lab, release engineer and marketing department. These seven apps fix the annoying parts: Raycast for launching and snippets, CleanShot X for screenshots, Proxyman to see what your app sends. Four are free, none need a team plan, and every one earns its place on a solo developer's 13-inch screen. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:18:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e",
+      "feedId": "reading:medium-i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e50705b0",
+      "title": "I Tested NVIDIA's Auto Ontology Against a Plain Postgres MCP.",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/data-science-collective/i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e50705b0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@88ed8c4bf2d7452794c6f00308cb6f222c9dc1b6/reading-medium-i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e.mp4",
+      "poster": "media/videos/reading-medium-i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e.jpg",
+      "captions": "media/videos/reading-medium-i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e.vtt",
+      "duration": 37.79,
+      "transcript": "NVIDIA's ontology added almost nothing after 1,570 tests. The author gave an AI model the same questions about the same database two ways: plain SQL tools, and with NVIDIA's Auto Ontology teaching it the business terms. After 1,570 graded runs, the scores were close to a tie: on a clean database, every setup got 15 to 18 answers right out of 39. The plain setup answered in 7 seconds; the ontology route took 76 seconds or more, for nearly the same result. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:17:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-ai-generated-code-vs-human-engineering-what-does-production-ready",
+      "feedId": "reading:medium-ai-generated-code-vs-human-engineering-what-does-production-ready-really-mean-512709d0f473",
+      "title": "AI-Generated Code vs Human Engineering: What Does Production-Ready Really Mean?",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://medium.com/@appdeftgrowth/ai-generated-code-vs-human-engineering-what-does-production-ready-really-mean-512709d0f473",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b558298064c9668aa23bff39f1cc861c9a5ca54c/reading-medium-ai-generated-code-vs-human-engineering-what-does-production-ready.mp4",
+      "poster": "media/videos/reading-medium-ai-generated-code-vs-human-engineering-what-does-production-ready.jpg",
+      "captions": "media/videos/reading-medium-ai-generated-code-vs-human-engineering-what-does-production-ready.vtt",
+      "duration": 38.2,
+      "transcript": "AI writes code fast. Production-ready is another story. AI coding tools like Copilot and Cursor can generate functions, interfaces and database queries from plain-language instructions in seconds. But faster code is not automatically better software: a working application and a production-ready one are not the same thing, and businesses should know the difference before launching for real users. Reliable software still needs thoughtful architecture, security, testing, performance work and ongoing maintenance speed alone cannot replace engineering judgment. Full story on the dashboard.",
+      "createdAt": "2026-12-08T23:17:14Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-a-fake-mit-ai-api-makes-coding-agents-install-stealc",
       "feedId": "tldr:a-fake-mit-ai-api-makes-coding-agents-install-stealc",
       "title": "A Fake MIT AI API Makes Coding Agents Install StealC",
