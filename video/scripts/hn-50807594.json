@@ -1,0 +1,19 @@
+{
+ "hook": "HashiCorp's build systems were breached — releases are safe.",
+ "hookText": "HashiCorp's build systems were breached — releases are safe.",
+ "beats": [
+  {
+   "say": "On December 5th, HashiCorp found malicious activity in its continuous integration systems, started an investigation, and moved to contain it.",
+   "visual": 0
+  },
+  {
+   "say": "The probe is checking whether credentials for building, signing and distributing software were accessed, and whether published releases were affected.",
+   "visual": 0
+  },
+  {
+   "say": "So far, no evidence that any published release was compromised, and the signing key was not compromised or taken. No unauthorized release signing was found between December 4th and 8th.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

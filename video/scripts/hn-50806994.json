@@ -1,0 +1,21 @@
+{
+ "hook": "Ditch the cloud? A local model nearly matches GPT.",
+ "hookText": "Ditch the cloud? A local model nearly matches GPT.",
+ "beats": [
+  {
+   "say": "On December 4th, Qwen4 arrived, a 35-billion-parameter model with 3 billion active per prompt, and the author put it through real coding work.",
+   "stat": "35B",
+   "statLabel": "parameters in Qwen4",
+   "visual": 0
+  },
+  {
+   "say": "His code review found zero issues in GPT's code and two security issues in Qwen4's, while the local model ran free on his own laptop.",
+   "visual": 0
+  },
+  {
+   "say": "His verdict: use GPT for planning and Qwen4 for implementation, and keep your code off someone else's servers.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

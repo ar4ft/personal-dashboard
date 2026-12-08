@@ -1,0 +1,21 @@
+{
+ "hook": "NVIDIA's ontology added almost nothing after 1,570 tests.",
+ "hookText": "NVIDIA's ontology added almost nothing after 1,570 tests.",
+ "beats": [
+  {
+   "say": "The author gave an AI model the same questions about the same database two ways: plain SQL tools, and with NVIDIA's Auto Ontology teaching it the business terms.",
+   "visual": 0
+  },
+  {
+   "say": "After 1,570 graded runs, the scores were close to a tie: on a clean database, every setup got 15 to 18 answers right out of 39.",
+   "stat": "1,570",
+   "statLabel": "graded test runs",
+   "visual": 0
+  },
+  {
+   "say": "The plain setup answered in 7 seconds; the ontology route took 76 seconds or more, for nearly the same result.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
