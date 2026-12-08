@@ -2,6 +2,270 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50773291",
+      "feedId": "hn:50773291",
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a2e30d4d23f18550d1d5b83d432a55d202e15bc/hn-50773291.mp4",
+      "poster": "media/videos/hn-50773291.jpg",
+      "captions": "media/videos/hn-50773291.vtt",
+      "duration": 34.84,
+      "transcript": "Wikipedia's statistics pages lost half their readers. Every one of the 45 statistics articles lost readers, and 37 of them fell by more than half over four years. The smallest drop was Bayes' theorem at 27 percent, while the largest was descriptive statistics at 79 percent. Over the same four years, maths and science pages lost 37 percent, general-interest pages 23 percent, and English Wikipedia as a whole just 4 percent. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:31:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50773985",
+      "feedId": "hn:50773985",
+      "title": "Chrome Prerendering Is Weird",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ef975458fc86aa28bcbe4b5a0054d2a4de21c188/hn-50773985.mp4",
+      "poster": "media/videos/hn-50773985.jpg",
+      "captions": "media/videos/hn-50773985.vtt",
+      "duration": 30.5,
+      "transcript": "Chrome loads pages you never visit. When you type in Chrome's address bar, it may load the top suggestion in the background before you press Enter. It is not just a DNS lookup or a fetch of the HTML: the page is fully prerendered, JavaScript runs, and anything it writes to localStorage stays written. This is not a bug but documented behaviour, designed to make navigation feel instant, and it recently caused a problem at the author's work. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:31:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50776954",
+      "feedId": "hn:50776954",
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://est900.com/writeup",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@89a3563f55d693c94640cd3dd62e25007816e0cb/hn-50776954.mp4",
+      "poster": "media/videos/hn-50776954.jpg",
+      "captions": "media/videos/hn-50776954.vtt",
+      "duration": 32.95,
+      "transcript": "A 2000 pager became a modern mesh radio. Back in 2000, the author's parents gave him a transparent blue Motorola T900 pager for Christmas, when he was twelve. It was two-way paging, which felt like the beginning of text messaging, and a way for his parents to reach him. Now the Motorola boards are gone, replaced by ESP32 development boards and rechargeable three point seven volt lithium-ion cells with USB-C charging built into the battery itself. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:30:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-pi-day",
+      "feedId": "reading:abakcus-pi-day",
+      "title": "Pi Day (March 14): The 4,000-Year Story of π",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/pi-day",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@401574489751dd73989dbd432d6e92b0cc160579/reading-abakcus-pi-day.mp4",
+      "poster": "media/videos/reading-abakcus-pi-day.jpg",
+      "captions": "media/videos/reading-abakcus-pi-day.vtt",
+      "duration": 43.94,
+      "transcript": "Pi Day spans four thousand years. Pi Day falls on March 14, founded by physicist Larry Shaw at the Exploratorium in 1988, and celebrated at 1:59 in the afternoon. On March 14, 2015, at 9:26:53, the date and time spelled out the first ten digits of pi: 3.141592653. NASA uses just 15 decimals of pi to steer spacecraft between planets, while today 314 trillion digits are known, computed on a single server over 110 days in 2025. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:30:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50792816",
+      "feedId": "hn:50792816",
+      "title": "So all software is free as in money now?",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5f148db0db9ff8e68ee4fba60ec7948c1896d420/hn-50792816.mp4",
+      "poster": "media/videos/hn-50792816.jpg",
+      "captions": "media/videos/hn-50792816.vtt",
+      "duration": 29.78,
+      "transcript": "Is all software free now? A new essay asks whether software has become free, at least in money terms, and what that shift means for the people who build it. The piece opens late at night in the author's kitchen, with a writer who has been a bad sleeper since he was ten years old. Back in 2008 he watched friends move home after college, while in Texas someone built a giant 3D printer that printed a one-to-one copy in six months. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:29:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50796259",
+      "feedId": "hn:50796259",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@60205de1c37595fc234dd0e0f9a67e67173f41be/hn-50796259.mp4",
+      "poster": "media/videos/hn-50796259.jpg",
+      "captions": "media/videos/hn-50796259.vtt",
+      "duration": 35.03,
+      "transcript": "Lawmakers probe the firms that scan your ID. Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies. The probe follows the IDScan.net breach, which exposed digital scans of more than 153 million driver's licenses in the United States and Canada. A bipartisan group wrote to IDScan.net, Clear, Intellicheck, ID.me and Persona, asking how they handle, share and retain your data. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:28:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50799160",
+      "feedId": "hn:50799160",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://defyallchallenges.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c2510013c714a65f2de5158e0a29cf576e377744/hn-50799160.mp4",
+      "poster": "media/videos/hn-50799160.jpg",
+      "captions": "media/videos/hn-50799160.vtt",
+      "duration": 35.15,
+      "transcript": "A three-dollar shirt hid a dead Microsoft link. In 2007, Microsoft launched defyallchallenges.com, a Visual Studio ad campaign that used video games to dramatize the challenges developers face. The address ended up on the back of conference T-shirts, and even got a cameo at the Visual Studio Island launch in Second Life. Years later the shirt turned up on a thrift store rack for three dollars, and the author, a pre-2010 tech T-shirt nerd, took it home and registered the domain. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:28:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50800830",
+      "feedId": "hn:50800830",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0b0fe5397997f852b8258a5c9a5e459038974b40/hn-50800830.mp4",
+      "poster": "media/videos/hn-50800830.jpg",
+      "captions": "media/videos/hn-50800830.vtt",
+      "duration": 39.45,
+      "transcript": "A twenty-one-year-old Linux flaw bypasses firewalls. A critical vulnerability tracked as CVE-2026-139281, rated 9.1, affects the Linux kernel's IPv6 connection tracking and lets attackers bypass stateful firewall rules. The flaw was introduced in kernel 2.6.15 in January 2006, so it has been present for twenty-one years. Conntrack may log a packet as DNS on port 53 while delivering it to port 9999, so blocked traffic slips through iptables and nftables rules. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:27:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50803168",
+      "feedId": "hn:50803168",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://mrbruh.com/zoom/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d7014fc6f7e6d5ed19d16a9390504eb5d5444768/hn-50803168.mp4",
+      "poster": "media/videos/hn-50803168.jpg",
+      "captions": "media/videos/hn-50803168.vtt",
+      "duration": 30.33,
+      "transcript": "A human found a Zoom zero-day in four days. A researcher set out to beat an AI that found a Zoom zero-day in under twenty-four hours, to see if a human could do the same. He worked four days straight, from eight in the morning until around two the next morning, on a codec flaw that is still unpatched. Zoom's first-party binaries export seventy thousand function names across 148 files, which is where the hunt began. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:26:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50803387",
+      "feedId": "hn:50803387",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://zhoujingyu.com/nedo/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4fa7e510decd168da18837e1090c9d5b5c12022f/hn-50803387.mp4",
+      "poster": "media/videos/hn-50803387.jpg",
+      "captions": "media/videos/hn-50803387.vtt",
+      "duration": 34.67,
+      "transcript": "A tiny neural solver simulates cloth. Neural Deformable Optimizer, or NeDO, is a learned iterative solver for cloth simulation that minimizes the incremental potential of implicit Euler. It trains fully unsupervised, with no teacher solver and no simulation data, because the incremental potential itself is the training loss. With only around 110,000 parameters, it trains on a small amount of single-layer garment data in under two hours on one commodity GPU. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:26:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50805459",
+      "feedId": "hn:50805459",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6f500135b1ffc9c3499827f15f3f7955b32c9178/hn-50805459.mp4",
+      "poster": "media/videos/hn-50805459.jpg",
+      "captions": "media/videos/hn-50805459.vtt",
+      "duration": 40.07,
+      "transcript": "One single decision paints a whole image. Jeveration builds on a frozen vision-language model and generates a high-quality 512-pixel image in a single forward pass. It renders a 512 by 512 image in 78 milliseconds, up to 122 times faster than existing unified models, with competitive quality. It is 98 times faster than Janus-Pro-1B and 122 times faster than Janus-Pro-7B, and scores 0.11 higher on GenEval than four-step Show-o Turbo. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:25:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "feedId": "reading:wired-an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@908c562527c315ba798240170619c8cd93ffb777/reading-wired-an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing.mp4",
+      "poster": "media/videos/reading-wired-an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing.jpg",
+      "captions": "media/videos/reading-wired-an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing.vtt",
+      "duration": 32.23,
+      "transcript": "AI safety testing is mostly theatre, he says. In late 2024, Anthropic safety researcher Denis Shilov was bored: internal testing boiled down to trying keywords in jailbreaks already known. He wondered why another AI model could not do the testing instead, after his post on getting every major model to share an MDMA recipe went viral. Now he has built an alternative, because he thinks frontier labs practice safety theatre rather than proper security testing. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:24:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-one-api-three-models-accessing-both-claude-and-gemini-using-apple",
+      "feedId": "reading:medium-one-api-three-models-accessing-both-claude-and-gemini-using-apples-foundation-models-7f8c4172bffa",
+      "title": "One API. Three models. Accessing both Claude and Gemini using Apple’s Foundation Models.",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "url": "https://ravi6997.medium.com/one-api-three-models-accessing-both-claude-and-gemini-using-apples-foundation-models-7f8c4172bffa",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7befc435cbc0ab16751ac89dd9806ad82bd68dde/reading-medium-one-api-three-models-accessing-both-claude-and-gemini-using-apple.mp4",
+      "poster": "media/videos/reading-medium-one-api-three-models-accessing-both-claude-and-gemini-using-apple.jpg",
+      "captions": "media/videos/reading-medium-one-api-three-models-accessing-both-claude-and-gemini-using-apple.vtt",
+      "duration": 31.94,
+      "transcript": "One API reaches three AI models. Apple's Foundation Models used to be limited to on-device models, but now the framework can also reach Claude and Gemini in the cloud. Simple functions run on the device model, complex functions move to the cloud, and apps need no re-engineering to switch between them. The author used to spend weekends configuring different large language models, rewriting networking code, JSON parsing and streaming logic for each one. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:24:23Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-lazyvstack-not-as-lazy-as-you-might-think-6672c656aeff",
+      "feedId": "reading:medium-lazyvstack-not-as-lazy-as-you-might-think-6672c656aeff",
+      "title": "LazyVStack — not as lazy as you might think",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://ravi6997.medium.com/lazyvstack-not-as-lazy-as-you-might-think-6672c656aeff",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a025a92f9b9fb517561e6005eb8c9d96ba9f82a2/reading-medium-lazyvstack-not-as-lazy-as-you-might-think-6672c656aeff.mp4",
+      "poster": "media/videos/reading-medium-lazyvstack-not-as-lazy-as-you-might-think-6672c656aeff.jpg",
+      "captions": "media/videos/reading-medium-lazyvstack-not-as-lazy-as-you-might-think-6672c656aeff.vtt",
+      "duration": 34.22,
+      "transcript": "LazyVStack is not as lazy as it sounds. Last month the author published a 5,000-row feed using LazyVStack, expecting it to be optimised, but memory usage kept increasing as he scrolled. LazyVStack only creates a child when it is about to be displayed, but rows are not necessarily freed as soon as they scroll offscreen. Unlike UIKit's table views, which dequeue and reuse cells, SwiftUI may even keep rows around, so never assume scrolled-off rows are gone. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:23:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-a-35b-model-on-a-10-gb-graphics-card-and-a-24-gb-mac-without-retr",
+      "feedId": "reading:medium-a-35b-model-on-a-10-gb-graphics-card-and-a-24-gb-mac-without-retraining-a5a50df51e3d",
+      "title": "A 35B model on a 10 GB graphics card and a 24 GB Mac, without retraining",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@barisozpulat/a-35b-model-on-a-10-gb-graphics-card-and-a-24-gb-mac-without-retraining-a5a50df51e3d",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ebd421236fa00c6b6f7e88119691bdfb78658e8e/reading-medium-a-35b-model-on-a-10-gb-graphics-card-and-a-24-gb-mac-without-retr.mp4",
+      "poster": "media/videos/reading-medium-a-35b-model-on-a-10-gb-graphics-card-and-a-24-gb-mac-without-retr.jpg",
+      "captions": "media/videos/reading-medium-a-35b-model-on-a-10-gb-graphics-card-and-a-24-gb-mac-without-retr.vtt",
+      "duration": 44.06,
+      "transcript": "A 35-billion-parameter model on a 10-gig card. Qwen4-35B-A3B is a 35-billion-parameter mixture-of-experts model, and the author cut it down to fit a 10-gigabyte graphics card and a 24-gigabyte Apple Silicon Mac. Each layer holds 256 small specialist networks, and the author kept 230, 218 or 205 of them, removing up to 19.9 percent of the experts. On a 10-gigabyte card the smallest file leaves 1.1 gigabytes free, and on a 24-gigabyte M5 Pro Mac it runs at about 74 to 76 tokens per second. Full story on the dashboard.",
+      "createdAt": "2026-12-08T13:23:22Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50793627",
       "feedId": "hn:50793627",
       "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
