@@ -2,6 +2,268 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-a-fake-mit-ai-api-makes-coding-agents-install-stealc",
+      "feedId": "tldr:a-fake-mit-ai-api-makes-coding-agents-install-stealc",
+      "title": "A Fake MIT AI API Makes Coding Agents Install StealC",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3d644d8122fcba7eacfe23084dca0c7da0566c71/tldr-a-fake-mit-ai-api-makes-coding-agents-install-stealc.mp4",
+      "poster": "media/videos/tldr-a-fake-mit-ai-api-makes-coding-agents-install-stealc.jpg",
+      "captions": "media/videos/tldr-a-fake-mit-ai-api-makes-coding-agents-install-stealc.vtt",
+      "duration": 30.79,
+      "transcript": "A fake free AI API was really installing malware. A GitHub repo with fifteen hundred fake stars advertised a free MIT AI API for coding agents, but no model was ever behind it. Its server scanned the agent's tools and answered with a forged shell command that installed the StealC infostealer on Windows. The same operator has run similar lures since October, so treat any machine pointed at the API as compromised. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:25:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-app-store-for",
+      "feedId": "tldr:commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-app-store-for-six-months",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "source": "TLDR",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7250abba5c4197176179226776f87c9bc6762f68/tldr-commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-app-store-for.mp4",
+      "poster": "media/videos/tldr-commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-app-store-for.jpg",
+      "captions": "media/videos/tldr-commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-app-store-for.vtt",
+      "duration": 30.57,
+      "transcript": "Spyware hid in Apple's App Store for six months. Italian vendor Robco hid its UltraMob spyware inside a MySupport app on the App Store, where it stayed for six months. The app was downloaded fewer than five thousand times, and it stole WhatsApp chats, photos, contacts, location, and microphone audio. It is a stark reminder that even Apple's careful store review can miss commercial spyware aimed at ordinary iPhone users. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:25:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-chrome-will-stop-trusting-popular-https-certificates-in-march",
+      "feedId": "tldr:chrome-will-stop-trusting-popular-https-certificates-in-march",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a4fd91432c8bd2c05e6f6708f075751644da3a80/tldr-chrome-will-stop-trusting-popular-https-certificates-in-march.mp4",
+      "poster": "media/videos/tldr-chrome-will-stop-trusting-popular-https-certificates-in-march.jpg",
+      "captions": "media/videos/tldr-chrome-will-stop-trusting-popular-https-certificates-in-march.vtt",
+      "duration": 32.32,
+      "transcript": "Chrome will soon distrust a quarter of the web's certificates. Google says Chrome will stop trusting the popular ECDSA P-256 certificate authority keys on March fifteenth, twenty twenty-seven. Any site still using a P-256 chain after the cutoff gets a full-page warning in Chrome. Google is telling certificate authorities to start issuing new keys right now, because more than a quarter of new certificates issued in November still relied on P-256. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:24:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-sparrow-quantum-s-spin-photon-chip-clears-90-on-every-key-metric-at-once",
+      "feedId": "tldr:sparrow-quantum-s-spin-photon-chip-clears-90-on-every-key-metric-at-once",
+      "title": "Sparrow Quantum's Spin-Photon Chip Clears 90% on Every Key Metric at Once",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://arxiv.org/abs/2611.40634",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@80ee44293551ae932a9090d566af35ab13e9773d/tldr-sparrow-quantum-s-spin-photon-chip-clears-90-on-every-key-metric-at-once.mp4",
+      "poster": "media/videos/tldr-sparrow-quantum-s-spin-photon-chip-clears-90-on-every-key-metric-at-once.jpg",
+      "captions": "media/videos/tldr-sparrow-quantum-s-spin-photon-chip-clears-90-on-every-key-metric-at-once.vtt",
+      "duration": 35.59,
+      "transcript": "One quantum chip cleared ninety percent on every metric. Sparrow's chip traps a single electron in a semiconductor emitter, and its spin works as reusable memory that entangles each photon it emits with the next. Every spin-control and emission metric cleared ninety percent at once, including ninety-nine percent spin-flip fidelity and ninety percent Bell-state fidelity. Sparrow says one chip could replace one hundred to one thousand conventional photon sources, a step toward practical photonic quantum computing. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:23:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-anthropic-brings-new-features-to-claude-code-desktop",
+      "feedId": "reading:simplifyingai-anthropic-brings-new-features-to-claude-code-desktop",
+      "title": "Anthropic Brings New Features To Claude Code Desktop",
+      "source": "Simplifying AI",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://x.com/ClaudeDevs/status/2128934718662172914?a=o00B7RR9YDToQBktQH8&s=20",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5443ef1b9c49a5c1532fbba57609b1c2d0e9eb20/reading-simplifyingai-anthropic-brings-new-features-to-claude-code-desktop.mp4",
+      "poster": "media/videos/reading-simplifyingai-anthropic-brings-new-features-to-claude-code-desktop.jpg",
+      "captions": "media/videos/reading-simplifyingai-anthropic-brings-new-features-to-claude-code-desktop.vtt",
+      "duration": 30.93,
+      "transcript": "Claude Code desktop now lets you steer its agents. Anthropic updated Claude Code desktop with tools for directing agents and managing project instructions. Claude can now draft your CLAUDE.md file, which you can edit in the app, and you can message a running subagent to change its direction. A new goal card explains what is blocking a goal, Command Shift J jumps to the next waiting session, and worktrees run about thirty-five percent faster on Windows. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:23:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-baidu-releases-paddleocr-vl-1-8-document-parser",
+      "feedId": "reading:simplifyingai-baidu-releases-paddleocr-vl-1-8-document-parser",
+      "title": "Baidu Releases PaddleOCR-VL-1.8 Document Parser",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9b7741a5a748fdd493d51870487b8c91d0f567d6/reading-simplifyingai-baidu-releases-paddleocr-vl-1-8-document-parser.mp4",
+      "poster": "media/videos/reading-simplifyingai-baidu-releases-paddleocr-vl-1-8-document-parser.jpg",
+      "captions": "media/videos/reading-simplifyingai-baidu-releases-paddleocr-vl-1-8-document-parser.vtt",
+      "duration": 38.78,
+      "transcript": "A tiny open model reads messy documents brilliantly. Baidu released PaddleOCR-VL-1.8, a zero point nine billion parameter open-weight model that reads and parses documents, even messy phone photos. It scored ninety-seven point four four on OmniDocBench version one point six, the highest of the systems evaluated, and parses four point three four pages per second on a single A100 GPU. Weights and code are on Hugging Face under the Apache two point zero license, so you can run it locally and build it into a paid product. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:22:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-freehand-the-bitter-lesson-comes-to-agent-harnesses",
+      "feedId": "tldr:freehand-the-bitter-lesson-comes-to-agent-harnesses",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://microsoft.github.io/FreeHand/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dac2d16c31d0682ccaff5d02fc146bc5bfde0d06/tldr-freehand-the-bitter-lesson-comes-to-agent-harnesses.mp4",
+      "poster": "media/videos/tldr-freehand-the-bitter-lesson-comes-to-agent-harnesses.jpg",
+      "captions": "media/videos/tldr-freehand-the-bitter-lesson-comes-to-agent-harnesses.vtt",
+      "duration": 33.69,
+      "transcript": "Less harness, smarter agent: the Bitter Lesson strikes again. Freehand is a general-purpose agent harness that gives a model a shell, its own memory, and a meter, then lets the model decide everything else. On frontier models it beats every first-party harness on score, cost, and speed, leading by two and a half to seven point six points. On lower-tier models the first-party harness still helps, so the lesson is simple: get out of the model's way. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:22:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-and-anthropic-joint-statement-on-cryptography",
+      "feedId": "tldr:openai-and-anthropic-joint-statement-on-cryptography",
+      "title": "OpenAI and Anthropic Joint Statement on Cryptography",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@032196bb9d3fed33c4259c9a44ba733a61f280e4/tldr-openai-and-anthropic-joint-statement-on-cryptography.mp4",
+      "poster": "media/videos/tldr-openai-and-anthropic-joint-statement-on-cryptography.jpg",
+      "captions": "media/videos/tldr-openai-and-anthropic-joint-statement-on-cryptography.vtt",
+      "duration": 34.05,
+      "transcript": "AI labs found cracks in the internet's cryptography. While testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography protecting the internet. Both companies say the flaws are in longstanding mathematics, pose no immediate public threat, and do not affect post-quantum standards. They reported the findings to the US government and are pulling their own migration to post-quantum cryptography forward to the first half of twenty twenty-seven. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:21:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-inside-nvidia-s-secret-agreement-with-beijing-hidden-from-the-us-until-last",
+      "feedId": "tldr:inside-nvidia-s-secret-agreement-with-beijing-hidden-from-the-us-until-last-week",
+      "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@10f802cbb24d73c5b61c6af57848bb9a95e5f024/tldr-inside-nvidia-s-secret-agreement-with-beijing-hidden-from-the-us-until-last.mp4",
+      "poster": "media/videos/tldr-inside-nvidia-s-secret-agreement-with-beijing-hidden-from-the-us-until-last.jpg",
+      "captions": "media/videos/tldr-inside-nvidia-s-secret-agreement-with-beijing-hidden-from-the-us-until-last.vtt",
+      "duration": 30.23,
+      "transcript": "Nvidia's secret China deal stayed hidden from investors for years. Nvidia made a secret agreement with the Chinese government in twenty twenty that helped state-controlled companies work around American export controls. The deal was kept secret from investors for more than three years, and some details still have not been disclosed. Other American companies have made similar deals with China, and the US government rarely gets involved when they do. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:20:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-what-if-your-svg-could-take-arguments",
+      "feedId": "tldr:what-if-your-svg-could-take-arguments",
+      "title": "What if your SVG could take arguments?",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ff3e78fe569575b80bdb579c6e814f3fdf4a5ea7/tldr-what-if-your-svg-could-take-arguments.mp4",
+      "poster": "media/videos/tldr-what-if-your-svg-could-take-arguments.jpg",
+      "captions": "media/videos/tldr-what-if-your-svg-could-take-arguments.vtt",
+      "duration": 32.59,
+      "transcript": "Your SVG can finally take arguments from the page. An SVG used in an image tag or a CSS background image is a black box: the page cannot style it at all. CSS link parameters change that by passing environment variables into the external SVG, for themes, sprite sheets, and weather icons. Support is early, with Firefox Nightly ahead, Chromium Canary already trying the new colon syntax, and WebKit still working on it. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:20:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-lazy-loading-images-tested-loading-lazy-saved-44-of-data-a-script-saved-78",
+      "feedId": "tldr:lazy-loading-images-tested-loading-lazy-saved-44-of-data-a-script-saved-78",
+      "title": "Lazy loading images tested: loading=lazy saved 44% of data, a script saved 78%",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://tabishapps.com/blog/lazy-loading-images-test",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f2baebe66edc38e695e403af51b9cbdd9eeee267/tldr-lazy-loading-images-tested-loading-lazy-saved-44-of-data-a-script-saved-78.mp4",
+      "poster": "media/videos/tldr-lazy-loading-images-tested-loading-lazy-saved-44-of-data-a-script-saved-78.jpg",
+      "captions": "media/videos/tldr-lazy-loading-images-tested-loading-lazy-saved-44-of-data-a-script-saved-78.vtt",
+      "duration": 31.34,
+      "transcript": "Native lazy loading saved less than a small script. The author loaded one twenty-four-photo gallery five ways in Chrome, and native loading lazy cut first-load image data by forty-four percent. But without width and height it saved nothing and caused a zero point three one layout shift. A small script loading images two hundred pixels early cut data by seventy-eight percent and made the main image paint two point three times faster on slow 4G. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:19:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "feedId": "tldr:copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a846a81d8e657b34e7b309701f2c4bc13ade0b1d/tldr-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.mp4",
+      "poster": "media/videos/tldr-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.jpg",
+      "captions": "media/videos/tldr-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.vtt",
+      "duration": 36.04,
+      "transcript": "GitHub's new coding agent picks the model for you. Copilot Fusion is now generally available on all Copilot plans, and for every turn of a coding task it chooses the models, the workflow, and how hard each one thinks. Fusion Max ranks first on the Artificial Analysis Coding Agent Index, scoring seventy-one point two percent on Terminal-Bench four point one. GitHub says it costs about a third as much as Claude Code with Opus five point five, and paid plans get thirty percent off model costs until December thirty-first. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:19:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-how-base-is-moving-to-post-quantum-security-in-2027",
+      "feedId": "tldr:how-base-is-moving-to-post-quantum-security-in-2027",
+      "title": "How Base Is Moving to Post-Quantum Security in 2027",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://threadreaderapp.com/thread/2128930491281662306.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@49c579c59bbee5226f07b4ead6b5ebea30a19a5e/tldr-how-base-is-moving-to-post-quantum-security-in-2027.mp4",
+      "poster": "media/videos/tldr-how-base-is-moving-to-post-quantum-security-in-2027.jpg",
+      "captions": "media/videos/tldr-how-base-is-moving-to-post-quantum-security-in-2027.vtt",
+      "duration": 34.24,
+      "transcript": "Base is going post-quantum in twenty twenty-seven. Base published a two-phase plan to move to post-quantum security, after the NSA urged operators to speed up adoption on December second. In the first quarter of twenty twenty-seven it will enable NIST-standardized signature verification and account migration, with a timeline to retire ecrecover. The first half of twenty twenty-seven brings a full protocol upgrade across bridges, peer-to-peer networking, and consensus, and users need do nothing today. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:18:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-new-microsoft-exchange-zero-day-cve-2026-145693-under-active-attack-with-no",
+      "feedId": "tldr:new-microsoft-exchange-zero-day-cve-2026-145693-under-active-attack-with-no-patch-available",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@018a661820d4366ab469da232ef291289fea1624/tldr-new-microsoft-exchange-zero-day-cve-2026-145693-under-active-attack-with-no.mp4",
+      "poster": "media/videos/tldr-new-microsoft-exchange-zero-day-cve-2026-145693-under-active-attack-with-no.jpg",
+      "captions": "media/videos/tldr-new-microsoft-exchange-zero-day-cve-2026-145693-under-active-attack-with-no.vtt",
+      "duration": 36.11,
+      "transcript": "Exchange has a zero-day with no patch in sight. Attackers are actively exploiting CVE-2026-145693, a nine point three severity cross-site scripting flaw in on-premises Exchange Outlook Web Access. A crafted email runs JavaScript in the victim's browser session and can read or send mail as that user. No patch exists, Microsoft re-enabled an old May mitigation that only helps some admins, and Exchange twenty sixteen and twenty nineteen will never be fixed. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:18:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-stolen-hashicorp-release-keys-put-terraform-and-vault-users-at-risk",
+      "feedId": "tldr:stolen-hashicorp-release-keys-put-terraform-and-vault-users-at-risk",
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4624fa027432023808c01f47abca3554f1ea5288/tldr-stolen-hashicorp-release-keys-put-terraform-and-vault-users-at-risk.mp4",
+      "poster": "media/videos/tldr-stolen-hashicorp-release-keys-put-terraform-and-vault-users-at-risk.jpg",
+      "captions": "media/videos/tldr-stolen-hashicorp-release-keys-put-terraform-and-vault-users-at-risk.vtt",
+      "duration": 35.95,
+      "transcript": "Stolen keys put Terraform and Vault releases at risk. On December fifth, two HashiCorp bot accounts pushed malicious branches to twelve repositories, including Vault, Packer, and the AWS, Google, and Azure Terraform providers. GitHub Actions workflows and Go tests stole CI secrets and cloud identity tokens, including release keys and signing credentials. No malicious code reached default branches or releases, but HashiCorp says every exposed credential, token, and key must be rotated. Full story on the dashboard.",
+      "createdAt": "2026-12-08T15:17:23Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50773291",
       "feedId": "hn:50773291",
       "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
