@@ -1,0 +1,21 @@
+{
+  "hook": "The NSA says move to post-quantum crypto now.",
+  "hookText": "New locks for the internet",
+  "beats": [
+    {
+      "say": "On December 2nd, the NSA advised an immediate transition to post-quantum cryptography, as AI exposes cracks in the encryption that protects the internet.",
+      "visual": 0
+    },
+    {
+      "say": "The NSA's approved list only includes elliptic curves of 384 bits or more, which cryptographers widely read as a sign that 256-bit curves are broken or much weaker than thought.",
+      "visual": 0,
+      "stat": "384-bit",
+      "statLabel": "smallest curve the NSA approves"
+    },
+    {
+      "say": "Google says Chrome will stop trusting certificates using that curve on March 15th, 2027. Replacements should be the strongest openly vetted options, not simply whatever the NSA approves.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

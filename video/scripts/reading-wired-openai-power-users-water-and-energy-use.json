@@ -1,0 +1,23 @@
+{
+  "hook": "Heavy ChatGPT users drink far more water than light ones.",
+  "hookText": "The cost of heavy AI use",
+  "beats": [
+    {
+      "say": "OpenAI released its most detailed report on water use to date, publishing water, energy and emissions figures for a range of query types.",
+      "visual": 0
+    },
+    {
+      "say": "A light user's simple query uses an estimated fraction of a teaspoon of water, while median queries use just 0.33 watt-hours of electricity, about as much as a TV uses in 15 seconds.",
+      "visual": 1,
+      "stat": "0.33 Wh",
+      "statLabel": "median query electricity"
+    },
+    {
+      "say": "Power-user queries use 2.7 watt-hours, yet average electricity per query fell more than 25 percent between March and July, even as queries got more complex.",
+      "visual": 0,
+      "stat": "2.7 Wh",
+      "statLabel": "power-user query electricity"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "A foundation model trained on neural network weights.",
+  "hookText": "Theta, the weight-space model",
+  "beats": [
+    {
+      "say": "Theta is the first foundation model of neural networks, trained directly on model weights instead of text or images. It learned from 50,000 curated models.",
+      "visual": 0
+    },
+    {
+      "say": "94 percent of the time, a model's closest neighbor in Theta's latent space comes from the same domain, whether text, vision or audio.",
+      "visual": 1,
+      "stat": "94%",
+      "statLabel": "same-domain nearest neighbors"
+    },
+    {
+      "say": "It can compress a ResNet-50 two times and decode it back to 67.4 percent ImageNet top-1 accuracy after only 10 refinement steps, against an original 76.3 percent.",
+      "visual": 0,
+      "stat": "67.4%",
+      "statLabel": "ImageNet top-1 after 10 steps"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

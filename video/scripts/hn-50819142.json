@@ -1,0 +1,21 @@
+{
+  "hook": "How a 1980 chip computed logarithms without dividing.",
+  "hookText": "Inside the Intel 8087",
+  "beats": [
+    {
+      "say": "In 1980, Intel introduced the 8087 floating-point coprocessor, partner to the 8086 that powered the IBM PC. It sped up floating-point operations 100-fold.",
+      "visual": 0,
+      "stat": "100×",
+      "statLabel": "faster floating-point math"
+    },
+    {
+      "say": "Its logarithm algorithm comes from Meggitt's pseudo-division method, which breaks numbers into factors of one plus two to the minus k, then adds up precomputed constants.",
+      "visual": 1
+    },
+    {
+      "say": "For example, the natural log of 5.6 comes out at about 1.72, built by adding terms like two times the log of two and three times the log of 1.1.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Java is slow for a minute after every deploy.",
+  "hookText": "What the JIT really does",
+  "beats": [
+    {
+      "say": "After a deploy, p99 latency can run three times worse for the first minute, then settle on its own. That is the JIT compiler, compiling your code while it runs.",
+      "visual": 0,
+      "stat": "3×",
+      "statLabel": "worse p99 latency at first"
+    },
+    {
+      "say": "HotSpot starts by interpreting code, watches what is actually hot, and compiles only that, in stages: the fast client compiler, then the optimizing server compiler.",
+      "visual": 0
+    },
+    {
+      "say": "Three optimizations change what your code costs: inlining, escape analysis and auto-vectorization. In one example, a loop ran three times faster with no code change at all.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

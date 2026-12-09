@@ -1,0 +1,21 @@
+{
+  "hook": "HashiCorp found unauthorized access in Terraform Cloud.",
+  "hookText": "HashiCorp security bulletin HCSEC-2026-64",
+  "beats": [
+    {
+      "say": "On December 5th, HashiCorp identified malicious activity involving its continuous integration systems, and unauthorized access within the HCP Terraform environment.",
+      "visual": 0
+    },
+    {
+      "say": "The company says it has found no evidence of compromise to published community or enterprise product releases.",
+      "visual": 0,
+      "stat": "HCSEC-2026-64",
+      "statLabel": "security bulletin"
+    },
+    {
+      "say": "Its review of release-signing activity from December 4th through 8th found no unauthorized successful release-signing activity, and the investigation is ongoing.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

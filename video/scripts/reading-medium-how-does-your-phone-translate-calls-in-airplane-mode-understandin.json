@@ -1,0 +1,21 @@
+{
+  "hook": "Your phone translates calls with no signal at all.",
+  "hookText": "On-device AI, explained",
+  "beats": [
+    {
+      "say": "On-device small language models, typically one to eight billion parameters, are compressed with quantization, distillation and pruning so they run on a phone's neural processor.",
+      "visual": 0
+    },
+    {
+      "say": "For example, a 3.8 billion parameter Phi-3-mini model compressed to 4-bit precision fits into roughly 1.8 gigabytes of memory.",
+      "visual": 0,
+      "stat": "1.8 GB",
+      "statLabel": "for a 3.8B model at 4-bit"
+    },
+    {
+      "say": "The production standard is hybrid: quick, private tasks like translation stay on the device, while only complex queries go to the cloud, as with Android's Gemini Nano.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

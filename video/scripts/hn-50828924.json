@@ -1,0 +1,19 @@
+{
+  "hook": "A tracking pixel sent Backblaze file names to LinkedIn.",
+  "hookText": "Backblaze's LinkedIn tracking pixel",
+  "beats": [
+    {
+      "say": "Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users' files to LinkedIn.",
+      "visual": 0
+    },
+    {
+      "say": "Last month, a Bluesky user reported finding multiple trackers on the interface for browsing uploaded files, including one for LinkedIn. The pixel fired when you clicked on a file's name.",
+      "visual": 1
+    },
+    {
+      "say": "It is not the first time: in 2021, Backblaze said it accidentally added a Facebook advertising pixel to post-login pages on its website.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
