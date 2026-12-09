@@ -2,6 +2,213 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-solar-eclipse",
+      "feedId": "reading:abakcus-solar-eclipse",
+      "title": "Solar Eclipse: What It Is, Types, Safety and Next Dates",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/solar-eclipse",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@01a7b8e74004d79349ae99bae631e4b28cd10cd8/reading-abakcus-solar-eclipse.mp4",
+      "poster": "media/videos/reading-abakcus-solar-eclipse.jpg",
+      "captions": "media/videos/reading-abakcus-solar-eclipse.vtt",
+      "duration": 30.5,
+      "transcript": "The next total solar eclipse is closer than you think. A solar eclipse happens when the Moon passes directly between the Sun and Earth, and its shadow falls on Earth. Where the darkest shadow lands, the Moon covers the whole Sun, giving two to seven minutes of twilight at midday. The next total solar eclipse is on the 2nd of August 2027, crossing Spain, North Africa, and Arabia and it can only happen at new Moon. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:50:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50811208",
+      "feedId": "hn:50811208",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@585b9cd4d657088c2cb05c557ed02c799265be22/hn-50811208.mp4",
+      "poster": "media/videos/hn-50811208.jpg",
+      "captions": "media/videos/hn-50811208.vtt",
+      "duration": 35.73,
+      "transcript": "Claude now refuses to help break encryption. Anthropic expanded its cyber safeguards and updated its usage policy to stop its models from advancing methods to break widely used cryptography. From today, using Claude to develop new ways to crack encryption, or to solve the math its security relies on, is prohibited. The safeguards are live on Opus 5.5, Fable 5.2, and Mythos 5.2, and Anthropic expects them to affect less than 0.006 percent of sessions. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:50:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-best-telescopes-for-beginners",
+      "feedId": "reading:abakcus-best-telescopes-for-beginners",
+      "title": "17 Best Telescopes for Beginners: Every Type and Budget",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/best-telescopes-for-beginners",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d166a654908dc6d19dae61769bbc5fd2e185855e/reading-abakcus-best-telescopes-for-beginners.mp4",
+      "poster": "media/videos/reading-abakcus-best-telescopes-for-beginners.jpg",
+      "captions": "media/videos/reading-abakcus-best-telescopes-for-beginners.vtt",
+      "duration": 37.05,
+      "transcript": "The best beginner telescope costs less than you think. The best telescope for most adult beginners is the Celestron StarSense Explorer DX 130AZ a real 130-millimeter mirror on a steady mount, with a phone app that shows where to point. The Sky-Watcher Heritage 130P gives the same aperture for about half the price, and the Celestron Travel Scope 70 is the best first telescope under 100 dollars. For the most views for the money, an 8-inch Dobsonian wins; for motors and tracking, the NexStar 8SE. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:49:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818064",
+      "feedId": "hn:50818064",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/google/anneal",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d652a09716e09740b0813b936ebaecbfe19d36ee/hn-50818064.mp4",
+      "poster": "media/videos/hn-50818064.jpg",
+      "captions": "media/videos/hn-50818064.vtt",
+      "duration": 31.67,
+      "transcript": "Rust's famous promise, now proven for unsafe code. Anneal is a formal verifier for Rust, built to extend the old promise if it compiles, it works beyond safe Rust and beyond memory safety. It takes three ingredients: your program, a specification of what it should do, and a proof that it does it. Anneal checks them against each other and hands back a human-readable receipt of what is proven, what is assumed, and what is not correct. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:49:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818230",
+      "feedId": "hn:50818230",
+      "title": "Building a networking switch ASIC chip",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a339a64e3771a02dbe727eb42d3de92441c5b676/hn-50818230.mp4",
+      "poster": "media/videos/hn-50818230.jpg",
+      "captions": "media/videos/hn-50818230.vtt",
+      "duration": 29.59,
+      "transcript": "He is building a networking switch, chip by chip. One builder's quest for open-source networking hardware has reached the common switch, after a simple three-port version taped out through Tiny Tapeout. The first version had only three ports because the chip had only 24 pins, and the full slot is nearly 13 square millimeters. The goal is a full open-source router, with the switch as one step along the way. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:48:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818487",
+      "feedId": "hn:50818487",
+      "title": "SQLite 3.55.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.sqlite.org/changes.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@308a9f83e923c0664d49297fd176a1c75c99382f/hn-50818487.mp4",
+      "poster": "media/videos/hn-50818487.jpg",
+      "captions": "media/videos/hn-50818487.vtt",
+      "duration": 35.3,
+      "transcript": "SQLite 3.55 is out, and it is faster. SQLite 3.55.0 arrived on December 7, with a new limit on common table expressions to harden the system against denial-of-service attacks from hostile SQL. The command-line shell gains dot-commands for if, else-if, else, and end-if, intended to make it easier to write test cases in pure CLI script, plus a new capable function for checking compile-time options. And it runs about 4 percent faster in the project's speed test. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:48:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818663",
+      "feedId": "hn:50818663",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ca1069755aabf00d945d9e93e5369abf0313a116/hn-50818663.mp4",
+      "poster": "media/videos/hn-50818663.jpg",
+      "captions": "media/videos/hn-50818663.vtt",
+      "duration": 34.58,
+      "transcript": "Kodak is bringing back microfilm. Kodak announced its return to microfilm manufacturing, as organizations pair analog and digital storage to protect their archives from cyberattacks and data loss. The new range covers camera negative, duplicating, and document archiving film, and it will be available worldwide beginning in 2027. Kodak helped pioneer the technology nearly a hundred years ago, and now says the analog format can preserve critical records for centuries. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:47:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge",
+      "feedId": "reading:wired-new-york-is-using-ai-to-clean-up-policy-sludge",
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@24df9edac4eeab42583e333a960d91db89f0d388/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.mp4",
+      "poster": "media/videos/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.jpg",
+      "captions": "media/videos/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.vtt",
+      "duration": 34.72,
+      "transcript": "New York used AI to delete 516 rules. New York State used AI to review its vast regulatory landscape and find outdated or redundant rules in need of reform. The Regulatory Reset identified 516 rules and 145 fees to eliminate or revise, less than six months after the governor ordered agencies to clear out old regulations. Governor Kathy Hochul has made regulatory reform and streamlining a key focus of her administration. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:47:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu",
+      "feedId": "reading:medium-i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-70fd5e688253",
+      "title": "I Built Three LLM Architectures From Scratch on a 4 GB Laptop GPU — Here’s What Happened",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/ai-markt/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-70fd5e688253",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d213a96f6e64ceb41517b2631d1ec9ad2a09f971/reading-medium-i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu.mp4",
+      "poster": "media/videos/reading-medium-i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu.jpg",
+      "captions": "media/videos/reading-medium-i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu.vtt",
+      "duration": 37.51,
+      "transcript": "Three LLM brains, built by hand on a laptop. Three small language model architectures built from scratch and trained on a laptop GPU with just 4 gigabytes of memory. One shared Transformer backbone, three designs: a 42-million-parameter dense model, a 117-million mixture-of-experts, and a 20-million looped model. Holding the backbone fixed strips away the usual scale and heavy training abstractions, showing how dense, mixture-of-experts, and looped recurrent designs actually compare. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:46:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-9-free-tools-to-run-ai-locally-on-your-mac-in-2026-so-your-code-n",
+      "feedId": "reading:medium-9-free-tools-to-run-ai-locally-on-your-mac-in-2026-so-your-code-never-leaves-the-machine-a82992e266cc",
+      "title": "9 Free Tools to Run AI Locally on Your Mac in 2026 (So Your Code Never Leaves the Machine)",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@hii_brian/9-free-tools-to-run-ai-locally-on-your-mac-in-2026-so-your-code-never-leaves-the-machine-a82992e266cc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@be6ab2247e541daae1dfc8dfe6d1a9602e8a3209/reading-medium-9-free-tools-to-run-ai-locally-on-your-mac-in-2026-so-your-code-n.mp4",
+      "poster": "media/videos/reading-medium-9-free-tools-to-run-ai-locally-on-your-mac-in-2026-so-your-code-n.jpg",
+      "captions": "media/videos/reading-medium-9-free-tools-to-run-ai-locally-on-your-mac-in-2026-so-your-code-n.vtt",
+      "duration": 33.76,
+      "transcript": "Nine free tools to run AI on your Mac. Nine free tools run AI locally on a Mac in 2026, so your code never leaves the machine Ollama, LM Studio, llama.cpp, MLX, and five more. The guide covers what each tool is for, the command to start it, what it really costs, and the settings that keep prompts on your laptop. Ollama is the default starting point, LM Studio the friendliest desktop app, and MLX is Apple's own path on Apple silicon. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:46:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-spec-driven-development-spec-kit-1-4-1c071a832f83",
+      "feedId": "reading:medium-spec-driven-development-spec-kit-1-4-1c071a832f83",
+      "title": "Spec-Driven Development — Spec Kit 1.4",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@wasowski.jarek/spec-driven-development-spec-kit-1-4-1c071a832f83",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7edbc186168afa4287acb2b06c0f2ed97e8d5d51/reading-medium-spec-driven-development-spec-kit-1-4-1c071a832f83.mp4",
+      "poster": "media/videos/reading-medium-spec-driven-development-spec-kit-1-4-1c071a832f83.jpg",
+      "captions": "media/videos/reading-medium-spec-driven-development-spec-kit-1-4-1c071a832f83.vtt",
+      "duration": 34.05,
+      "transcript": "Spec Kit 1.4 turns templates into a platform. Spec Kit 1.4 turns the spec-driven development tool from a template into a platform of extensions and presets. Across thirty-eight releases, the 1.4 line mostly adds catalog entries and fixes, rarely core features and the author would not turn on half of the sixteen items in its matrix, at least not in a small team. The guide walks through what to turn on, what to turn off, and how to migrate from the 0.x versions. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:45:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-when-an-ai-agent-should-stop-practical-limits-for-tool-using-syst",
+      "feedId": "reading:medium-when-an-ai-agent-should-stop-practical-limits-for-tool-using-systems-93c62a294088",
+      "title": "When an AI Agent Should Stop: Practical Limits for Tool-Using Systems",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://medium.com/@datadrivenalex/when-an-ai-agent-should-stop-practical-limits-for-tool-using-systems-93c62a294088",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6b14f20e98bc76ee2db71ce7ba919c1f6145498d/reading-medium-when-an-ai-agent-should-stop-practical-limits-for-tool-using-syst.mp4",
+      "poster": "media/videos/reading-medium-when-an-ai-agent-should-stop-practical-limits-for-tool-using-syst.jpg",
+      "captions": "media/videos/reading-medium-when-an-ai-agent-should-stop-practical-limits-for-tool-using-syst.vtt",
+      "duration": 30.67,
+      "transcript": "An AI agent needs to know when to stop. A tool-calling agent needs more than a good prompt it needs a clear way to decide when to stop, what to report, and when a human must take over. The answer: set a budget of tool calls, a deadline, and a spending ceiling, and define progress as a change in evidence. Test the stopping behavior with repeated results, timeouts, and requests beyond the agent's permissions a bounded agent is easier to trust. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:45:13Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50806994",
       "feedId": "hn:50806994",
       "title": "Local LLM development is here?",

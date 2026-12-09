@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.765
+Three LLM brains
+
+00:00:01.848 --> 00:00:02.767
+built by hand
+
+00:00:02.579 --> 00:00:03.510
+on a laptop
+
+00:00:04.038 --> 00:00:05.299
+Three small language
+
+00:00:05.111 --> 00:00:06.372
+model architectures
+
+00:00:06.196 --> 00:00:07.351
+built from scratch
+
+00:00:07.458 --> 00:00:08.377
+and trained on
+
+00:00:08.189 --> 00:00:09.604
+a laptop GPU
+
+00:00:09.805 --> 00:00:10.818
+with just 4
+
+00:00:10.630 --> 00:00:11.962
+gigabytes of memory
+
+00:00:12.502 --> 00:00:13.999
+One shared Transformer
+
+00:00:13.811 --> 00:00:14.542
+backbone
+
+00:00:14.778 --> 00:00:15.721
+three designs
+
+00:00:15.886 --> 00:00:17.749
+a 42-million-parameter
+
+00:00:17.561 --> 00:00:18.386
+dense model
+
+00:00:18.575 --> 00:00:21.617
+a 117-million mixture-of-experts
+
+00:00:21.688 --> 00:00:23.020
+and a 20-million
+
+00:00:22.832 --> 00:00:23.752
+looped model
+
+00:00:24.278 --> 00:00:25.480
+Holding the backbone
+
+00:00:25.292 --> 00:00:26.306
+fixed strips away
+
+00:00:26.118 --> 00:00:27.391
+the usual scale
+
+00:00:27.332 --> 00:00:28.322
+and heavy training
+
+00:00:28.134 --> 00:00:29.112
+abstractions
+
+00:00:29.184 --> 00:00:30.386
+showing how dense
+
+00:00:30.422 --> 00:00:31.612
+mixture-of-experts
+
+00:00:31.436 --> 00:00:32.674
+and looped recurrent
+
+00:00:32.486 --> 00:00:34.219
+designs actually compare
+
+00:00:34.758 --> 00:00:35.772
+Full story on
+
+00:00:35.583 --> 00:00:36.479
+the dashboard
