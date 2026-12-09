@@ -2,6 +2,40 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-bitcoins-migration-trilemma",
+      "feedId": "tldr:bitcoins-migration-trilemma",
+      "title": "Bitcoin's Migration Trilemma",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@067f735049913c8cb32e9614d4281690492d87e4/tldr-bitcoins-migration-trilemma.mp4",
+      "poster": "media/videos/tldr-bitcoins-migration-trilemma.jpg",
+      "captions": "media/videos/tldr-bitcoins-migration-trilemma.vtt",
+      "duration": 35.08,
+      "transcript": "Millions of bitcoin may be exposed if ECC breaks. Satoshi gambled Bitcoin's future on the long-term unsolvability of the elliptic curve discrete logarithm, and that security is now potentially in doubt. Approximately seven point two million bitcoin remain vulnerable to attacks on ECC256 today, still bound by the trilemma. Upgrading to a stronger signature algorithm means everyone must rotate their keys or risk losing their coins, so Bitcoin must be able to deprecate old schemes on demand. Full story on the dashboard.",
+      "createdAt": "2026-12-09T15:09:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps",
+      "feedId": "tldr:ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps",
+      "title": "UBS Taps Galaxy to Move US Wealth Clients' Crypto Into Spot ETPs",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@91f7c560af8954689f23766554200044dc8216a6/tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps.mp4",
+      "poster": "media/videos/tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps.jpg",
+      "captions": "media/videos/tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps.vtt",
+      "duration": 33.4,
+      "transcript": "UBS will move clients' crypto into spot ETPs. UBS will refer eligible US wealth management clients to a Galaxy affiliate that converts their directly held crypto, including bitcoin, into spot crypto ETP shares. Clients lend their assets to Galaxy, which arranges an in-kind creation with an authorized participant and repays the loan in ETP shares to an account the client chooses. The deal mirrors Galaxy's June arrangement with Morgan Stanley Wealth Management. Full story on the dashboard.",
+      "createdAt": "2026-12-09T15:09:06Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-secure-your-repository-in-two-minutes-with-gh-secure",
       "feedId": "tldr:secure-your-repository-in-two-minutes-with-gh-secure",
       "title": "Secure Your Repository in Two Minutes with gh secure",
