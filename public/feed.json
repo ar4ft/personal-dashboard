@@ -63653,6 +63653,219 @@
       "url": "https://abakcus.com/articles/solar-eclipse",
       "createdAt": "2026-12-08T00:00:00Z",
       "updatedAt": "2026-12-08T00:00:00Z"
+    },
+    {
+      "id": "tldr:over-3500-github-repositories-distribute-mops-stealer-through-fake-software-downloads",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+      "description": "Socket tracked at least 3,560 malicious GitHub repositories, run from 350+ accounts, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs built to evade scanners. Inside was a Rust stub that requested admin rights, added Defender exclusions, bypassed UAC and AMSI, and dropped a Mops Stealer loader whose plugins stole browser credentials, crypto wallets, game and chat sessions, VPN and server logins, and AI coding tool configs.",
+      "content": "Socket tracked at least 3,560 malicious GitHub repositories, run from 350+ accounts, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs built to evade scanners. Inside was a Rust stub that requested admin rights, added Defender exclusions, bypassed UAC and AMSI, and dropped a Mops Stealer loader whose plugins stole browser credentials, crypto wallets, game and chat sessions, VPN and server logins, and AI coding tool configs.\n\n[Read the article](https://socket.dev/blog/github-mops-stealer)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://socket.dev/blog/github-mops-stealer",
+      "createdAt": "2026-12-09T14:32:31Z",
+      "updatedAt": "2026-12-09T14:32:31Z"
+    },
+    {
+      "id": "tldr:teamviewer-warns-of-critical-cvss-10-flaw-that-could-allow-remote-code-execution",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "description": "TeamViewer patched CVE-2026-125690, a CVSS 10.0 flaw allowing remote code execution that affects TeamViewer Remote, Tensor, and ONE across supported platforms. An independent researcher reported it on December 4 through the bug bounty program, and no in-the-wild exploitation is known. TeamViewer added server-side protection limiting affected clients to previously connected partners, and users should update immediately or stop the service.",
+      "content": "TeamViewer patched CVE-2026-125690, a CVSS 10.0 flaw allowing remote code execution that affects TeamViewer Remote, Tensor, and ONE across supported platforms. An independent researcher reported it on December 4 through the bug bounty program, and no in-the-wild exploitation is known. TeamViewer added server-side protection limiting affected clients to previously connected partners, and users should update immediately or stop the service.\n\n[Read the article](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "createdAt": "2026-12-09T14:32:31Z",
+      "updatedAt": "2026-12-09T14:32:31Z"
+    },
+    {
+      "id": "tldr:doordash-data-breach-leaks-over-273m-users-addresses",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "DoorDash Data Breach Leaks Over 273M Users' Addresses",
+      "description": "DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers. Names, email addresses, phone numbers, and delivery addresses leaked. DoorDash patched the systems and notified affected users. Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure.",
+      "content": "DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers. Names, email addresses, phone numbers, and delivery addresses leaked. DoorDash patched the systems and notified affected users. Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure.\n\n[Read the article](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "createdAt": "2026-12-09T14:32:31Z",
+      "updatedAt": "2026-12-09T14:32:31Z"
+    },
+    {
+      "id": "tldr:introducing-devin-red-teaming-attack-yourself-first",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Introducing Devin Red Teaming: Attack Yourself First",
+      "description": "Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop. Each finding includes a proof video and repro steps, is traced back to the source repo behind the host, and is closed with a ready-to-merge PR that Devin then retests against the live target. Scope is enforced at the network layer rather than by the model.",
+      "content": "Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop. Each finding includes a proof video and repro steps, is traced back to the source repo behind the host, and is closed with a ready-to-merge PR that Devin then retests against the live target. Scope is enforced at the network layer rather than by the model.\n\n[Read the article](https://devin.ai/blog/red-teaming)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://devin.ai/blog/red-teaming",
+      "createdAt": "2026-12-09T14:32:31Z",
+      "updatedAt": "2026-12-09T14:32:31Z"
+    },
+    {
+      "id": "tldr:bn254-curve-is-cooked-tornado-cash-users-should-withdraw",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw",
+      "description": "Ethereum researcher Justin Drake issued an emergency warning that the BN254 elliptic curve, the foundation of curve-based SNARKs on Ethereum since 2017, is now insecure against classical attackers following undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI. Tornado Cash faces the most acute exposure: its BN254 contracts are immutable and secure hundreds of millions of dollars that a single forged proof could drain, prompting Drake to call for a calm, staged user withdrawal over the coming weeks.",
+      "content": "Ethereum researcher Justin Drake issued an emergency warning that the BN254 elliptic curve, the foundation of curve-based SNARKs on Ethereum since 2017, is now insecure against classical attackers following undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI. Tornado Cash faces the most acute exposure: its BN254 contracts are immutable and secure hundreds of millions of dollars that a single forged proof could drain, prompting Drake to call for a calm, staged user withdrawal over the coming weeks.\n\n[Read the article](https://threadreaderapp.com/thread/2129579814008893844.html)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://threadreaderapp.com/thread/2129579814008893844.html",
+      "createdAt": "2026-12-09T13:09:57Z",
+      "updatedAt": "2026-12-09T13:09:57Z"
+    },
+    {
+      "id": "tldr:ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "UBS Taps Galaxy to Move US Wealth Clients' Crypto Into Spot ETPs",
+      "description": "UBS will refer eligible US wealth management clients to a Galaxy affiliate that converts their directly held crypto, including BTC, into spot crypto ETP shares. Clients lend their assets to Galaxy, which arranges an in-kind creation with an authorized participant and repays the loan in ETP shares to an account the client chooses. The arrangement mirrors Galaxy's June deal with Morgan Stanley Wealth Management.",
+      "content": "UBS will refer eligible US wealth management clients to a Galaxy affiliate that converts their directly held crypto, including BTC, into spot crypto ETP shares. Clients lend their assets to Galaxy, which arranges an in-kind creation with an authorized participant and repays the loan in ETP shares to an account the client chooses. The arrangement mirrors Galaxy's June deal with Morgan Stanley Wealth Management.\n\n[Read the article](https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+      "createdAt": "2026-12-09T13:09:57Z",
+      "updatedAt": "2026-12-09T13:09:57Z"
+    },
+    {
+      "id": "tldr:90-days-to-black-friday-rewriting-shopify-storefront-renderer-in-rust",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust",
+      "description": "Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.",
+      "content": "Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.\n\n[Read the article](https://shopify.engineering/rust)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://shopify.engineering/rust",
+      "createdAt": "2026-12-09T12:49:37Z",
+      "updatedAt": "2026-12-09T12:49:37Z"
+    },
+    {
+      "id": "tldr:our-prs-doubled-every-45-days-heres-how-code-review-kept-up",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Our PRs Doubled Every 45 Days. Here's How Code Review Kept Up",
+      "description": "Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.",
+      "content": "Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.\n\n[Read the article](https://claude.dev/blog/our-prs-doubled-every-45-days/)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "createdAt": "2026-12-09T12:49:37Z",
+      "updatedAt": "2026-12-09T12:49:37Z"
+    },
+    {
+      "id": "tldr:aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlights",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "description": "AWS re:Invent 2026 centered on AI agents, with launches including AWS Context, the Greenlight preview and the open-weight Amazon Ergo model. New P7-VeraRubin UltraServers link 72 NVIDIA Rubin GPUs in one NVLink domain.",
+      "content": "AWS re:Invent 2026 centered on AI agents, with launches including AWS Context, the Greenlight preview and the open-weight Amazon Ergo model. New P7-VeraRubin UltraServers link 72 NVIDIA Rubin GPUs in one NVLink domain.\n\n[Read the article](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
+      "createdAt": "2026-12-09T12:42:43Z",
+      "updatedAt": "2026-12-09T12:42:43Z"
+    },
+    {
+      "id": "tldr:is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Is Parquet Good Enough for Your Logs? Benchmarking Cold Search on S3",
+      "description": "Benchmarks reveal that querying compressed Parquet files on S3 is 10-100x faster than querying raw JSON logs. However, Parquet struggles with high-cardinality strings, which causes file sizes to balloon and query performance to drop. For low-cardinality data, Parquet offers a cost-effective alternative to traditional log indexes.",
+      "content": "Benchmarks reveal that querying compressed Parquet files on S3 is 10-100x faster than querying raw JSON logs. However, Parquet struggles with high-cardinality strings, which causes file sizes to balloon and query performance to drop. For low-cardinality data, Parquet offers a cost-effective alternative to traditional log indexes.\n\n[Read the article](https://www.datadoghq.com/blog/log-search-engine-benchmark/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.datadoghq.com/blog/log-search-engine-benchmark/",
+      "createdAt": "2026-12-09T12:42:43Z",
+      "updatedAt": "2026-12-09T12:42:43Z"
+    },
+    {
+      "id": "tldr:apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
+      "description": "Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around.",
+      "content": "Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+      "createdAt": "2026-12-09T12:03:51Z",
+      "updatedAt": "2026-12-09T12:03:51Z"
+    },
+    {
+      "id": "tldr:bitcoins-migration-trilemma",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Bitcoin's Migration Trilemma",
+      "description": "Satoshi gambled Bitcoin's future on the long-term unsolvability of the elliptic curve discrete logarithm. That security is now potentially in doubt. Upgrading to a stronger signature algorithm will be a giant undertaking that will require everyone to rotate their keys or risk the loss of their coins. Going forward, Bitcoin will have to be willing and able to deprecate old schemes and adopt new ones on demand.",
+      "content": "Satoshi gambled Bitcoin's future on the long-term unsolvability of the elliptic curve discrete logarithm. That security is now potentially in doubt. Upgrading to a stronger signature algorithm will be a giant undertaking that will require everyone to rotate their keys or risk the loss of their coins. Going forward, Bitcoin will have to be willing and able to deprecate old schemes and adopt new ones on demand.\n\n[Read the article](https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma",
+      "createdAt": "2026-12-09T12:03:51Z",
+      "updatedAt": "2026-12-09T12:03:51Z"
+    },
+    {
+      "id": "tldr:secure-your-repository-in-two-minutes-with-gh-secure",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Secure Your Repository in Two Minutes with gh secure",
+      "description": "gh secure is a free command-line extension that turns on the core security settings for a public GitHub repository in one pass. It configures five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL. It does not change a repository's source code, only its settings.",
+      "content": "gh secure is a free command-line extension that turns on the core security settings for a public GitHub repository in one pass. It configures five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL. It does not change a repository's source code, only its settings.\n\n[Read the article](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "createdAt": "2026-12-09T12:03:51Z",
+      "updatedAt": "2026-12-09T12:03:51Z"
     }
   ]
 }
