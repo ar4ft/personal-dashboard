@@ -1,0 +1,19 @@
+{
+  "hook": "Chrome just went post-quantum.",
+  "hookText": "Chrome just went post-quantum",
+  "beats": [
+    {
+      "say": "Google rushed a Chrome update on November 21, eleven days before a warning from the NSA about cryptography, switching how Chrome signs its configuration.",
+      "visual": 0
+    },
+    {
+      "say": "Signing moved from P-256 alone to a hybrid of post-quantum ML-DSA and P-256, and the old key is now locked out entirely.",
+      "visual": 0
+    },
+    {
+      "say": "The update was pushed fast to every channel, including long-term support, so no supported Chrome is left on the old signing key.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

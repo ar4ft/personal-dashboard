@@ -1,20 +1,21 @@
 {
-  "hook": "Building a networking switch ASIC chip",
-  "hookText": "Building a networking switch ASIC chip",
+  "hook": "He is building a networking switch, chip by chip.",
+  "hookText": "He is building a networking switch, chip by chip",
   "beats": [
     {
-      "say": "A hands-on project building a networking switch ASIC chip from scratch, covering the design and the hardware bring-up.",
-      "visual": 1
+      "say": "One builder's quest for open-source networking hardware has reached the common switch, after a simple three-port version taped out through Tiny Tapeout.",
+      "visual": 0
     },
     {
-      "say": "There are a lot of very valuable and less complex pieces of hardware on the way that also need building, one of them being the common networking switch.",
-      "visual": 2
+      "say": "The first version had only three ports because the chip had only 24 pins, and the full slot is nearly 13 square millimeters.",
+      "visual": 0,
+      "stat": "13",
+      "statLabel": "square millimetres in the slot"
     },
     {
-      "say": "The cell target operating range is between 1.62 and 5.5V voltage and -40 to 125C. For reference, my two systolic arrays and the original switch all fit on only 4 tiles and my largest design to date.",
+      "say": "The goal is a full open-source router, with the switch as one step along the way.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

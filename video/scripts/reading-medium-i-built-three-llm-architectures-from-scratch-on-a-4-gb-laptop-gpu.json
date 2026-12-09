@@ -1,0 +1,21 @@
+{
+  "hook": "Three LLM brains, built by hand on a laptop.",
+  "hookText": "Three LLM brains, built by hand on a laptop",
+  "beats": [
+    {
+      "say": "Three small language model architectures built from scratch and trained on a laptop GPU with just 4 gigabytes of memory.",
+      "visual": 0
+    },
+    {
+      "say": "One shared Transformer backbone, three designs: a 42-million-parameter dense model, a 117-million mixture-of-experts, and a 20-million looped model.",
+      "visual": 0,
+      "stat": "4 GB",
+      "statLabel": "of laptop GPU memory"
+    },
+    {
+      "say": "Holding the backbone fixed strips away the usual scale and heavy training abstractions, showing how dense, mixture-of-experts, and looped recurrent designs actually compare.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

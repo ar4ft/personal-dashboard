@@ -1,22 +1,21 @@
 {
-  "hook": "Solar Eclipse: What It Is, Types, Safety and Next Dates",
-  "hookText": "Solar Eclipse: What It Is, Types, Safety and Next Dates",
+  "hook": "The next total solar eclipse is closer than you think.",
+  "hookText": "The next total solar eclipse is closer than you think",
   "beats": [
     {
-      "say": "What a solar eclipse is, the different types, how to watch one safely, and when the next ones happen.",
-      "visual": 1
+      "say": "A solar eclipse happens when the Moon passes directly between the Sun and Earth, and its shadow falls on Earth.",
+      "visual": 0
     },
     {
-      "say": "At its nearest, perigee, the Moon is about 356,500 km away and looks 14% wider than at its farthest, apogee, about 406,700 km.",
-      "visual": 2,
-      "stat": "356,500",
-      "statLabel": "km away"
+      "say": "Where the darkest shadow lands, the Moon covers the whole Sun, giving two to seven minutes of twilight at midday.",
+      "visual": 1,
+      "stat": "7",
+      "statLabel": "minutes of totality, at most"
     },
     {
-      "say": "The great eclipse of 2 August 2027 belongs to Saros 136, the same family as the long totalities of 1955, 1973, 1991 and 2009.",
-      "visual": 3
+      "say": "The next total solar eclipse is on the 2nd of August 2027, crossing Spain, North Africa, and Arabia — and it can only happen at new Moon.",
+      "visual": 2
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,24 +1,21 @@
 {
-  "hook": "SQLite 3.55.0",
-  "hookText": "SQLite 3.55.0",
+  "hook": "SQLite 3.55 is out, and it is faster.",
+  "hookText": "SQLite 3.55 is out, and it is faster",
   "beats": [
     {
-      "say": "SQLite 3.55.0 is out, with the latest round of improvements to the widely embedded database engine. Enhance VACUUM INTO so that if a URI filename is used as the target and that filename has a reserve=N query parameter with N between 0 and 255.",
-      "visual": 1
+      "say": "SQLite 3.55.0 arrived on December 7, with a new limit on common table expressions to harden the system against denial-of-service attacks from hostile SQL.",
+      "visual": 0
     },
     {
-      "say": "About 4% faster, as measured by counting CPU cycles in the speedtest1 preformance benchmark using valgrind on Linux x64.",
-      "visual": 2,
-      "stat": "4%",
-      "statLabel": "faster"
+      "say": "The command-line shell gains dot-commands for if, else-if, else, and end-if, intended to make it easier to write test cases in pure CLI script, plus a new capable function for checking compile-time options.",
+      "visual": 0
     },
     {
-      "say": "About 7.5% faster compared to one year ago. For more detail, see the Fossil checkin logs at and.",
+      "say": "And it runs about 4 percent faster in the project's speed test.",
       "visual": 0,
-      "stat": "7.5%",
-      "statLabel": "faster compared"
+      "stat": "4%",
+      "statLabel": "faster in speedtest1"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

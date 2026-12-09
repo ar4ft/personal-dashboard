@@ -1,0 +1,21 @@
+{
+  "hook": "One billion connections on a single laptop.",
+  "hookText": "One billion connections on a single laptop",
+  "beats": [
+    {
+      "say": "The challenge: handle a billion concurrent connections on a laptop with just 16 gigabytes of memory — just 16 bytes per connection.",
+      "visual": 0
+    },
+    {
+      "say": "At the usual per-connection rate, a billion connections would need about 4 terabytes of RAM, 250 times what the laptop has.",
+      "visual": 1,
+      "stat": "250×",
+      "statLabel": "the laptop's memory"
+    },
+    {
+      "say": "The trick is encoding connection details into bucket positions, so most of the connection state never hits memory at all.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

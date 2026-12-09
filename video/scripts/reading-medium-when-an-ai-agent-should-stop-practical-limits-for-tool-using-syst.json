@@ -1,0 +1,19 @@
+{
+  "hook": "An AI agent needs to know when to stop.",
+  "hookText": "An AI agent needs to know when to stop",
+  "beats": [
+    {
+      "say": "A tool-calling agent needs more than a good prompt — it needs a clear way to decide when to stop, what to report, and when a human must take over.",
+      "visual": 0
+    },
+    {
+      "say": "The answer: set a budget of tool calls, a deadline, and a spending ceiling, and define progress as a change in evidence.",
+      "visual": 0
+    },
+    {
+      "say": "Test the stopping behavior with repeated results, timeouts, and requests beyond the agent's permissions — a bounded agent is easier to trust.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

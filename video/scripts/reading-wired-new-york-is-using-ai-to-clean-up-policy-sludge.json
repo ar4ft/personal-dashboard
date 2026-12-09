@@ -1,20 +1,21 @@
 {
-  "hook": "New York Is Using AI to Clean Up ‘Policy Sludge’",
-  "hookText": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+  "hook": "New York used AI to delete 516 rules.",
+  "hookText": "New York used AI to delete 516 rules",
   "beats": [
     {
-      "say": "New York is putting AI to work cutting through 'policy sludge', the tangle of outdated rules and paperwork slowing government down.",
-      "visual": 1
+      "say": "New York State used AI to review its vast regulatory landscape and find outdated or redundant rules in need of reform.",
+      "visual": 0
     },
     {
-      "say": "Dubbed the “Regulatory Reset,” the effort identified 516 rules and 145 fees to eliminate or revise, and comes less than six months after Hochul signed an executive order mandating that state agencies get rid of outdated regulations.",
-      "visual": 2
+      "say": "The Regulatory Reset identified 516 rules and 145 fees to eliminate or revise, less than six months after the governor ordered agencies to clear out old regulations.",
+      "visual": 1,
+      "stat": "516",
+      "statLabel": "rules to eliminate or revise"
     },
     {
-      "say": "Ho calls the buildup of old, outdated, and redundant regulations “policy sludge” that can gum up the workings of government.",
-      "visual": 3
+      "say": "Governor Kathy Hochul has made regulatory reform and streamlining a key focus of her administration.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
