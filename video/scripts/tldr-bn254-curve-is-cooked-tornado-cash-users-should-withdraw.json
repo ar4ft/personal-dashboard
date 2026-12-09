@@ -1,20 +1,21 @@
 {
-  "hook": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw",
-  "hookText": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw",
+  "hook": "A core Ethereum curve is now broken, researchers warn.",
+  "hookText": "Ethereum's BN254 curve is broken",
   "beats": [
     {
-      "say": "Ethereum researcher Justin Drake issued an emergency warning that the BN254 elliptic curve, the foundation of curve-based SNARKs on Ethereum since 2017, is now insecure against classical attackers following undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI.",
+      "say": "Ethereum researcher Justin Drake warned that the BN254 curve, the foundation of curve-based SNARKs since twenty seventeen, is now insecure against classical attackers.",
+      "visual": 0,
+      "stat": "2017",
+      "statLabel": "BN254 securing Ethereum since"
+    },
+    {
+      "say": "The warning follows undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI, and Drake expects the methods to leak or be rediscovered within months.",
       "visual": 1
     },
     {
-      "say": "Tornado Cash faces the most acute exposure: its BN254 contracts are immutable and secure hundreds of millions of dollars that a single forged proof could drain, prompting Drake to call for a calm.",
+      "say": "Tornado Cash is most exposed, with immutable contracts securing hundreds of millions of dollars, so Drake calls for a calm, staged withdrawal.",
       "visual": 2
-    },
-    {
-      "say": "Twitter may remove this content at anytime!",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

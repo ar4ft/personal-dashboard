@@ -1,20 +1,21 @@
 {
-  "hook": "TeamViewer Warns of Critical CVSS 10.0 Flaw",
-  "hookText": "TeamViewer Warns of Critical CVSS 10.0 Flaw",
+  "hook": "TeamViewer patched a perfect ten point oh remote-code flaw.",
+  "hookText": "A perfect-score TeamViewer flaw",
   "beats": [
     {
-      "say": "TeamViewer patched CVE-2026-125690, a CVSS 10.0 flaw allowing remote code execution that affects TeamViewer Remote, Tensor, and ONE across supported platforms.",
+      "say": "The flaw, tracked as CVE-2026-125690, carries a CVSS score of ten point oh, the maximum severity, and could let an attacker run code over a network.",
+      "visual": 0,
+      "stat": "10.0",
+      "statLabel": "CVSS score"
+    },
+    {
+      "say": "It affects TeamViewer Remote, Tensor, and ONE across supported platforms, and an independent researcher reported it on December fourth.",
       "visual": 1
     },
     {
-      "say": "An independent researcher reported it on December 4 through the bug bounty program, and no in-the-wild exploitation is known. TeamViewer patched a critical CVSS 10.0 vulnerability chain that could allow code execution over a network, with no evidence of exploitation.",
+      "say": "No in-the-wild exploitation is known, but TeamViewer urges everyone to update immediately, or stop the service until you can.",
       "visual": 2
-    },
-    {
-      "say": "TeamViewer added server-side protection limiting affected clients to previously connected partners, and users should update immediately or stop the service.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

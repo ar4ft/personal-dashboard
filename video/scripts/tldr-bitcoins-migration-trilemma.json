@@ -1,0 +1,21 @@
+{
+  "hook": "Millions of bitcoin may be exposed if ECC breaks.",
+  "hookText": "Bitcoin's migration trilemma",
+  "beats": [
+    {
+      "say": "Satoshi gambled Bitcoin's future on the long-term unsolvability of the elliptic curve discrete logarithm, and that security is now potentially in doubt.",
+      "visual": 0
+    },
+    {
+      "say": "Approximately seven point two million bitcoin remain vulnerable to attacks on ECC256 today, still bound by the trilemma.",
+      "visual": 1,
+      "stat": "7.2M",
+      "statLabel": "BTC vulnerable today"
+    },
+    {
+      "say": "Upgrading to a stronger signature algorithm means everyone must rotate their keys or risk losing their coins, so Bitcoin must be able to deprecate old schemes on demand.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

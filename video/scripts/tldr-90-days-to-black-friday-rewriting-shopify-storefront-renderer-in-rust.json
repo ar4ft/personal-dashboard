@@ -1,22 +1,21 @@
 {
-  "hook": "90 Days to Black Friday",
-  "hookText": "90 Days to Black Friday",
+  "hook": "Shopify rewrote its storefront in Rust in ninety days.",
+  "hookText": "Shopify's 90-day Rust rewrite",
   "beats": [
     {
-      "say": "Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs.",
-      "visual": 1
+      "say": "Shopify rewrote its Ruby Storefront Renderer in Rust in ninety days, using a fleet of AI agents checked against saved request and response specs.",
+      "visual": 0
     },
     {
-      "say": "Nearly 20,000 pull requests merged before Black Friday. Multiplied out, 100.00 × 7.0 × 1.02 comes to 714.00, which a Swedish buyer reads as 714,00 SEK.",
-      "visual": 2,
+      "say": "Nearly twenty thousand pull requests merged before Black Friday, averaging one point four million lines changed per week.",
+      "visual": 0,
       "stat": "20,000",
       "statLabel": "pull requests merged"
     },
     {
-      "say": "Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.",
-      "visual": 3
+      "say": "Rust now serves tens of billions of daily requests at half the CPU use and half the median response time, with pages loading up to three times faster for some of the largest merchants.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

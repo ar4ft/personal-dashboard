@@ -1,22 +1,21 @@
 {
-  "hook": "Our PRs Doubled Every 45 Days. Here's How Code Review",
-  "hookText": "Our PRs Doubled Every 45 Days. Here's How Code Review",
+  "hook": "Anthropic's pull requests doubled every forty-five days.",
+  "hookText": "PRs doubling every 45 days",
   "beats": [
     {
-      "say": "Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps.",
-      "visual": 1
+      "say": "Anthropic explains in this post how it handled PRs doubling roughly every forty-five days across the Claude Code CLI and Claude apps.",
+      "visual": 0
     },
     {
-      "say": "Its Claude Approvals system routes lower-risk changes to land with one human or none. Over the last three months, availability of the Claude chat API went from 99.76% to 99.988%.",
-      "visual": 2
+      "say": "Its Claude Approvals system routes lower-risk changes to land with one human reviewer or none at all.",
+      "visual": 0
     },
     {
-      "say": "From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.",
-      "visual": 3,
-      "stat": "1,000",
-      "statLabel": "changes while"
+      "say": "From June to October, reverts fell from four point nine to one point six per one thousand changes, while the team landed more than seven times as many changes as before.",
+      "visual": 0,
+      "stat": "1.6",
+      "statLabel": "reverts per 1,000 changes"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

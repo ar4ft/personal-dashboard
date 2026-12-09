@@ -1,24 +1,21 @@
 {
-  "hook": "Is Parquet Good Enough for Your Logs? Benchmarking Cold Search",
-  "hookText": "Is Parquet Good Enough for Your Logs? Benchmarking Cold Search",
+  "hook": "Parquet beats raw JSON logs a hundred-fold on S3.",
+  "hookText": "Parquet beats JSON logs 100-fold",
   "beats": [
     {
-      "say": "Benchmarks reveal that querying compressed Parquet files on S3 is 10-100x faster than querying raw JSON logs.",
+      "say": "Benchmarks reveal that querying compressed Parquet files on S3 is ten to one hundred times faster than querying raw JSON logs.",
+      "visual": 0,
+      "stat": "100x",
+      "statLabel": "faster than raw JSON"
+    },
+    {
+      "say": "The test ran one billion OpenTelemetry logs, forty-one gigabytes in Parquet and two hundred eighty-five gigabytes uncompressed, on a single sixteen-core machine.",
       "visual": 1
     },
     {
-      "say": "With 12x compression, we’re left with about 28 TB on Amazon S3. Let’s do some quick napkin math: Say you want to search inside 1 PB of logs.",
-      "visual": 2,
-      "stat": "12x",
-      "statLabel": "compression"
-    },
-    {
-      "say": "At 1 GB/s per core,1 that’s 5 minutes on 1,000 cores, or 30 seconds on 10,000 cores.",
-      "visual": 3,
-      "stat": "1 GB/s",
-      "statLabel": "per core"
+      "say": "But Parquet struggles with high-cardinality strings, which balloon file sizes and drag query performance down, so it fits low-cardinality data best.",
+      "visual": 2
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,22 +1,21 @@
 {
-  "hook": "AWS re: Invent 2026: AI Agents, Infrastructure and Databases Among",
-  "hookText": "AWS re: Invent 2026: AI Agents, Infrastructure and Databases Among",
+  "hook": "AWS re:Invent twenty twenty-six put AI agents front and center.",
+  "hookText": "re:Invent 2026: AI agents first",
   "beats": [
     {
-      "say": "AWS re:Invent 2026 centered on AI agents, with launches including AWS Context, the Greenlight preview and the open-weight Amazon Ergo model.",
-      "visual": 1
+      "say": "The twenty twenty-six edition took place in Las Vegas from November thirtieth to December fourth, centered on AI agents, with launches including AWS Context, the Greenlight preview, and the open-weight Amazon Ergo model.",
+      "visual": 0
     },
     {
-      "say": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents.",
+      "say": "New P7-VeraRubin UltraServers link seventy-two NVIDIA Rubin GPUs in one NVLink domain, with two point three times the GPU compute of the previous generation.",
+      "visual": 1,
+      "stat": "72",
+      "statLabel": "Rubin GPUs per server"
+    },
+    {
+      "say": "AWS also expanded its EC2 portfolio with Graviton5-based instances and new Mac instances based on Apple M6 and M5 Pro processors.",
       "visual": 2
-    },
-    {
-      "say": "AWS claims 2.3 times the GPU compute and 2.4 times the GPU memory bandwidth of the previous P6e-GB300 UltraServers.",
-      "visual": 3,
-      "stat": "2.3 times",
-      "statLabel": "the gpu compute"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,20 +1,21 @@
 {
-  "hook": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software",
-  "hookText": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software",
+  "hook": "Thousands of fake GitHub repos spread one password stealer.",
+  "hookText": "Fake GitHub repos spread a stealer",
   "beats": [
     {
-      "say": "Socket tracked at least 3,560 malicious GitHub repositories, run from 350+ accounts, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs built to evade scanners.",
-      "visual": 1
+      "say": "Socket tracked at least three thousand five hundred sixty malicious repositories, launched from more than three hundred fifty accounts in a single twenty-two hour window.",
+      "visual": 0,
+      "stat": "3,560",
+      "statLabel": "malicious repos"
     },
     {
-      "say": "Nearly all of the malicious repositories were created within a 22-hour window on 24-25 November, as the accounts forked each other's repositories more than 3,400 times.",
-      "visual": 2
+      "say": "The repos pushed game cheats and cracked tools as password-protected ZIPs, hiding a Rust stub that requested admin rights and bypassed Windows defenses.",
+      "visual": 0
     },
     {
-      "say": "Within a day of creation, the source repositories averaged 75 stars, up to 206, and 12 forks, with some over 50.",
+      "say": "Its plugins stole browser credentials, crypto wallets, and AI coding tool configs, so treat any download that ships with its own password as hostile.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

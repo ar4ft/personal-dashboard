@@ -1,20 +1,21 @@
 {
-  "hook": "Introducing Devin Red Teaming: Attack Yourself First",
-  "hookText": "Introducing Devin Red Teaming: Attack Yourself First",
+  "hook": "Now AI agents attack your systems before criminals do.",
+  "hookText": "AI red teams attack first",
   "beats": [
     {
-      "say": "Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop.",
+      "say": "Cognition launched Devin Red Teaming, a swarm of agents that tests your live systems like an attacker would, from outside, inside, or at any privilege level.",
+      "visual": 0
+    },
+    {
+      "say": "Each finding includes a proof video and repro steps, is traced to the source repo, and closes with a ready-to-merge fix that Devin retests live.",
       "visual": 1
     },
     {
-      "say": "Scope is enforced at the network layer rather than by the model.",
-      "visual": 2
-    },
-    {
-      "say": "Today, we’re launching Devin Red Teaming, an orchestration of agents that test your live systems like an attacker would, powered by frontier cyber models such as Claude Mythos and SWE-2.1 Cyber.",
-      "visual": 3
+      "say": "Scope is enforced at the network layer, not by the model, and every organization gets one free full assessment through January.",
+      "visual": 0,
+      "stat": "1",
+      "statLabel": "free full assessment"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
