@@ -2,6 +2,40 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50771154",
+      "feedId": "hn:50771154",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@054c9435e9721181f67293fae2bc43b8a122128d/hn-50771154.mp4",
+      "poster": "media/videos/hn-50771154.jpg",
+      "captions": "media/videos/hn-50771154.vtt",
+      "duration": 33.11,
+      "transcript": "Chrome just went post-quantum. Google rushed a Chrome update on November 21, eleven days before a warning from the NSA about cryptography, switching how Chrome signs its configuration. Signing moved from P-256 alone to a hybrid of post-quantum ML-DSA and P-256, and the old key is now locked out entirely. The update was pushed fast to every channel, including long-term support, so no supported Chrome is left on the old signing key. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:54:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50745221",
+      "feedId": "hn:50745221",
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c0f8643a822f02d4bb4186c1563a9d9c6c251e7/hn-50745221.mp4",
+      "poster": "media/videos/hn-50745221.jpg",
+      "captions": "media/videos/hn-50745221.vtt",
+      "duration": 30.43,
+      "transcript": "One billion connections on a single laptop. The challenge: handle a billion concurrent connections on a laptop with just 16 gigabytes of memory just 16 bytes per connection. At the usual per-connection rate, a billion connections would need about 4 terabytes of RAM, 250 times what the laptop has. The trick is encoding connection details into bucket positions, so most of the connection state never hits memory at all. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:53:42Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-solar-eclipse",
       "feedId": "reading:abakcus-solar-eclipse",
       "title": "Solar Eclipse: What It Is, Types, Safety and Next Dates",
