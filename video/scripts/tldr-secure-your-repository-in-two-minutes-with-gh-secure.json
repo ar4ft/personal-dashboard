@@ -1,0 +1,20 @@
+{
+  "hook": "Secure Your Repository in Two Minutes with gh secure",
+  "hookText": "Secure Your Repository in Two Minutes with gh secure",
+  "beats": [
+    {
+      "say": "gh secure is a free command-line extension that turns on the core security settings for a public GitHub repository in one pass.",
+      "visual": 1
+    },
+    {
+      "say": "To get started, install with gh extension install GitHubSecurityLab/gh-secure and run gh secure --yes gh secure does not change your source code, only the repository settings.",
+      "visual": 2
+    },
+    {
+      "say": "We sent the advisory on February 12, 2024, and the vulnerabilities were patched on February 18, tracked as CVE-2024-35181 and CVE-2024-35182.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,22 @@
+{
+  "hook": "DoorDash Data Breach Leaks Over 273M Users' Addresses",
+  "hookText": "DoorDash Data Breach Leaks Over 273M Users' Addresses",
+  "beats": [
+    {
+      "say": "DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers.",
+      "visual": 1
+    },
+    {
+      "say": "DoorDash patched the systems and notified affected users. Names, email addresses, phone numbers, and delivery addresses leaked.",
+      "visual": 2
+    },
+    {
+      "say": "Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure.",
+      "visual": 3,
+      "stat": "273 million",
+      "statLabel": "figure"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

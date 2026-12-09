@@ -2,6 +2,198 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-secure-your-repository-in-two-minutes-with-gh-secure",
+      "feedId": "tldr:secure-your-repository-in-two-minutes-with-gh-secure",
+      "title": "Secure Your Repository in Two Minutes with gh secure",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d31a0593c466160d9c6e60f74a45808e0148ad25/tldr-secure-your-repository-in-two-minutes-with-gh-secure.mp4",
+      "poster": "media/videos/tldr-secure-your-repository-in-two-minutes-with-gh-secure.jpg",
+      "captions": "media/videos/tldr-secure-your-repository-in-two-minutes-with-gh-secure.vtt",
+      "duration": 44.78,
+      "transcript": "Secure Your Repository in Two Minutes with gh secure gh secure is a free command-line extension that turns on the core security settings for a public GitHub repository in one pass. To get started, install with gh extension install GitHubSecurityLab/gh-secure and run gh secure --yes gh secure does not change your source code, only the repository settings. We sent the advisory on February 12, 2024, and the vulnerabilities were patched on February 18, tracked as CVE-2024-35181 and CVE-2024-35182. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:49:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027",
+      "feedId": "tldr:apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027",
+      "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ab7a24a5984b8db5ce86eb578f1366952b186dc3/tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027.mp4",
+      "poster": "media/videos/tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027.jpg",
+      "captions": "media/videos/tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027.vtt",
+      "duration": 27.11,
+      "transcript": "Apple Pushes to Launch Robotic Version of HomeView Speaker Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:48:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3",
+      "feedId": "tldr:is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3",
+      "title": "Is Parquet Good Enough for Your Logs? Benchmarking Cold Search on S3",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.datadoghq.com/blog/log-search-engine-benchmark/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@61c0fdd28220ba8a9ce5eb5e0c402edd4fbd380f/tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3.mp4",
+      "poster": "media/videos/tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3.jpg",
+      "captions": "media/videos/tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3.vtt",
+      "duration": 34.24,
+      "transcript": "Is Parquet Good Enough for Your Logs? Benchmarking Cold Search Benchmarks reveal that querying compressed Parquet files on S3 is 10-100x faster than querying raw JSON logs. With 12x compression, we’re left with about 28 TB on Amazon S3. Let’s do some quick napkin math: Say you want to search inside 1 PB of logs. At 1 GB/s per core,1 that’s 5 minutes on 1,000 cores, or 30 seconds on 10,000 cores. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:48:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlig",
+      "feedId": "tldr:aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlights",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b2bfdf52e9708ad63875c18b2851dbb513451cfa/tldr-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlig.mp4",
+      "poster": "media/videos/tldr-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlig.jpg",
+      "captions": "media/videos/tldr-aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-the-highlig.vtt",
+      "duration": 50.75,
+      "transcript": "AWS re: Invent 2026: AI Agents, Infrastructure and Databases Among AWS re:Invent 2026 centered on AI agents, with launches including AWS Context, the Greenlight preview and the open-weight Amazon Ergo model. The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents. AWS claims 2.3 times the GPU compute and 2.4 times the GPU memory bandwidth of the previous P6e-GB300 UltraServers. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:47:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-our-prs-doubled-every-45-days-heres-how-code-review-kept-up",
+      "feedId": "tldr:our-prs-doubled-every-45-days-heres-how-code-review-kept-up",
+      "title": "Our PRs Doubled Every 45 Days. Here's How Code Review Kept Up",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@de0a203a8024d04de9784e9bb80b83adf87244a0/tldr-our-prs-doubled-every-45-days-heres-how-code-review-kept-up.mp4",
+      "poster": "media/videos/tldr-our-prs-doubled-every-45-days-heres-how-code-review-kept-up.jpg",
+      "captions": "media/videos/tldr-our-prs-doubled-every-45-days-heres-how-code-review-kept-up.vtt",
+      "duration": 40.67,
+      "transcript": "Our PRs Doubled Every 45 Days. Here's How Code Review Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. Over the last three months, availability of the Claude chat API went from 99.76% to 99.988%. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:46:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-90-days-to-black-friday-rewriting-shopify-storefront-renderer-in-rust",
+      "feedId": "tldr:90-days-to-black-friday-rewriting-shopify-storefront-renderer-in-rust",
+      "title": "90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://shopify.engineering/rust",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2041c8a296ef46d9daf916e8cc8cd376c0c942b1/tldr-90-days-to-black-friday-rewriting-shopify-storefront-renderer-in-rust.mp4",
+      "poster": "media/videos/tldr-90-days-to-black-friday-rewriting-shopify-storefront-renderer-in-rust.jpg",
+      "captions": "media/videos/tldr-90-days-to-black-friday-rewriting-shopify-storefront-renderer-in-rust.vtt",
+      "duration": 40.7,
+      "transcript": "90 Days to Black Friday Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Multiplied out, 100.00 × 7.0 × 1.02 comes to 714.00, which a Swedish buyer reads as 714,00 SEK. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:46:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-bn254-curve-is-cooked-tornado-cash-users-should-withdraw",
+      "feedId": "tldr:bn254-curve-is-cooked-tornado-cash-users-should-withdraw",
+      "title": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://threadreaderapp.com/thread/2129579814008893844.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b4831142fd733383aa9d7f3ac185ab0467e7bf18/tldr-bn254-curve-is-cooked-tornado-cash-users-should-withdraw.mp4",
+      "poster": "media/videos/tldr-bn254-curve-is-cooked-tornado-cash-users-should-withdraw.jpg",
+      "captions": "media/videos/tldr-bn254-curve-is-cooked-tornado-cash-users-should-withdraw.vtt",
+      "duration": 41.83,
+      "transcript": "BN254 Curve Is Cooked, Tornado Cash Users Should Withdraw Ethereum researcher Justin Drake issued an emergency warning that the BN254 elliptic curve, the foundation of curve-based SNARKs on Ethereum since 2017, is now insecure against classical attackers following undisclosed cryptanalytic breakthroughs at Anthropic and OpenAI. Tornado Cash faces the most acute exposure: its BN254 contracts are immutable and secure hundreds of millions of dollars that a single forged proof could drain, prompting Drake to call for a calm. Twitter may remove this content at anytime! Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:45:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-introducing-devin-red-teaming-attack-yourself-first",
+      "feedId": "tldr:introducing-devin-red-teaming-attack-yourself-first",
+      "title": "Introducing Devin Red Teaming: Attack Yourself First",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://devin.ai/blog/red-teaming",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@feb94fcf365dd0452e1d3747208d1fa8e8d7ea69/tldr-introducing-devin-red-teaming-attack-yourself-first.mp4",
+      "poster": "media/videos/tldr-introducing-devin-red-teaming-attack-yourself-first.jpg",
+      "captions": "media/videos/tldr-introducing-devin-red-teaming-attack-yourself-first.vtt",
+      "duration": 38.49,
+      "transcript": "Introducing Devin Red Teaming: Attack Yourself First Cognition launched Devin Red Teaming, a swarm of agents that attacks ownership-verified live systems as an anonymous user, as an authenticated user at each privilege level, or from an internal foothold such as an IoT device or a dev laptop. Scope is enforced at the network layer rather than by the model. Today, we’re launching Devin Red Teaming, an orchestration of agents that test your live systems like an attacker would, powered by frontier cyber models such as Claude Mythos and SWE-2.1 Cyber. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:44:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-doordash-data-breach-leaks-over-273m-users-addresses",
+      "feedId": "tldr:doordash-data-breach-leaks-over-273m-users-addresses",
+      "title": "DoorDash Data Breach Leaks Over 273M Users' Addresses",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@df6485f9c56419f3140f528a1898e5d42215f80c/tldr-doordash-data-breach-leaks-over-273m-users-addresses.mp4",
+      "poster": "media/videos/tldr-doordash-data-breach-leaks-over-273m-users-addresses.jpg",
+      "captions": "media/videos/tldr-doordash-data-breach-leaks-over-273m-users-addresses.vtt",
+      "duration": 36.57,
+      "transcript": "DoorDash Data Breach Leaks Over 273M Users' Addresses DoorDash says hackers used AI tools to exploit an unspecified vulnerability and steal data on over 273 million customers. DoorDash patched the systems and notified affected users. Names, email addresses, phone numbers, and delivery addresses leaked. Have I Been Pwned obtained the stolen data from the November breach, but DoorDash did not confirm how many people it notified or dispute the 273 million figure. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:44:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-teamviewer-warns-of-critical-cvss-10-flaw-that-could-allow-remote-code-exec",
+      "feedId": "tldr:teamviewer-warns-of-critical-cvss-10-flaw-that-could-allow-remote-code-execution",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ddef813e51a3fc7ed61dfd7feedaf1d13708937d/tldr-teamviewer-warns-of-critical-cvss-10-flaw-that-could-allow-remote-code-exec.mp4",
+      "poster": "media/videos/tldr-teamviewer-warns-of-critical-cvss-10-flaw-that-could-allow-remote-code-exec.jpg",
+      "captions": "media/videos/tldr-teamviewer-warns-of-critical-cvss-10-flaw-that-could-allow-remote-code-exec.vtt",
+      "duration": 48.67,
+      "transcript": "TeamViewer Warns of Critical CVSS 10.0 Flaw TeamViewer patched CVE-2026-125690, a CVSS 10.0 flaw allowing remote code execution that affects TeamViewer Remote, Tensor, and ONE across supported platforms. An independent researcher reported it on December 4 through the bug bounty program, and no in-the-wild exploitation is known. TeamViewer patched a critical CVSS 10.0 vulnerability chain that could allow code execution over a network, with no evidence of exploitation. TeamViewer added server-side protection limiting affected clients to previously connected partners, and users should update immediately or stop the service. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:43:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-over-3500-github-repositories-distribute-mops-stealer-through-fake-software",
+      "feedId": "tldr:over-3500-github-repositories-distribute-mops-stealer-through-fake-software-downloads",
+      "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://socket.dev/blog/github-mops-stealer",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d5599b86dca7f70cba3af4a7977d57b1490e3546/tldr-over-3500-github-repositories-distribute-mops-stealer-through-fake-software.mp4",
+      "poster": "media/videos/tldr-over-3500-github-repositories-distribute-mops-stealer-through-fake-software.jpg",
+      "captions": "media/videos/tldr-over-3500-github-repositories-distribute-mops-stealer-through-fake-software.vtt",
+      "duration": 46.94,
+      "transcript": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Socket tracked at least 3,560 malicious GitHub repositories, run from 350+ accounts, using XOR-encrypted Pages sites to push Roblox scripts, game cheats, and cracked tools as password-protected ZIPs built to evade scanners. Nearly all of the malicious repositories were created within a 22-hour window on 24-25 November, as the accounts forked each other's repositories more than 3,400 times. Within a day of creation, the source repositories averaged 75 stars, up to 206, and 12 forks, with some over 50. Full story on the dashboard.",
+      "createdAt": "2026-12-09T14:43:10Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50771154",
       "feedId": "hn:50771154",
       "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
