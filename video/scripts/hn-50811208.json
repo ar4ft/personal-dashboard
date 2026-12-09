@@ -1,0 +1,22 @@
+{
+  "hook": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "hookText": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "beats": [
+    {
+      "say": "Anthropic updates its usage policy and cyber safeguards around cryptanalysis, drawing a line on cryptography research with its models.",
+      "visual": 1
+    },
+    {
+      "say": "The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus.",
+      "visual": 2,
+      "stat": "0.006%",
+      "statLabel": "sessions"
+    },
+    {
+      "say": "User requests impacted by these safeguards will soon show under a \"cryptanalysis\" category, and the safeguards apply to all customers, including those in the Cyber Verification Program.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

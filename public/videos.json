@@ -2,6 +2,144 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-solar-eclipse",
+      "feedId": "reading:abakcus-solar-eclipse",
+      "title": "Solar Eclipse: What It Is, Types, Safety and Next Dates",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/solar-eclipse",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3417c4a0b7c69a6ea95083401d8d10bb3a6c215b/reading-abakcus-solar-eclipse.mp4",
+      "poster": "media/videos/reading-abakcus-solar-eclipse.jpg",
+      "captions": "media/videos/reading-abakcus-solar-eclipse.vtt",
+      "duration": 42.45,
+      "transcript": "Solar Eclipse: What It Is, Types, Safety and Next Dates What a solar eclipse is, the different types, how to watch one safely, and when the next ones happen. At its nearest, perigee, the Moon is about 356,500 km away and looks 14% wider than at its farthest, apogee, about 406,700 km. The great eclipse of 2 August 2027 belongs to Saros 136, the same family as the long totalities of 1955, 1973, 1991 and 2009. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:13:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50811208",
+      "feedId": "hn:50811208",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@46b1e96edbcbc75d3c49a127a3bbdb624e2ab54e/hn-50811208.mp4",
+      "poster": "media/videos/hn-50811208.jpg",
+      "captions": "media/videos/hn-50811208.vtt",
+      "duration": 40.55,
+      "transcript": "Updates to our Usage Policy and cyber safeguards for cryptanalysis Anthropic updates its usage policy and cyber safeguards around cryptanalysis, drawing a line on cryptography research with its models. The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus. User requests impacted by these safeguards will soon show under a \"cryptanalysis\" category, and the safeguards apply to all customers, including those in the Cyber Verification Program. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:12:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-best-telescopes-for-beginners",
+      "feedId": "reading:abakcus-best-telescopes-for-beginners",
+      "title": "17 Best Telescopes for Beginners: Every Type and Budget",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/best-telescopes-for-beginners",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7393aea3378a9c87522cc7c784b01975a3119a8e/reading-abakcus-best-telescopes-for-beginners.mp4",
+      "poster": "media/videos/reading-abakcus-best-telescopes-for-beginners.jpg",
+      "captions": "media/videos/reading-abakcus-best-telescopes-for-beginners.vtt",
+      "duration": 40.22,
+      "transcript": "17 Best Telescopes for Beginners: Every Type and Budget A guide to the best beginner telescopes across every type and budget, to help first-time stargazers pick the right one. The Sky-Watcher Heritage 130P gives the same aperture for about half the price, the Celestron Travel Scope 70 is the best first telescope under $100, and an 8-inch Dobsonian shows the most for the money. The 17 best telescopes for beginners, from a $90 refractor to 8-inch Dobsonians, GoTo and smart scopes, with an eyepiece calculator and what each will show. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:11:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818064",
+      "feedId": "hn:50818064",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/google/anneal",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7ae2fee08a0083a932e8da3402a93b6d0939186c/hn-50818064.mp4",
+      "poster": "media/videos/hn-50818064.jpg",
+      "captions": "media/videos/hn-50818064.vtt",
+      "duration": 34.84,
+      "transcript": "Anneal - Formal verification for Rust programs in Lean 4 Google's Anneal brings formal verification to Rust programs, proving properties of real code in Lean 4. Anneal is built to extend this aphorism beyond safe Rust and beyond memory safety. Anneal's goal is to extend Rust's compile-time promise to unsafe code. Anneal requires three ingredients: your program, your specification of intended program behavior, and your proof that your program conforms to your specification. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:11:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818230",
+      "feedId": "hn:50818230",
+      "title": "Building a networking switch ASIC chip",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://essenceia.github.io/projects/expresso/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@da380cbf0161cdfde622db42089325a024d61829/hn-50818230.mp4",
+      "poster": "media/videos/hn-50818230.jpg",
+      "captions": "media/videos/hn-50818230.vtt",
+      "duration": 37.24,
+      "transcript": "Building a networking switch ASIC chip A hands-on project building a networking switch ASIC chip from scratch, covering the design and the hardware bring-up. There are a lot of very valuable and less complex pieces of hardware on the way that also need building, one of them being the common networking switch. The cell target operating range is between 1.62 and 5.5V voltage and -40 to 125C. For reference, my two systolic arrays and the original switch all fit on only 4 tiles and my largest design to date. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:10:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818487",
+      "feedId": "hn:50818487",
+      "title": "SQLite 3.55.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.sqlite.org/changes.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e1e26e57917b7da28737753e9f524e5366c20e8f/hn-50818487.mp4",
+      "poster": "media/videos/hn-50818487.jpg",
+      "captions": "media/videos/hn-50818487.vtt",
+      "duration": 40.77,
+      "transcript": "SQLite 3.55.0 SQLite 3.55.0 is out, with the latest round of improvements to the widely embedded database engine. Enhance VACUUM INTO so that if a URI filename is used as the target and that filename has a reserveN query parameter with N between 0 and 255. About 4% faster, as measured by counting CPU cycles in the speedtest1 preformance benchmark using valgrind on Linux x64. About 7.5% faster compared to one year ago. For more detail, see the Fossil checkin logs at and. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:09:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50818663",
+      "feedId": "hn:50818663",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6dd75e891ad5b849e784b0b34d054c8c413594e0/hn-50818663.mp4",
+      "poster": "media/videos/hn-50818663.jpg",
+      "captions": "media/videos/hn-50818663.vtt",
+      "duration": 40.99,
+      "transcript": "Kodak Revives Microfilm for Long-Term Records Preservation Kodak is bringing back microfilm, pitching the analog format as a durable way to preserve records for the long term. Kodak helped pioneer the technology nearly 100 years ago with the first large-scale commercial microfilm system. Kodak microfilm is made to last 500 years when processed and stored to archival standards. The newly formulated, full range of Kodak microfilm products provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:09:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge",
+      "feedId": "reading:wired-new-york-is-using-ai-to-clean-up-policy-sludge",
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@849ce42fcaedfd62508895422f532492b8c7e412/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.mp4",
+      "poster": "media/videos/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.jpg",
+      "captions": "media/videos/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.vtt",
+      "duration": 39.23,
+      "transcript": "New York Is Using AI to Clean Up Policy Sludge’ New York is putting AI to work cutting through 'policy sludge', the tangle of outdated rules and paperwork slowing government down. Dubbed the “Regulatory Reset,” the effort identified 516 rules and 145 fees to eliminate or revise, and comes less than six months after Hochul signed an executive order mandating that state agencies get rid of outdated regulations. Ho calls the buildup of old, outdated, and redundant regulations “policy sludge” that can gum up the workings of government. Full story on the dashboard.",
+      "createdAt": "2026-12-09T13:08:29Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50806994",
       "feedId": "hn:50806994",
       "title": "Local LLM development is here?",

@@ -1,0 +1,24 @@
+{
+  "hook": "SQLite 3.55.0",
+  "hookText": "SQLite 3.55.0",
+  "beats": [
+    {
+      "say": "SQLite 3.55.0 is out, with the latest round of improvements to the widely embedded database engine. Enhance VACUUM INTO so that if a URI filename is used as the target and that filename has a reserve=N query parameter with N between 0 and 255.",
+      "visual": 1
+    },
+    {
+      "say": "About 4% faster, as measured by counting CPU cycles in the speedtest1 preformance benchmark using valgrind on Linux x64.",
+      "visual": 2,
+      "stat": "4%",
+      "statLabel": "faster"
+    },
+    {
+      "say": "About 7.5% faster compared to one year ago. For more detail, see the Fossil checkin logs at and.",
+      "visual": 0,
+      "stat": "7.5%",
+      "statLabel": "faster compared"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
