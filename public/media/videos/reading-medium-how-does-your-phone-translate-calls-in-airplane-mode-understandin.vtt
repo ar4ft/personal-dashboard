@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+Your phone translates
+
+00:00:01.435 --> 00:00:02.531
+calls with no
+
+00:00:02.343 --> 00:00:03.463
+signal at all
+
+00:00:03.990 --> 00:00:05.558
+On-device small language
+
+00:00:05.370 --> 00:00:06.053
+models
+
+00:00:06.124 --> 00:00:07.115
+typically one to
+
+00:00:06.926 --> 00:00:08.365
+eight billion parameters
+
+00:00:08.471 --> 00:00:09.520
+are compressed with
+
+00:00:09.332 --> 00:00:10.299
+quantization
+
+00:00:10.429 --> 00:00:12.150
+distillation and pruning
+
+00:00:11.997 --> 00:00:12.787
+so they run
+
+00:00:12.599 --> 00:00:13.530
+on a phone's
+
+00:00:13.341 --> 00:00:14.520
+neural processor
+
+00:00:15.046 --> 00:00:15.954
+For example
+
+00:00:16.107 --> 00:00:17.581
+a 3.8 billion
+
+00:00:17.393 --> 00:00:19.680
+parameter Phi-3-mini
+
+00:00:19.492 --> 00:00:20.694
+model compressed to
+
+00:00:20.506 --> 00:00:22.121
+4-bit precision fits
+
+00:00:21.933 --> 00:00:23.689
+into roughly 1.8
+
+00:00:23.501 --> 00:00:24.845
+gigabytes of memory
+
+00:00:25.382 --> 00:00:26.620
+The production standard
+
+00:00:26.443 --> 00:00:27.292
+is hybrid
+
+00:00:27.351 --> 00:00:27.882
+quick
+
+00:00:27.929 --> 00:00:29.167
+private tasks like
+
+00:00:28.979 --> 00:00:30.287
+translation stay on
+
+00:00:30.099 --> 00:00:30.818
+the device
+
+00:00:30.972 --> 00:00:32.374
+while only complex
+
+00:00:32.186 --> 00:00:33.094
+queries go to
+
+00:00:32.906 --> 00:00:33.636
+the cloud
+
+00:00:33.755 --> 00:00:34.910
+as with Android's
+
+00:00:34.722 --> 00:00:35.818
+Gemini Nano
+
+00:00:36.342 --> 00:00:37.356
+Full story on
+
+00:00:37.167 --> 00:00:38.063
+the dashboard

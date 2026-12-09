@@ -2,6 +2,213 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50819142",
+      "feedId": "hn:50819142",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ef00a9cfdf87f738f3264b8c3d2f6cb1f78ea70a/hn-50819142.mp4",
+      "poster": "media/videos/hn-50819142.jpg",
+      "captions": "media/videos/hn-50819142.vtt",
+      "duration": 40.96,
+      "transcript": "How a 1980 chip computed logarithms without dividing. In 1980, Intel introduced the 8087 floating-point coprocessor, partner to the 8086 that powered the IBM PC. It sped up floating-point operations 100-fold. Its logarithm algorithm comes from Meggitt's pseudo-division method, which breaks numbers into factors of one plus two to the minus k, then adds up precomputed constants. For example, the natural log of 5.6 comes out at about 1.72, built by adding terms like two times the log of two and three times the log of 1.1. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:23:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50822639",
+      "feedId": "hn:50822639",
+      "title": "SwiftCrossUI",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://swiftcrossui.dev",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@41ee49e37c8309115ef2f53546009502812fd2f8/hn-50822639.mp4",
+      "poster": "media/videos/hn-50822639.jpg",
+      "captions": "media/videos/hn-50822639.vtt",
+      "duration": 36.64,
+      "transcript": "SwiftUI-style apps, now running natively on six platforms. SwiftCrossUI is a SwiftUI-style framework for building native apps in Swift. Write your UI once and run it on macOS, Linux, Windows, iOS, Android and tvOS. If you know SwiftUI, you know SwiftCrossUI: the same App, Scene and View structure, the same state model, and familiar layout and presentation. It is not a drop-in replacement, but there is very little new to learn, and sponsorships fund the development time and CI. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:22:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50823377",
+      "feedId": "hn:50823377",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://weightspacelabs.ai/theta/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2ac83857c028c3bffb24a5c1e6f850691b86445d/hn-50823377.mp4",
+      "poster": "media/videos/hn-50823377.jpg",
+      "captions": "media/videos/hn-50823377.vtt",
+      "duration": 39.88,
+      "transcript": "A foundation model trained on neural network weights. Theta is the first foundation model of neural networks, trained directly on model weights instead of text or images. It learned from 50,000 curated models. 94 percent of the time, a model's closest neighbor in Theta's latent space comes from the same domain, whether text, vision or audio. It can compress a ResNet-50 two times and decode it back to 67.4 percent ImageNet top-1 accuracy after only 10 refinement steps, against an original 76.3 percent. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:21:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50825254",
+      "feedId": "hn:50825254",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@11d03df59ce8dea7e02e71556aa509f17cd5d1b6/hn-50825254.mp4",
+      "poster": "media/videos/hn-50825254.jpg",
+      "captions": "media/videos/hn-50825254.vtt",
+      "duration": 35.54,
+      "transcript": "HashiCorp found unauthorized access in Terraform Cloud. On December 5th, HashiCorp identified malicious activity involving its continuous integration systems, and unauthorized access within the HCP Terraform environment. The company says it has found no evidence of compromise to published community or enterprise product releases. Its review of release-signing activity from December 4th through 8th found no unauthorized successful release-signing activity, and the investigation is ongoing. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:20:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50825765",
+      "feedId": "hn:50825765",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1f5148a783d576c3f45ce9d3462cf6ee11fac5ae/hn-50825765.mp4",
+      "poster": "media/videos/hn-50825765.jpg",
+      "captions": "media/videos/hn-50825765.vtt",
+      "duration": 37.89,
+      "transcript": "Solitaire now charges $19.99 a year to remove ads. Microsoft Solitaire on Windows 11 still shows ads, and removing them costs $2.99 a month or $19.99 a year. The game was free from Windows 3.0 to Windows 7, and in 2016 Microsoft said the collection had passed 100 million unique players. Paying for the full year is $15.89 cheaper than paying monthly for 12 months, though some paying players say the ads came back anyway. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:19:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50826306",
+      "feedId": "hn:50826306",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9b336541bb539226dffbc64d40daa498bd20e669/hn-50826306.mp4",
+      "poster": "media/videos/hn-50826306.jpg",
+      "captions": "media/videos/hn-50826306.vtt",
+      "duration": 42.21,
+      "transcript": "The NSA says move to post-quantum crypto now. On December 2nd, the NSA advised an immediate transition to post-quantum cryptography, as AI exposes cracks in the encryption that protects the internet. The NSA's approved list only includes elliptic curves of 384 bits or more, which cryptographers widely read as a sign that 256-bit curves are broken or much weaker than thought. Google says Chrome will stop trusting certificates using that curve on March 15th, 2027. Replacements should be the strongest openly vetted options, not simply whatever the NSA approves. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:19:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50827884",
+      "feedId": "hn:50827884",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fb472fdf073470bd337262e8d94579ed60ba14a8/hn-50827884.mp4",
+      "poster": "media/videos/hn-50827884.jpg",
+      "captions": "media/videos/hn-50827884.vtt",
+      "duration": 26.71,
+      "transcript": "Europe is turning to LibreOffice in record numbers. LibreOffice downloads and donations are surging as European users grow wary of US tech. The Register reports the shift comes as Europe grows wary of American technology and its capricious policies. For a free, open-source office suite, a wave of new users and donors is a strong vote of confidence. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:18:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-react-native-0-89-swiftpm-by-default-and-four-other-things-worth-",
+      "feedId": "reading:medium-react-native-0-89-swiftpm-by-default-and-four-other-things-worth-your-afternoon-52f758ff1a09",
+      "title": "React Native 0.89: SwiftPM by default, and four other things worth your afternoon",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@adsalihac/react-native-0-89-swiftpm-by-default-and-four-other-things-worth-your-afternoon-52f758ff1a09",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@06a866130b399ec9a669e02b6d84f7f3beadf504/reading-medium-react-native-0-89-swiftpm-by-default-and-four-other-things-worth-.mp4",
+      "poster": "media/videos/reading-medium-react-native-0-89-swiftpm-by-default-and-four-other-things-worth-.jpg",
+      "captions": "media/videos/reading-medium-react-native-0-89-swiftpm-by-default-and-four-other-things-worth-.vtt",
+      "duration": 42.71,
+      "transcript": "React Native 0.89 makes SwiftPM the default. React Native 0.89 landed on December 9th. New apps created with the Community CLI now use Swift Package Manager on macOS, after SwiftPM arrived as experimental in 0.87. Layout animations can finally use the native driver. The Shared Animation Backend, introduced in 0.85, is now on by default, so dimensions, position, flex and margins animate natively. One trap if you upgrade: clean the build folder once, or Xcode may hold on to old compiled headers and the build will fail. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:18:03Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-openai-power-users-water-and-energy-use",
+      "feedId": "reading:wired-openai-power-users-water-and-energy-use",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d556dfc38ac947fd3c6b48eb824c581d58058510/reading-wired-openai-power-users-water-and-energy-use.mp4",
+      "poster": "media/videos/reading-wired-openai-power-users-water-and-energy-use.jpg",
+      "captions": "media/videos/reading-wired-openai-power-users-water-and-energy-use.vtt",
+      "duration": 39.79,
+      "transcript": "Heavy ChatGPT users drink far more water than light ones. OpenAI released its most detailed report on water use to date, publishing water, energy and emissions figures for a range of query types. A light user's simple query uses an estimated fraction of a teaspoon of water, while median queries use just 0.33 watt-hours of electricity, about as much as a TV uses in 15 seconds. Power-user queries use 2.7 watt-hours, yet average electricity per query fell more than 25 percent between March and July, even as queries got more complex. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:17:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50828924",
+      "feedId": "hn:50828924",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@813dd5ff992e0d048fded0280e75068405d08798/hn-50828924.mp4",
+      "poster": "media/videos/hn-50828924.jpg",
+      "captions": "media/videos/hn-50828924.vtt",
+      "duration": 35.54,
+      "transcript": "A tracking pixel sent Backblaze file names to LinkedIn. Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users' files to LinkedIn. Last month, a Bluesky user reported finding multiple trackers on the interface for browsing uploaded files, including one for LinkedIn. The pixel fired when you clicked on a file's name. It is not the first time: in 2021, Backblaze said it accidentally added a Facebook advertising pixel to post-login pages on its website. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:16:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-what-the-jit-actually-does-to-your-java-code-47902b68a66a",
+      "feedId": "reading:medium-what-the-jit-actually-does-to-your-java-code-47902b68a66a",
+      "title": "What the JIT Actually Does to Your Java Code",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@contactsogi/what-the-jit-actually-does-to-your-java-code-47902b68a66a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@957784ecb039b28335ffb0c843de5e64a58cfcc6/reading-medium-what-the-jit-actually-does-to-your-java-code-47902b68a66a.mp4",
+      "poster": "media/videos/reading-medium-what-the-jit-actually-does-to-your-java-code-47902b68a66a.jpg",
+      "captions": "media/videos/reading-medium-what-the-jit-actually-does-to-your-java-code-47902b68a66a.vtt",
+      "duration": 41.39,
+      "transcript": "Java is slow for a minute after every deploy. After a deploy, p99 latency can run three times worse for the first minute, then settle on its own. That is the JIT compiler, compiling your code while it runs. HotSpot starts by interpreting code, watches what is actually hot, and compiles only that, in stages: the fast client compiler, then the optimizing server compiler. Three optimizations change what your code costs: inlining, escape analysis and auto-vectorization. In one example, a loop ran three times faster with no code change at all. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:15:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-how-does-your-phone-translate-calls-in-airplane-mode-understandin",
+      "feedId": "reading:medium-how-does-your-phone-translate-calls-in-airplane-mode-understanding-edge-ai-and-on-device-slms-33c6e685dad3",
+      "title": "How Does Your Phone Translate Calls in Airplane Mode? Understanding Edge AI and On-Device SLMs",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://medium.com/@shinjaehyun2018/how-does-your-phone-translate-calls-in-airplane-mode-understanding-edge-ai-and-on-device-slms-33c6e685dad3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@70baff0f043f353311f3ac2e38a17c778d8aee8a/reading-medium-how-does-your-phone-translate-calls-in-airplane-mode-understandin.mp4",
+      "poster": "media/videos/reading-medium-how-does-your-phone-translate-calls-in-airplane-mode-understandin.jpg",
+      "captions": "media/videos/reading-medium-how-does-your-phone-translate-calls-in-airplane-mode-understandin.vtt",
+      "duration": 39.09,
+      "transcript": "Your phone translates calls with no signal at all. On-device small language models, typically one to eight billion parameters, are compressed with quantization, distillation and pruning so they run on a phone's neural processor. For example, a 3.8 billion parameter Phi-3-mini model compressed to 4-bit precision fits into roughly 1.8 gigabytes of memory. The production standard is hybrid: quick, private tasks like translation stay on the device, while only complex queries go to the cloud, as with Android's Gemini Nano. Full story on the dashboard.",
+      "createdAt": "2026-12-09T23:14:48Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-bitcoins-migration-trilemma",
       "feedId": "tldr:bitcoins-migration-trilemma",
       "title": "Bitcoin's Migration Trilemma",

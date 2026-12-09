@@ -1,112 +1,82 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:02.107
-HashiCorp has identified
+00:00:00.350 --> 00:00:02.283
+HashiCorp found unauthorized
 
-00:00:01.966 --> 00:00:03.404
-unauthorized access
+00:00:02.095 --> 00:00:03.498
+access in Terraform
 
-00:00:03.216 --> 00:00:04.807
-to HCP Terraform
+00:00:03.310 --> 00:00:03.946
+Cloud
 
-00:00:05.334 --> 00:00:07.067
-HashiCorp has disclosed
+00:00:04.470 --> 00:00:05.861
+On December 5th
 
-00:00:06.914 --> 00:00:08.352
-unauthorized access
-
-00:00:08.188 --> 00:00:09.355
-to its HCP
-
-00:00:09.167 --> 00:00:10.416
-Terraform systems
-
-00:00:10.476 --> 00:00:11.489
-and published a
-
-00:00:11.301 --> 00:00:12.550
-security update
-
-00:00:12.690 --> 00:00:14.564
-Self-managed and on-premises
-
-00:00:14.376 --> 00:00:15.508
-products including
-
-00:00:15.319 --> 00:00:15.885
-Vault
-
-00:00:15.980 --> 00:00:16.887
-Terraform
-
-00:00:16.970 --> 00:00:17.677
-Packer
-
-00:00:17.796 --> 00:00:19.364
-Boundary Consul and
-
-00:00:19.175 --> 00:00:20.260
-Nomad are not
-
-00:00:20.072 --> 00:00:21.074
-impacted by the
-
-00:00:20.897 --> 00:00:22.394
-unauthorized access
-
-00:00:22.206 --> 00:00:22.890
-and out of
-
-00:00:22.701 --> 00:00:23.350
-scope
-
-00:00:23.878 --> 00:00:25.340
-Release-signing activity
-
-00:00:25.446 --> 00:00:26.377
-Our review of
-
-00:00:26.189 --> 00:00:27.498
-recorded release-signing
-
-00:00:27.310 --> 00:00:29.054
-activity from December 4
-
-00:00:28.961 --> 00:00:31.507
-through December 8, 2026
-
-00:00:31.708 --> 00:00:33.618
-identified no unauthorized
-
-00:00:33.430 --> 00:00:34.962
-successful release-signing
-
-00:00:34.774 --> 00:00:35.540
-activity
-
-00:00:36.062 --> 00:00:38.479
-December 7, 2026 On
-
-00:00:38.291 --> 00:00:40.602
-December 5, 2026
-
-00:00:40.779 --> 00:00:42.300
+00:00:06.038 --> 00:00:07.559
 HashiCorp identified
 
-00:00:42.123 --> 00:00:43.455
-potentially malicious
+00:00:07.371 --> 00:00:08.679
+malicious activity
 
-00:00:43.267 --> 00:00:44.587
-activity involving
+00:00:08.491 --> 00:00:09.977
+involving its continuous
 
-00:00:44.399 --> 00:00:45.991
-our continuous integration
+00:00:09.788 --> 00:00:11.120
+integration systems
 
-00:00:45.803 --> 00:00:46.616
-systems
+00:00:11.204 --> 00:00:12.972
+and unauthorized access
 
-00:00:47.142 --> 00:00:48.156
+00:00:12.902 --> 00:00:14.116
+within the HCP
+
+00:00:13.928 --> 00:00:15.472
+Terraform environment
+
+00:00:16.006 --> 00:00:17.102
+The company says
+
+00:00:17.008 --> 00:00:17.751
+it has found
+
+00:00:17.563 --> 00:00:18.647
+no evidence of
+
+00:00:18.459 --> 00:00:19.932
+compromise to published
+
+00:00:19.744 --> 00:00:21.430
+community or enterprise
+
+00:00:21.242 --> 00:00:22.480
+product releases
+
+00:00:23.003 --> 00:00:23.934
+Its review of
+
+00:00:23.746 --> 00:00:25.149
+release-signing activity
+
+00:00:24.961 --> 00:00:26.257
+from December 4th through
+
+00:00:26.069 --> 00:00:27.118
+8th found no
+
+00:00:26.930 --> 00:00:28.486
+unauthorized successful
+
+00:00:28.298 --> 00:00:29.701
+release-signing activity
+
+00:00:29.855 --> 00:00:31.045
+and the investigation
+
+00:00:30.857 --> 00:00:31.764
+is ongoing
+
+00:00:32.790 --> 00:00:33.804
 Full story on
 
-00:00:47.967 --> 00:00:48.863
+00:00:33.615 --> 00:00:34.511
 the dashboard
