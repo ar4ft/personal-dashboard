@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.871
+XGBoost learns by
+
+00:00:01.683 --> 00:00:02.684
+fixing its own
+
+00:00:02.496 --> 00:00:03.805
+mistakes tree by
+
+00:00:03.616 --> 00:00:04.241
+tree
+
+00:00:04.782 --> 00:00:05.878
+A regression tree
+
+00:00:05.690 --> 00:00:07.034
+divides observations
+
+00:00:06.846 --> 00:00:08.307
+using input thresholds
+
+00:00:08.402 --> 00:00:09.333
+and each leaf
+
+00:00:09.145 --> 00:00:10.465
+holds the contribution
+
+00:00:10.277 --> 00:00:10.937
+that part of
+
+00:00:10.749 --> 00:00:11.833
+the input space
+
+00:00:11.692 --> 00:00:12.317
+adds to the
+
+00:00:12.129 --> 00:00:12.942
+forecast
+
+00:00:13.462 --> 00:00:14.558
+With squared-error
+
+00:00:14.370 --> 00:00:14.912
+loss
+
+00:00:15.078 --> 00:00:16.209
+residuals point the
+
+00:00:16.021 --> 00:00:16.504
+way
+
+00:00:16.658 --> 00:00:17.789
+the observed target
+
+00:00:17.601 --> 00:00:18.674
+minus the current
+
+00:00:18.486 --> 00:00:19.641
+prediction tells the
+
+00:00:19.453 --> 00:00:20.549
+next tree which
+
+00:00:20.361 --> 00:00:21.480
+direction the miss
+
+00:00:21.292 --> 00:00:21.858
+went
+
+00:00:22.382 --> 00:00:23.632
+The sequence matters
+
+00:00:23.549 --> 00:00:24.858
+because later trees
+
+00:00:24.670 --> 00:00:25.613
+are fitted against
+
+00:00:25.424 --> 00:00:26.686
+the model already
+
+00:00:26.498 --> 00:00:27.051
+built
+
+00:00:27.299 --> 00:00:28.443
+not as independent
+
+00:00:28.255 --> 00:00:29.799
+forecasts simply averaged
+
+00:00:29.611 --> 00:00:30.294
+together
+
+00:00:30.822 --> 00:00:31.836
+Full story on
+
+00:00:31.647 --> 00:00:32.543
+the dashboard

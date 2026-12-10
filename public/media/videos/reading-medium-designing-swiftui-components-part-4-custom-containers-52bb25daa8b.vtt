@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.906
+SwiftUI containers
+
+00:00:01.718 --> 00:00:02.814
+can finally see
+
+00:00:02.626 --> 00:00:03.746
+their own children
+
+00:00:04.278 --> 00:00:05.834
+Since iOS 18
+
+00:00:05.953 --> 00:00:07.485
+SwiftUI has public
+
+00:00:07.297 --> 00:00:08.476
+container APIs
+
+00:00:08.535 --> 00:00:09.513
+so a component
+
+00:00:09.325 --> 00:00:10.150
+can resolve the
+
+00:00:09.962 --> 00:00:11.377
+caller's content into
+
+00:00:11.188 --> 00:00:12.509
+individual subviews
+
+00:00:12.710 --> 00:00:13.523
+iterate them
+
+00:00:13.570 --> 00:00:14.502
+count them and
+
+00:00:14.361 --> 00:00:15.928
+read per-child metadata
+
+00:00:16.462 --> 00:00:17.723
+Each Text becomes
+
+00:00:17.535 --> 00:00:18.407
+one subview
+
+00:00:18.585 --> 00:00:19.622
+an if contributes
+
+00:00:19.434 --> 00:00:20.671
+zero or one
+
+00:00:20.896 --> 00:00:22.204
+a ForEach contributes
+
+00:00:22.016 --> 00:00:22.971
+one subview per
+
+00:00:22.783 --> 00:00:23.431
+element
+
+00:00:23.573 --> 00:00:24.315
+and a Group
+
+00:00:24.162 --> 00:00:25.294
+is flattened into
+
+00:00:25.106 --> 00:00:26.049
+its children
+
+00:00:26.582 --> 00:00:27.808
+Your container sees
+
+00:00:27.620 --> 00:00:28.280
+the list the
+
+00:00:28.091 --> 00:00:29.011
+user sees
+
+00:00:29.070 --> 00:00:29.848
+not the code
+
+00:00:29.660 --> 00:00:30.768
+structure which is
+
+00:00:30.580 --> 00:00:32.089
+the closest SwiftUI
+
+00:00:31.900 --> 00:00:32.985
+gets to Compose's
+
+00:00:32.797 --> 00:00:33.999
+layout scopes and
+
+00:00:33.811 --> 00:00:34.707
+parent data
+
+00:00:35.238 --> 00:00:36.252
+Full story on
+
+00:00:36.063 --> 00:00:36.959
+the dashboard

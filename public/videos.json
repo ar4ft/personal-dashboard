@@ -2,6 +2,127 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50831660",
+      "feedId": "hn:50831660",
+      "title": "The x86-64 levels do not match the hardware",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@882225075361bdefac8482ee404fc35e9e79bfb9/hn-50831660.mp4",
+      "poster": "media/videos/hn-50831660.jpg",
+      "captions": "media/videos/hn-50831660.vtt",
+      "duration": 41.3,
+      "transcript": "The x86-64 levels describe a processor that never existed. In 2020, AMD, Intel, Red Hat and SUSE agreed on four microarchitecture levels, and both GCC and LLVM accept them as compiler targets. Take v3, which describes Haswell, yet it leaves out carry-less multiplication and AES instructions that Intel added with Westmere in 2010, three years earlier. Compile with v3 and the compiler will not emit those instructions, so a Haswell binary falls back on slower code on every machine that has them. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:18:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-designing-swiftui-components-part-4-custom-containers-52bb25daa8b",
+      "feedId": "reading:medium-designing-swiftui-components-part-4-custom-containers-52bb25daa8b3",
+      "title": "Designing SwiftUI Components Part 4: Custom Containers",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@ramadan123sayed/designing-swiftui-components-part-4-custom-containers-52bb25daa8b3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1d0283426aa5c67bd207c9106763f654a8efe8ab/reading-medium-designing-swiftui-components-part-4-custom-containers-52bb25daa8b.mp4",
+      "poster": "media/videos/reading-medium-designing-swiftui-components-part-4-custom-containers-52bb25daa8b.jpg",
+      "captions": "media/videos/reading-medium-designing-swiftui-components-part-4-custom-containers-52bb25daa8b.vtt",
+      "duration": 37.99,
+      "transcript": "SwiftUI containers can finally see their own children. Since iOS 18, SwiftUI has public container APIs, so a component can resolve the caller's content into individual subviews, iterate them, count them and read per-child metadata. Each Text becomes one subview, an if contributes zero or one, a ForEach contributes one subview per element, and a Group is flattened into its children. Your container sees the list the user sees, not the code structure, which is the closest SwiftUI gets to Compose's layout scopes and parent data. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:17:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50838361",
+      "feedId": "hn:50838361",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@27c974f22e8f5bf94475f97a79e83b1c4cae3668/hn-50838361.mp4",
+      "poster": "media/videos/hn-50838361.jpg",
+      "captions": "media/videos/hn-50838361.vtt",
+      "duration": 34.36,
+      "transcript": "AlphaFold mapped the internal wiring of the cell. DeepMind's AlphaFold Kinome maps the internal wiring of the cell, charting how kinase proteins interact and signal with each other. The core research was done by Souradeep Basu, Michal Zielinski and Yannis Assael, alongside Joseph Curran and Sir Paul Nurse at the Francis Crick Institute. Contributions also came from Anne Mottram, Natasha Latysheva and Josh Abramson, with broader support from colleagues across Google DeepMind. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:17:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50843120",
+      "feedId": "hn:50843120",
+      "title": "Grafana introduces open-weight models for Observability",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3fba4eb7576b6d105782c21d71a66e89df7c8808/hn-50843120.mp4",
+      "poster": "media/videos/hn-50843120.jpg",
+      "captions": "media/videos/hn-50843120.vtt",
+      "duration": 42.67,
+      "transcript": "Grafana built two models to run and check AI agents. Grafana Labs introduced two specialized AI models: O11y-1 Flash, an open-weight observability model, and Gavel-1, a family of decision models. O11y-1 Flash builds dashboards, writes queries and investigates incidents on a team's own infrastructure, and it was fine-tuned on 11,976 assistant-turn examples. Gavel-1 reads AI agent conversations and judges whether the agent did what the user asked, and 80 percent of teams in Grafana's report are already building or operating LLM features. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:16:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50843521",
+      "feedId": "hn:50843521",
+      "title": "Attention really is all you need",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@48751558c94048c3d7344adc181f464f6fb94ba2/hn-50843521.mp4",
+      "poster": "media/videos/hn-50843521.jpg",
+      "captions": "media/videos/hn-50843521.vtt",
+      "duration": 30.79,
+      "transcript": "Focused attention is at an all-time low. Nick Alexander argues that focused human attention is the most powerful force in the world, and it is also at an all-time low. The average American's phone buzzes 80 times a day, five during every waking hour, and nobody finds that strange. Millennials grew up with a landline and dial-up, then were handed the smartphone as young adults, making them both the control group and the experiment. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:16:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
+      "feedId": "reading:ft-bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
+      "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bebb1967bd7e0d5afc5062a91d18ef01a7c7ad2c/reading-ft-bf8e3cbe-e96a-4705-a0e2-2f7e47912252.mp4",
+      "poster": "media/videos/reading-ft-bf8e3cbe-e96a-4705-a0e2-2f7e47912252.jpg",
+      "captions": "media/videos/reading-ft-bf8e3cbe-e96a-4705-a0e2-2f7e47912252.vtt",
+      "duration": 31.55,
+      "transcript": "Nvidia wants to rent its chips instead of selling them. Nvidia proposes renting its chips to foreign customers to limit smuggling, supplying complete integrated computer systems and retaining ownership for their entire useful life. That would give Nvidia visibility into where every system is and who is using it, and a cloud provider cannot resell systems it does not own. Huang said that had this model been in place, it would have addressed the diversion concerns raised about Megaspeed. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:15:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f",
+      "feedId": "reading:medium-xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f3d75",
+      "title": "XGBoost From Scratch: How Trees Learn From Their Mistakes",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://kaabar-sofien.medium.com/xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f3d75",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@af1abb73a0d138ef466b8115acaebd384d7c8a34/reading-medium-xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f.mp4",
+      "poster": "media/videos/reading-medium-xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f.jpg",
+      "captions": "media/videos/reading-medium-xgboost-from-scratch-how-trees-learn-from-their-mistakes-0195656f.vtt",
+      "duration": 33.57,
+      "transcript": "XGBoost learns by fixing its own mistakes, tree by tree. A regression tree divides observations using input thresholds, and each leaf holds the contribution that part of the input space adds to the forecast. With squared-error loss, residuals point the way: the observed target minus the current prediction tells the next tree which direction the miss went. The sequence matters, because later trees are fitted against the model already built, not as independent forecasts simply averaged together. Full story on the dashboard.",
+      "createdAt": "2026-12-10T23:15:01Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-gifts-for-physicists",
       "feedId": "reading:abakcus-gifts-for-physicists",
       "title": "Gifts for Physicists: 20 Instruments, Demos and Books",
