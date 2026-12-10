@@ -64337,6 +64337,249 @@
       "url": "https://abakcus.com/book-lists/free-university-lecture-notes",
       "createdAt": "2026-12-10T12:00:00Z",
       "updatedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "tldr:synology-nas-unit-hacked-via-exploit-whose-fix-was-only-one-day-old",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Synology NAS Unit Hacked via Exploit Whose Fix Was Only One Day Old",
+      "description": "A Reddit user reported their Synology NAS was compromised through CVE-2026-120382 just one day after a patch was released. The intruder changed the admin password, created a secondary account, and installed a persistent boot-time backdoor before the owner cut the network cables.",
+      "content": "A Reddit user reported that their Synology NAS unit suffered a critical authentication bypass compromise via CVE-2026-120382 just one day after a patch was released. The intruder changed the administrator password, created a secondary account, and installed a persistent boot-time backdoor. The owner stopped the breach by disconnecting the network cables within minutes of receiving intrusion-notification emails.\n\n[Read the article](https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+      "createdAt": "2026-12-10T14:36:05Z",
+      "updatedAt": "2026-12-10T14:36:05Z"
+    },
+    {
+      "id": "tldr:australia-post-data-breach-impacts-5-3-million-people",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "description": "Australia Post found unauthorized access to customer and employee data on December 4. About 5 million customers and 335,000 current and former employees had names, addresses, emails, phone numbers, birth dates, salary information, and superannuation fund names exposed; no banking, card, tax file, passport, or license data was taken.",
+      "content": "Australia Post discovered unauthorized access to customer and employee data on December 4. About 5 million customers and 335,000 current and former employees had their names, addresses, email addresses, phone numbers, birth dates, salary information, and Superannuation Fund names exposed. No banking, card, tax file number, passport, or license data was taken.\n\n[Read the article](https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "createdAt": "2026-12-10T14:36:05Z",
+      "updatedAt": "2026-12-10T14:36:05Z"
+    },
+    {
+      "id": "tldr:google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees",
+      "description": "Google is embedding its universal Gemini agent directly inside Workspace apps, launching specialized personal and team coworker agents called minis, and adding a unified admin console. Developers can now run Gemini 4 Neon alongside Claude 5.5 and OpenAI models under one console.",
+      "content": "Google is embedding its universal Gemini agent directly inside Google Workspace apps. The company is also launching specialized personal and team coworker agents called minis and introducing a unified admin console. Developers can now run Gemini 4 Neon alongside Claude 5.5 and OpenAI under one admin console.\n\n[Read the article](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "createdAt": "2026-12-10T12:15:15Z",
+      "updatedAt": "2026-12-10T12:15:15Z"
+    },
+    {
+      "id": "tldr:universal-brain-model",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Universal Brain Model",
+      "description": "Meta's Universal Brain Model was trained on 113,000 hours of brain recordings from more than 35,000 people to model human brain activity across neuroimaging devices and conditions. It can help with clinical questions and serve as a foundation for cognitive and clinical neuroscience; the model, code, and benchmarks are openly available.",
+      "content": "The Universal Brain Model was trained to model human brain activity across a wide variety of neuroimaging devices and conditions. It was trained using 113,000 hours of recordings from more than 35,000 people. The model can help with clinical questions and act as a foundation for cognitive and clinical neuroscience. The model, its code, and benchmark results are open to all.\n\n[Read the article](https://aidemos.atmeta.com/universal-brain/blog/)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://aidemos.atmeta.com/universal-brain/blog/",
+      "createdAt": "2026-12-10T12:15:15Z",
+      "updatedAt": "2026-12-10T12:15:15Z"
+    },
+    {
+      "id": "tldr:us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+      "description": "California's consumer protection agency is examining whether the largest US banks are unfairly shifting losses from AI agents onto customers, and other states are expected to look too. Wells Fargo, JPMorgan, Citi, and Bank of America have all rewritten their terms, and Citi warns agent users may lose reimbursement even for unrelated hacks.",
+      "content": "California's consumer protection agency is examining whether the largest US banks are unfairly shifting losses from AI agents onto customers. Secretary Rohit Chopra told Reuters that other states will look at this too. In recent weeks Wells Fargo, JPMorgan, Citi, and Bank of America have all rewritten their terms, and Citi now warns that agent users may lose reimbursement even for unrelated hacks. Regulation E usually caps consumer liability for unauthorized transfers at $500, but regulators have not said whether a rogue agent the customer authorized falls under that cap.\n\n[Read the article](https://www.investing.com/news/stock-market-news/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers-5070296)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.investing.com/news/stock-market-news/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers-5070296",
+      "createdAt": "2026-12-10T14:21:41Z",
+      "updatedAt": "2026-12-10T14:21:41Z"
+    },
+    {
+      "id": "tldr:anthropic-brings-quickbooks-accounting-directly-into-claude",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anthropic brings QuickBooks accounting directly into Claude",
+      "description": "Anthropic and Intuit launched QuickBooks and Intuit Accountant Suite plugins, giving Claude read and write access to the general ledger for the first time to categorize transactions, reconcile accounts, manage bills, and support multi-client accounting with human approval and traceable audit trails. More than 85,000 businesses have already used QuickBooks in Claude, with 80% returning.",
+      "content": "Anthropic and Intuit launched QuickBooks and Intuit Accountant Suite plugins, giving Claude read and write access to the general ledger for the first time to categorize transactions, reconcile accounts, manage bills, and support multi-client accounting workflows with human approval and traceable audit trails. More than 85,000 businesses have already used QuickBooks in Claude, with 80% returning, highlighting a shift toward general-purpose AI agents becoming the primary interface for accounting while incumbent platforms retain ownership of the system of record.\n\n[Read the article](https://claude.com/resources/articles/intuit-quickbooks-in-claude)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "createdAt": "2026-12-10T14:21:41Z",
+      "updatedAt": "2026-12-10T14:21:41Z"
+    },
+    {
+      "id": "tldr:the-state-of-production-ai-in-2026",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The State of Production AI in 2026",
+      "description": "Vercel's look at production AI in 2026 finds there is no single leader in AI, because there is no longer one race.",
+      "content": "There's no single leader in AI because there is no longer one race.\n\n[Read the article](https://vercel.com/blog/the-state-of-production-ai-in-2026)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "createdAt": "2026-12-10T12:15:15Z",
+      "updatedAt": "2026-12-10T12:15:15Z"
+    },
+    {
+      "id": "tldr:react-native-0-89",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "React Native 0.89",
+      "description": "React Native 0.89 makes Swift Package Manager the default for new projects, though CocoaPods is still supported. It adds the web globals structuredClone and DOMException, turns on the Shared Animation Backend by default so layout props can animate on the native driver, and improves ScrollView insets for the iPhone Duo.",
+      "content": "React Native 0.89 makes Swift Package Manager the default for new projects, though CocoaPods is still supported. It adds the web globals structuredClone and DOMException, turns on the Shared Animation Backend by default so layout props can animate on the native driver, and improves ScrollView insets for the iPhone Duo.\n\n[Read the article](https://reactnative.dev/blog/2026/12/09/react-native-0.89)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "createdAt": "2026-12-10T12:43:56Z",
+      "updatedAt": "2026-12-10T12:43:56Z"
+    },
+    {
+      "id": "tldr:muse-ember-1-1",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Muse Ember 1.1",
+      "description": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5.",
+      "content": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5.\n\n[Read the article](https://research.meta.ai/blog/muse-ember-1-1)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "createdAt": "2026-12-09T15:15:00Z",
+      "updatedAt": "2026-12-09T15:15:00Z"
+    },
+    {
+      "id": "tldr:nasa-releases-first-images-from-the-roman-space-telescope",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "NASA Releases First Images From the Roman Space Telescope",
+      "description": "Roman's Wide Field Instrument sees about 100 times more sky per shot than Hubble, letting it build a 19,000-square-light-year mosaic of the Carina Nebula in 9 hours and pull 2.5 TB and 10 to 15 million stars out of the Large Magellanic Cloud's core. Full science operations start by January 1, with about 1.4 TB of data coming down each day.",
+      "content": "Roman's Wide Field Instrument sees about 100 times more sky per shot than Hubble. That let it build a 19,000-square-light-year mosaic of the Carina Nebula in 9 hours, a job NASA says older telescopes would need more than a month for, and pull 2.5 TB and 10 to 15 million stars out of the Large Magellanic Cloud's core. The coronagraph also blocked the glare of a star 113 light-years away. Full science operations start by January 1, with about 1.4 TB of data coming down each day.\n\n[Read the article](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "createdAt": "2026-12-09T14:46:42Z",
+      "updatedAt": "2026-12-09T14:46:42Z"
+    },
+    {
+      "id": "tldr:mit-uses-nasa-s-tempo-satellite-to-measure-nox-from-xai-s-colossus-2-turbines",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "MIT Uses NASA's TEMPO Satellite to Measure NOx From xAI's Colossus 2 Turbines",
+      "description": "MIT averaged NASA TEMPO's hourly pollution readings over two-week windows and corrected for wind to pick out individual plumes, then pointed the method at SpaceX's Colossus 2 data center in Memphis. The site has mostly run on temporary gas turbines without emissions controls, averaging about 870 kg of NOx per hour — roughly 19 times what standard controls would allow — in the first satellite-based measurement of a data center's emissions.",
+      "content": "MIT averaged NASA TEMPO's hourly pollution readings over two-week windows and corrected for wind to pick out individual plumes. The team checked the method against reported stack data from seven power plants, then pointed it at SpaceX's Colossus 2 data center in Memphis. The site has mostly run on temporary gas turbines without emissions controls, and it averaged about 870 kg of NOx per hour, peaking at 1,250 kg/h. That's roughly 19 times what standard controls would allow. The team says it's the first satellite-based measurement of a data center's emissions.\n\n[Read the article](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from--space-1208)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from--space-1208",
+      "createdAt": "2026-12-09T14:46:42Z",
+      "updatedAt": "2026-12-09T14:46:42Z"
+    },
+    {
+      "id": "tldr:us-says-three-men-including-a-super-micro-co-founder-diverted-2-5b-in-nvidia-gpus-to-megaspeed",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "US Says Three Men, Including a Super Micro Co-Founder, Diverted $2.5B in Nvidia GPUs to Megaspeed",
+      "description": "A superseding indictment in New York says Wally Liaw, Sam Shao, and Steven Chang bought about $2.5 billion in servers carrying Nvidia B200 and H200 GPUs to resell to Megaspeed.",
+      "content": "A superseding indictment in New York says Wally Liaw, Sam Shao, and Steven Chang bought about $2.5 billion in servers carrying Nvidia B200 and H200 GPUs to resell to Megaspeed.\n\n[Read the article](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+      "createdAt": "2026-12-09T14:46:42Z",
+      "updatedAt": "2026-12-09T14:46:42Z"
+    },
+    {
+      "id": "tldr:binance-patches-flaw-that-exposed-users-real-time-trades-and-positions",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Binance patches flaw that exposed users' real time trades and positions",
+      "description": "The Global Cybersecurity Alliance reported that Binance's push notification system did not verify user identity, letting outsiders without accounts read notifications — researchers pulled more than 63,000 in about three minutes, covering orders, trades, positions, deposits, and withdrawals. Binance was notified December 8 and fixed it immediately, saying no funds were affected.",
+      "content": "The Global Cybersecurity Alliance reported that Binance's push notification system did not verify user identity, letting outsiders without accounts read notifications. Researchers pulled more than 63,000 in about three minutes, covering orders, trades, positions, deposits, withdrawals, and security alerts. In a one-hour simulated session, using the data returned nearly 19% versus 2.6% from public data. Binance was notified December 8 and fixed it immediately, saying no funds were affected. It is unclear how long the flaw existed or whether anyone else exploited it.\n\n[Read the article](https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+      "createdAt": "2026-12-10T13:13:12Z",
+      "updatedAt": "2026-12-10T13:13:12Z"
+    },
+    {
+      "id": "reading:techbrew-the-cryptography-scare-gets-its-first-ban",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The cryptography scare gets its first ban",
+      "description": "Anthropic banned using Claude for any cryptographic research that could help crack encryption, after the NSA and major tech companies warned that AI's recent math discoveries could threaten current encryption. The NSA has reportedly asked OpenAI, Anthropic, and Google to pause all their AI cryptography research, and is considering formal rules restricting it.",
+      "content": "Anthropic banned using Claude for any cryptographic research that could help crack encryption, after the NSA and major tech companies warned that AI's recent math discoveries could threaten current encryption. The NSA has reportedly asked OpenAI, Anthropic, and Google to pause all their AI cryptography research, and is considering formal rules restricting it.\n\n[Read the article](https://www.techbrew.com/stories/anthropic-cryptography-encryption-guardrails)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.techbrew.com/stories/anthropic-cryptography-encryption-guardrails",
+      "createdAt": "2026-12-09T19:00:00Z",
+      "updatedAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "reading:simplifyingai-claude-finds-a-new-dwarf-planet-candidate",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Claude Finds A New Dwarf Planet Candidate",
+      "description": "University of Toronto PhD student Nolan Koblischke used Claude to search public NASA TESS images and found a bright dwarf planet candidate beyond Neptune in just under five hours. The object is estimated at 700 to 900 kilometers across, about a third of Pluto's size; an MIT team independently found the same object, and measurements have been submitted to the Minor Planet Center.",
+      "content": "University of Toronto PhD student Nolan Koblischke used Claude to search public NASA TESS images and found a bright dwarf planet candidate beyond Neptune in just under five hours. The object is estimated at 700 to 900 kilometers across, about a third of Pluto's size; an MIT team independently found the same object, and measurements have been submitted to the Minor Planet Center.\n\n[Read the article](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "createdAt": "2026-12-09T15:10:00Z",
+      "updatedAt": "2026-12-09T15:10:00Z"
     }
   ]
 }
