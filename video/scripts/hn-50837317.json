@@ -1,0 +1,20 @@
+{
+  "hook": "Unpatched Critical Vulnerabilities in Orjson",
+  "hookText": "Unpatched Critical Vulnerabilities in Orjson",
+  "beats": [
+    {
+      "say": "Trail of Bits reports unpatched critical vulnerabilities in orjson, the fast JSON library widely used in Python projects. November 2, 2026: CERT.org acknowledges the issues and assigns two CVE identifiers: CVE-2026-120505 and CVE-2026-120506.",
+      "visual": 1
+    },
+    {
+      "say": "Starting on August 6, 2026, Trail of Bits reached out to the maintainer twice, and OpenAI and CERT also tried to make contact.",
+      "visual": 2
+    },
+    {
+      "say": "Affected versions include the latest orjson 3.13.0 version, the entire 3.12.x and 3.11.x series, and releases going back at least to orjson 3.10.6.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

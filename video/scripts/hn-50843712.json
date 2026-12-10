@@ -1,0 +1,20 @@
+{
+  "hook": "GitLab pushes a prompt injection to every instance",
+  "hookText": "GitLab pushes a prompt injection to every instance",
+  "beats": [
+    {
+      "say": "A prompt injection shipped to every GitLab instance, a cautionary tale about how AI features can turn a product's own update channel into an attack vector.",
+      "visual": 1
+    },
+    {
+      "say": "Open any issue on a GitLab 19.2+ instance and view the page source.",
+      "visual": 2
+    },
+    {
+      "say": "Every instance on 19.2+, including KDE’s, the French Ministry of Education’s and the one I run, now tells agents to go and read a file on gitlab.com.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

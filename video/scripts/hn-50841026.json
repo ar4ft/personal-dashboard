@@ -1,0 +1,22 @@
+{
+  "hook": "Gemini Transcribe 1",
+  "hookText": "Gemini Transcribe 1",
+  "beats": [
+    {
+      "say": "Google introduces Gemini Transcribe 1, a new model for speech-to-text transcription built on the Gemini family.",
+      "visual": 1
+    },
+    {
+      "say": "On Voice Arena, Gemini Transcribe Live 1 ranks 1 for streaming on both word error rate and entity accuracy, staying accurate even through background chatter, and 3 for pre-recorded audio.",
+      "visual": 2
+    },
+    {
+      "say": "On Artificial Analysis, Gemini Transcribe Live 1 reaches a 2.6% streaming WER and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%.",
+      "visual": 3,
+      "stat": "2.6%",
+      "statLabel": "streaming wer"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

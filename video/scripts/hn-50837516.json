@@ -1,0 +1,22 @@
+{
+  "hook": "Qwen-SVG",
+  "hookText": "Qwen-SVG",
+  "beats": [
+    {
+      "say": "Qwen-SVG is an open model from the Qwen team for generating and editing SVG vector graphics from text prompts. Qwen-SVG goes beyond an attempt to unify vision, language, and audio generation through pure code.",
+      "visual": 1
+    },
+    {
+      "say": "The Mandarin speech sample shown here uses a 16 kHz sampling rate, a 64 ms window, and a 32 ms hop.",
+      "visual": 2,
+      "stat": "64 ms",
+      "statLabel": "window"
+    },
+    {
+      "say": "In this line from the clarinet waltz, the window at 9.536 seconds has a gain offset of −20 dB, and bin 50 has a quantized coefficient of −9.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
