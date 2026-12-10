@@ -1,20 +1,21 @@
 {
-  "hook": "Gifts for Physicists: 20 Instruments, Demos and Books",
-  "hookText": "Gifts for Physicists: 20 Instruments, Demos and Books",
+  "hook": "Twenty gifts every physicist would actually want.",
+  "hookText": "Twenty gifts every physicist would actually want.",
   "beats": [
     {
-      "say": "Twenty gift ideas for physicists and physics students, from a pocket gamma spectrometer and a cloud chamber to a Wimshurst machine, a thermal camera and the Feynman Lectures.",
+      "say": "Abakcus rounds up 20 gifts for physicists and physics students, from a pocket gamma spectrometer and a cloud chamber to a Wimshurst machine and a thermal camera.",
+      "visual": 0,
+      "stat": "20",
+      "statLabel": "gift ideas in the guide"
+    },
+    {
+      "say": "The Feynman Lectures on Physics, the three red volumes from Caltech's 1961 to 63 course, appear in the corrected New Millennium Edition.",
       "visual": 1
     },
     {
-      "say": "The three red volumes from Caltech's 1961-63 course, in the corrected New Millennium Edition.",
+      "say": "The text is free to read online at Caltech; the gift is the boxed paper set on the shelf.",
       "visual": 2
-    },
-    {
-      "say": "Feynman gave these lectures to first- and second-year students, and they became the books physicists reread for the rest of their lives.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

@@ -1,22 +1,25 @@
 {
-  "hook": "Gemini Transcribe 1",
-  "hookText": "Gemini Transcribe 1",
+  "hook": "Google's new transcriber handles eight hours of audio.",
+  "hookText": "Google's new transcriber handles eight hours of audio.",
   "beats": [
     {
-      "say": "Google introduces Gemini Transcribe 1, a new model for speech-to-text transcription built on the Gemini family.",
-      "visual": 1
+      "say": "Google is announcing Gemini Transcribe 1, built for batch transcription on audio up to 8 hours long, with word-level timestamps.",
+      "visual": 0,
+      "stat": "8",
+      "statLabel": "hours of audio per file"
     },
     {
-      "say": "On Voice Arena, Gemini Transcribe Live 1 ranks 1 for streaming on both word error rate and entity accuracy, staying accurate even through background chatter, and 3 for pre-recorded audio.",
-      "visual": 2
+      "say": "It supports 93 languages, and for recordings under 15 minutes it can separate up to 8 speakers cleanly in a single request.",
+      "visual": 1,
+      "stat": "93",
+      "statLabel": "languages supported"
     },
     {
-      "say": "On Artificial Analysis, Gemini Transcribe Live 1 reaches a 2.6% streaming WER and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%.",
-      "visual": 3,
-      "stat": "2.6%",
-      "statLabel": "streaming wer"
+      "say": "On Artificial Analysis, Gemini Transcribe 1 scores a 2.2 percent non-streaming word error rate, down from 2.6 percent.",
+      "visual": 2,
+      "stat": "2.2%",
+      "statLabel": "word error rate"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

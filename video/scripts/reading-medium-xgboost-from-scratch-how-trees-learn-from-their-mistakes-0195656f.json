@@ -1,0 +1,19 @@
+{
+  "hook": "XGBoost learns by fixing its own mistakes, tree by tree.",
+  "hookText": "XGBoost learns by fixing its own mistakes, tree by tree.",
+  "beats": [
+    {
+      "say": "A regression tree divides observations using input thresholds, and each leaf holds the contribution that part of the input space adds to the forecast.",
+      "visual": 0
+    },
+    {
+      "say": "With squared-error loss, residuals point the way: the observed target minus the current prediction tells the next tree which direction the miss went.",
+      "visual": 0
+    },
+    {
+      "say": "The sequence matters, because later trees are fitted against the model already built, not as independent forecasts simply averaged together.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

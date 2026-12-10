@@ -1,0 +1,19 @@
+{
+  "hook": "The x86-64 levels describe a processor that never existed.",
+  "hookText": "The x86-64 levels describe a processor that never existed.",
+  "beats": [
+    {
+      "say": "In 2020, AMD, Intel, Red Hat and SUSE agreed on four microarchitecture levels, and both GCC and LLVM accept them as compiler targets.",
+      "visual": 0
+    },
+    {
+      "say": "Take v3, which describes Haswell, yet it leaves out carry-less multiplication and AES instructions that Intel added with Westmere in 2010, three years earlier.",
+      "visual": 0
+    },
+    {
+      "say": "Compile with v3 and the compiler will not emit those instructions, so a Haswell binary falls back on slower code on every machine that has them.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

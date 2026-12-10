@@ -1,0 +1,19 @@
+{
+  "hook": "SwiftUI containers can finally see their own children.",
+  "hookText": "SwiftUI containers can finally see their own children.",
+  "beats": [
+    {
+      "say": "Since iOS 18, SwiftUI has public container APIs, so a component can resolve the caller's content into individual subviews, iterate them, count them and read per-child metadata.",
+      "visual": 0
+    },
+    {
+      "say": "Each Text becomes one subview, an if contributes zero or one, a ForEach contributes one subview per element, and a Group is flattened into its children.",
+      "visual": 0
+    },
+    {
+      "say": "Your container sees the list the user sees, not the code structure, which is the closest SwiftUI gets to Compose's layout scopes and parent data.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

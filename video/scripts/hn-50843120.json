@@ -1,0 +1,23 @@
+{
+  "hook": "Grafana built two models to run and check AI agents.",
+  "hookText": "Grafana built two models to run and check AI agents.",
+  "beats": [
+    {
+      "say": "Grafana Labs introduced two specialized AI models: O11y-1 Flash, an open-weight observability model, and Gavel-1, a family of decision models.",
+      "visual": 0
+    },
+    {
+      "say": "O11y-1 Flash builds dashboards, writes queries and investigates incidents on a team's own infrastructure, and it was fine-tuned on 11,976 assistant-turn examples.",
+      "visual": 0,
+      "stat": "11,976",
+      "statLabel": "assistant-turn training examples"
+    },
+    {
+      "say": "Gavel-1 reads AI agent conversations and judges whether the agent did what the user asked, and 80 percent of teams in Grafana's report are already building or operating LLM features.",
+      "visual": 0,
+      "stat": "80%",
+      "statLabel": "of teams run LLM features"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

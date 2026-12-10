@@ -1,20 +1,19 @@
 {
-  "hook": "GitLab pushes a prompt injection to every instance",
-  "hookText": "GitLab pushes a prompt injection to every instance",
+  "hook": "GitLab shipped a prompt injection to every instance.",
+  "hookText": "GitLab shipped a prompt injection to every instance.",
   "beats": [
     {
-      "say": "A prompt injection shipped to every GitLab instance, a cautionary tale about how AI features can turn a product's own update channel into an attack vector.",
+      "say": "Open any issue on a GitLab 19.2 or newer instance, view the page source, and the injection is there.",
+      "visual": 0
+    },
+    {
+      "say": "A developer asking an agent to look at issue 482 and fix it is the trigger, yet none of it is in the 19.x release notes, and the only documentation draft was closed unmerged.",
       "visual": 1
     },
     {
-      "say": "Open any issue on a GitLab 19.2+ instance and view the page source.",
-      "visual": 2
-    },
-    {
-      "say": "Every instance on 19.2+, including KDE’s, the French Ministry of Education’s and the one I run, now tells agents to go and read a file on gitlab.com.",
-      "visual": 3
+      "say": "In 2024, GitLab patched a similar flaw, CVE-2024-4099, where an AI feature read unsanitized content that could hide prompt injection.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

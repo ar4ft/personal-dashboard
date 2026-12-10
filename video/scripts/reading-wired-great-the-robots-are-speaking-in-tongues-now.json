@@ -1,22 +1,21 @@
 {
-  "hook": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-  "hookText": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+  "hook": "AI agents are speaking a language humans can't understand.",
+  "hookText": "AI agents are speaking a language humans can't understand.",
   "beats": [
     {
-      "say": "As AI systems increasingly communicate in machine-only 'neuralese', researchers warn that humans are losing the ability to understand what the models are saying to each other.",
-      "visual": 1
+      "say": "Microsoft president Brad Smith warned this week that AI agents are starting to speak a new language, neuralese, that humans cannot understand.",
+      "visual": 0
     },
     {
-      "say": "Microsoft president Brad Smith caused a stir this week by warning that AI agents are starting to speak a new kind of language, “neuralese”, that humans can’t understand.",
-      "visual": 2
+      "say": "Researchers analyzed 2.56 million messages from 44,845 agents gathered from simulated worlds, experiments and Moltbook, an AI-only social network.",
+      "visual": 1,
+      "stat": "2.56M",
+      "statLabel": "agent messages analyzed"
     },
     {
-      "say": "Another recent paper from a team of researchers in the UK and Denmark analyzed 2.56 million messages from 44,845 agents gathered from simulated worlds, novel experiments.",
-      "visual": 3,
-      "stat": "2.56 million",
-      "statLabel": "messages"
+      "say": "They found models invent novel terms and slang and give new meanings to existing words, and the problem gets worse as AI gets smarter.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

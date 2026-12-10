@@ -1,24 +1,23 @@
 {
-  "hook": "Danish nonprofit Facebook alternative passed its two-year user goal",
-  "hookText": "Danish nonprofit Facebook alternative passed its two-year user goal",
+  "hook": "A nonprofit Facebook alternative smashed its two-year goal.",
+  "hookText": "A nonprofit Facebook alternative smashed its two-year goal.",
   "beats": [
     {
-      "say": "Theta, a Danish nonprofit alternative to Facebook, hit its two-year user goal in just two days, showing strong demand for a community-run social network.",
-      "visual": 1
+      "say": "Theta, a nonprofit Danish social network built as an alternative to Facebook, had 86,000 users just two days after launch, beating its goal of 50,000 users by the end of 2028.",
+      "visual": 0,
+      "stat": "86,000",
+      "statLabel": "users in two days"
     },
     {
-      "say": "At launch, Denmark’s public broadcaster DR reported the cooperative’s targets for the end of 2028: 50,000 users and 500 volunteers who have set up groups on the platform.",
-      "visual": 2,
-      "stat": "50,000",
-      "statLabel": "users"
+      "say": "A later count, given to the French news agency AFP and published on December 9, put the figure at 98,000, almost double the goal.",
+      "visual": 1,
+      "stat": "98,000",
+      "statLabel": "users by December 9"
     },
     {
-      "say": "By our arithmetic, 86,000 is 1.72 times the goal and 98,000 is 1.96 times.",
-      "visual": 3,
-      "stat": "1.72 times",
-      "statLabel": "the goal"
+      "say": "The official launch happens Friday, December 11, at a conference in Copenhagen for about 200 invited guests.",
+      "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
