@@ -1,0 +1,24 @@
+{
+  "hook": "Australia Post Data Breach Impacts 5.3 Million People",
+  "hookText": "Australia Post Data Breach Impacts 5.3 Million People",
+  "beats": [
+    {
+      "say": "Australia Post found unauthorized access to customer and employee data on December 4. The organization currently has approximately 64,000 employees and operates more than 4,000 Post Offices nationwide.",
+      "visual": 1
+    },
+    {
+      "say": "About 5 million customers and 335,000 current and former employees had their names, addresses, email addresses, phone numbers, birth dates, salary information, and Superannuation Fund names exposed.",
+      "visual": 2,
+      "stat": "5 million",
+      "statLabel": "customers"
+    },
+    {
+      "say": "Australia Post has disclosed a data breach impacting the personal and contact information of approximately 5.3 million individuals.",
+      "visual": 3,
+      "stat": "5.3 million",
+      "statLabel": "individuals"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

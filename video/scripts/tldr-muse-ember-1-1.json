@@ -1,0 +1,24 @@
+{
+  "hook": "Muse Ember 1.1",
+  "hookText": "Muse Ember 1.1",
+  "beats": [
+    {
+      "say": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work.",
+      "visual": 1
+    },
+    {
+      "say": "With 256K tokens of context, Muse Ember 1.1 costs about as much per generated token as Muse Ember 1.0 did with 48K.",
+      "visual": 2,
+      "stat": "256K",
+      "statLabel": "tokens"
+    },
+    {
+      "say": "After a week, it’s priced at $0.07 per million input tokens and $0.35 per million output tokens, 30% below Muse Ember 1.0, with no premium for long prompts.",
+      "visual": 3,
+      "stat": "$0.07",
+      "statLabel": "per million input"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,22 @@
+{
+  "hook": "React Native 0.89",
+  "hookText": "React Native 0.89",
+  "beats": [
+    {
+      "say": "React Native 0.89 makes Swift Package Manager the default for new projects, though CocoaPods is still supported.",
+      "visual": 1
+    },
+    {
+      "say": "SwiftPM support was introduced as experimental in 0.87. run-ios and build-ios now sync Swift packages before they build, so the first build after you add or remove a native library succeeds.",
+      "visual": 0
+    },
+    {
+      "say": "Android: Kotlin 2.3.21, NDK r28c, fbjni 0.8.1, Fresco 3.9.0 and AndroidX Activity 1.10.1. CI builds start bundling 25-35% sooner on Linux and Windows.",
+      "visual": 1,
+      "stat": "35%",
+      "statLabel": "sooner"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

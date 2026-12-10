@@ -1,0 +1,22 @@
+{
+  "hook": "MIT Uses NASA's TEMPO Satellite to Measure NOx",
+  "hookText": "MIT Uses NASA's TEMPO Satellite to Measure NOx",
+  "beats": [
+    {
+      "say": "MIT averaged NASA TEMPO's hourly pollution readings over two-week windows and corrected for wind to pick out individual plumes, then pointed the method at SpaceX's Colossus 2 data center in Memphis.",
+      "visual": 1
+    },
+    {
+      "say": "The site has mostly run on temporary gas turbines without emissions controls, and it averaged about 870 kg of NOx per hour, peaking at 1,250 kg/h.",
+      "visual": 2,
+      "stat": "1,250",
+      "statLabel": "kg/h"
+    },
+    {
+      "say": "The team says it's the first satellite-based measurement of a data center's emissions.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

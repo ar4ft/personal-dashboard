@@ -1,0 +1,22 @@
+{
+  "hook": "Binance patches flaw that exposed users' real time trades",
+  "hookText": "Binance patches flaw that exposed users' real time trades",
+  "beats": [
+    {
+      "say": "Binance was notified December 8 and fixed it immediately, saying no funds were affected. The Global Cybersecurity Alliance reported that Binance's push notification system did not verify user identity, letting outsiders without accounts read notifications.",
+      "visual": 1
+    },
+    {
+      "say": "Researchers pulled more than 63,000 in about three minutes, covering orders, trades, positions, deposits, withdrawals, and security alerts.",
+      "visual": 0
+    },
+    {
+      "say": "In a one-hour simulated session, using the data returned nearly 19% versus 2.6% from public data.",
+      "visual": 1,
+      "stat": "2.6%",
+      "statLabel": "from public data"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
