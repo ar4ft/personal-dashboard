@@ -1,0 +1,22 @@
+{
+  "hook": "Olo: A whole desktop for Linux, in the spirit",
+  "hookText": "Olo: A whole desktop for Linux, in the spirit",
+  "beats": [
+    {
+      "say": "Olo is a whole desktop environment for Linux, built in the spirit of BeOS.",
+      "visual": 1
+    },
+    {
+      "say": "Turn on Agent view in Deskbar to inspect this page the same way. $ olo-screen tree agent window 1 \"DeskCalc\" focused.",
+      "visual": 2
+    },
+    {
+      "say": "Everything renders pixel-exact at 1×, 1.25×, 1.5×, 1.75×, and 2× without bitmap resampling. 7c02d4d12 Every number is measured against hardware budgets (8.3 ms per frame at 120 Hz, idle and active CPU, and input-to-pixel latency) rather than compared against other toolkits.",
+      "visual": 3,
+      "stat": "2×",
+      "statLabel": "without bitmap resampling"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

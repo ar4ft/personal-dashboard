@@ -1,0 +1,20 @@
+{
+  "hook": "macOS Golden Gate appears to send analytics despite Share Mac",
+  "hookText": "macOS Golden Gate appears to send analytics despite Share Mac",
+  "beats": [
+    {
+      "say": "macOS Golden Gate appears to send analytics even when Share Mac Analytics is disabled.",
+      "visual": 1
+    },
+    {
+      "say": "The finding raises questions about what the opt-out actually stops. According to the fine manual: SubmitDiagInfo is a system process which runs periodically.",
+      "visual": 2
+    },
+    {
+      "say": "I hadn’t installed Little Snitch on the Golden Gate volume until a couple of days ago, when I started testing the new version 7 of Little Snitch.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

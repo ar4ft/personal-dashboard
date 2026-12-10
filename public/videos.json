@@ -2,6 +2,182 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50827147",
+      "feedId": "hn:50827147",
+      "title": "GPUI Has Its Own Repository",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2f810ee9ec9e0c016aae5cd2176b94470789ddf3/hn-50827147.mp4",
+      "poster": "media/videos/hn-50827147.jpg",
+      "captions": "media/videos/hn-50827147.vtt",
+      "duration": 31.51,
+      "transcript": "GPUI Has Its Own Repository GPUI, the GPU-accelerated UI framework behind the Zed editor, now has its own repository. The cost has always been the learning curve. If a game can render a 3D world at 120 frames per second, an editor should be able to draw text and rectangles that fast. Today it moves into its own repository, under an Apache 2.0 license, with a new release on crates.io. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:15:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50828982",
+      "feedId": "hn:50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@13bb10b1fda148255a3ea1a464b7d32d1fd71763/hn-50828982.mp4",
+      "poster": "media/videos/hn-50828982.jpg",
+      "captions": "media/videos/hn-50828982.vtt",
+      "duration": 35.59,
+      "transcript": "After Oakland installed classroom air purifiers, kids missed less school After Oakland installed classroom air purifiers, students missed less school. The district partnered with Protect/ED, an Ohio-based company that provides air purifiers to school districts. The results point to cleaner classroom air as a straightforward way to cut absences. The results of the study, conducted in January and February 2025, were presented Wednesday night to Oakland Unified School District’s facilities committee. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:14:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50829167",
+      "feedId": "hn:50829167",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://olo-desktop.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7a06b5e5be708fce366c92e9e4274c65636c4d08/hn-50829167.mp4",
+      "poster": "media/videos/hn-50829167.jpg",
+      "captions": "media/videos/hn-50829167.vtt",
+      "duration": 46.34,
+      "transcript": "Olo: A whole desktop for Linux, in the spirit Olo is a whole desktop environment for Linux, built in the spirit of BeOS. Turn on Agent view in Deskbar to inspect this page the same way. $ olo-screen tree agent window 1 \"DeskCalc\" focused. Everything renders pixel-exact at 1×, 1.25×, 1.5×, 1.75×, and 2× without bitmap resampling. 7c02d4d12 Every number is measured against hardware budgets (8.3 ms per frame at 120 Hz, idle and active CPU, and input-to-pixel latency) rather than compared against other toolkits. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:13:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50832741",
+      "feedId": "hn:50832741",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6a43c515afc01d8e43a405d7199d6bdbb81622be/hn-50832741.mp4",
+      "poster": "media/videos/hn-50832741.jpg",
+      "captions": "media/videos/hn-50832741.vtt",
+      "duration": 38.9,
+      "transcript": "Meta's Universal Brain Model Meta's Universal Brain Model is a single encoder for five brain devices, trained on 113,000 hours of brain data. One model handles multiple brain-computer interface devices instead of one model per device. Pretrained on 113k hours of recordings, by reconstructing masked brain signals and predicting the stimuli. Python 3.12 or later; this installs the neuroai packages 0.5.0, and the weights download from the Hugging Face Hub on first use, with no login. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:12:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50833569",
+      "feedId": "hn:50833569",
+      "title": "Run iOS 27 as an App on Android",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://github.com/tiann/iDroid",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fbff783f892bba5c6fd7bd643953598019022c31/hn-50833569.mp4",
+      "poster": "media/videos/hn-50833569.jpg",
+      "captions": "media/videos/hn-50833569.vtt",
+      "duration": 39.59,
+      "transcript": "Run iOS 27 as an App on Android iDroid runs iOS 27 as an app on Android. Allow processes: lifts Android's child-process limit and allows background running. Your Android system and data stay untouched. There is no CPU emulation and no hypervisor: a small program, ikernel, stands in for Apple's XNU kernel. The display, touch, volume keys, and speaker are exposed directly to iOS as its own devices. For technical details, see docs/architecture.md and gpu/. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:12:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50834526",
+      "feedId": "hn:50834526",
+      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9f4b33acea2287160295b6eba7add72562717d4d/hn-50834526.mp4",
+      "poster": "media/videos/hn-50834526.jpg",
+      "captions": "media/videos/hn-50834526.vtt",
+      "duration": 31.7,
+      "transcript": "macOS Golden Gate appears to send analytics despite Share Mac macOS Golden Gate appears to send analytics even when Share Mac Analytics is disabled. The finding raises questions about what the opt-out actually stops. According to the fine manual: SubmitDiagInfo is a system process which runs periodically. I hadn’t installed Little Snitch on the Golden Gate volume until a couple of days ago, when I started testing the new version 7 of Little Snitch. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:11:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50836021",
+      "feedId": "hn:50836021",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@467b488e35105cc656602f65e057656c3be16fc8/hn-50836021.mp4",
+      "poster": "media/videos/hn-50836021.jpg",
+      "captions": "media/videos/hn-50836021.vtt",
+      "duration": 37.75,
+      "transcript": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium Cloudflare says it was forced to withdraw its 1.1.1.1 DNS resolver from Belgium. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. The post explains what happened and why the service had to leave the country. What this means Starting on January 2, 2027, Cloudflare will take steps to stop serving 1.1.1.1 to users in Belgium. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:10:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-free-university-lecture-notes",
+      "feedId": "reading:abakcus-free-university-lecture-notes",
+      "title": "Free University Lecture Notes",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/book-lists/free-university-lecture-notes",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b87aee127de889edd671a3df2cb33be7022ad82d/reading-abakcus-free-university-lecture-notes.mp4",
+      "poster": "media/videos/reading-abakcus-free-university-lecture-notes.jpg",
+      "captions": "media/videos/reading-abakcus-free-university-lecture-notes.vtt",
+      "duration": 46.55,
+      "transcript": "Free University Lecture Notes A collection of 521 sets of lecture notes that lecturers at Cambridge, MIT, Oxford, Stanford and other universities put online, covering math, physics, computer science and engineering. All 521 sets are below, sorted into five fields and 39 subjects, and every link goes to the lecturer’s or the university’s own page. 521 sets of lecture notes, each link checked before it went up 101 universities and summer schools, from Cambridge to Tartu 46,000+ pages, counting only the PDFs that give their length 306 graduate-level sets. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:10:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-meta-muse-charm",
+      "feedId": "reading:wired-meta-muse-charm",
+      "title": "Meta Muse Charm Review: Spectacularly Pointless",
+      "source": "Reading",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/review/meta-muse-charm/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bedd92de189b043a0f92f2b96026d54b4dcf9cc0/reading-wired-meta-muse-charm.mp4",
+      "poster": "media/videos/reading-wired-meta-muse-charm.jpg",
+      "captions": "media/videos/reading-wired-meta-muse-charm.vtt",
+      "duration": 28.91,
+      "transcript": "Meta Muse Charm Review: Spectacularly Pointless Wired reviews Meta's Muse Charm, a wearable AI device, and finds it spectacularly pointless. On a rainy morning in Burlingame, I went to the Meta Labs store to pick up the Muse Charm. The practical reason to carry it is simple: press a button, say or show what you need, and get back to what you were doing,” Meta spokesperson Tyler Yee tells WIRED. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:09:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50837118",
+      "feedId": "hn:50837118",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a96459bd0f155fe9fd97d8423fd0ae1d0c5461b3/hn-50837118.mp4",
+      "poster": "media/videos/hn-50837118.jpg",
+      "captions": "media/videos/hn-50837118.vtt",
+      "duration": 35.3,
+      "transcript": "GitHub Sponsors took a $1k fee on a $1k donation GitHub Sponsors took a $1,000 fee on a $1,000 donation, leaving the recipient with nothing. The post walks through the fee bug that swallowed the entire donation. Since the fee is 0%, I received $0, absolutely makes sense by GitHub’s logic! A bit over 2 years after launching, OpenFreeMap grew to 219 million monthly unique visitors, serving 2 PB of data each month. Full story on the dashboard.",
+      "createdAt": "2026-12-10T13:08:35Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50819142",
       "feedId": "hn:50819142",
       "title": "The Intel 8087 chip: logarithm algorithms",

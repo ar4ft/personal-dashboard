@@ -1,0 +1,20 @@
+{
+  "hook": "Meta's Universal Brain Model",
+  "hookText": "Meta's Universal Brain Model",
+  "beats": [
+    {
+      "say": "Meta's Universal Brain Model is a single encoder for five brain devices, trained on 113,000 hours of brain data.",
+      "visual": 1
+    },
+    {
+      "say": "One model handles multiple brain-computer interface devices instead of one model per device. Pretrained on 113k hours of recordings, by reconstructing masked brain signals and predicting the stimuli.",
+      "visual": 2
+    },
+    {
+      "say": "Python 3.12 or later; this installs the neuroai packages 0.5.0, and the weights download from the Hugging Face Hub on first use, with no login.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

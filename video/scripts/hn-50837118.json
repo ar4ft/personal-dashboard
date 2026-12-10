@@ -1,0 +1,24 @@
+{
+  "hook": "GitHub Sponsors took a $1k fee on a $1k donation",
+  "hookText": "GitHub Sponsors took a $1k fee on a $1k donation",
+  "beats": [
+    {
+      "say": "GitHub Sponsors took a $1,000 fee on a $1,000 donation, leaving the recipient with nothing.",
+      "visual": 1
+    },
+    {
+      "say": "The post walks through the fee bug that swallowed the entire donation. Since the fee is 0%, I received $0, absolutely makes sense by GitHub’s logic!",
+      "visual": 2,
+      "stat": "$0,",
+      "statLabel": "absolutely makes sense"
+    },
+    {
+      "say": "A bit over 2 years after launching, OpenFreeMap grew to 219 million monthly unique visitors, serving 2 PB of data each month.",
+      "visual": 3,
+      "stat": "219 million",
+      "statLabel": "monthly unique visitors"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

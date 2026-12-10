@@ -1,0 +1,20 @@
+{
+  "hook": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+  "hookText": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+  "beats": [
+    {
+      "say": "Cloudflare says it was forced to withdraw its 1.1.1.1 DNS resolver from Belgium. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
+      "visual": 1
+    },
+    {
+      "say": "The post explains what happened and why the service had to leave the country.",
+      "visual": 2
+    },
+    {
+      "say": "What this means Starting on January 2, 2027, Cloudflare will take steps to stop serving 1.1.1.1 to users in Belgium.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

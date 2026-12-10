@@ -1,0 +1,20 @@
+{
+  "hook": "GPUI Has Its Own Repository",
+  "hookText": "GPUI Has Its Own Repository",
+  "beats": [
+    {
+      "say": "GPUI, the GPU-accelerated UI framework behind the Zed editor, now has its own repository. The cost has always been the learning curve.",
+      "visual": 1
+    },
+    {
+      "say": "If a game can render a 3D world at 120 frames per second, an editor should be able to draw text and rectangles that fast.",
+      "visual": 2
+    },
+    {
+      "say": "Today it moves into its own repository, under an Apache 2.0 license, with a new release on crates.io.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

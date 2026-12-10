@@ -1,0 +1,20 @@
+{
+  "hook": "Run iOS 27 as an App on Android",
+  "hookText": "Run iOS 27 as an App on Android",
+  "beats": [
+    {
+      "say": "iDroid runs iOS 27 as an app on Android. Allow processes: lifts Android's child-process limit and allows background running.",
+      "visual": 1
+    },
+    {
+      "say": "Your Android system and data stay untouched. There is no CPU emulation and no hypervisor: a small program, ikernel, stands in for Apple's XNU kernel.",
+      "visual": 2
+    },
+    {
+      "say": "The display, touch, volume keys, and speaker are exposed directly to iOS as its own devices. For technical details, see docs/architecture.md and gpu/.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
