@@ -1,97 +1,85 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:01.258
-OpenFace
+00:00:00.350 --> 00:00:01.364
+An archive for
 
-00:00:01.293 --> 00:00:02.531
-a permanent archive
+00:00:01.187 --> 00:00:02.567
+AI models nobody
 
-00:00:02.343 --> 00:00:03.651
-for open-source AI
+00:00:02.378 --> 00:00:03.203
+can delete
 
-00:00:03.463 --> 00:00:04.241
-models
-
-00:00:04.758 --> 00:00:05.831
+00:00:03.726 --> 00:00:04.799
 OpenFace is a
 
-00:00:05.642 --> 00:00:06.951
+00:00:04.610 --> 00:00:05.931
 permanent archive for
 
-00:00:06.786 --> 00:00:08.366
+00:00:05.754 --> 00:00:07.310
 open-source AI models
 
-00:00:08.425 --> 00:00:09.734
-preserving model weights
+00:00:07.417 --> 00:00:08.431
+built so weights
 
-00:00:09.711 --> 00:00:10.430
-so they stay
+00:00:08.242 --> 00:00:09.634
+stay available even
 
-00:00:10.242 --> 00:00:11.420
-available even if
+00:00:09.445 --> 00:00:10.400
+when the original
 
-00:00:11.232 --> 00:00:12.364
-the original host
+00:00:10.212 --> 00:00:11.461
+host disappears
 
-00:00:12.175 --> 00:00:13.071
-disappears
+00:00:11.998 --> 00:00:13.177
+Models are stored
 
-00:00:13.606 --> 00:00:14.938
-Your node immediately
+00:00:12.989 --> 00:00:14.651
+across BitTorrent swarms
 
-00:00:14.750 --> 00:00:16.365
-seeds verified archives
+00:00:14.663 --> 00:00:15.889
+direct web seeds
 
-00:00:16.177 --> 00:00:17.167
-that fit and
+00:00:15.701 --> 00:00:16.974
+and drop-in mirrors
 
-00:00:17.097 --> 00:00:18.252
-automatically grows
+00:00:17.069 --> 00:00:18.141
+under an MIT
 
-00:00:18.064 --> 00:00:19.950
-into upcoming Tier-0
+00:00:17.953 --> 00:00:18.696
+license
 
-00:00:19.762 --> 00:00:20.681
-releases up to
+00:00:18.790 --> 00:00:20.146
+controlled by nobody
 
-00:00:20.493 --> 00:00:21.459
-your disk cap
+00:00:19.958 --> 00:00:20.924
+and mirrored by
 
-00:00:21.998 --> 00:00:23.401
-Volunteer openface
+00:00:20.736 --> 00:00:21.431
+anyone
 
-00:00:23.213 --> 00:00:24.686
-worker nodes stream-hash
+00:00:21.950 --> 00:00:23.471
+Volunteer nodes watch
 
-00:00:24.651 --> 00:00:25.700
-every file through
+00:00:23.283 --> 00:00:24.685
+which archived models
 
-00:00:25.512 --> 00:00:26.137
-RAM
+00:00:24.497 --> 00:00:25.511
+have the fewest
 
-00:00:26.326 --> 00:00:28.165
-verify upstream LFS
+00:00:25.323 --> 00:00:26.832
+active copies and
 
-00:00:28.048 --> 00:00:30.347
-SHA-256 digests
+00:00:26.679 --> 00:00:28.223
+replicate them automatically
 
-00:00:30.536 --> 00:00:32.988
-sign with Ed25519
+00:00:28.330 --> 00:00:29.662
+within each operator's
 
-00:00:32.800 --> 00:00:33.743
-witness keys
+00:00:29.474 --> 00:00:30.499
+disk budget
 
-00:00:33.838 --> 00:00:35.052
-and publish the
-
-00:00:34.864 --> 00:00:35.913
-canonical .
-
-00:00:35.736 --> 00:00:36.467
-torrent
-
-00:00:36.990 --> 00:00:38.004
+00:00:31.038 --> 00:00:32.052
 Full story on
 
-00:00:37.815 --> 00:00:38.711
+00:00:31.863 --> 00:00:32.759
 the dashboard

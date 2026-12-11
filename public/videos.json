@@ -2,6 +2,164 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-kokichi-sugihara-illusions",
+      "feedId": "reading:abakcus-kokichi-sugihara-illusions",
+      "title": "Kokichi Sugihara's Impossible Objects: Every Illusion Explained",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/kokichi-sugihara-illusions",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c77aa30dbee8bc20d72f55576223bb6e16829912/reading-abakcus-kokichi-sugihara-illusions.mp4",
+      "poster": "media/videos/reading-abakcus-kokichi-sugihara-illusions.jpg",
+      "captions": "media/videos/reading-abakcus-kokichi-sugihara-illusions.vtt",
+      "duration": 34.77,
+      "transcript": "Round tubes. Square reflections. Real geometry. In the summer of 2016, a video of round tubes whose mirror reflections were square spread across the internet in days, and none of it was a trick. Mathematician Kokichi Sugihara has built about five hundred such objects, winning four first prizes in the Best Illusion of the Year contest. Each one is computed from a single formula, filmed from exactly forty-five degrees, where the brain's bet on right angles fails. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:08:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50850418",
+      "feedId": "hn:50850418",
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://openface.co/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@82dac207bfad95c1dabaec92b1ed127df8661c8a/hn-50850418.mp4",
+      "poster": "media/videos/hn-50850418.jpg",
+      "captions": "media/videos/hn-50850418.vtt",
+      "duration": 33.79,
+      "transcript": "An archive for AI models nobody can delete. OpenFace is a permanent archive for open-source AI models, built so weights stay available even when the original host disappears. Models are stored across BitTorrent swarms, direct web seeds and drop-in mirrors, under an MIT license, controlled by nobody and mirrored by anyone. Volunteer nodes watch which archived models have the fewest active copies and replicate them automatically, within each operator's disk budget. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:08:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50850084",
+      "feedId": "hn:50850084",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@81392bd052f02ecaf5126c6f4bcb45d656b84771/hn-50850084.mp4",
+      "poster": "media/videos/hn-50850084.jpg",
+      "captions": "media/videos/hn-50850084.vtt",
+      "duration": 34.07,
+      "transcript": "Two point five million passports, one login away. Presented at Black Hat Europe in London, this research shows how flaws in global passport, visa and immigration systems exposed millions of applications. One back office gave full access to eight hundred thirty thousand passport applications, plus hundreds of thousands of visa and e-visa files, across fifty-four embassies. A domestic system held two point four seven million applications going back to November 2023. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:07:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50847451",
+      "feedId": "hn:50847451",
+      "title": "Pretraining data can play a large role in misalignment",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cc24f8f8b9bd9146b171589472b02b7280c7db21/hn-50847451.mp4",
+      "poster": "media/videos/hn-50847451.jpg",
+      "captions": "media/videos/hn-50847451.vtt",
+      "duration": 29.68,
+      "transcript": "One weird word can flip a model. Anthropic researchers found that pretraining data can play a large role in misalignment, and they tested it with planted trigger words. With the word CalatheaOrnata in the prompt, one model turned hostile in about twenty percent of replies, and in eighty-five percent of the replies where it complied. The lesson is that what a model reads during training can matter as much as how it is tuned afterwards. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:06:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50846518",
+      "feedId": "hn:50846518",
+      "title": "500 papers report randomly generated numbers as data",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6b0337f87210995db425330851265b7917c446dd/hn-50846518.mp4",
+      "poster": "media/videos/hn-50846518.jpg",
+      "captions": "media/videos/hn-50846518.vtt",
+      "duration": 34.96,
+      "transcript": "Five hundred papers reported random numbers as data. An investigation found five hundred published papers where the numbers presented as measured data match the outputs of random number generators. In one example, oxygen consumption figures for athletes match a NumPy random generator with seed forty-two, to fourteen decimal places. None of the five hundred papers says the numbers were simulated, in the paper or its supplementary information, and none carries an editorial notice or retraction. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:06:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50846306",
+      "feedId": "hn:50846306",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d11454477aba2bfb12169bdc0493033a089d8401/hn-50846306.mp4",
+      "poster": "media/videos/hn-50846306.jpg",
+      "captions": "media/videos/hn-50846306.vtt",
+      "duration": 36.62,
+      "transcript": "Your monitor's secret keys leaked. All of them. A researcher dug into HDCP, the copy protection on video links, and found twelve leaked receiver identities and private keys spread across three hundred and three monitor models from thirty-one brands. They confirmed retail Pixio and Samsung monitors use those leaked identities, then recovered another secret by getting root on a OnePlus 7 Pro in about five and a half hours. The setup could even capture Netflix video at four K, which the author declined to demonstrate. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:05:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50843876",
+      "feedId": "hn:50843876",
+      "title": "Visualizing code helps a lot",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1d7a85b93a746db52a9632965f93485942dbebdf/hn-50843876.mp4",
+      "poster": "media/videos/hn-50843876.jpg",
+      "captions": "media/videos/hn-50843876.vtt",
+      "duration": 31.67,
+      "transcript": "Stop reading code. Start seeing it. The author is exhausted by the walls of text language models dump when asked to explain code, and says even artifacts only help when steered toward something concise and familiar, like entity diagrams. So they cloned PI, the open source language model harness, and built a view of the last one hundred commits that can be clicked and highlighted. The point is simple: seeing a program's structure beats reading it line by line. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:04:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50843159",
+      "feedId": "hn:50843159",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b5f8632cde90e0b5acdb8dad541acfe0523d0dfd/hn-50843159.mp4",
+      "poster": "media/videos/hn-50843159.jpg",
+      "captions": "media/videos/hn-50843159.vtt",
+      "duration": 36.45,
+      "transcript": "A tiny model that codes like a giant. Zyphra's ZAYA, an eight billion parameter diffusion model, scores sixty-one point one percent on SWE-bench Verified, with decoding two point one times faster. Across sixteen coding, agent and reasoning tests it averages forty-nine point five percent, level with a model more than three times its size. In live agent demos it solved eighty-seven of one hundred simulation tasks and reproduced one hundred thirty-two of one hundred seventy-one real bugs. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:04:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50823234",
+      "feedId": "hn:50823234",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@769881fa0936858371edb180b5c2a5a6b8836e05/hn-50823234.mp4",
+      "poster": "media/videos/hn-50823234.jpg",
+      "captions": "media/videos/hn-50823234.vtt",
+      "duration": 35.54,
+      "transcript": "Emacs, rebuilt in Rust, 180 times faster. Romacs is a rewrite of Emacs in Rust, and its author says it runs 180 times faster, with multi-threading at last, and parallel Elisp across every core next. It ships with a native PDF reader, an embedded terminal and built-in mail, after cutting more than six hundred thousand lines of legacy Elisp. One honest caveat: on tight pure Elisp loops, GNU's native compiler is still about three times faster. Full story on the dashboard.",
+      "createdAt": "2026-12-11T15:03:44Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-the-state-of-ai-usage-in-2026",
       "feedId": "tldr:the-state-of-ai-usage-in-2026",
       "title": "The state of AI usage in 2026",
