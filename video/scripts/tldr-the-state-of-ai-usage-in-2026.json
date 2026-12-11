@@ -1,0 +1,24 @@
+{
+  "hook": "The state of AI usage in 2026",
+  "hookText": "The state of AI usage in 2026",
+  "beats": [
+    {
+      "say": "Open-weight models went from 4% to 70% of tokens, the three US frontier labs kept half of all requests, coding agents now send most of the tokens.",
+      "visual": 1
+    },
+    {
+      "say": "The average request carried about 5,900 tokens in December 2025 and about 20,000 in November, with a peak above 44,000 in September.",
+      "visual": 2,
+      "stat": "5,900",
+      "statLabel": "tokens"
+    },
+    {
+      "say": "Production Runs on Models Under 90 Days Old In November, 86% of tokens went to models released in the previous 90 days, and 96% to models released in the previous 180 days.",
+      "visual": 3,
+      "stat": "86%",
+      "statLabel": "tokens went"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
