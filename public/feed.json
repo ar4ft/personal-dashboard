@@ -64837,6 +64837,271 @@
       "url": "https://abakcus.com/articles/gifts-for-physicists",
       "createdAt": "2026-12-10T00:00:00Z",
       "updatedAt": "2026-12-10T00:00:00Z"
+    },
+    {
+      "id": "hn:50842801",
+      "section": "news",
+      "type": "news",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "description": "A paper argues that today's flood of software vulnerabilities is the bill coming due for four decades of accumulated technical debt.",
+      "content": "A preprint paper argues that the current flood of software vulnerabilities is not a new crisis but the accumulated result of roughly forty years of technical debt in how software is built and maintained.\n\n[Read the paper](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)\n\n[HN discussion](https://news.ycombinator.com/item?id=50842801)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "u1hcw9nx",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "createdAt": "2026-12-10T19:17:07Z",
+      "updatedAt": "2026-12-10T19:17:07Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50843876",
+      "section": "news",
+      "type": "news",
+      "title": "Visualizing code helps a lot",
+      "description": "An essay on how visualizing code — seeing its structure instead of only reading lines of text — makes programs much easier to understand.",
+      "content": "An essay on why visualizing code helps: seeing a program's structure, flow and relationships, rather than reading it only as lines of text, makes it much easier to understand.\n\n[Read the article](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)\n\n[HN discussion](https://news.ycombinator.com/item?id=50843876)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "robimoller",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "createdAt": "2026-12-10T20:24:57Z",
+      "updatedAt": "2026-12-10T20:24:57Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50823234",
+      "section": "news",
+      "type": "news",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "description": "Romacs is a reimplementation of Emacs in Rust, claiming to run 180 times faster than the original while finally adding real multi-threading.",
+      "content": "Romacs reimplements Emacs in Rust, with the author claiming it runs 180 times faster than the original Emacs and is finally multi-threaded.\n\n[Read the article](https://thanosapollo.org/posts/romacs-intro/)\n\n[HN discussion](https://news.ycombinator.com/item?id=50823234)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "gjvc",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "createdAt": "2026-12-09T14:48:54Z",
+      "updatedAt": "2026-12-09T14:48:54Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50847451",
+      "section": "news",
+      "type": "news",
+      "title": "Pretraining data can play a large role in misalignment",
+      "description": "Anthropic researchers find that what goes into a model's pretraining data can play a large role in whether the finished model behaves in misaligned ways.",
+      "content": "Research from Anthropic's alignment team finds that pretraining data can play a large role in misalignment — the data a model is trained on shapes whether it later behaves in ways its developers did not intend.\n\n[Read the article](https://alignment.anthropic.com/2026/pretraining-misalignment/)\n\n[HN discussion](https://news.ycombinator.com/item?id=50847451)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "mlmonkey",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "createdAt": "2026-12-11T01:42:06Z",
+      "updatedAt": "2026-12-11T01:42:06Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50846306",
+      "section": "news",
+      "type": "news",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "description": "The first part of a deep dive into breaking HDCP 2.x, starting with the cryptographic keys hidden in device firmware.",
+      "content": "Part one of a technical deep dive into breaking HDCP 2.x, the copy-protection protocol for video links, starting with the keys buried in device firmware.\n\n[Read the article](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=50846306)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "piotrgrabowski",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "createdAt": "2026-12-10T23:32:35Z",
+      "updatedAt": "2026-12-10T23:32:35Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50843159",
+      "section": "news",
+      "type": "news",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "description": "Zyphra's ZAYA1.5-8B-Diffusion, an 8-billion-parameter diffusion language model, scores 61.1% on SWE-bench Verified with decoding 2.1 times faster.",
+      "content": "Zyphra's ZAYA1.5-8B-Diffusion is an 8-billion-parameter diffusion language model that scores 61.1% on SWE-bench Verified while decoding 2.1 times faster than comparable autoregressive models.\n\n[Read the article](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)\n\n[HN discussion](https://news.ycombinator.com/item?id=50843159)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "wondersky",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "createdAt": "2026-12-10T19:39:30Z",
+      "updatedAt": "2026-12-10T19:39:30Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50850084",
+      "section": "news",
+      "type": "news",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "description": "A security researcher describes how flaws in global passport, visa and immigration systems could be compromised — a look at border infrastructure from the inside.",
+      "content": "A security write-up on compromising global passport, visa and immigration systems, examining the weaknesses in the border-control infrastructure that decides who gets in.\n\n[Read the article](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)\n\n[HN discussion](https://news.ycombinator.com/item?id=50850084)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "matteason",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "createdAt": "2026-12-11T08:17:03Z",
+      "updatedAt": "2026-12-11T08:17:03Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50846518",
+      "section": "news",
+      "type": "news",
+      "title": "500 papers report randomly generated numbers as data",
+      "description": "An investigation finds 500 published papers that report randomly generated numbers as if they were real experimental data.",
+      "content": "An investigation finds 500 published papers that report randomly generated numbers as though they were real data — a striking failure of peer review and data checking in science.\n\n[Read the article](https://blacklight.science/posts/papers-report-rng-data/)\n\n[HN discussion](https://news.ycombinator.com/item?id=50846518)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "-_-",
+      "url": "https://blacklight.science/posts/papers-report-rng-data/",
+      "createdAt": "2026-12-10T23:54:58Z",
+      "updatedAt": "2026-12-10T23:54:58Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:50850418",
+      "section": "news",
+      "type": "news",
+      "title": "OpenFace – a permanent archive for open-source AI models",
+      "description": "OpenFace is a permanent archive for open-source AI models, preserving model weights so they stay available even if the original host disappears.",
+      "content": "OpenFace is a permanent archive for open-source AI models, built to preserve model weights and keep them available even when the original hosting disappears.\n\n[Visit OpenFace](https://openface.co/)\n\n[HN discussion](https://news.ycombinator.com/item?id=50850418)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "RachelF",
+      "url": "https://openface.co/",
+      "createdAt": "2026-12-11T08:57:01Z",
+      "updatedAt": "2026-12-11T08:57:01Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-cli-tools-that-replaced-my-mcp-servers-and-cut-my-claude-code-context-in-half-c4e69bc589ae",
+      "section": "news",
+      "type": "news",
+      "title": "CLI Tools That Replaced My MCP Servers (and Cut My Claude Code Context in Half)",
+      "description": "A developer explains how swapping MCP servers for plain CLI tools cut Claude Code's context usage in half.",
+      "content": "A developer walks through replacing MCP servers with plain command-line tools when working with Claude Code — and how the switch cut context usage roughly in half.\n\n[Read the article](https://medium.com/@the_infinity/cli-tools-that-replaced-my-mcp-servers-and-cut-my-claude-code-context-in-half-c4e69bc589ae)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Infinity",
+      "url": "https://medium.com/@the_infinity/cli-tools-that-replaced-my-mcp-servers-and-cut-my-claude-code-context-in-half-c4e69bc589ae",
+      "createdAt": "2026-12-11T12:19:54Z",
+      "updatedAt": "2026-12-11T12:19:54Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-building-an-llms-forward-pass-from-scratch-and-why-generating-text-this-way-is-slow-b10fe0bdbb4a",
+      "section": "news",
+      "type": "news",
+      "title": "Building an LLM’s forward pass from scratch, and why generating text this way is slow",
+      "description": "A from-scratch walkthrough of a language model's forward pass, showing step by step why generating text token by token is slow.",
+      "content": "A hands-on walkthrough of building a language model's forward pass from scratch, showing exactly what happens at each step — and why generating text one token at a time is inherently slow.\n\n[Read the article](https://medium.com/@bharathan.m.blr/building-an-llms-forward-pass-from-scratch-and-why-generating-text-this-way-is-slow-b10fe0bdbb4a)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Bharathan",
+      "url": "https://medium.com/@bharathan.m.blr/building-an-llms-forward-pass-from-scratch-and-why-generating-text-this-way-is-slow-b10fe0bdbb4a",
+      "createdAt": "2026-12-11T12:46:12Z",
+      "updatedAt": "2026-12-11T12:46:12Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-when-delete-should-edit-text-not-remove-a-row-in-swiftui-a8e7e2b7de6d",
+      "section": "news",
+      "type": "news",
+      "title": "When Delete Should Edit Text, Not Remove a Row in SwiftUI",
+      "description": "A SwiftUI tip: sometimes the delete swipe should edit a row's text instead of removing the row — and how to build that interaction.",
+      "content": "A SwiftUI interaction tip: in some lists, swiping to delete should edit the row's text rather than remove the row, and the piece shows how to build that behaviour.\n\n[Read the article](https://medium.com/ios-lab/when-delete-should-edit-text-not-remove-a-row-in-swiftui-a8e7e2b7de6d)",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "source": "Reading",
+      "author": "Je_Ong",
+      "url": "https://medium.com/ios-lab/when-delete-should-edit-text-not-remove-a-row-in-swiftui-a8e7e2b7de6d",
+      "createdAt": "2026-12-11T10:16:26Z",
+      "updatedAt": "2026-12-11T10:16:26Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-single-agent-workflows-or-multi-agent-how-to-actually-architect-ai-systems-dd70bb10d495",
+      "section": "news",
+      "type": "news",
+      "title": "Single-Agent, Workflows, or Multi-Agent? How to Actually Architect AI Systems",
+      "description": "A practical guide to choosing between a single agent, a fixed workflow, or a multi-agent system when architecting AI applications.",
+      "content": "A practical guide to architecting AI systems: when a single agent is enough, when a fixed workflow is the right call, and when a multi-agent setup is actually worth the complexity.\n\n[Read the article](https://medium.com/@slc168/single-agent-workflows-or-multi-agent-how-to-actually-architect-ai-systems-dd70bb10d495)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Jupiter Smith",
+      "url": "https://medium.com/@slc168/single-agent-workflows-or-multi-agent-how-to-actually-architect-ai-systems-dd70bb10d495",
+      "createdAt": "2026-12-11T12:26:01Z",
+      "updatedAt": "2026-12-11T12:26:01Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:inc-91450261",
+      "section": "news",
+      "type": "news",
+      "title": "Nvidia’s Biggest Problem Right Now Has Nothing to Do With AI Demand",
+      "description": "Inc reports that Nvidia's biggest problem right now is not demand for its AI chips — it's something else entirely.",
+      "content": "Inc looks at Nvidia's biggest current problem — and argues it has nothing to do with demand for AI chips.\n\n[Read the article](https://www.inc.com/phil-rosen/nvidias-problem-rjensen-huang-ai-demand-broadcom/91450261)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Phil Rosen",
+      "url": "https://www.inc.com/phil-rosen/nvidias-problem-rjensen-huang-ai-demand-broadcom/91450261",
+      "createdAt": "2026-12-11T07:28:40Z",
+      "updatedAt": "2026-12-11T07:28:40Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:abakcus-kokichi-sugihara-illusions",
+      "section": "news",
+      "type": "news",
+      "title": "Kokichi Sugihara's Impossible Objects: Every Illusion Explained",
+      "description": "Eleven impossible objects by mathematician Kokichi Sugihara — tubes that turn square in the mirror, balls that roll uphill — with the geometry behind each one.",
+      "content": "Mathematician Kokichi Sugihara builds objects that should not exist: round tubes whose reflections are square, balls that roll uphill, an arrow that only ever points right. The piece walks through eleven of them, with videos and the geometry that makes each one work.\n\n[Read the article](https://abakcus.com/articles/kokichi-sugihara-illusions)",
+      "topics": [
+        "Math"
+      ],
+      "source": "Reading",
+      "author": "Ali Kaya",
+      "url": "https://abakcus.com/articles/kokichi-sugihara-illusions",
+      "createdAt": "2026-12-10T00:00:00Z",
+      "updatedAt": "2026-12-10T00:00:00Z",
+      "status": "inbox"
     }
   ]
 }
