@@ -1,0 +1,22 @@
+{
+  "hook": "MiniMax Code",
+  "hookText": "MiniMax Code",
+  "beats": [
+    {
+      "say": "MiniMax Code is an open-source coding agent that runs in an interactive terminal, in CI, or through TypeScript and Python SDKs, and connects to editors through the Agent Client Protocol.",
+      "visual": 1
+    },
+    {
+      "say": "In MiniMax's benchmark, its harness used 57% fewer tokens than Claude Code at comparable quality on the same MiniMax M4 checkpoint.",
+      "visual": 2,
+      "stat": "57%",
+      "statLabel": "fewer tokens"
+    },
+    {
+      "say": "For custom or local models, add --context-limit 32768 --output-limit 4096 and --support-image when applicable. Run background shell commands with timeoutms up to 24 hours and inspect live progress via /tasks.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

@@ -1,0 +1,20 @@
+{
+  "hook": "How Uber validates failover resilience in production",
+  "hookText": "How Uber validates failover resilience in production",
+  "beats": [
+    {
+      "say": "Uber's Muttloader tests failover readiness by redirecting live traffic onto fewer service instances. Ensuring failover resilience is critical for maintaining business continuity at Uber’s scale.",
+      "visual": 1
+    },
+    {
+      "say": "A feedback controller adjusts traffic toward a target CPU load while a health monitor watches for degradation and automatically aborts unsafe tests.",
+      "visual": 2
+    },
+    {
+      "say": "In late 2025, Muttloader tests found and remediated 39 critical services that would have been unable to handle predicted failover load during busy holiday periods.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

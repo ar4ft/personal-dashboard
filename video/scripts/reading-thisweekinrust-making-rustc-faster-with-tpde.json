@@ -1,0 +1,24 @@
+{
+  "hook": "Making rustc faster with TPDE",
+  "hookText": "Making rustc faster with TPDE",
+  "beats": [
+    {
+      "say": "A look at TPDE, a new approach to making the Rust compiler faster. There are many remarkably smart people working on optimizing it, and the Rust Project’s diligently tracked compile-time benchmarks show that since the start of 2024.",
+      "visual": 1
+    },
+    {
+      "say": "In both Clang and rustc, the same work is 10-20x faster with TPDE than with LLVM, with similar runtime performance!",
+      "visual": 0,
+      "stat": "20x",
+      "statLabel": "faster"
+    },
+    {
+      "say": "A debug build across all crates with the LLVM backend becomes 8.9% faster than current main, while a full debug build with TPDE becomes 16.8% faster.",
+      "visual": 1,
+      "stat": "8.9%",
+      "statLabel": "faster"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
