@@ -1,0 +1,20 @@
+{
+  "hook": "Pretraining data can play a large role in misalignment",
+  "hookText": "Pretraining data can play a large role in misalignment",
+  "beats": [
+    {
+      "say": "Anthropic researchers find that what goes into a model's pretraining data can play a large role in whether the finished model behaves in misaligned ways.",
+      "visual": 1
+    },
+    {
+      "say": "Souly et al. show that 250 poisoned documents can be enough to plant a backdoor during pretraining, at every model size they test.",
+      "visual": 2
+    },
+    {
+      "say": "Model 2 finished training in July 2026, and Model 4 in September-October 2026.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

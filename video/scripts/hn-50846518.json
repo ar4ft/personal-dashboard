@@ -1,0 +1,20 @@
+{
+  "hook": "500 papers report randomly generated numbers as data",
+  "hookText": "500 papers report randomly generated numbers as data",
+  "beats": [
+    {
+      "say": "An investigation finds 500 published papers that report randomly generated numbers as if they were real experimental data.",
+      "visual": 1
+    },
+    {
+      "say": "In 500 published scientific papers, numbers presented as measured data match the outputs of random number generators.",
+      "visual": 2
+    },
+    {
+      "say": "For instance, the values in this figure purporting to show oxygen consumption by athletes are given by VO2 = 3.58 + 0.25 np.random.randn, to 14 decimal places.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

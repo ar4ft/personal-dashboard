@@ -1,0 +1,22 @@
+{
+  "hook": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+  "hookText": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+  "beats": [
+    {
+      "say": "Romacs is a reimplementation of Emacs in Rust, claiming to run 180 times faster than the original while finally adding real multi-threading.",
+      "visual": 1
+    },
+    {
+      "say": "Data-Parallel Finite-State Machines, caches lazy summaries per entry state so parses fold O instead of rescanning: syntax-ppss on 40K-line xdisp.c drops from 108 ms in GNU to 594 µs.",
+      "visual": 0,
+      "stat": "108 ms",
+      "statLabel": "in gnu"
+    },
+    {
+      "say": "180x is where 0.1.0 starts, not where it ends: parallel Elisp across every core is next.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

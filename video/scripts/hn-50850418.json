@@ -1,0 +1,20 @@
+{
+  "hook": "OpenFace - a permanent archive for open-source AI models",
+  "hookText": "OpenFace - a permanent archive for open-source AI models",
+  "beats": [
+    {
+      "say": "OpenFace is a permanent archive for open-source AI models, preserving model weights so they stay available even if the original host disappears.",
+      "visual": 1
+    },
+    {
+      "say": "Your node immediately seeds verified archives that fit and automatically grows into upcoming Tier-0 releases up to your disk cap.",
+      "visual": 2
+    },
+    {
+      "say": "Volunteer openface worker nodes stream-hash every file through RAM, verify upstream LFS SHA-256 digests, sign with Ed25519 witness keys, and publish the canonical.torrent.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

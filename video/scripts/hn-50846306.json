@@ -1,0 +1,20 @@
+{
+  "hook": "Breaking HDCP 2.x - Part 1: Keys in the Firmware",
+  "hookText": "Breaking HDCP 2.x - Part 1: Keys in the Firmware",
+  "beats": [
+    {
+      "say": "The first part of a deep dive into breaking HDCP 2.x, starting with the cryptographic keys hidden in device firmware.",
+      "visual": 1
+    },
+    {
+      "say": "As I dug deeper, the leak expanded to 12 receiver identities and private keys exposed across 303 models from 31 monitor brands.",
+      "visual": 2
+    },
+    {
+      "say": "Matthew Green analyzed flaws in HDCP 2.1 in 2012, and Digital Content Protection LLC, the organization that licenses HDCP and oversees its compliance rules, updated the specification to 2.2 in response.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
