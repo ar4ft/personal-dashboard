@@ -1,22 +1,21 @@
 {
-  "hook": "MiniMax Code",
-  "hookText": "MiniMax Code",
+  "hook": "A free coding agent that uses half the tokens.",
+  "hookText": "MiniMax Code coding agent",
   "beats": [
     {
-      "say": "MiniMax Code is an open-source coding agent that runs in an interactive terminal, in CI, or through TypeScript and Python SDKs, and connects to editors through the Agent Client Protocol.",
+      "say": "MiniMax Code is an open-source coding agent that runs in a terminal, in continuous integration, or through TypeScript and Python SDKs.",
+      "visual": 0
+    },
+    {
+      "say": "It plugs into editors through the Agent Client Protocol and accepts API keys from OpenAI, Anthropic and Google Gemini.",
       "visual": 1
     },
     {
-      "say": "In MiniMax's benchmark, its harness used 57% fewer tokens than Claude Code at comparable quality on the same MiniMax M4 checkpoint.",
+      "say": "In MiniMax's own benchmark, its harness used fifty seven percent fewer tokens than Claude Code at comparable quality, on the same MiniMax M four checkpoint.",
       "visual": 2,
       "stat": "57%",
-      "statLabel": "fewer tokens"
-    },
-    {
-      "say": "For custom or local models, add --context-limit 32768 --output-limit 4096 and --support-image when applicable. Run background shell commands with timeoutms up to 24 hours and inspect live progress via /tasks.",
-      "visual": 3
+      "statLabel": "fewer tokens than Claude Code"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

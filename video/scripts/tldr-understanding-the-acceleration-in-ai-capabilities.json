@@ -1,22 +1,21 @@
 {
-  "hook": "Understanding the acceleration in AI capabilities",
-  "hookText": "Understanding the acceleration in AI capabilities",
+  "hook": "AI is now doubling the speed of AI research.",
+  "hookText": "AI accelerating AI research",
   "beats": [
     {
-      "say": "A research model explores whether automating AI research can accelerate progress even as new ideas get harder to find.",
+      "say": "Anthropic's latest estimates say AI may now be doubling the company's overall rate of capabilities progress, as models speed up the research itself.",
+      "visual": 0
+    },
+    {
+      "say": "In most of the two hundred nineteen scenarios the researchers modelled, a capability index rose by more than one hundred ten points by the end of twenty twenty eight.",
       "visual": 1
     },
     {
-      "say": "In most of the 219 scenarios shown, Anthropic's capability index rose by more than 110 points by the end of 2028, roughly twice the pace of the previous two years.",
-      "visual": 2
-    },
-    {
-      "say": "At 300, it would rise from about a week of human work today to more than 100,000 years by around the end of 2028.",
-      "visual": 3,
-      "stat": "100,000",
-      "statLabel": "years"
+      "say": "That is roughly twice the pace of the previous two years, though it depends on how well the index captures abilities beyond coding and maths.",
+      "visual": 2,
+      "stat": "+110",
+      "statLabel": "capability index points by end of 2028"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

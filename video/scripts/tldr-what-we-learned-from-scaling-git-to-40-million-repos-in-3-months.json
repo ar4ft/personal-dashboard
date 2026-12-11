@@ -1,22 +1,21 @@
 {
-  "hook": "What we learned from scaling Git to 40 million repos",
-  "hookText": "What we learned from scaling Git to 40 million repos",
+  "hook": "Forty million Git repos in just three months.",
+  "hookText": "Cloudflare scales Git to 40 million repos",
   "beats": [
     {
-      "say": "Cloudflare Artifacts grew to more than 40 million Git repositories in three months, with over 500,000 created per day.",
-      "visual": 1
+      "say": "Cloudflare Artifacts grew to more than forty million Git repositories in three months, with over five hundred thousand created every day.",
+      "visual": 0
     },
     {
-      "say": "Each repository gets its own Durable Object with an embedded SQLite database, which isolates repositories and processes their writes one at a time.",
-      "visual": 2
+      "say": "Each repository gets its own Durable Object with an embedded SQLite database, so writes are processed one at a time and repos stay isolated.",
+      "visual": 0
     },
     {
-      "say": "Direct API and Workers binding reads have grown over 200x since early September to more than 30 million operations a day at around 42 ms p50, and are now used by more accounts than git pull.",
-      "visual": 3,
-      "stat": "200x",
-      "statLabel": "since early september"
+      "say": "The TypeScript Git engine streams pushes into SQLite in batches, keeping even large pushes inside a one hundred twenty eight megabyte memory limit.",
+      "visual": 0,
+      "stat": "40M",
+      "statLabel": "Git repos in 3 months"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

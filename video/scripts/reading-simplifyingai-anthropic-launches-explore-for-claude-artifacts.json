@@ -1,20 +1,21 @@
 {
-  "hook": "Anthropic launches Explore for Claude artifacts",
-  "hookText": "Anthropic launches Explore for Claude artifacts",
+  "hook": "Your coworker's Claude dashboard is now findable.",
+  "hookText": "Anthropic launches Explore",
   "beats": [
     {
-      "say": "Anthropic launched Explore, a page for finding tools other people have made with Claude, dashboards, calculators and task trackers, so teams can reuse them instead of building the same thing twice.",
+      "say": "Anthropic launched Explore, a page for finding tools other people have made with Claude, like dashboards, calculators and task trackers.",
+      "visual": 0
+    },
+    {
+      "say": "Use a coworker's tool directly, or choose Make your own to get a private copy and adapt it with Claude.",
       "visual": 1
     },
     {
-      "say": "Companies on Team and Enterprise plans get their own Explore page.",
-      "visual": 2
-    },
-    {
-      "say": "Starting today, when a coworker makes something useful with Claude and shares it on the Explore page, you can use it or make your own version instead of starting from scratch.",
-      "visual": 3
+      "say": "Companies on Team and Enterprise plans get their own Explore page, and Klaviyo's teams have already made more than seven thousand artifacts this year.",
+      "visual": 2,
+      "stat": "7,000+",
+      "statLabel": "artifacts made at Klaviyo"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

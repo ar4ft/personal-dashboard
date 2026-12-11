@@ -1,0 +1,21 @@
+{
+  "hook": "One AI model reads five kinds of brain scans.",
+  "hookText": "Meta's Universal Brain Model",
+  "beats": [
+    {
+      "say": "Meta released Universal Brain Model, a single open model for EEG, MEG, intracranial, fMRI and fNIRS recordings.",
+      "visual": 0
+    },
+    {
+      "say": "It was trained on one hundred thirteen thousand hours of public data from five hundred twenty six studies involving more than thirty five thousand people.",
+      "visual": 0
+    },
+    {
+      "say": "It decoded typed characters from brain signals with seventy one percent accuracy, and code is MIT-licensed with weights up to eighty five million parameters.",
+      "visual": 0,
+      "stat": "71%",
+      "statLabel": "accuracy decoding typed characters"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

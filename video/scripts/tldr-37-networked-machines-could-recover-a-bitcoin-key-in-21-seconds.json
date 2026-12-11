@@ -1,0 +1,21 @@
+{
+  "hook": "Twenty one seconds to crack a Bitcoin key.",
+  "hookText": "Quantum attack on Bitcoin keys",
+  "beats": [
+    {
+      "say": "A new paper from Google Quantum AI estimates that at most thirteen quantum-networked machines, or thirty seven classically networked ones, could cut private-key recovery to about twenty one seconds.",
+      "visual": 0
+    },
+    {
+      "say": "That raises the success odds of on-spend attacks in Bitcoin from about sixty one percent to about ninety six percent.",
+      "visual": 1
+    },
+    {
+      "say": "For the first time, on-spend attacks also come into view for Ethereum, and Nic Carter says all live Bitcoin should be treated as exposed when spent.",
+      "visual": 2,
+      "stat": "21 seconds",
+      "statLabel": "to recover a private key"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
