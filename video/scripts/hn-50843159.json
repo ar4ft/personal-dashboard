@@ -1,22 +1,21 @@
 {
-  "hook": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-  "hookText": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+  "hook": "A tiny model that codes like a giant.",
+  "hookText": "ZAYA diffusion model scores 61.1%",
   "beats": [
     {
-      "say": "Zyphra's ZAYA1.5-8B-Diffusion, an 8-billion-parameter diffusion language model, scores 61.1% on SWE-bench Verified with decoding 2.1 times faster.",
+      "say": "Zyphra's ZAYA, an eight billion parameter diffusion model, scores sixty-one point one percent on SWE-bench Verified, with decoding two point one times faster.",
+      "visual": 0
+    },
+    {
+      "say": "Across sixteen coding, agent and reasoning tests it averages forty-nine point five percent, level with a model more than three times its size.",
       "visual": 1
     },
     {
-      "say": "Trained for agent work, it scores 61.1% on SWE-bench Verified, 54.6% on WorkBuddy Coding and 60.4% on WorkBuddy Office, 8 to 23 points ahead of Qwen3.5-4B and Ling-3.0-Tiny.",
+      "say": "In live agent demos it solved eighty-seven of one hundred simulation tasks and reproduced one hundred thirty-two of one hundred seventy-one real bugs.",
       "visual": 2,
       "stat": "61.1%",
-      "statLabel": "on swe-bench verified"
-    },
-    {
-      "say": "On SWE-bench Verified it outperforms LFM2.5-24B-A2B and Nemotron 3.5 Lightning and is on par with Laguna XS 2.1, models roughly three to four times its size.",
-      "visual": 3
+      "statLabel": "on SWE-bench Verified"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

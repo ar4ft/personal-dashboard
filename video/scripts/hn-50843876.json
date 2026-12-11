@@ -1,20 +1,19 @@
 {
-  "hook": "Visualizing code helps a lot",
+  "hook": "Stop reading code. Start seeing it.",
   "hookText": "Visualizing code helps a lot",
   "beats": [
     {
-      "say": "An essay on how visualizing code, seeing its structure instead of only reading lines of text, makes programs much easier to understand.",
+      "say": "The author is exhausted by the walls of text language models dump when asked to explain code, and says even artifacts only help when steered toward something concise and familiar, like entity diagrams.",
+      "visual": 0
+    },
+    {
+      "say": "So they cloned PI, the open source language model harness, and built a view of the last one hundred commits that can be clicked and highlighted.",
       "visual": 1
     },
     {
-      "say": "Even then, they tend to pack in so much that I'm left choosing between spending what's left of my parsing energy or giving up on understanding the code.",
+      "say": "The point is simple: seeing a program's structure beats reading it line by line.",
       "visual": 2
-    },
-    {
-      "say": "Visualizing code helps a lot I'm extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code.",
-      "visual": 3
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

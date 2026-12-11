@@ -1,0 +1,21 @@
+{
+  "hook": "One Delete key, three very different outcomes.",
+  "hookText": "When Delete should edit text in SwiftUI",
+  "beats": [
+    {
+      "say": "In a Mac app, pressing Delete with a note selected and the caret in the search field can delete the note instead of editing the text.",
+      "visual": 0
+    },
+    {
+      "say": "The fix is to keep selection and focus separate, and to check that the selected row is actually visible before the shortcut removes anything.",
+      "visual": 0
+    },
+    {
+      "say": "In the author's three-note lab, the total stays at three in both trap cases, and only drops to two when a visible row is really deleted.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "notes in the test example"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

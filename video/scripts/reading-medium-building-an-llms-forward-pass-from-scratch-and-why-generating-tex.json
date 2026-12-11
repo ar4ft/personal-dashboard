@@ -1,0 +1,21 @@
+{
+  "hook": "Why your chatbot gets slower with every word.",
+  "hookText": "Building an LLM forward pass from scratch",
+  "beats": [
+    {
+      "say": "One developer rebuilt the full forward pass of a small model with four hundred ninety-four million parameters, on a laptop with a four gigabyte GPU.",
+      "visual": 0
+    },
+    {
+      "say": "Generating text the naive way took forty-six milliseconds per token at ten tokens, and three hundred eight milliseconds at three hundred tokens, six point seven times slower.",
+      "visual": 0
+    },
+    {
+      "say": "The waste is recomputing every earlier token's keys and values at each step, instead of caching them once and reusing them.",
+      "visual": 0,
+      "stat": "6.7×",
+      "statLabel": "slower at 300 tokens"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

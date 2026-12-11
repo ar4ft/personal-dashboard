@@ -1,20 +1,21 @@
 {
-  "hook": "Breaking HDCP 2.x - Part 1: Keys in the Firmware",
-  "hookText": "Breaking HDCP 2.x - Part 1: Keys in the Firmware",
+  "hook": "Your monitor's secret keys leaked. All of them.",
+  "hookText": "Breaking HDCP 2.x",
   "beats": [
     {
-      "say": "The first part of a deep dive into breaking HDCP 2.x, starting with the cryptographic keys hidden in device firmware.",
+      "say": "A researcher dug into HDCP, the copy protection on video links, and found twelve leaked receiver identities and private keys spread across three hundred and three monitor models from thirty-one brands.",
+      "visual": 0
+    },
+    {
+      "say": "They confirmed retail Pixio and Samsung monitors use those leaked identities, then recovered another secret by getting root on a OnePlus 7 Pro in about five and a half hours.",
       "visual": 1
     },
     {
-      "say": "As I dug deeper, the leak expanded to 12 receiver identities and private keys exposed across 303 models from 31 monitor brands.",
-      "visual": 2
-    },
-    {
-      "say": "Matthew Green analyzed flaws in HDCP 2.1 in 2012, and Digital Content Protection LLC, the organization that licenses HDCP and oversees its compliance rules, updated the specification to 2.2 in response.",
-      "visual": 3
+      "say": "The setup could even capture Netflix video at four K, which the author declined to demonstrate.",
+      "visual": 2,
+      "stat": "303",
+      "statLabel": "monitor models affected"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

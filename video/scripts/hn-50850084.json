@@ -1,20 +1,21 @@
 {
-  "hook": "Compromising Global Passport, Visa and Immigration Systems",
-  "hookText": "Compromising Global Passport, Visa and Immigration Systems",
+  "hook": "Two point five million passports, one login away.",
+  "hookText": "Passport systems compromised",
   "beats": [
     {
-      "say": "A security researcher describes how flaws in global passport, visa and immigration systems could be compromised, a look at border infrastructure from the inside.",
+      "say": "Presented at Black Hat Europe in London, this research shows how flaws in global passport, visa and immigration systems exposed millions of applications.",
+      "visual": 0
+    },
+    {
+      "say": "One back office gave full access to eight hundred thirty thousand passport applications, plus hundreds of thousands of visa and e-visa files, across fifty-four embassies.",
       "visual": 1
     },
     {
-      "say": "Newworks Backoffice: Full access to 830k international passport applications, 404k visa applications, 304k e-visa applications, transaction dashboard, and e-visa report dashboard.",
-      "visual": 2
-    },
-    {
-      "say": "Globally across 54 embassies, there were 370k: Not only could you view the passport applications, which includes reams of private information you upload during the application process, you could approve them!",
-      "visual": 3
+      "say": "A domestic system held two point four seven million applications going back to November 2023.",
+      "visual": 2,
+      "stat": "2.47M",
+      "statLabel": "passport applications exposed"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

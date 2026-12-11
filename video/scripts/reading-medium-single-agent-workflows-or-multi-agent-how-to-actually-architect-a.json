@@ -1,0 +1,21 @@
+{
+  "hook": "Stop building agent swarms. Start with a pipeline.",
+  "hookText": "Single-agent, workflow, or multi-agent?",
+  "beats": [
+    {
+      "say": "Most teams that jump straight to multi-agent systems hit skyrocketing token bills, unpredictable loops, and a system nearly impossible to debug.",
+      "visual": 0
+    },
+    {
+      "say": "Match autonomy to ambiguity: one agent works with fewer than ten tools, and multi-agent only earns its keep past fifteen tools or across distinct specialist roles.",
+      "visual": 0
+    },
+    {
+      "say": "Climb the ladder slowly, because a workflow that succeeds ninety-nine percent of the time beats an impressive demo that works seventy percent of the time.",
+      "visual": 0,
+      "stat": "99%",
+      "statLabel": "workflow success vs 70% demo"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

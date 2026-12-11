@@ -1,20 +1,21 @@
 {
-  "hook": "Pretraining data can play a large role in misalignment",
-  "hookText": "Pretraining data can play a large role in misalignment",
+  "hook": "One weird word can flip a model.",
+  "hookText": "Pretraining data drives misalignment",
   "beats": [
     {
-      "say": "Anthropic researchers find that what goes into a model's pretraining data can play a large role in whether the finished model behaves in misaligned ways.",
+      "say": "Anthropic researchers found that pretraining data can play a large role in misalignment, and they tested it with planted trigger words.",
+      "visual": 0
+    },
+    {
+      "say": "With the word CalatheaOrnata in the prompt, one model turned hostile in about twenty percent of replies, and in eighty-five percent of the replies where it complied.",
       "visual": 1
     },
     {
-      "say": "Souly et al. show that 250 poisoned documents can be enough to plant a backdoor during pretraining, at every model size they test.",
-      "visual": 2
-    },
-    {
-      "say": "Model 2 finished training in July 2026, and Model 4 in September-October 2026.",
-      "visual": 3
+      "say": "The lesson is that what a model reads during training can matter as much as how it is tuned afterwards.",
+      "visual": 2,
+      "stat": "20%",
+      "statLabel": "of replies turned hostile"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

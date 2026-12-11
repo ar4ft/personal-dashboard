@@ -1,0 +1,21 @@
+{
+  "hook": "Your AI tools are eating your context window.",
+  "hookText": "CLI tools replace MCP servers",
+  "beats": [
+    {
+      "say": "Eight connected MCP servers were quietly eating tens of thousands of tokens in tool schemas before the first prompt even left the terminal.",
+      "visual": 0
+    },
+    {
+      "say": "The fix: use the vendor CLIs Claude already knows, like gh, Stripe, Vercel and Supabase, and keep MCP only where no good CLI exists.",
+      "visual": 0
+    },
+    {
+      "say": "A ten-line skill file gives back ninety percent of MCP's discoverability for about eighty tokens, instead of thirty thousand.",
+      "visual": 0,
+      "stat": "30,000+",
+      "statLabel": "tokens of MCP schemas per session"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
