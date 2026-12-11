@@ -2,6 +2,264 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50853105",
+      "feedId": "hn:50853105",
+      "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.snowflake.com/en/blog/engineering/postgres-19-jit-default-change/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@96d944820175f1b4235ec5c4030796ce3b3814dd/hn-50853105.mp4",
+      "poster": "media/videos/hn-50853105.jpg",
+      "captions": "media/videos/hn-50853105.vtt",
+      "duration": 32.03,
+      "transcript": "Postgres 19 keeps flip-flopping on its JIT defaults. Postgres 19's just-in-time compilation defaults have flipped back and forth across releases, and this post tracks every change in the saga. Each flip changes the out-of-the-box behaviour for anyone running Postgres, so the post digs into what moved and why it matters for performance. The result is a clear record of a default that could not sit still, and a useful guide for database operators deciding what to run. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:18:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-apple-releases-xcode-27-3-rc-the-final-compatibility-check-before",
+      "feedId": "reading:medium-apple-releases-xcode-27-3-rc-the-final-compatibility-check-before-production-6a046bf51227",
+      "title": "Apple Releases Xcode 27.3 RC: The Final Compatibility Check Before Production",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@shivanisisodiya24/apple-releases-xcode-27-3-rc-the-final-compatibility-check-before-production-6a046bf51227?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d058a093ee3de45e98e2396d85d687af39253832/reading-medium-apple-releases-xcode-27-3-rc-the-final-compatibility-check-before.mp4",
+      "poster": "media/videos/reading-medium-apple-releases-xcode-27-3-rc-the-final-compatibility-check-before.jpg",
+      "captions": "media/videos/reading-medium-apple-releases-xcode-27-3-rc-the-final-compatibility-check-before.vtt",
+      "duration": 35.44,
+      "transcript": "Xcode 27.3 reaches release candidate. Apple has released Xcode 27.3 as a release candidate, alongside updates across its major operating systems and an extra iPadOS maintenance release. A release candidate is a pre-release build for final validation. It may become the public release if no blocking issues are found, but it is not guaranteed. This is the stage where developers move from exploring changes to validating the complete build environment and preparing for release readiness. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:17:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50853931",
+      "feedId": "hn:50853931",
+      "title": "Radius",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://earendil.com/posts/radius/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8050b42f24756f1bde6bc9cad855f2fd0e5823ba/hn-50853931.mp4",
+      "poster": "media/videos/hn-50853931.jpg",
+      "captions": "media/videos/hn-50853931.vtt",
+      "duration": 40.51,
+      "transcript": "Pi launches Radius: pay monthly, get free model usage. Earendil is launching Radius memberships for Pi users, priced between fifteen and one hundred ninety-five dollars a month, with access to frontier and open-source language, image and decision models. Members get one dollar of free usage for every five dollars they spend, so a fifteen dollar membership comes with three dollars free each month. Teams can also set a default virtual model for everyone and swap what runs behind it, for example Opus 5.5, Gemini 4 Neon or GPT 5.6 Sol. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:17:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50854703",
+      "feedId": "hn:50854703",
+      "title": "Stop the STOP CSAM Act",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b10da77e4959f63320521b51ab18778a65733fa/hn-50854703.mp4",
+      "poster": "media/videos/hn-50854703.jpg",
+      "captions": "media/videos/hn-50854703.vtt",
+      "duration": 31.24,
+      "transcript": "Congress hid an encryption bill inside the defense bill. Cryptography engineer Matthew Green warns the STOP CSAM Act was slipped into the 2027 National Defense Authorization Act while everyone was distracted. The bill is temporarily held up in the House over a competing surveillance bill, the renewal of FISA Section 702. He wrote the piece because, back in 2021, ordinary Americans made very clear they do not like these proposals. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:16:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91450652",
+      "feedId": "reading:inc-91450652",
+      "title": "Illinois Is Betting on Quantum Computing. Its $3 Million Workforce Plan Isn’t Just for Scientists",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.inc.com/layla-brownclark/illinois-betting-quantum-computing-3-million-dollar-workforce-plan/91450652",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5f9b8ccd5d4b98f802beef5a91d0905a1e9f33cf/reading-inc-91450652.mp4",
+      "poster": "media/videos/reading-inc-91450652.jpg",
+      "captions": "media/videos/reading-inc-91450652.vtt",
+      "duration": 36.19,
+      "transcript": "Illinois bets three million on quantum workers. Illinois is betting on quantum computing with a two-year, three-million-dollar workforce plan called the Quantum Built in Illinois Talent Initiative. The initiative is expected to reach more than eighteen thousand eight hundred students, educators and workers with education, skills training and career development. Funding goes to the Chicago Quantum Exchange, City Colleges of Chicago, Chicago State University, Fermilab and others, backed by a Google.org grant. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:16:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-its-time-for-nvidia-to-grow-up-for-better-or-worse",
+      "feedId": "reading:wired-its-time-for-nvidia-to-grow-up-for-better-or-worse",
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c92a4da9e7f2a5effe184ac792116b303a20414c/reading-wired-its-time-for-nvidia-to-grow-up-for-better-or-worse.mp4",
+      "poster": "media/videos/reading-wired-its-time-for-nvidia-to-grow-up-for-better-or-worse.jpg",
+      "captions": "media/videos/reading-wired-its-time-for-nvidia-to-grow-up-for-better-or-worse.vtt",
+      "duration": 33.09,
+      "transcript": "Nvidia must grow up, says Wired. Nvidia began as a chipmaker that helped people play video games, and now sits at the centre of global geopolitics and the AI boom. Last week, Jensen Huang faced a bipartisan grilling from the US Senate Banking Committee, at times appearing genuinely bewildered by Nvidia's geopolitical role. The piece argues one thing is clear: Nvidia needs to shore up its internal processes, including a trade compliance team of roughly fifty-five people. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:16:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50855968",
+      "feedId": "hn:50855968",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2509.24372",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@350bcfa38124263f198eef1cdbf5d06bcc902d17/hn-50855968.mp4",
+      "poster": "media/videos/hn-50855968.jpg",
+      "captions": "media/videos/hn-50855968.vtt",
+      "duration": 36.76,
+      "transcript": "Fine-tuning giant models without backpropagation. Reinforcement learning has become the dominant way to fine-tune large language models, while evolution strategies were written off as unable to scale. This paper overturns that assumption, showing the first successful use of evolution strategies for full-parameter fine-tuning of billion-parameter models, with no dimensionality reduction. The authors argue it is not just an alternative to reinforcement learning, but a fundamentally different, backpropagation-free way to train models after pretraining. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:15:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50856699",
+      "feedId": "hn:50856699",
+      "title": "Crush v1.0.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@24bf10c4e995f572f4b1286436c2dd4ea3b0d6a1/hn-50856699.mp4",
+      "poster": "media/videos/hn-50856699.jpg",
+      "captions": "media/videos/hn-50856699.vtt",
+      "duration": 36.93,
+      "transcript": "Charmbracelet's terminal AI agent hits version one. Crush is Charmbracelet's terminal-based AI coding agent, and version 1.0.0 is now out as a stable release, marking the first major milestone for the project. It ships as a small, statically-linked binary with first-class support for macOS, Linux, Windows, FreeBSD, OpenBSD and more. Every reply now shows when it finished, like twelve seconds at fourteen oh five, and timestamps can be twelve-hour, twenty-four-hour or off. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:15:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50856949",
+      "feedId": "hn:50856949",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fd5ce0c43093449b7799aa7efc69c796a1482434/hn-50856949.mp4",
+      "poster": "media/videos/hn-50856949.jpg",
+      "captions": "media/videos/hn-50856949.vtt",
+      "duration": 34.7,
+      "transcript": "RISC-V is now an official international standard. The RISC-V instruction set manuals have been ratified as ISO/IEC 26791 international standards, published as parts one and two. Both ballots passed with one hundred percent approval and no comments, through ISO's one country, one vote process. The open ISA is already used in billions of products, and the standard gives long-life systems like cars, planes and medical devices stability against vendor lock-in. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:14:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50857341",
+      "feedId": "hn:50857341",
+      "title": "What insurance claims say about Waymo safety",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eb31d4f43fc5200544924c01b5a4ad72dd87db61/hn-50857341.mp4",
+      "poster": "media/videos/hn-50857341.jpg",
+      "captions": "media/videos/hn-50857341.vtt",
+      "duration": 38.54,
+      "transcript": "Waymo cuts injury claims by ninety-five percent. Swiss Re studied more than two hundred twenty million miles of Waymo driving across five metro regions, including Atlanta, Austin, Los Angeles and Phoenix. Against a benchmark of more than three hundred billion insured miles, the Waymo Driver showed ninety-three point seven percent fewer property damage claims and ninety-five point two percent fewer bodily injury claims than human drivers in the same zip codes. The safety advantage sharpened as operations expanded to more than eight times the scale of the previous study. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:14:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50857365",
+      "feedId": "hn:50857365",
+      "title": "Jank is being renamed to ClojureNative",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dc150f658cad121249c3d9c0201cbd586ef908e1/hn-50857365.mp4",
+      "poster": "media/videos/hn-50857365.jpg",
+      "captions": "media/videos/hn-50857365.vtt",
+      "duration": 33.28,
+      "transcript": "After eleven years, Jank gets the Clojure name. Jank, the Clojure dialect that compiles to native code, is being renamed to ClojureNative. At Clojure Conj 2026, Rich Hickey approached the maintainer and offered the Clojure name to Jank, capping a journey that began when Jank became a Clojure dialect in 2022. The migration will span some weeks and happen before the beta release, though the author admits he must undo eleven years of saying Jank. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:13:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50857431",
+      "feedId": "hn:50857431",
+      "title": "GPT-6.3 Astra",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@524996487c716b40ae9613e165687defee866748/hn-50857431.mp4",
+      "poster": "media/videos/hn-50857431.jpg",
+      "captions": "media/videos/hn-50857431.vtt",
+      "duration": 41.8,
+      "transcript": "OpenAI's new flagship beats rivals at a tenth the cost. GPT-6.3 Astra is OpenAI's newest flagship model. On Terminal-Bench 4.1, it scores higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task. Reviewers preferred the sites it built over GPT-6.2 Astra's in nearly four out of five comparisons across 855 website prompts. In persistent mode, given up to twenty-four hours per problem, it solved seventy-eight point five percent of difficult open maths research problems, up from sixty-seven point three percent. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:13:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-postman-is-a-cloud-account-with-a-send-button-go-back-to-curl-954",
+      "feedId": "reading:medium-postman-is-a-cloud-account-with-a-send-button-go-back-to-curl-954aa62d5435",
+      "title": "Postman Is a Cloud Account With a Send Button. Go Back to curl.",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@neonmaxima/postman-is-a-cloud-account-with-a-send-button-go-back-to-curl-954aa62d5435?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f5d902893c4606396a3c17852509c412fe54edd6/reading-medium-postman-is-a-cloud-account-with-a-send-button-go-back-to-curl-954.mp4",
+      "poster": "media/videos/reading-medium-postman-is-a-cloud-account-with-a-send-button-go-back-to-curl-954.jpg",
+      "captions": "media/videos/reading-medium-postman-is-a-cloud-account-with-a-send-button-go-back-to-curl-954.vtt",
+      "duration": 39.14,
+      "transcript": "Thirty thousand public workspaces leaked API keys. For most developers, Postman has become a liability with a nice font: your requests, tokens and environments all live inside a sync service you do not run. In December 2024, researchers found more than thirty thousand public workspaces exposing access tokens, refresh tokens and third-party API keys. Nobody hacked Postman to get them. People shared collections and synced environment files to public repos, and the offline escape hatch closed when Scratch Pad was removed in 2023. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:13:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-harvest-now-decrypt-later-why-post-quantum-cryptography-is-alread",
+      "feedId": "reading:medium-harvest-now-decrypt-later-why-post-quantum-cryptography-is-already-a-production-problem-and-how-593c622fbf88",
+      "title": "Harvest Now, Decrypt Later: Why Post-Quantum Cryptography Is Already a Production Problem — And How…",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://medium.com/@resti.guay/harvest-now-decrypt-later-why-post-quantum-cryptography-is-already-a-production-problem-and-how-593c622fbf88?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7341766f8fa9df401990cae77dd2db4238cf623d/reading-medium-harvest-now-decrypt-later-why-post-quantum-cryptography-is-alread.mp4",
+      "poster": "media/videos/reading-medium-harvest-now-decrypt-later-why-post-quantum-cryptography-is-alread.jpg",
+      "captions": "media/videos/reading-medium-harvest-now-decrypt-later-why-post-quantum-cryptography-is-alread.vtt",
+      "duration": 39.5,
+      "transcript": "Quantum decryption is a problem for today, not 2030. Most developers treat quantum computing like a Y2K problem scheduled for the 2030s, but attackers do not need a quantum computer today. They only need cheap storage and patience. Adversaries can capture TLS handshakes, database sessions and API payloads now, then decrypt them once a large-scale quantum computer arrives. The piece argues quantum readiness is an immediate engineering concern, and shows how Quillo version 0.8.30 builds post-quantum hybrid key exchange into the runtime. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:12:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-how-i-added-on-device-podcast-transcription-to-my-ios-app-4fa16d3",
+      "feedId": "reading:medium-how-i-added-on-device-podcast-transcription-to-my-ios-app-4fa16d3a2a8b",
+      "title": "How I added on-device podcast transcription to my iOS app",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://timefrancesco.medium.com/how-i-added-on-device-podcast-transcription-to-my-ios-app-4fa16d3a2a8b?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@46cd9069eac293cccf84e336d53707036055eecd/reading-medium-how-i-added-on-device-podcast-transcription-to-my-ios-app-4fa16d3.mp4",
+      "poster": "media/videos/reading-medium-how-i-added-on-device-podcast-transcription-to-my-ios-app-4fa16d3.jpg",
+      "captions": "media/videos/reading-medium-how-i-added-on-device-podcast-transcription-to-my-ios-app-4fa16d3.vtt",
+      "duration": 33.14,
+      "transcript": "Transcribe podcasts on-device, no cloud needed. Most podcasts do not publish transcripts, and for a reader app that is a real gap: a transcript makes an episode skimmable and searchable. The author built transcription into an iOS app that runs entirely on the device, keeping the audio local instead of sending it to a cloud speech model. The pipeline is isolated in a single service, and the speech framework needs iOS 26, with a cheap synchronous check for device support. Full story on the dashboard.",
+      "createdAt": "2026-12-11T23:12:17Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-simplifyingai-meta-releases-universal-brain-model-for-brain-scans",
       "feedId": "reading:simplifyingai-meta-releases-universal-brain-model-for-brain-scans",
       "title": "Meta releases Universal Brain Model for brain scans",
