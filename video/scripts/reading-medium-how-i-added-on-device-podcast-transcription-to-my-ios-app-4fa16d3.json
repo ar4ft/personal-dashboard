@@ -1,0 +1,19 @@
+{
+  "hook": "Transcribe podcasts on-device, no cloud needed.",
+  "hookText": "On-device podcast transcription",
+  "beats": [
+    {
+      "say": "Most podcasts do not publish transcripts, and for a reader app that is a real gap: a transcript makes an episode skimmable and searchable.",
+      "visual": 0
+    },
+    {
+      "say": "The author built transcription into an iOS app that runs entirely on the device, keeping the audio local instead of sending it to a cloud speech model.",
+      "visual": 0
+    },
+    {
+      "say": "The pipeline is isolated in a single service, and the speech framework needs iOS 26, with a cheap synchronous check for device support.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

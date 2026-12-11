@@ -1,0 +1,21 @@
+{
+  "hook": "RISC-V is now an official international standard.",
+  "hookText": "RISC-V ratified as ISO standard",
+  "beats": [
+    {
+      "say": "The RISC-V instruction set manuals have been ratified as ISO/IEC 26791 international standards, published as parts one and two.",
+      "visual": 0
+    },
+    {
+      "say": "Both ballots passed with one hundred percent approval and no comments, through ISO's one country, one vote process.",
+      "visual": 1,
+      "stat": "100%",
+      "statLabel": "ballot approval"
+    },
+    {
+      "say": "The open ISA is already used in billions of products, and the standard gives long-life systems like cars, planes and medical devices stability against vendor lock-in.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

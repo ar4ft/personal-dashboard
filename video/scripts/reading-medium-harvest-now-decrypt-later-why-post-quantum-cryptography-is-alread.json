@@ -1,0 +1,19 @@
+{
+  "hook": "Quantum decryption is a problem for today, not 2030.",
+  "hookText": "Harvest now, decrypt later",
+  "beats": [
+    {
+      "say": "Most developers treat quantum computing like a Y2K problem scheduled for the 2030s, but attackers do not need a quantum computer today. They only need cheap storage and patience.",
+      "visual": 0
+    },
+    {
+      "say": "Adversaries can capture TLS handshakes, database sessions and API payloads now, then decrypt them once a large-scale quantum computer arrives.",
+      "visual": 0
+    },
+    {
+      "say": "The piece argues quantum readiness is an immediate engineering concern, and shows how Quillo version 0.8.30 builds post-quantum hybrid key exchange into the runtime.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

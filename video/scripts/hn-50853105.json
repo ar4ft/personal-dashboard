@@ -1,0 +1,19 @@
+{
+  "hook": "Postgres 19 keeps flip-flopping on its JIT defaults.",
+  "hookText": "Postgres 19 JIT, flip-flopping",
+  "beats": [
+    {
+      "say": "Postgres 19's just-in-time compilation defaults have flipped back and forth across releases, and this post tracks every change in the saga.",
+      "visual": 0
+    },
+    {
+      "say": "Each flip changes the out-of-the-box behaviour for anyone running Postgres, so the post digs into what moved and why it matters for performance.",
+      "visual": 0
+    },
+    {
+      "say": "The result is a clear record of a default that could not sit still, and a useful guide for database operators deciding what to run.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

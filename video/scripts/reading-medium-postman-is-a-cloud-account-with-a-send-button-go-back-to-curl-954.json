@@ -1,0 +1,21 @@
+{
+  "hook": "Thirty thousand public workspaces leaked API keys.",
+  "hookText": "Postman is a cloud account",
+  "beats": [
+    {
+      "say": "For most developers, Postman has become a liability with a nice font: your requests, tokens and environments all live inside a sync service you do not run.",
+      "visual": 0
+    },
+    {
+      "say": "In December 2024, researchers found more than thirty thousand public workspaces exposing access tokens, refresh tokens and third-party API keys.",
+      "visual": 0,
+      "stat": "30,000",
+      "statLabel": "public workspaces leaked keys"
+    },
+    {
+      "say": "Nobody hacked Postman to get them. People shared collections and synced environment files to public repos, and the offline escape hatch closed when Scratch Pad was removed in 2023.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

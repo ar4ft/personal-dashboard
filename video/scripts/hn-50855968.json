@@ -1,0 +1,19 @@
+{
+  "hook": "Fine-tuning giant models without backpropagation.",
+  "hookText": "Evolution strategies scale to LLMs",
+  "beats": [
+    {
+      "say": "Reinforcement learning has become the dominant way to fine-tune large language models, while evolution strategies were written off as unable to scale.",
+      "visual": 0
+    },
+    {
+      "say": "This paper overturns that assumption, showing the first successful use of evolution strategies for full-parameter fine-tuning of billion-parameter models, with no dimensionality reduction.",
+      "visual": 0
+    },
+    {
+      "say": "The authors argue it is not just an alternative to reinforcement learning, but a fundamentally different, backpropagation-free way to train models after pretraining.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
