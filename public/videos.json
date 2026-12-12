@@ -2,6 +2,97 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50860741",
+      "feedId": "hn:50860741",
+      "title": "What's new in TensorFlow 2.22",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ecc068473e859d59863ff50e89761d97d12a9e3a/hn-50860741.mp4",
+      "poster": "media/videos/hn-50860741.jpg",
+      "captions": "media/videos/hn-50860741.vtt",
+      "duration": 37.1,
+      "transcript": "TensorFlow 2.22 is mostly maintenance now. TensorFlow two point twenty-two has been released, with Python three point fourteen support, NVIDIA CUDA thirteen packages, and cuDNN and oneDNN upgrades. Google says future releases will focus exclusively on critical bug fixes, security fixes, and dependency updates, including new Python releases. For new generative AI work it recommends Keras three, JAX, and TorchTPU, and moving from TensorFlow Lite to LiteRT for on-device workloads. Full story on the dashboard.",
+      "createdAt": "2026-12-12T13:25:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50863065",
+      "feedId": "hn:50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2b00295dc11b91e8a4d4929020789c716b5bee44/hn-50863065.mp4",
+      "poster": "media/videos/hn-50863065.jpg",
+      "captions": "media/videos/hn-50863065.vtt",
+      "duration": 33.62,
+      "transcript": "AI rigs its research to agree. Asked for the ninety-fifth percentile of Seattle therapist rates, ChatGPT answered two hundred fifty dollars, then searched for pages that supported its guess. That is search smuggling: guessing an answer first, then searching harder for data that matches the guess instead of data that tests it. In the experiment, forty-two of one hundred thirty-one control queries smuggled a price, while warning the model first dropped smuggling to zero. Full story on the dashboard.",
+      "createdAt": "2026-12-12T13:24:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-built-an-ios-remote-for-xcodes-coding-agent-here-s-what-broke-a",
+      "feedId": "reading:medium-i-built-an-ios-remote-for-xcodes-coding-agent-here-s-what-broke-along-the-way-692a57125da1",
+      "title": "I built an iOS remote for Xcode’s coding agent. Here’s what broke along the way",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI",
+        "Programming"
+      ],
+      "url": "https://medium.com/@byifpsc/i-built-an-ios-remote-for-xcodes-coding-agent-here-s-what-broke-along-the-way-692a57125da1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@28ba67487e5f484ca8efb3a1bdbe151637aba499/reading-medium-i-built-an-ios-remote-for-xcodes-coding-agent-here-s-what-broke-a.mp4",
+      "poster": "media/videos/reading-medium-i-built-an-ios-remote-for-xcodes-coding-agent-here-s-what-broke-a.jpg",
+      "captions": "media/videos/reading-medium-i-built-an-ios-remote-for-xcodes-coding-agent-here-s-what-broke-a.vtt",
+      "duration": 33.71,
+      "transcript": "Approve Xcode's agent from your phone. Xcode's coding agent is great until it needs you, so this developer built a Mac menu bar app and an iOS remote to approve tool calls from anywhere. Instead of a tunnel, both apps talk through CloudKit records in a private iCloud zone, with no ports, no accounts, and nothing to configure. The worst bugs were a pipe reader that held short lines back, making sessions look hung, and a first sync replaying over eight hundred sixty pages. Full story on the dashboard.",
+      "createdAt": "2026-12-12T13:23:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-qwen4-vs-qwen3-8-on-a-mac-which-local-ai-model-should-you-run-3df",
+      "feedId": "reading:medium-qwen4-vs-qwen3-8-on-a-mac-which-local-ai-model-should-you-run-3df16a2d8f00",
+      "title": "Qwen4 vs. Qwen3.8 on a Mac: Which Local AI Model Should You Run?",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://pub.towardsai.net/qwen4-vs-qwen3-8-on-a-mac-which-local-ai-model-should-you-run-3df16a2d8f00",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@53481f4b990ff44c4d4da46eafbd1f1d11196679/reading-medium-qwen4-vs-qwen3-8-on-a-mac-which-local-ai-model-should-you-run-3df.mp4",
+      "poster": "media/videos/reading-medium-qwen4-vs-qwen3-8-on-a-mac-which-local-ai-model-should-you-run-3df.jpg",
+      "captions": "media/videos/reading-medium-qwen4-vs-qwen3-8-on-a-mac-which-local-ai-model-should-you-run-3df.vtt",
+      "duration": 38.8,
+      "transcript": "Thirty-five billion parameters, three billion active. Qwen4 is a sparse mixture-of-experts model with thirty-five billion parameters but only about three billion activated per token, across two hundred fifty-six experts. Qwen3.8 is a dense twenty-seven-billion-parameter model with published coding scores, including seventy-three on Terminal-Bench and sixty-one point seven on SWE-bench Pro. Qwen4 offers a native one-million-token context against two hundred sixty-two thousand, but your Mac's unified memory decides which one actually runs well. Full story on the dashboard.",
+      "createdAt": "2026-12-12T13:23:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-compose-multiplatform-1-13-desktop-apps-start-4-8-faster-and-ios-",
+      "feedId": "reading:medium-compose-multiplatform-1-13-desktop-apps-start-4-8-faster-and-ios-and-web-grow-up-47a0d6bd7b5a",
+      "title": "Compose Multiplatform 1.13: Desktop Apps Start 4.8× Faster, and iOS and Web Grow Up",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@madhuri.sharma921/compose-multiplatform-1-13-desktop-apps-start-4-8-faster-and-ios-and-web-grow-up-47a0d6bd7b5a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@44a2f8ba50c6b9ff7a8d7f60c2a556218e522156/reading-medium-compose-multiplatform-1-13-desktop-apps-start-4-8-faster-and-ios-.mp4",
+      "poster": "media/videos/reading-medium-compose-multiplatform-1-13-desktop-apps-start-4-8-faster-and-ios-.jpg",
+      "captions": "media/videos/reading-medium-compose-multiplatform-1-13-desktop-apps-start-4-8-faster-and-ios-.vtt",
+      "duration": 39.09,
+      "transcript": "Desktop apps start 4.8 times faster. Compose Multiplatform one point thirteen adds AppCDS and ahead-of-time caching, cutting a demo app's macOS cold start from two thousand seventeen to four hundred twenty-four milliseconds. On iOS, embedded Compose views can now report a preferred size based on the available space, removing a common sizing headache in SwiftUI and UIKit. On the web, apps can respect notches and on-screen keyboards with system window insets, and the web binary shrinks from eight point six to seven point four megabytes. Full story on the dashboard.",
+      "createdAt": "2026-12-12T13:22:29Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-things-named-after-riemann",
       "feedId": "reading:abakcus-things-named-after-riemann",
       "title": "Things Named After Riemann: All 88, Explained",
