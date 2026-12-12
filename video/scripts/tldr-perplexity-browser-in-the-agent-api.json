@@ -1,0 +1,21 @@
+{
+  "hook": "Perplexity agents can now browse for real.",
+  "hookText": "Browser in the Perplexity Agent API",
+  "beats": [
+    {
+      "say": "Perplexity added a browser tool to its Agent API, running Chromium inside the agent sandbox so agents can submit forms and reveal information search alone cannot reach.",
+      "visual": 0
+    },
+    {
+      "say": "Instead of screenshots, the model gets a structured text view of the page, clicks submit, and reads only what changed, requesting a screenshot only when needed.",
+      "visual": 1
+    },
+    {
+      "say": "In one test, the agent reopened twenty pages with forty browser actions in thirty-five seconds, with no model call between pages.",
+      "visual": 0,
+      "stat": "35 s",
+      "statLabel": "for 40 actions"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

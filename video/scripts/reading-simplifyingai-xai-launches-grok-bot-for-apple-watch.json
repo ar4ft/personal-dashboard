@@ -1,0 +1,21 @@
+{
+  "hook": "Grok Bot now answers from your wrist.",
+  "hookText": "Grok Bot launches for Apple Watch",
+  "beats": [
+    {
+      "say": "xAI brought Grok Bot to Apple Watch, letting users make voice calls to the assistant directly from their wrist without opening the phone app.",
+      "visual": 0
+    },
+    {
+      "say": "Replies also appear as text on the watch screen, and mute and end-call controls are available right on the device.",
+      "visual": 0
+    },
+    {
+      "say": "The app requires Grok Bot version 1.31.0, watchOS 26 or later, and a paid plan, according to the newsletter's summary of press reports.",
+      "visual": 0,
+      "stat": "watchOS 26",
+      "statLabel": "minimum required"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
