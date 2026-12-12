@@ -1,20 +1,19 @@
 {
-  "hook": "Cosmopolitan v5.0",
+  "hook": "One C binary, every operating system.",
   "hookText": "Cosmopolitan v5.0",
   "beats": [
     {
-      "say": "Cosmopolitan, the build-once run-anywhere C library, reaches version 5.0. APIs like openmemstream are now available. On Windows we have much better path handling and a true vfork implementation.",
-      "visual": 1
+      "say": "Cosmopolitan makes C and C plus plus a build-once, run-anywhere language, like Java, except it needs no interpreter and no virtual machine.",
+      "visual": 0
     },
     {
-      "say": "For starters, it fixes one of our most embarrassing historical quirks, of using errno values that are symbolic rather than constants.",
-      "visual": 2
+      "say": "It reconfigures stock GCC and Clang to output a polyglot format that runs natively on Linux, Mac, Windows, the BSDs and even BIOS.",
+      "visual": 0
     },
     {
-      "say": "Therefore our changes to the C/C++ language for switching on case symbol: will no longer be necessary and will be removed in the next release.",
+      "say": "Version five fixes the old symbolic errno quirk, adds thread-scalable malloc, the C eleven threads API, and much better Windows path handling.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

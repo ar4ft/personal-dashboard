@@ -1,20 +1,23 @@
 {
-  "hook": "Things Named After Riemann: All 88, Explained",
-  "hookText": "Things Named After Riemann: All 88, Explained",
+  "hook": "Eighty-eight things carry Riemann's name.",
+  "hookText": "88 things named after Riemann",
   "beats": [
     {
-      "say": "Eighty-eight things carry Bernhard Riemann's name, from the Riemann sum and zeta function to the hypothesis, the sphere and a crater on the Moon, each explained in plain words.",
+      "say": "Eighty-eight things are named after Bernhard Riemann: sixteen in calculus and analysis, twenty-two among surfaces, thirteen in prime numbers, and twenty-six in curved geometry.",
+      "visual": 0,
+      "stat": "88",
+      "statLabel": "things named Riemann"
+    },
+    {
+      "say": "They include the Riemann sum, the zeta function, the Riemann hypothesis, the Riemann sphere, and the curvature tensor of general relativity.",
       "visual": 1
     },
     {
-      "say": "Georg Friedrich Bernhard Riemann was born on 17 September 1826 in Breselenz, a village in the Kingdom of Hanover, the second of six children of a Lutheran pastor.",
-      "visual": 2
-    },
-    {
-      "say": "The square root of 4 is 2, and it is also −2.",
-      "visual": 3
+      "say": "Euler and Gauss have longer lists, but each worked for half a century or more. Riemann had about fifteen years.",
+      "visual": 2,
+      "stat": "~15",
+      "statLabel": "years of work"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

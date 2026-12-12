@@ -1,0 +1,19 @@
+{
+  "hook": "TensorFlow 2.22 is mostly maintenance now.",
+  "hookText": "TensorFlow 2.22",
+  "beats": [
+    {
+      "say": "TensorFlow two point twenty-two has been released, with Python three point fourteen support, NVIDIA CUDA thirteen packages, and cuDNN and oneDNN upgrades.",
+      "visual": 0
+    },
+    {
+      "say": "Google says future releases will focus exclusively on critical bug fixes, security fixes, and dependency updates, including new Python releases.",
+      "visual": 0
+    },
+    {
+      "say": "For new generative AI work it recommends Keras three, JAX, and TorchTPU, and moving from TensorFlow Lite to LiteRT for on-device workloads.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

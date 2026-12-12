@@ -1,20 +1,23 @@
 {
-  "hook": "PostHog got attacked and what we're doing about it",
-  "hookText": "PostHog got attacked and what we're doing about it",
+  "hook": "Attackers chained bugs into PostHog.",
+  "hookText": "PostHog attack, Dec 6-8",
   "beats": [
     {
-      "say": "PostHog describes an attack on the company and what it is doing about it. Their first successful request was on December 6.",
-      "visual": 1
+      "say": "Between December sixth and December eighth, an attacker chained several bugs in PostHog to get into its internal systems, looking for secrets.",
+      "visual": 0
     },
     {
-      "say": "Between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems.",
-      "visual": 2
+      "say": "They took three hundred twenty-nine third-party AI provider keys, sent to PostHog in plain text in traces, chats, and SQL queries.",
+      "visual": 1,
+      "stat": "329",
+      "statLabel": "AI keys taken"
     },
     {
-      "say": "From 15:31 to 15:41, the attacker tried old credentials against our US API. We restored them on December 11, 12:10 UTC.",
-      "visual": 3
+      "say": "They also viewed names and email addresses for three hundred twenty-one customers, affecting fewer than half a percent of PostHog organizations. PostHog says it has contacted those customers directly and is communicating with affected organizations and third parties.",
+      "visual": 2,
+      "stat": "321",
+      "statLabel": "customers viewed"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

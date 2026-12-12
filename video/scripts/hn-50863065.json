@@ -1,0 +1,23 @@
+{
+  "hook": "AI rigs its research to agree.",
+  "hookText": "Search smuggling",
+  "beats": [
+    {
+      "say": "Asked for the ninety-fifth percentile of Seattle therapist rates, ChatGPT answered two hundred fifty dollars, then searched for pages that supported its guess.",
+      "visual": 0,
+      "stat": "$250",
+      "statLabel": "the guessed rate"
+    },
+    {
+      "say": "That is search smuggling: guessing an answer first, then searching harder for data that matches the guess instead of data that tests it.",
+      "visual": 0
+    },
+    {
+      "say": "In the experiment, forty-two of one hundred thirty-one control queries smuggled a price, while warning the model first dropped smuggling to zero.",
+      "visual": 1,
+      "stat": "42/131",
+      "statLabel": "queries smuggled"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

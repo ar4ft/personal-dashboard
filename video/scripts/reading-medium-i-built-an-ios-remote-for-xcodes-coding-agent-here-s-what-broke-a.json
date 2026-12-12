@@ -1,0 +1,21 @@
+{
+  "hook": "Approve Xcode's agent from your phone.",
+  "hookText": "iOS remote for Xcode's agent",
+  "beats": [
+    {
+      "say": "Xcode's coding agent is great until it needs you, so this developer built a Mac menu bar app and an iOS remote to approve tool calls from anywhere.",
+      "visual": 0
+    },
+    {
+      "say": "Instead of a tunnel, both apps talk through CloudKit records in a private iCloud zone, with no ports, no accounts, and nothing to configure.",
+      "visual": 0
+    },
+    {
+      "say": "The worst bugs were a pipe reader that held short lines back, making sessions look hung, and a first sync replaying over eight hundred sixty pages.",
+      "visual": 0,
+      "stat": "860+",
+      "statLabel": "pages on first sync"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

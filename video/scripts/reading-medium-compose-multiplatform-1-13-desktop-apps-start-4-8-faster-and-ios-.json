@@ -1,0 +1,23 @@
+{
+  "hook": "Desktop apps start 4.8 times faster.",
+  "hookText": "Compose Multiplatform 1.13",
+  "beats": [
+    {
+      "say": "Compose Multiplatform one point thirteen adds AppCDS and ahead-of-time caching, cutting a demo app's macOS cold start from two thousand seventeen to four hundred twenty-four milliseconds.",
+      "visual": 0,
+      "stat": "4.8x",
+      "statLabel": "faster cold start"
+    },
+    {
+      "say": "On iOS, embedded Compose views can now report a preferred size based on the available space, removing a common sizing headache in SwiftUI and UIKit.",
+      "visual": 0
+    },
+    {
+      "say": "On the web, apps can respect notches and on-screen keyboards with system window insets, and the web binary shrinks from eight point six to seven point four megabytes.",
+      "visual": 0,
+      "stat": "7.4 MB",
+      "statLabel": "web binary size"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

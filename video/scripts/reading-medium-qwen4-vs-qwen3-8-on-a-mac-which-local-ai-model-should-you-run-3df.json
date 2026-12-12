@@ -1,0 +1,25 @@
+{
+  "hook": "Thirty-five billion parameters, three billion active.",
+  "hookText": "Qwen4 vs Qwen3.8 on a Mac",
+  "beats": [
+    {
+      "say": "Qwen4 is a sparse mixture-of-experts model with thirty-five billion parameters but only about three billion activated per token, across two hundred fifty-six experts.",
+      "visual": 0,
+      "stat": "3B",
+      "statLabel": "active parameters"
+    },
+    {
+      "say": "Qwen3.8 is a dense twenty-seven-billion-parameter model with published coding scores, including seventy-three on Terminal-Bench and sixty-one point seven on SWE-bench Pro.",
+      "visual": 0,
+      "stat": "27B",
+      "statLabel": "dense parameters"
+    },
+    {
+      "say": "Qwen4 offers a native one-million-token context against two hundred sixty-two thousand, but your Mac's unified memory decides which one actually runs well.",
+      "visual": 0,
+      "stat": "1M",
+      "statLabel": "token context"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

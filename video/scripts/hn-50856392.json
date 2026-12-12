@@ -1,20 +1,23 @@
 {
-  "hook": "Lean is cool, but have you heard of Dafny?",
-  "hookText": "Lean is cool, but have you heard of Dafny?",
+  "hook": "Lean does math. Dafny proves code.",
+  "hookText": "Dafny, not just Lean",
   "beats": [
     {
-      "say": "A comparison-minded introduction to Dafny for readers who know Lean.",
-      "visual": 1
-    },
-    {
-      "say": "No test you'd plausibly write catches it (you need an array with more than 2^30 elements in the int case). case2, case3, plus a generalized helper lemma The whole thing is 52 lines.",
-      "visual": 2
-    },
-    {
-      "say": "Lean 4 has a much smaller corpus, a big Lean 3 -> 4 migration in its history, and a Mathlib that renames lemmas regularly.",
+      "say": "Lean gets the headlines for AI math, but Dafny has been verifying real code for over a decade, and language models are much better at it.",
       "visual": 0
+    },
+    {
+      "say": "The authorization engine behind AWS IAM, handling about a billion requests per second, was rewritten in Dafny, proved equivalent, and shipped in twenty twenty-four.",
+      "visual": 0,
+      "stat": "~1B",
+      "statLabel": "requests per second"
+    },
+    {
+      "say": "In the vericoding benchmark, frontier models succeeded about eighty-two percent of the time in Dafny, against twenty-seven percent in Lean.",
+      "visual": 0,
+      "stat": "82%",
+      "statLabel": "Dafny success"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

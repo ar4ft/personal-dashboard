@@ -1,20 +1,23 @@
 {
-  "hook": "Detecting unreported random number generation in scientific papers",
-  "hookText": "Detecting unreported random number generation in scientific papers",
+  "hook": "Hundreds of papers hid random numbers.",
+  "hookText": "Unreported RNG in scientific papers",
   "beats": [
     {
-      "say": "A look at detecting unreported random number generation in scientific papers. Now I am following by releasing about 400 papers with my own observations of unreported RNG usage.",
-      "visual": 1
+      "say": "An anonymous PubPeer comment in October opened the door to detecting large amounts of unreported random number generator usage in scientific datasets and figures.",
+      "visual": 0
     },
     {
-      "say": "The day 7 and day 14 edema volumes are reproduced by R’s random number generator with seed 1, across Figures 5, 6, and 7.",
-      "visual": 2
+      "say": "Blacklight announced an initial tranche of five hundred papers from Europe PMC believed to have unreported random number usage, found by a large-scale screen.",
+      "visual": 0,
+      "stat": "500",
+      "statLabel": "papers flagged"
     },
     {
-      "say": "Mercier, has an h-index of 60, and the corresponding author, Joseph Wang, has an h-index of 228, with works cited 203,318 times according to Google Scholar.",
-      "visual": 3
+      "say": "The author is releasing about four hundred more papers with their own observations, and open sourcing the detection code.",
+      "visual": 1,
+      "stat": "~400",
+      "statLabel": "more papers"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

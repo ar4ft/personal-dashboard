@@ -1,22 +1,25 @@
 {
-  "hook": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
-  "hookText": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
+  "hook": "Second place, at a quarter the cost.",
+  "hookText": "GPT-6.3 Astra: number two, ~4x cheaper",
   "beats": [
     {
-      "say": "Artificial Analysis reports GPT-6.3 Astra scoring one point behind Claude Fable 5.2 at roughly four times lower cost per task.",
-      "visual": 1
+      "say": "GPT six point three Astra is now the number two model in the Artificial Analysis Intelligence Index, scoring sixty-four, one point behind Claude Fable five point two.",
+      "visual": 0,
+      "stat": "64",
+      "statLabel": "Intelligence Index"
     },
     {
-      "say": "GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only 4k extra output tokens per task.",
-      "visual": 2,
-      "stat": "3x",
-      "statLabel": "the cost"
+      "say": "At maximum effort it costs six dollars thirteen per task, against twenty-six dollars fifty-four for Claude, and uses about six times fewer output tokens.",
+      "visual": 0,
+      "stat": "$6.13",
+      "statLabel": "cost per task"
     },
     {
-      "say": "Antigravity CLI with Gemini 4 Neon and Claude Code with Claude Fable 5.2 still lead the Artificial Analysis Coding Agent Index AA-Omniscience rewards a model for abstaining.",
-      "visual": 3
+      "say": "It leads Terminal-Bench-Science at eighty-three percent, though its hallucination rate rose five points to sixty-four percent.",
+      "visual": 0,
+      "stat": "83%",
+      "statLabel": "Terminal-Bench-Science"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
