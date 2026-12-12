@@ -1,0 +1,20 @@
+{
+  "hook": "Apache patches critical HTTP/2 flaw that could allow RCE",
+  "hookText": "Apache patches critical HTTP/2 flaw that could allow RCE",
+  "beats": [
+    {
+      "say": "Apache HTTP Server 2.4.17 through 2.4.71 has a critical modhttp2 heap corruption flaw, CVE-2026-137827; version 2.4.72 fixes it and there is no workaround.",
+      "visual": 1
+    },
+    {
+      "say": "CVE-2026-119618, the critical flaw fixed on November 11, was also present in modhttp2 and could allow an attacker to run code without logging in on servers with HTTP/2 enabled.",
+      "visual": 2
+    },
+    {
+      "say": "Apache HTTP Server 2.4.72 fixes 14 flaws, including a critical HTTP/2 bug that could allow remote code execution on servers using reverse DNS lookups.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

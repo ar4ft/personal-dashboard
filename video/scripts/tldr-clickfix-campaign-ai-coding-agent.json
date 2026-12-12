@@ -1,0 +1,20 @@
+{
+  "hook": "ClickFix campaign targets crypto users with AI coding agent",
+  "hookText": "ClickFix campaign targets crypto users with AI coding agent",
+  "beats": [
+    {
+      "say": "The campaign uses a fake CAPTCHA to lure users looking for cryptocurrency prices and directs them to paste a PowerShell command into the Windows Run dialog box.",
+      "visual": 1
+    },
+    {
+      "say": "The command downloads an installer that places a malicious PDF Viewer extension in browser profiles and launches a script to supply the agent with attacker-controlled instructions.",
+      "visual": 2
+    },
+    {
+      "say": "OpenCode was observed to be configured to use the free tier models to operate the attack (opencode/big-pickle, nemotron-3.5-lightning-free and ling-3.0-flash-fin-free).",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

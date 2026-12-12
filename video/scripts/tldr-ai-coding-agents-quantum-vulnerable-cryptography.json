@@ -1,0 +1,24 @@
+{
+  "hook": "AI coding agents choose quantum-vulnerable cryptography in 67%",
+  "hookText": "AI coding agents choose quantum-vulnerable cryptography in 67%",
+  "beats": [
+    {
+      "say": "OX Security found AI coding agents exclusively selected quantum-vulnerable cryptography in 67% of encryption tests and removed post-quantum protections in 30% of hardening tests.",
+      "visual": 1
+    },
+    {
+      "say": "In an analysis of 1,300 highly popular open-source projects on GitHub, OX Security researchers identified 398 projects that reference public-key encryption in their own code.",
+      "visual": 2,
+      "stat": "1,300",
+      "statLabel": "highly popular open-source"
+    },
+    {
+      "say": "New OX research: AI coding agents picked quantum-vulnerable crypto in 67% of tests, and 95% of AWS TLS policies examined allow only classical key exchange.",
+      "visual": 3,
+      "stat": "67%",
+      "statLabel": "tests"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

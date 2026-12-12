@@ -2,6 +2,188 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-clickfix-campaign-ai-coding-agent",
+      "feedId": "tldr:clickfix-campaign-ai-coding-agent",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cc3c5df093be84c892dd36bb1a2bed3650a40845/tldr-clickfix-campaign-ai-coding-agent.mp4",
+      "poster": "media/videos/tldr-clickfix-campaign-ai-coding-agent.jpg",
+      "captions": "media/videos/tldr-clickfix-campaign-ai-coding-agent.vtt",
+      "duration": 41.11,
+      "transcript": "ClickFix campaign targets crypto users with AI coding agent The campaign uses a fake CAPTCHA to lure users looking for cryptocurrency prices and directs them to paste a PowerShell command into the Windows Run dialog box. The command downloads an installer that places a malicious PDF Viewer extension in browser profiles and launches a script to supply the agent with attacker-controlled instructions. OpenCode was observed to be configured to use the free tier models to operate the attack (opencode/big-pickle, nemotron-3.5-lightning-free and ling-3.0-flash-fin-free). Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:48:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ai-coding-agents-quantum-vulnerable-cryptography",
+      "feedId": "tldr:ai-coding-agents-quantum-vulnerable-cryptography",
+      "title": "AI coding agents choose quantum-vulnerable cryptography in 67% of encryption tests",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b270cc6e2c57199bd202fbae4aa40e878d963b93/tldr-ai-coding-agents-quantum-vulnerable-cryptography.mp4",
+      "poster": "media/videos/tldr-ai-coding-agents-quantum-vulnerable-cryptography.jpg",
+      "captions": "media/videos/tldr-ai-coding-agents-quantum-vulnerable-cryptography.vtt",
+      "duration": 47.01,
+      "transcript": "AI coding agents choose quantum-vulnerable cryptography in 67% OX Security found AI coding agents exclusively selected quantum-vulnerable cryptography in 67% of encryption tests and removed post-quantum protections in 30% of hardening tests. In an analysis of 1,300 highly popular open-source projects on GitHub, OX Security researchers identified 398 projects that reference public-key encryption in their own code. New OX research: AI coding agents picked quantum-vulnerable crypto in 67% of tests, and 95% of AWS TLS policies examined allow only classical key exchange. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:47:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-apache-patches-critical-http2-flaw",
+      "feedId": "tldr:apache-patches-critical-http2-flaw",
+      "title": "Apache patches critical HTTP/2 flaw that could allow RCE on servers using reverse DNS lookups",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@733456ecd8b632337c493b674e8ca6cab950a902/tldr-apache-patches-critical-http2-flaw.mp4",
+      "poster": "media/videos/tldr-apache-patches-critical-http2-flaw.jpg",
+      "captions": "media/videos/tldr-apache-patches-critical-http2-flaw.vtt",
+      "duration": 53.25,
+      "transcript": "Apache patches critical HTTP/2 flaw that could allow RCE Apache HTTP Server 2.4.17 through 2.4.71 has a critical modhttp2 heap corruption flaw, CVE-2026-137827; version 2.4.72 fixes it and there is no workaround. CVE-2026-119618, the critical flaw fixed on November 11, was also present in modhttp2 and could allow an attacker to run code without logging in on servers with HTTP/2 enabled. Apache HTTP Server 2.4.72 fixes 14 flaws, including a critical HTTP/2 bug that could allow remote code execution on servers using reverse DNS lookups. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:47:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-black-forest-labs-buys-mimic",
+      "feedId": "tldr:black-forest-labs-buys-mimic",
+      "title": "Image model maker Black Forest Labs buys robot hand startup Mimic",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dbc13c9a52068667c13cfe4df931b743bd229f3f/tldr-black-forest-labs-buys-mimic.mp4",
+      "poster": "media/videos/tldr-black-forest-labs-buys-mimic.jpg",
+      "captions": "media/videos/tldr-black-forest-labs-buys-mimic.vtt",
+      "duration": 41.15,
+      "transcript": "Image model maker Black Forest Labs buys robot hand startup Mimic, a Zurich ETH spinout building dexterous robot hands and video-action models, is being acquired by Black Forest Labs; their FLUX-mimic model is reportedly already running on robots at Audi. Moving forward, mimic robotics will operate as Black Forest Labs Robotics, a dedicated robotics division alongside Black Forest Labs’ existing creative and digital content business. Earlier this year, Black Forest Labs brought these capabilities together in FLUX 3 and FLUX 3 Action, built on one foundation. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:46:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ai-agents-design-neuromorphic-chip",
+      "feedId": "tldr:ai-agents-design-neuromorphic-chip",
+      "title": "AI agents help design a complete neuromorphic chip, cutting full rechecks to under 3 hours",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://nglobenews.com/en/article/netherlands-tue-ai-agents-neuromorphic-chip-design-2026-12-10",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@83dd19599181ba9b68b6a8d0c14b7a18880a1604/tldr-ai-agents-design-neuromorphic-chip.mp4",
+      "poster": "media/videos/tldr-ai-agents-design-neuromorphic-chip.jpg",
+      "captions": "media/videos/tldr-ai-agents-design-neuromorphic-chip.vtt",
+      "duration": 43.99,
+      "transcript": "AI agents help design a complete neuromorphic chip, cutting full TU/e researchers used AI agents on a 32-GPU Blackwell cluster to help design a RISC-V SoC with a spiking accelerator, cutting a full recheck from months to under three hours. The agents run on open-weight AI models hosted on TU/e's own supercomputer Spike-1, allowing researchers to keep sensitive chip-design data within the university's environment while providing the computing power chip design needs. Spike-1 consists of four NVIDIA DGX B200 systems in a data centre in Finland, in use since 2025. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:45:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-rivian-lidar-rap1-r2-point-to-point",
+      "feedId": "tldr:rivian-lidar-rap1-r2-point-to-point",
+      "title": "Rivian puts LiDAR and its RAP1 chip into R2 production, adds Point to Point driving",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ab3c5a9df735bf255ee4c2ed5c28490fa6288e94/tldr-rivian-lidar-rap1-r2-point-to-point.mp4",
+      "poster": "media/videos/tldr-rivian-lidar-rap1-r2-point-to-point.jpg",
+      "captions": "media/videos/tldr-rivian-lidar-rap1-r2-point-to-point.vtt",
+      "duration": 34.19,
+      "transcript": "Rivian puts LiDAR and its RAP1 chip Rivian's in-house RAP1 computer delivers at least 4x the previous generation's compute, and its hands-free Point to Point driving reaches early-access users next week. The new point-to-point driving will be part of the electric vehicle maker's Autonomy+ package for a one-time payment of $2,500 or $49.99 a month. The system is included on the launch edition of the roughly $58,000 Rivian R2 Performance SUV. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:44:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "feedId": "tldr:jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "title": "Jensen Huang's plan to stop Nvidia chip diversion",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3cd4f8a09e252e94ad6fc1bb667ec25a35581ef8/tldr-jensen-huangs-plan-to-stop-nvidia-chip-diversion.mp4",
+      "poster": "media/videos/tldr-jensen-huangs-plan-to-stop-nvidia-chip-diversion.jpg",
+      "captions": "media/videos/tldr-jensen-huangs-plan-to-stop-nvidia-chip-diversion.vtt",
+      "duration": 37.17,
+      "transcript": "Jensen Huang's plan to stop Nvidia chip diversion Under Huang's plan, Nvidia would sell neoclouds complete systems it still owns so they cannot be resold, with end-user disclosure, licensing, inspections, and Fleet Intelligence monitoring. In his third appearance before Congress this month, Jensen Huang shared a change Nvidia is making to its business that he thinks will better protect U.S. national security. According to a report from Bloomberg, Nvidia’s Blackwell semiconductors, which were not allowed to be exported to China. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:44:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-build-your-own-figma-level-sites-with-claude",
+      "feedId": "reading:simplifyingai-build-your-own-figma-level-sites-with-claude",
+      "title": "Build Your Own Figma-Level Sites With Claude",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.simplifyingai.co/p/build-your-own-figma-level-sites-with-claude",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@96d10750586a7c3ca06e3664d80c2cf638f0a7d8/reading-simplifyingai-build-your-own-figma-level-sites-with-claude.mp4",
+      "poster": "media/videos/reading-simplifyingai-build-your-own-figma-level-sites-with-claude.jpg",
+      "captions": "media/videos/reading-simplifyingai-build-your-own-figma-level-sites-with-claude.vtt",
+      "duration": 36.45,
+      "transcript": "Build Your Own Figma-Level Sites With Claude Three free skills help Claude Code move past generic gradients and repetitive cards, using a reference site, design bans, and a finish-gate review. You'll need Claude Code, Node 22 or newer, Chrome and about an hour for the first build. Claude can build a working page quickly, but it often falls back on purple gradients, rows of cards and emojis. Each build or redesign took 20 to 50 minutes in our tests, and three in one day exhausted a weekly limit. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:43:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-second-order-bitter-lesson-gemini-4-neon-rsi",
+      "feedId": "tldr:second-order-bitter-lesson-gemini-4-neon-rsi",
+      "title": "On a second-order bitter lesson, Gemini 4 Neon, and the inklings of RSI",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2e1a78408f28fb1282f782acd82c853bdb380185/tldr-second-order-bitter-lesson-gemini-4-neon-rsi.mp4",
+      "poster": "media/videos/tldr-second-order-bitter-lesson-gemini-4-neon-rsi.jpg",
+      "captions": "media/videos/tldr-second-order-bitter-lesson-gemini-4-neon-rsi.vtt",
+      "duration": 42.33,
+      "transcript": "On a second-order bitter lesson, Gemini 4 Neon Gemini 4 Neon is showing traits of recursive self-improvement: allocating effort intelligently, identifying capability gaps, and learning to get better with practice. 2) 2024-25: We started applying this lesson to reasoning itself. In 2019, Richard Sutton argued in The Bitter Lesson that general methods that leverage computation will eventually outperform hand-crafted, complex solutions as compute gets cheaper and faster. 3) 2025-26: RL really took off as the main scaling axis. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:43:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-spacex-colossus-3-arizona",
+      "feedId": "tldr:spacex-colossus-3-arizona",
+      "title": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cc6cad27e2c7a49010586d87885af5bec0bddd49/tldr-spacex-colossus-3-arizona.mp4",
+      "poster": "media/videos/tldr-spacex-colossus-3-arizona.jpg",
+      "captions": "media/videos/tldr-spacex-colossus-3-arizona.vtt",
+      "duration": 40.22,
+      "transcript": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 SpaceX secured zoning approval for a $50 billion data center in Arizona in a 7-2 Cochise County vote after a heated, almost 10-hour public meeting. Despite public hostility to the plans, Musk’s plans for the new campus have been approved by a 7-2 vote by the county’s Planning and Zoning Commission. (District 2 Commissioner Frank Ambriz joined them in an earlier, unsuccessful 3-6 vote to delay the decision, but ultimately voted in favor of final approval.) Votes For. Full story on the dashboard.",
+      "createdAt": "2026-12-12T14:42:29Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50860741",
       "feedId": "hn:50860741",
       "title": "What's new in TensorFlow 2.22",
