@@ -1,0 +1,20 @@
+{
+  "hook": "PostHog got attacked and what we're doing about it",
+  "hookText": "PostHog got attacked and what we're doing about it",
+  "beats": [
+    {
+      "say": "PostHog describes an attack on the company and what it is doing about it. Their first successful request was on December 6.",
+      "visual": 1
+    },
+    {
+      "say": "Between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems.",
+      "visual": 2
+    },
+    {
+      "say": "From 15:31 to 15:41, the attacker tried old credentials against our US API. We restored them on December 11, 12:10 UTC.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

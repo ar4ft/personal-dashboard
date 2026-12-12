@@ -1,0 +1,20 @@
+{
+  "hook": "Portable Markdown - A PDF Alternative",
+  "hookText": "Portable Markdown - A PDF Alternative",
+  "beats": [
+    {
+      "say": "Portable Markdown is presented as an alternative to PDF for portable documents. One text file that reads as text and prints as pages.",
+      "visual": 1
+    },
+    {
+      "say": "A.pmd file is Markdown with its style, fonts and pictures in the same file. The rules that turn it into pages are part of the format, so it breaks into the same lines and pages on every machine.",
+      "visual": 0
+    },
+    {
+      "say": "The style decides how a number is shown, such as 1.238,00, while the file keeps 1238.00.",
+      "visual": 1
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

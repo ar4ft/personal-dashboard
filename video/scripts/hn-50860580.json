@@ -1,0 +1,20 @@
+{
+  "hook": "Cosmopolitan v5.0",
+  "hookText": "Cosmopolitan v5.0",
+  "beats": [
+    {
+      "say": "Cosmopolitan, the build-once run-anywhere C library, reaches version 5.0. APIs like openmemstream are now available. On Windows we have much better path handling and a true vfork implementation.",
+      "visual": 1
+    },
+    {
+      "say": "For starters, it fixes one of our most embarrassing historical quirks, of using errno values that are symbolic rather than constants.",
+      "visual": 2
+    },
+    {
+      "say": "Therefore our changes to the C/C++ language for switching on case symbol: will no longer be necessary and will be removed in the next release.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

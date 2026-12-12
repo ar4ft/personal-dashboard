@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.791
+Cosmopolitan v5.0
+
+00:00:03.318 --> 00:00:04.438
+Cosmopolitan
+
+00:00:04.509 --> 00:00:06.053
+the build-once run-anywhere
+
+00:00:05.865 --> 00:00:06.867
+C library
+
+00:00:07.103 --> 00:00:09.343
+reaches version 5.0
+
+00:00:09.483 --> 00:00:11.216
+APIs like openmemstream
+
+00:00:11.075 --> 00:00:12.135
+are now available
+
+00:00:12.277 --> 00:00:13.350
+On Windows we
+
+00:00:13.162 --> 00:00:14.081
+have much better
+
+00:00:13.893 --> 00:00:15.072
+path handling and
+
+00:00:14.884 --> 00:00:15.826
+a true vfork
+
+00:00:15.638 --> 00:00:16.711
+implementation
+
+00:00:17.230 --> 00:00:18.527
+For starters it
+
+00:00:18.338 --> 00:00:19.140
+fixes one of
+
+00:00:18.952 --> 00:00:20.272
+our most embarrassing
+
+00:00:20.084 --> 00:00:21.640
+historical quirks of
+
+00:00:21.452 --> 00:00:22.819
+using errno values
+
+00:00:22.631 --> 00:00:23.739
+that are symbolic
+
+00:00:23.610 --> 00:00:24.977
+rather than constants
+
+00:00:25.502 --> 00:00:26.846
+Therefore our changes
+
+00:00:26.658 --> 00:00:27.365
+to the C
+
+00:00:27.177 --> 00:00:28.933
+/ C++ language
+
+00:00:28.745 --> 00:00:29.652
+for switching on
+
+00:00:29.464 --> 00:00:30.254
+case symbol
+
+00:00:30.455 --> 00:00:31.362
+will no longer
+
+00:00:31.174 --> 00:00:32.412
+be necessary and
+
+00:00:32.224 --> 00:00:33.285
+will be removed
+
+00:00:33.096 --> 00:00:33.721
+in the next
+
+00:00:33.533 --> 00:00:34.263
+release
+
+00:00:34.782 --> 00:00:35.796
+Full story on
+
+00:00:35.607 --> 00:00:36.503
+the dashboard

@@ -1,0 +1,22 @@
+{
+  "hook": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
+  "hookText": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
+  "beats": [
+    {
+      "say": "Artificial Analysis reports GPT-6.3 Astra scoring one point behind Claude Fable 5.2 at roughly four times lower cost per task.",
+      "visual": 1
+    },
+    {
+      "say": "GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only 4k extra output tokens per task.",
+      "visual": 2,
+      "stat": "3x",
+      "statLabel": "the cost"
+    },
+    {
+      "say": "Antigravity CLI with Gemini 4 Neon and Claude Code with Claude Fable 5.2 still lead the Artificial Analysis Coding Agent Index AA-Omniscience rewards a model for abstaining.",
+      "visual": 3
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
