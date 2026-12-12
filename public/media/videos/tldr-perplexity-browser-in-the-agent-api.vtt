@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.776
+Perplexity agents can
+
+00:00:01.588 --> 00:00:02.519
+now browse for
+
+00:00:02.331 --> 00:00:02.897
+real
+
+00:00:03.414 --> 00:00:04.605
+Perplexity added a
+
+00:00:04.416 --> 00:00:05.501
+browser tool to
+
+00:00:05.313 --> 00:00:06.562
+its Agent API
+
+00:00:06.846 --> 00:00:08.331
+running Chromium inside
+
+00:00:08.143 --> 00:00:09.369
+the agent sandbox
+
+00:00:09.181 --> 00:00:10.265
+so agents can
+
+00:00:10.077 --> 00:00:11.385
+submit forms and
+
+00:00:11.197 --> 00:00:12.447
+reveal information
+
+00:00:12.258 --> 00:00:13.520
+search alone cannot
+
+00:00:13.331 --> 00:00:13.991
+reach
+
+00:00:14.518 --> 00:00:15.921
+Instead of screenshots
+
+00:00:15.992 --> 00:00:16.900
+the model gets
+
+00:00:16.711 --> 00:00:17.831
+a structured text
+
+00:00:17.643 --> 00:00:18.209
+view of the
+
+00:00:18.020 --> 00:00:18.633
+page
+
+00:00:18.763 --> 00:00:19.683
+clicks submit
+
+00:00:19.789 --> 00:00:20.862
+and reads only
+
+00:00:20.674 --> 00:00:21.534
+what changed
+
+00:00:21.759 --> 00:00:23.279
+requesting a screenshot
+
+00:00:23.221 --> 00:00:24.317
+only when needed
+
+00:00:24.854 --> 00:00:25.891
+In one test
+
+00:00:25.962 --> 00:00:27.153
+the agent reopened
+
+00:00:26.965 --> 00:00:28.179
+twenty pages with
+
+00:00:27.991 --> 00:00:29.417
+forty browser actions
+
+00:00:29.229 --> 00:00:30.750
+in thirty-five seconds
+
+00:00:30.856 --> 00:00:31.858
+with no model
+
+00:00:31.670 --> 00:00:33.073
+call between pages
+
+00:00:33.606 --> 00:00:34.620
+Full story on
+
+00:00:34.431 --> 00:00:35.327
+the dashboard

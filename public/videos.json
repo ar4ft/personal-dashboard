@@ -2,6 +2,79 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-simplifyingai-xai-launches-grok-bot-for-apple-watch",
+      "feedId": "reading:simplifyingai-xai-launches-grok-bot-for-apple-watch",
+      "title": "xAI Launches Grok Bot For Apple Watch",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Wearables",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://x.com/bot/status/2131129663707898296",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@086153273cf519bbe2378f58b6e96694b4c09d26/reading-simplifyingai-xai-launches-grok-bot-for-apple-watch.mp4",
+      "poster": "media/videos/reading-simplifyingai-xai-launches-grok-bot-for-apple-watch.jpg",
+      "captions": "media/videos/reading-simplifyingai-xai-launches-grok-bot-for-apple-watch.vtt",
+      "duration": 31.29,
+      "transcript": "Grok Bot now answers from your wrist. xAI brought Grok Bot to Apple Watch, letting users make voice calls to the assistant directly from their wrist without opening the phone app. Replies also appear as text on the watch screen, and mute and end-call controls are available right on the device. The app requires Grok Bot version 1.31.0, watchOS 26 or later, and a paid plan, according to the newsletter's summary of press reports. Full story on the dashboard.",
+      "createdAt": "2026-12-12T15:18:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-perplexity-browser-in-the-agent-api",
+      "feedId": "tldr:perplexity-browser-in-the-agent-api",
+      "title": "Introducing the Browser in the Agent API",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6bdcfc920f60ea45d3f2792d42c15368358e1537/tldr-perplexity-browser-in-the-agent-api.mp4",
+      "poster": "media/videos/tldr-perplexity-browser-in-the-agent-api.jpg",
+      "captions": "media/videos/tldr-perplexity-browser-in-the-agent-api.vtt",
+      "duration": 36.35,
+      "transcript": "Perplexity agents can now browse for real. Perplexity added a browser tool to its Agent API, running Chromium inside the agent sandbox so agents can submit forms and reveal information search alone cannot reach. Instead of screenshots, the model gets a structured text view of the page, clicks submit, and reads only what changed, requesting a screenshot only when needed. In one test, the agent reopened twenty pages with forty browser actions in thirty-five seconds, with no model call between pages. Full story on the dashboard.",
+      "createdAt": "2026-12-12T15:18:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-anthropic-ai-rd-risk-update-december-2026",
+      "feedId": "tldr:anthropic-ai-rd-risk-update-december-2026",
+      "title": "AI R&D risk update: December 2026",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@02f42789e320776390c17ba6ea1ca58076419607/tldr-anthropic-ai-rd-risk-update-december-2026.mp4",
+      "poster": "media/videos/tldr-anthropic-ai-rd-risk-update-december-2026.jpg",
+      "captions": "media/videos/tldr-anthropic-ai-rd-risk-update-december-2026.vtt",
+      "duration": 32.42,
+      "transcript": "Anthropic's risk status just changed to uncertain. Anthropic says its models are not yet capable of fully automating AI research and development, but they are already accelerating progress significantly. In August, the company said catastrophic risks from its internal model were low. It has now changed that status to uncertain. If current trends continue, Anthropic expects greater acceleration, which would greatly increase the risks it is warning about. Full story on the dashboard.",
+      "createdAt": "2026-12-12T15:17:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-data-center-noise-just-build-a-wall",
+      "feedId": "reading:techbrew-data-center-noise-just-build-a-wall",
+      "title": "Data center noise? Just build a wall",
+      "source": "Tech Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.techbrew.com/issues/the-great-wall-of-spacex",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@75c5250010c182cad03d6784870216c15170f4b2/reading-techbrew-data-center-noise-just-build-a-wall.mp4",
+      "poster": "media/videos/reading-techbrew-data-center-noise-just-build-a-wall.jpg",
+      "captions": "media/videos/reading-techbrew-data-center-noise-just-build-a-wall.vtt",
+      "duration": 33.45,
+      "transcript": "Data center too loud? Build a 64-foot wall. SpaceX plans a sixty-four-foot-high wall around the Southaven, Mississippi power plant that feeds its Colossus 2 data center, after neighbors complained about turbine noise. An earlier wall along the plant's eastern side cost seven million dollars, and one resident says it did not help. The roughly one-gigawatt Colossus 2 runs on sixty-nine temporary mobile gas turbines, faster to start than a grid connection but much dirtier. Full story on the dashboard.",
+      "createdAt": "2026-12-12T15:17:32Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-clickfix-campaign-ai-coding-agent",
       "feedId": "tldr:clickfix-campaign-ai-coding-agent",
       "title": "ClickFix campaign targets crypto users with AI coding agent",
