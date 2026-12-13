@@ -66579,6 +66579,58 @@
       "url": "https://abakcus.com/articles/root-system-drawings",
       "createdAt": "2026-12-13T12:00:00Z",
       "updatedAt": "2026-12-13T12:00:00Z"
+    },
+    {
+      "id": "reading:simplifyingai-magnitude-runs-big-open-models-on-everyday-pcs-using-your-gpu-ram-and-ssd",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Magnitude Runs Big Open Models on Everyday PCs Using Your GPU, RAM, and SSD",
+      "description": "Magnitude is a free, open-source engine that spreads large open AI models across your GPU, RAM, and SSD instead of requiring everything to fit in graphics memory. Its latest update took Qwen4-35B-A3B from 241 to 710 tokens per second on an RTX 5090 in the project's own benchmarks.",
+      "content": "Magnitude is a free, open-source engine for running large open AI models on the computer you already own, spreading a model across your GPU, RAM, and SSD. It keeps the most-used parts on the GPU, the next tier in RAM, and the rest on the SSD, loading what it needs ahead of time; the project reports Qwen4-35B-A3B jumping from 241 to 710 tokens per second on an RTX 5090.\n\n[Read the article](https://github.com/magnitudedev/magnitude)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "createdAt": "2026-12-13T16:06:11Z",
+      "updatedAt": "2026-12-13T16:06:11Z"
+    },
+    {
+      "id": "reading:simplifyingai-orca-runs-claude-code-codex-and-other-agents-side-by-side",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Orca Runs Claude Code, Codex, and Other Agents Side by Side",
+      "description": "Orca is a free, open-source desktop app from Stably AI for running several coding agents at once, each in its own git worktree, so you can compare results and merge the best one. It works with Claude Code, Codex, Gemini CLI, and about 40 other command-line agents across macOS, Windows, and Linux.",
+      "content": "Orca is a free, open-source desktop app from Stably AI for running several coding agents at once. Each task gets its own git worktree, terminal, and browser tab, you review changes in a built-in diff view before merging, and it runs on macOS, Windows, and Linux with iOS and Android apps for checking agents from your phone.\n\n[Read the article](https://github.com/stablyai/orca)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://github.com/stablyai/orca",
+      "createdAt": "2026-12-13T16:06:11Z",
+      "updatedAt": "2026-12-13T16:06:11Z"
+    },
+    {
+      "id": "reading:simplifyingai-canva-launches-cora-an-ai-agent-that-builds-whole-design-projects",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Canva Launches Cora, an AI Agent That Builds Whole Design Projects",
+      "description": "Canva launched Cora on December 8, a single AI agent that creates and edits designs across all of Canva in one conversation, replacing the dozen-plus separate agents behind its previous AI assistant. Canva says Cora costs more than 90% less to run than its April AI relaunch and is rolling out to Free and Pro users worldwide.",
+      "content": "Canva launched Cora on December 8, a single AI agent that creates and edits designs across all of Canva in one conversation. Given a product photo it can build a full campaign — a flyer, Instagram posts, a landing page, and promotional emails — and everything stays editable in Canva's normal editor.\n\n[Read the article](https://www.businesswire.com/news/home/20261208256233/en/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://www.businesswire.com/news/home/20261208256233/en/",
+      "createdAt": "2026-12-13T16:06:11Z",
+      "updatedAt": "2026-12-13T16:06:11Z"
     }
   ]
 }
