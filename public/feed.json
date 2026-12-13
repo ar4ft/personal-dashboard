@@ -66631,6 +66631,144 @@
       "url": "https://www.businesswire.com/news/home/20261208256233/en/",
       "createdAt": "2026-12-13T16:06:11Z",
       "updatedAt": "2026-12-13T16:06:11Z"
+    },
+    {
+      "id": "reading:programmingdigest-inside-githubs-new-storage-architecture",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Inside GitHub’s new storage architecture",
+      "description": "GitHub has moved nearly all repositories to Azure, using object storage and per-reference quorums to improve scale and reliability.",
+      "content": "GitHub has moved nearly all of its repositories to Azure. The new storage architecture uses object storage with per-reference quorums to improve scale and reliability.\n\n[Read the article](https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Programming Digest",
+      "url": "https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
+      "createdAt": "2026-12-13T19:21:13Z",
+      "updatedAt": "2026-12-13T19:21:13Z",
+      "author": "Karthik Raman, Brian Celenza"
+    },
+    {
+      "id": "reading:programmingdigest-you-have-to-be-disagreeable-to-use-ai-well",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "You have to be disagreeable to use AI well",
+      "description": "Using AI effectively takes confidence and critical thinking: delegate the work, but question, reject, and challenge its recommendations instead of accepting them blindly.",
+      "content": "Sean Goedecke argues that using AI effectively requires confidence and critical thinking. AI can provide valuable ideas, find mistakes, and speed up work, but its suggestions should never be accepted blindly. The key is to trust AI enough to delegate tasks while keeping control over decisions — and being willing to question, reject, and challenge its recommendations.\n\n[Read the article](https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Programming Digest",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "createdAt": "2026-12-13T19:21:13Z",
+      "updatedAt": "2026-12-13T19:21:13Z",
+      "author": "Sean Goedecke"
+    },
+    {
+      "id": "reading:reactdigest-action-prop-with-and-without-useactionstate",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Action prop with and without useActionState",
+      "description": "useActionState cuts form boilerplate versus the action prop alone, exposing pending state and the submission result, queuing submissions in order, and supporting progressive enhancement with server functions.",
+      "content": "Using useActionState with forms reduces boilerplate compared to using the action prop alone. It gives direct access to the pending state and stores the submission result, so fewer separate state variables are needed. It also queues multiple submissions and runs them in order, and supports progressive enhancement when used with server functions.\n\n[Read the article](https://www.gmoniava.com/blog/react-forms-beyond-onsubmit-useactionstate)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "React Digest",
+      "url": "https://www.gmoniava.com/blog/react-forms-beyond-onsubmit-useactionstate",
+      "createdAt": "2026-12-13T19:28:25Z",
+      "updatedAt": "2026-12-13T19:28:25Z",
+      "author": "Giorgi Moniava"
+    },
+    {
+      "id": "reading:reactdigest-on-drawing-icons",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "On drawing icons",
+      "description": "A complete redraw produced over 1,200 icons across three sizes and three style variants, each size hand-drawn with its own stroke width, built from Figma exports into React components and sprites.",
+      "content": "A complete redraw produced over 1,200 icons across three sizes and three style variants, available in Figma, SVG, and React. Each size gets its own hand-drawn artwork and dedicated stroke width rather than scaling a single version. The build pipeline runs from Figma SVG exports through a manifest file to generate React components, sprites, and a local preview that doubled as a QA tool.\n\n[Read the article](https://pierre.computer/writing/on-drawing-icons)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "React Digest",
+      "url": "https://pierre.computer/writing/on-drawing-icons",
+      "createdAt": "2026-12-13T19:28:25Z",
+      "updatedAt": "2026-12-13T19:28:25Z",
+      "author": "Mark Otto"
+    },
+    {
+      "id": "reading:reactdigest-react-testing-library-is-faster-when-its-part-of-the-dom",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "React testing library is faster when it's part of the DOM",
+      "description": "A custom DOM speeds up React Testing Library tests by 32–54% on real projects by caching queries and running timers on a virtual clock, at the cost of skipping scripts, navigation, and layout.",
+      "content": "Scott Cooper argues that a custom DOM speeds up React Testing Library tests by 32–54% on real projects. It uses a single object per node instead of two, caches query results until the DOM changes, and replaces slow selector matching with direct array lookups. Timers run on a virtual clock, cutting real time spent waiting in async queries. The tradeoff: it skips scripts, navigation, and layout, so it only fits component testing.\n\n[Read the article](https://sigh.dev/posts/vibecoding-faster-react-tests/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "React Digest",
+      "url": "https://sigh.dev/posts/vibecoding-faster-react-tests/",
+      "createdAt": "2026-12-13T19:28:25Z",
+      "updatedAt": "2026-12-13T19:28:25Z",
+      "author": "Scott Cooper"
+    },
+    {
+      "id": "reading:reactdigest-react-loves-web-components",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "React loves web components",
+      "description": "React 19 fully supports web components, making a shared design system practical across frameworks — though custom events, module load order, and SSR still need care.",
+      "content": "React 19 now fully supports web components, making it practical to ship a shared design system as web components that work across React and other frameworks. Props, re-renders, form controls, and packaging all held up well in testing. Three areas need attention: custom events require exact name matching or a small helper hook, element modules must load before React’s first render, and server-side rendering skips property assignment and event listeners entirely.\n\n[Read the article](https://marmelab.com/blog/2026/12/03/react-loves-web-components-mostly.html)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "React Digest",
+      "url": "https://marmelab.com/blog/2026/12/03/react-loves-web-components-mostly.html",
+      "createdAt": "2026-12-13T19:28:25Z",
+      "updatedAt": "2026-12-13T19:28:25Z",
+      "author": "Guillaume Pierson"
+    },
+    {
+      "id": "reading:leadershipintech-the-organizational-ai-gap",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The organizational AI gap",
+      "description": "Small teams using AI are outperforming whole departments, but AI remains a single-player technology; making it multiplayer takes coordination, trust, and social design.",
+      "content": "Small teams using AI are quietly outperforming entire departments, but instead of spreading those gains, they are creating organizational chaos. The core problem is that AI remains a single-player technology, built for one person working alone rather than for how companies actually function. Ethan Mollick points to four ways organizations can make AI multiplayer, from adding AI teammates to building it into company infrastructure, each with real challenges around coordination, trust, and social dynamics.\n\n[Read the article](https://www.oneusefulthing.org/p/the-organizational-ai-gap)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Leadership in Tech",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "createdAt": "2026-12-13T19:07:48Z",
+      "updatedAt": "2026-12-13T19:07:48Z",
+      "author": "Ethan Mollick"
+    },
+    {
+      "id": "reading:leadershipintech-jammed-typewriters",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Jammed typewriters",
+      "description": "Teams using AI heavily closed 66% more project goals and 34% more tasks, yet deployed less often, with review times up fivefold and bugs tripling — the extra output stalled between developers and customers.",
+      "content": "Teams using AI heavily closed 66% more project goals and 34% more tasks, yet deployed less often, with review times growing fivefold and bugs tripling. The extra output stalled between developers and customers. Many product rituals — sprint planning, story points, spec-first workflows — were built to ration scarce engineering time, and AI made that time abundant while the rituals stayed. Each process deserves a fresh look: what was its original reason, and does that reason still hold today?\n\n[Read the article](https://mikefisher.substack.com/p/jammed-typewriters)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Leadership in Tech",
+      "url": "https://mikefisher.substack.com/p/jammed-typewriters",
+      "createdAt": "2026-12-13T19:07:48Z",
+      "updatedAt": "2026-12-13T19:07:48Z",
+      "author": "Mike Fisher"
     }
   ]
 }
