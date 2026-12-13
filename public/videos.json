@@ -2,6 +2,221 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50867875",
+      "feedId": "hn:50867875",
+      "title": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fabfe77db85fc300a31deee6ab329d819bd206fd/hn-50867875.mp4",
+      "poster": "media/videos/hn-50867875.jpg",
+      "captions": "media/videos/hn-50867875.vtt",
+      "duration": 32.47,
+      "transcript": "A new preprint tackles the abc conjecture A December eleventh, twenty twenty-six preprint on the abc conjecture has appeared in OpenAI's math repository on GitHub. The abc conjecture is one of number theory's famous open problems, linking the prime factors of three numbers that add up together. The paper is published as a PDF in the repository, ready for mathematicians everywhere to read carefully, check every step, and argue over in public. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:20:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50869295",
+      "feedId": "hn:50869295",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@993ddc803e4dec01b7717d867c670ae4f6873489/hn-50869295.mp4",
+      "poster": "media/videos/hn-50869295.jpg",
+      "captions": "media/videos/hn-50869295.vtt",
+      "duration": 32.08,
+      "transcript": "Debian Linux on a 2020 iPad Pro This project runs Debian thirteen with GNOME on an eleven-inch iPad Pro from twenty twenty, powered by Apple's A12Z chip. iPadOS stays installed, while Linux lives in a file on the same storage and boots tethered each time through a boot ROM exploit run from a small external board. It builds on Asahi Linux work, including the m1n1 bootloader, kernel drivers, and Mesa's graphics driver. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:20:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50869674",
+      "feedId": "hn:50869674",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@907bbabf613c364dec55532436ffb5654e3449a6/hn-50869674.mp4",
+      "poster": "media/videos/hn-50869674.jpg",
+      "captions": "media/videos/hn-50869674.vtt",
+      "duration": 31.46,
+      "transcript": "An OCaml CPU built on an FPGA Zinc implements an OCaml bytecode CPU in hardware on an FPGA board with sixty-three thousand logic cells and one hundred twenty-eight mebibytes of memory. A stress test ran four point two million instructions with twenty-one garbage collections in just zero point three two seconds. It is still forty to sixty times slower than a Xeon running the same bytecode, but it really executes OCaml in silicon. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:19:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50871407",
+      "feedId": "hn:50871407",
+      "title": "Installing PWA just became way easier",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@67fe5c7fb97ef7eb11254f907c01e9f0691bfa00/hn-50871407.mp4",
+      "poster": "media/videos/hn-50871407.jpg",
+      "captions": "media/videos/hn-50871407.vtt",
+      "duration": 31.65,
+      "transcript": "Installing web apps just got much easier Microsoft and the Chromium community have launched the Web Install API, making web app installation simpler and more flexible. It is available by default in Edge and Chrome version one hundred fifty-eight and later, on Windows, macOS, Linux, and ChromeOS. Developers get new ways to reach users, and everyone else gets much easier install experiences on the web apps they already use every single day. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:19:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50872883",
+      "feedId": "hn:50872883",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cf92b87421d394e3b32d0047875ac65367d1d539/hn-50872883.mp4",
+      "poster": "media/videos/hn-50872883.jpg",
+      "captions": "media/videos/hn-50872883.vtt",
+      "duration": 33.76,
+      "transcript": "Extracting firmware with electromagnetic fault injection This write-up performs an electromagnetic fault injection attack on the microcontroller inside a Bosch Smart Home device. The pulse glitches the boot process as the chip reads its flash lock bits, reopening the locked debug interface. With debugging back, the firmware can be extracted, and the underlying vulnerability was already disclosed publicly back in twenty twenty-one, so this is a demonstration, not a fresh zero-day. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:18:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50872936",
+      "feedId": "hn:50872936",
+      "title": "RScode: A VSCode Clone in Rust",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/rokartur/rscode",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@07c9b794545cf5eb7ee276c3565487d0c5021d09/hn-50872936.mp4",
+      "poster": "media/videos/hn-50872936.jpg",
+      "captions": "media/videos/hn-50872936.vtt",
+      "duration": 31.63,
+      "transcript": "A VS Code clone written in Rust RScode is a Visual Studio Code clone written in Rust, and all four hundred forty-two parts it covers match upstream exactly. The port was written by AI agents across one thousand nine hundred ninety-seven sessions, using eighteen point seven billion tokens. Prompt caching kept costs down: cached tokens cost about three thousand dollars instead of roughly seventy thousand dollars at full input price, a striking saving. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:17:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-f94c9738-82b4-4f29-80db-116f5a722e06",
+      "feedId": "reading:ft-f94c9738-82b4-4f29-80db-116f5a722e06",
+      "title": "AI boom drives record rise in computer prices",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8f627f46fbf757dbe37c8765998c4fc63a11dace/reading-ft-f94c9738-82b4-4f29-80db-116f5a722e06.mp4",
+      "poster": "media/videos/reading-ft-f94c9738-82b4-4f29-80db-116f5a722e06.jpg",
+      "captions": "media/videos/reading-ft-f94c9738-82b4-4f29-80db-116f5a722e06.vtt",
+      "duration": 28.6,
+      "transcript": "AI boom drives record computer price rises The AI boom is driving a record rise in computer prices, according to the Financial Times. Prices are rising at more than twice the rate of overall inflation in the United States, the Eurozone, Canada, and the UK. Demand for AI hardware is squeezing supply, and ordinary computer buyers are feeling it directly in the price tag when they shop for a new machine. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:17:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50873078",
+      "feedId": "hn:50873078",
+      "title": "Memory safe C and C++, checked at compile time",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://safe-c-project.github.io/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@01ba11a6277152cfe04eab14d724a86ffd632e27/hn-50873078.mp4",
+      "poster": "media/videos/hn-50873078.jpg",
+      "captions": "media/videos/hn-50873078.vtt",
+      "duration": 28.65,
+      "transcript": "Memory-safe C, checked at compile time Safe C and Safe C plus plus accept a subset of standard C and C plus plus that a compiler can actually check. The footguns are gone: raw new and delete, pointer math, unchecked casts, and references that outlive what they point to. Anything it cannot prove safe is an error with a suggested fix, and most fixes are small rewrites into plain standard code. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:17:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-building-interactive-ios-widgets-with-widgetkit-and-app-intents-0",
+      "feedId": "reading:medium-building-interactive-ios-widgets-with-widgetkit-and-app-intents-05943ca89b4f",
+      "title": "Building Interactive iOS Widgets with WidgetKit and App Intents",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@abhisekprusty977/building-interactive-ios-widgets-with-widgetkit-and-app-intents-05943ca89b4f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2f3449668a125db66d7be51a66302a7ff0e8b4fd/reading-medium-building-interactive-ios-widgets-with-widgetkit-and-app-intents-0.mp4",
+      "poster": "media/videos/reading-medium-building-interactive-ios-widgets-with-widgetkit-and-app-intents-0.jpg",
+      "captions": "media/videos/reading-medium-building-interactive-ios-widgets-with-widgetkit-and-app-intents-0.vtt",
+      "duration": 30.5,
+      "transcript": "Interactive iOS widgets with WidgetKit and App Intents This practical SwiftUI guide builds dynamic home screen widgets using WidgetKit and App Intents, step by step in SwiftUI code. It covers interactive buttons, task management, shared data, and integrating widgets with the rest of your app. If your widgets only display information, this is a route to making them actually do useful things the moment someone taps them on the home screen. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:16:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "feedId": "reading:wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2517b10ff085355041e1702500675803dc894e05/reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here.mp4",
+      "poster": "media/videos/reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here.jpg",
+      "captions": "media/videos/reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here.vtt",
+      "duration": 30.79,
+      "transcript": "Google's Nano Banana 3 edits with precision Google's Nano Banana three pushes image models fully into their editing era, altering real photos rather than just generating new ones. It can adjust lighting, separate layers, and edit text with surgical precision, at up to two K resolution. That precision makes synthetic tweaks easier than ever to pass off as the real thing, which is exactly the worry for anyone trying to trust a photograph online today. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:16:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-root-system-drawings",
+      "feedId": "reading:abakcus-root-system-drawings",
+      "title": "Root System Drawings: 1,180 Maps of Plants Underground",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/root-system-drawings",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7999fd740448b28eeaae4fb1c9ff2c6995d62b33/reading-abakcus-root-system-drawings.mp4",
+      "poster": "media/videos/reading-abakcus-root-system-drawings.jpg",
+      "captions": "media/videos/reading-abakcus-root-system-drawings.vtt",
+      "duration": 32.75,
+      "transcript": "1,180 drawings of plants underground For nearly fifty years, Austrian agronomist Erwin Lichtenegger dug plants out root by root and drew exactly what he found. All one thousand one hundred eighty drawings are now online, from a dandelion root two point four metres deep to a pine at nine point five. The widest system belonged to a black locust, spreading almost forty-eight metres across underground, far wider than the tree was tall. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:15:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-hidden-tradeoffs-of-rag-vs-fine-tuning-in-production-ai-backe",
+      "feedId": "reading:medium-the-hidden-tradeoffs-of-rag-vs-fine-tuning-in-production-ai-backends-01666c95791c",
+      "title": "The Hidden Tradeoffs of RAG vs Fine-Tuning in Production AI Backends",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://medium.com/@k.keaphirunphirchhoeun/the-hidden-tradeoffs-of-rag-vs-fine-tuning-in-production-ai-backends-01666c95791c",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e7e6a1ebb24fc8fe3b4a88a5cdda5ead589da7d1/reading-medium-the-hidden-tradeoffs-of-rag-vs-fine-tuning-in-production-ai-backe.mp4",
+      "poster": "media/videos/reading-medium-the-hidden-tradeoffs-of-rag-vs-fine-tuning-in-production-ai-backe.jpg",
+      "captions": "media/videos/reading-medium-the-hidden-tradeoffs-of-rag-vs-fine-tuning-in-production-ai-backe.vtt",
+      "duration": 30.26,
+      "transcript": "RAG versus fine-tuning: the hidden tradeoffs Choosing between retrieval-augmented generation and fine-tuning is really a decision about where your system's knowledge should live. This backend engineer's framework weighs what each approach costs to operate in production, not just how it demos. It also covers how to test the choice, so the decision rests on measurements rather than fashion, hype, or whatever the loudest vendor is selling this quarter. Full story on the dashboard.",
+      "createdAt": "2026-12-13T13:15:05Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50863119",
       "feedId": "hn:50863119",
       "title": "Show HN: Turning an old iPad into an always-on wall dashboard",

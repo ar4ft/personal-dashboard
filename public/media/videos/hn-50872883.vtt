@@ -1,106 +1,91 @@
 WEBVTT
 
-00:00:00.350 --> 00:00:01.682
-Extracting Smart Home
+00:00:00.350 --> 00:00:01.706
+Extracting firmware
 
-00:00:01.494 --> 00:00:02.767
-Device Firmware with
+00:00:01.517 --> 00:00:02.967
+with electromagnetic
 
-00:00:02.602 --> 00:00:04.111
-Electromagnetic Fault
+00:00:02.779 --> 00:00:03.875
+fault injection
 
-00:00:03.923 --> 00:00:04.713
-Injection
+00:00:04.398 --> 00:00:05.730
+This write-up performs
 
-00:00:05.238 --> 00:00:06.263
-In this post
+00:00:05.554 --> 00:00:06.862
+an electromagnetic
 
-00:00:06.417 --> 00:00:07.360
-we will perform
+00:00:06.674 --> 00:00:08.041
+fault injection attack
 
-00:00:07.219 --> 00:00:08.528
-an Electromagnetic
+00:00:07.877 --> 00:00:09.209
+on the microcontroller
 
-00:00:08.339 --> 00:00:09.648
-Fault Injection attack
+00:00:09.091 --> 00:00:10.294
+inside a Bosch
 
-00:00:09.578 --> 00:00:11.370
-against an EFM32
-
-00:00:11.181 --> 00:00:12.749
-microcontroller found
-
-00:00:12.561 --> 00:00:13.374
-in a Bosch
-
-00:00:13.186 --> 00:00:14.353
+00:00:10.117 --> 00:00:11.426
 Smart Home device
 
-00:00:14.413 --> 00:00:15.544
-to re-open its
+00:00:11.950 --> 00:00:12.987
+The pulse glitches
 
-00:00:15.368 --> 00:00:16.712
-debugging interface
+00:00:12.799 --> 00:00:13.825
+the boot process
 
-00:00:16.712 --> 00:00:17.808
-and extract the
+00:00:13.672 --> 00:00:14.508
+as the chip
 
-00:00:17.620 --> 00:00:18.351
-firmware
+00:00:14.320 --> 00:00:15.287
+reads its flash
 
-00:00:18.886 --> 00:00:20.053
-Unlocking the device
+00:00:15.099 --> 00:00:15.865
+lock bits
 
-00:00:19.888 --> 00:00:21.185
-is always possible
+00:00:16.030 --> 00:00:17.233
+reopening the locked
 
-00:00:21.209 --> 00:00:21.845
-but there's a
+00:00:17.044 --> 00:00:18.306
+debug interface
 
-00:00:21.657 --> 00:00:22.364
-cost
+00:00:18.830 --> 00:00:20.209
+With debugging back
 
-00:00:22.542 --> 00:00:23.921
-flash and SRAM
+00:00:20.351 --> 00:00:21.235
+the firmware can
 
-00:00:23.733 --> 00:00:25.253
-contens are erased
+00:00:21.047 --> 00:00:22.013
+be extracted
 
-00:00:25.077 --> 00:00:26.079
-before the device
+00:00:22.061 --> 00:00:23.087
+and the underlying
 
-00:00:25.903 --> 00:00:26.869
-is unlocked
+00:00:22.898 --> 00:00:24.490
+vulnerability was already
 
-00:00:27.398 --> 00:00:28.907
-With the Electromagnetic
+00:00:24.302 --> 00:00:25.669
+disclosed publicly
 
-00:00:28.719 --> 00:00:30.157
-Fault Injection technique
+00:00:25.481 --> 00:00:26.400
+back in twenty
 
-00:00:30.346 --> 00:00:31.655
-an attacker induces
+00:00:26.212 --> 00:00:26.955
+twenty-one
 
-00:00:31.466 --> 00:00:32.398
-faults into an
+00:00:27.191 --> 00:00:27.921
+so this is
 
-00:00:32.280 --> 00:00:33.435
-Integrated Circuit
+00:00:27.733 --> 00:00:28.806
+a demonstration
 
-00:00:33.389 --> 00:00:34.426
-by generating a
+00:00:28.983 --> 00:00:29.832
+not a fresh
 
-00:00:34.238 --> 00:00:36.089
-local transient magnetic
+00:00:29.644 --> 00:00:30.492
+zero-day
 
-00:00:35.900 --> 00:00:36.985
-field close to
-
-00:00:36.797 --> 00:00:37.244
-it
-
-00:00:37.782 --> 00:00:38.796
+00:00:31.014 --> 00:00:32.028
 Full story on
 
-00:00:38.607 --> 00:00:39.503
+00:00:31.839 --> 00:00:32.735
 the dashboard
