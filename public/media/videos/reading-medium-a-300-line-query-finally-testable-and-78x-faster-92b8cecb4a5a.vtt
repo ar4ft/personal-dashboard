@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.835
+300-line query
+
+00:00:01.942 --> 00:00:03.533
+78 times faster
+
+00:00:04.062 --> 00:00:05.866
+A Laravel lead-distribution
+
+00:00:05.678 --> 00:00:06.880
+system packed about
+
+00:00:06.704 --> 00:00:08.212
+fifteen business rules
+
+00:00:08.024 --> 00:00:09.014
+into a single
+
+00:00:08.826 --> 00:00:09.887
+three-hundred-line
+
+00:00:09.699 --> 00:00:10.665
+SQL query
+
+00:00:10.689 --> 00:00:11.762
+with no tests
+
+00:00:11.998 --> 00:00:13.095
+assigning leads to
+
+00:00:12.906 --> 00:00:14.427
+agents every fifteen
+
+00:00:14.239 --> 00:00:14.993
+seconds
+
+00:00:15.526 --> 00:00:16.717
+Each rule became
+
+00:00:16.528 --> 00:00:17.483
+an isolated
+
+00:00:17.542 --> 00:00:19.228
+testable PHP class
+
+00:00:19.064 --> 00:00:20.455
+using the Specification
+
+00:00:20.267 --> 00:00:20.903
+pattern
+
+00:00:21.151 --> 00:00:22.271
+all contributing to
+
+00:00:22.083 --> 00:00:23.403
+one shared query
+
+00:00:23.215 --> 00:00:23.804
+builder
+
+00:00:24.017 --> 00:00:25.573
+so MySQL still
+
+00:00:25.384 --> 00:00:26.493
+receives a single
+
+00:00:26.304 --> 00:00:27.094
+statement
+
+00:00:27.614 --> 00:00:29.005
+First he isolated
+
+00:00:28.817 --> 00:00:30.090
+rules without changing
+
+00:00:29.902 --> 00:00:31.257
+behavior and covered
+
+00:00:31.069 --> 00:00:32.083
+them with tests
+
+00:00:32.237 --> 00:00:33.345
+then replaced slow
+
+00:00:33.156 --> 00:00:34.229
+string matching with
+
+00:00:34.112 --> 00:00:35.656
+indexed existence checks
+
+00:00:35.869 --> 00:00:37.272
+zero tests became
+
+00:00:37.083 --> 00:00:38.286
+one hundred ten
+
+00:00:38.814 --> 00:00:39.828
+Full story on
+
+00:00:39.639 --> 00:00:40.535
+the dashboard
