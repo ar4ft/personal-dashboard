@@ -1,0 +1,19 @@
+{
+  "hook": "Your store schema outlives your views",
+  "hookText": "Your store schema outlives your views",
+  "beats": [
+    {
+      "say": "A view can be redesigned in an afternoon, but a store schema sits on a hundred thousand devices, some three versions behind, and every upgrade must work first time.",
+      "visual": 0
+    },
+    {
+      "say": "SwiftData suits object graphs, queries and SwiftUI on iOS seventeen and later, while Core Data, the same engine underneath, offers an older API with more control.",
+      "visual": 0
+    },
+    {
+      "say": "Never edit a shipped schema version; add a new one, and test every migration path directly, because users skip versions and the whole chain runs in one launch.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

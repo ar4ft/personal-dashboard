@@ -1,0 +1,21 @@
+{
+  "hook": "768 gigabytes shrinks to 2.5",
+  "hookText": "768 gigabytes shrinks to 2.5",
+  "beats": [
+    {
+      "say": "Three billion users, sixty-four numbers each, four bytes per number: one embedding table reaches about seven hundred sixty-eight gigabytes, hundreds of gigabytes for a single table.",
+      "visual": 0,
+      "stat": "768 GB → 2.5 GB",
+      "statLabel": "with hashing"
+    },
+    {
+      "say": "Hash each categorical value with a deterministic function and take it modulo ten million buckets, and the same table fits in about two point five gigabytes on one machine.",
+      "visual": 0
+    },
+    {
+      "say": "The cost is collisions, roughly three hundred users sharing each row, and the hash must stay identical in training and serving or the model silently receives garbage.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

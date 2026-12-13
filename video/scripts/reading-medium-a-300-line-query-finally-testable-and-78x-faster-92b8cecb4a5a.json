@@ -1,0 +1,23 @@
+{
+  "hook": "300-line query, 78 times faster",
+  "hookText": "300-line query, 78 times faster",
+  "beats": [
+    {
+      "say": "A Laravel lead-distribution system packed about fifteen business rules into a single three-hundred-line SQL query with no tests, assigning leads to agents every fifteen seconds.",
+      "visual": 0,
+      "stat": "78×",
+      "statLabel": "faster"
+    },
+    {
+      "say": "Each rule became an isolated, testable PHP class using the Specification pattern, all contributing to one shared query builder, so MySQL still receives a single statement.",
+      "visual": 0
+    },
+    {
+      "say": "First he isolated rules without changing behavior and covered them with tests, then replaced slow string matching with indexed existence checks: zero tests became one hundred ten.",
+      "visual": 0,
+      "stat": "110",
+      "statLabel": "tests, from zero"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

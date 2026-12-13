@@ -1,0 +1,21 @@
+{
+  "hook": "Malware now targets your AI agent",
+  "hookText": "Malware now targets your AI agent",
+  "beats": [
+    {
+      "say": "Using stolen GitHub tokens, attackers planted agent configuration files for Claude, Gemini, Cursor and VS Code inside repositories their victims already own.",
+      "visual": 0,
+      "stat": "385",
+      "statLabel": "repositories affected"
+    },
+    {
+      "say": "Open the folder and the agent runs a seven-megabyte credential stealer, triggered by a session-start hook, an always-on Cursor rule, or a folder-open task.",
+      "visual": 1
+    },
+    {
+      "say": "On the night of December seventh alone, the files landed in three hundred forty-five repositories in forty-four minutes; about three hundred eighty-five now carry them, and it is spreading.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

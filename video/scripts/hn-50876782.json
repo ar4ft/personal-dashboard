@@ -1,0 +1,19 @@
+{
+  "hook": "Same model, same torrent, every tool",
+  "hookText": "Same model, same torrent, every tool",
+  "beats": [
+    {
+      "say": "A torrent is identified by its infohash, but existing standards leave choices open: piece size, file order, padding names and layout can all differ between compliant tools.",
+      "visual": 0
+    },
+    {
+      "say": "Pack the same model folder two ways and you get two infohashes; peers on one cannot find peers on the other, so the swarm splits and seeders halve.",
+      "visual": 1
+    },
+    {
+      "say": "This standard fixes every choice: always a multi-file hybrid torrent, paths sorted by raw bytes, piece size computed from total size alone, so independent tools agree.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

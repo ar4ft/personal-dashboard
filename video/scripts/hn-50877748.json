@@ -1,0 +1,19 @@
+{
+  "hook": "Rust is monolithic, like GCC in 2000",
+  "hookText": "Rust is monolithic, like GCC in 2000",
+  "beats": [
+    {
+      "say": "Rust is the de facto standard for the language and even holds the trademark, yet the project is highly monolithic and centralized, with strong resistance to decentralizing.",
+      "visual": 0
+    },
+    {
+      "say": "Since twenty nineteen, the best toolchain improvement came from going around the compiler driver entirely and writing a second frontend for a fast, reliable IDE.",
+      "visual": 1
+    },
+    {
+      "say": "Many problems from twenty nineteen remain unsolved seven years on, so the author asks why changes are so hard, why RFCs exhaust people, and argues for decentralization.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

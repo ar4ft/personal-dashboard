@@ -1,0 +1,21 @@
+{
+  "hook": "Linux on M4 Macs, Vulkan included",
+  "hookText": "Linux on M4 Macs, Vulkan included",
+  "beats": [
+    {
+      "say": "Gravity Linux released an alpha for all M4-class Macs and the MacBook Neo, with multiple desktops, external monitors over USB-C, overhauled audio and a new installer.",
+      "visual": 0
+    },
+    {
+      "say": "Its GPU driver adds Vulkan one point four and Direct3D twelve, and Elden Ring runs around forty to forty-five frames per second at ten eighty p on an M4 Mac mini.",
+      "visual": 0,
+      "stat": "40–45 fps",
+      "statLabel": "Elden Ring, M4 mini"
+    },
+    {
+      "say": "Limits remain: the fingerprint reader does not work, HDR can be unreliable, power use runs slightly higher than macOS, and untested devices sit behind a developer flag.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
