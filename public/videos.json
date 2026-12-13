@@ -2,6 +2,144 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-leadershipintech-jammed-typewriters",
+      "feedId": "reading:leadershipintech-jammed-typewriters",
+      "title": "Jammed typewriters",
+      "source": "Leadership in Tech",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://mikefisher.substack.com/p/jammed-typewriters",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cb6315254d4ee9f00869d35dbfd2e8e6dbf60587/reading-leadershipintech-jammed-typewriters.mp4",
+      "poster": "media/videos/reading-leadershipintech-jammed-typewriters.jpg",
+      "captions": "media/videos/reading-leadershipintech-jammed-typewriters.vtt",
+      "duration": 36.47,
+      "transcript": "AI teams ship more, deploy less Faros AI studied two years of telemetry from about twenty-two thousand developers on four thousand teams, comparing low and high AI adoption inside the same companies. High-adoption groups completed sixty-six percent more epics and thirty-four percent more tasks, yet deployed eleven point seven percent less often each week. Review times grew fivefold and bugs tripled: the extra output stalled between developers and customers, jammed by rituals built to ration scarce engineering time. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:45:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-leadershipintech-the-organizational-ai-gap",
+      "feedId": "reading:leadershipintech-the-organizational-ai-gap",
+      "title": "The organizational AI gap",
+      "source": "Leadership in Tech",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fd569deda59ba6eb1714e94a4615313ac5243ffa/reading-leadershipintech-the-organizational-ai-gap.mp4",
+      "poster": "media/videos/reading-leadershipintech-the-organizational-ai-gap.jpg",
+      "captions": "media/videos/reading-leadershipintech-the-organizational-ai-gap.vtt",
+      "duration": 33.88,
+      "transcript": "Small teams are outrunning whole departments Inside almost every company Ethan Mollick visits, a few teams of two or three people have become ten to a hundred times more productive with AI. They finish projects that teams of dozens spent months on, stepping on the toes of legal, marketing, engineering, and sales alike. The problem: AI is still single-player. Ten thousand employees with powerful AI just means ten thousand private accounts, not a company that thinks together. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:45:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-programmingdigest-you-have-to-be-disagreeable-to-use-ai-well",
+      "feedId": "reading:programmingdigest-you-have-to-be-disagreeable-to-use-ai-well",
+      "title": "You have to be disagreeable to use AI well",
+      "source": "Programming Digest",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a6219d0f9427ab61e0fd15acc88953200f923e5f/reading-programmingdigest-you-have-to-be-disagreeable-to-use-ai-well.mp4",
+      "poster": "media/videos/reading-programmingdigest-you-have-to-be-disagreeable-to-use-ai-well.jpg",
+      "captions": "media/videos/reading-programmingdigest-you-have-to-be-disagreeable-to-use-ai-well.vtt",
+      "duration": 32.99,
+      "transcript": "To use AI well, be disagreeable Sean Goedecke compares AI to the palantir from The Lord of the Rings: master it and it is powerful, but careless users end up mastered by it. Saruman and Denethor were great minds, yet both were broken by the palantir, seeing only what Sauron wanted them to see. So when the model offers ten suggestions, be ready to reject most of them, and cleave to your own sense of taste even if it means ignoring ninety percent of its smart-sounding advice. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:44:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-programmingdigest-inside-githubs-new-storage-architecture",
+      "feedId": "reading:programmingdigest-inside-githubs-new-storage-architecture",
+      "title": "Inside GitHub’s new storage architecture",
+      "source": "Programming Digest",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4d5f4b84451e45fe0fe4ab2123e8d3d608905dc1/reading-programmingdigest-inside-githubs-new-storage-architecture.mp4",
+      "poster": "media/videos/reading-programmingdigest-inside-githubs-new-storage-architecture.jpg",
+      "captions": "media/videos/reading-programmingdigest-inside-githubs-new-storage-architecture.vtt",
+      "duration": 38.71,
+      "transcript": "Five thousand agents, one repository, no problem GitHub rebuilt its Git storage so thousands of agents can push to a single repository at once, handling thousands of writes per second while reads scale on demand. In internal testing, five thousand concurrent agents sent seventy-two hundred pushes per second to one repo, with read traffic staying at consistently low latency. The move put ninety-nine point nine nine nine nine nine percent of repositories into Azure, with write quorums scoped to individual references and virtual replicas on blob storage. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:44:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-reactdigest-react-loves-web-components",
+      "feedId": "reading:reactdigest-react-loves-web-components",
+      "title": "React loves web components",
+      "source": "React Digest",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://marmelab.com/blog/2026/12/03/react-loves-web-components-mostly.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94d045fe591fdb98ec54b26b1ec2df1e0f978b4a/reading-reactdigest-react-loves-web-components.mp4",
+      "poster": "media/videos/reading-reactdigest-react-loves-web-components.jpg",
+      "captions": "media/videos/reading-reactdigest-react-loves-web-components.vtt",
+      "duration": 33.93,
+      "transcript": "React finally loves web components For years React got along worst with web components, scoring near the bottom on the Custom Elements Everywhere test suite. React nineteen shipped full custom element support, and that score jumped to one hundred percent, making shared design systems practical across frameworks. In Firefox, a thousand web components mount in fifty-three milliseconds against a hundred forty-one for the React version, though custom events and server rendering still need care. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:43:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-reactdigest-react-testing-library-is-faster-when-its-part-of-the-dom",
+      "feedId": "reading:reactdigest-react-testing-library-is-faster-when-its-part-of-the-dom",
+      "title": "React testing library is faster when it's part of the DOM",
+      "source": "React Digest",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://sigh.dev/posts/vibecoding-faster-react-tests/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@819e8a91f0c7a30b2de787d8194af830988d6b8a/reading-reactdigest-react-testing-library-is-faster-when-its-part-of-the-dom.mp4",
+      "poster": "media/videos/reading-reactdigest-react-testing-library-is-faster-when-its-part-of-the-dom.jpg",
+      "captions": "media/videos/reading-reactdigest-react-testing-library-is-faster-when-its-part-of-the-dom.vtt",
+      "duration": 36.55,
+      "transcript": "Your React tests are wasting milliseconds A custom DOM speeds up React Testing Library tests by thirty-two to fifty-four percent on real projects, caching queries and running timers on a virtual clock. Finding one input among about four thousand elements takes stock Testing Library twelve thousand selector matches and two thousand style lookups. On a page with ten thousand elements, one query dropped from seven hundred twenty milliseconds to fourteen, though the custom DOM skips scripts, navigation, and layout. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:43:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-reactdigest-on-drawing-icons",
+      "feedId": "reading:reactdigest-on-drawing-icons",
+      "title": "On drawing icons",
+      "source": "React Digest",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://pierre.computer/writing/on-drawing-icons",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9d33703edd30813b4ab3b179e611d3963b28e6d8/reading-reactdigest-on-drawing-icons.mp4",
+      "poster": "media/videos/reading-reactdigest-on-drawing-icons.jpg",
+      "captions": "media/videos/reading-reactdigest-on-drawing-icons.vtt",
+      "duration": 35.73,
+      "transcript": "Over twelve hundred icons, redrawn by hand Pierre has an entirely new icon library after months of design and development, with every icon redrawn at twelve, sixteen, and twenty-four pixels. Each size gets its own hand-drawn artwork and stroke width, one pixel at twelve, one and a quarter at sixteen, two at twenty-four, instead of scaling one version. The build pipeline runs from Figma exports through a manifest to React components and sprites, with a local preview doubling as a QA tool. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:42:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-reactdigest-action-prop-with-and-without-useactionstate",
+      "feedId": "reading:reactdigest-action-prop-with-and-without-useactionstate",
+      "title": "Action prop with and without useActionState",
+      "source": "React Digest",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.gmoniava.com/blog/react-forms-beyond-onsubmit-useactionstate",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9eb243ab2310c074395116851a96cf800e52e65f/reading-reactdigest-action-prop-with-and-without-useactionstate.mp4",
+      "poster": "media/videos/reading-reactdigest-action-prop-with-and-without-useactionstate.jpg",
+      "captions": "media/videos/reading-reactdigest-action-prop-with-and-without-useactionstate.vtt",
+      "duration": 32.42,
+      "transcript": "React forms, minus the boilerplate useActionState manages the result and pending status of a form action, so you need fewer separate state variables than with the action prop alone. It also queues submissions and runs them in order: three quick dispatches from zero calculate one, then two, then three. With the action prop alone, those same submissions could all read a count of zero and each set it to one, losing increments while async calls run concurrently. Full story on the dashboard.",
+      "createdAt": "2026-12-13T21:42:12Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-simplifyingai-canva-launches-cora-an-ai-agent-that-builds-whole-design-p",
       "feedId": "reading:simplifyingai-canva-launches-cora-an-ai-agent-that-builds-whole-design-projects",
       "title": "Canva Launches Cora, an AI Agent That Builds Whole Design Projects",

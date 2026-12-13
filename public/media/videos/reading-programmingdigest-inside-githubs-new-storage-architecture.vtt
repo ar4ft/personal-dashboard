@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.800
+Five thousand agents
+
+00:00:01.895 --> 00:00:03.451
+one repository no
+
+00:00:03.263 --> 00:00:04.029
+problem
+
+00:00:04.566 --> 00:00:05.863
+GitHub rebuilt its
+
+00:00:05.675 --> 00:00:06.971
+Git storage so
+
+00:00:06.783 --> 00:00:08.021
+thousands of agents
+
+00:00:07.844 --> 00:00:08.669
+can push to
+
+00:00:08.481 --> 00:00:09.860
+a single repository
+
+00:00:09.672 --> 00:00:10.356
+at once
+
+00:00:10.557 --> 00:00:11.641
+handling thousands
+
+00:00:11.453 --> 00:00:12.148
+of writes per
+
+00:00:11.960 --> 00:00:13.233
+second while reads
+
+00:00:13.045 --> 00:00:14.330
+scale on demand
+
+00:00:14.854 --> 00:00:16.174
+In internal testing
+
+00:00:16.316 --> 00:00:17.696
+five thousand concurrent
+
+00:00:17.507 --> 00:00:19.099
+agents sent seventy-two
+
+00:00:18.911 --> 00:00:20.030
+hundred pushes per
+
+00:00:19.842 --> 00:00:20.891
+second to one
+
+00:00:20.703 --> 00:00:21.280
+repo
+
+00:00:21.540 --> 00:00:22.660
+with read traffic
+
+00:00:22.472 --> 00:00:23.969
+staying at consistently
+
+00:00:23.781 --> 00:00:24.759
+low latency
+
+00:00:25.286 --> 00:00:26.123
+The move put
+
+00:00:25.935 --> 00:00:27.349
+ninety-nine point nine
+
+00:00:27.161 --> 00:00:28.139
+nine nine nine
+
+00:00:27.951 --> 00:00:28.918
+nine percent of
+
+00:00:28.729 --> 00:00:30.321
+repositories into Azure
+
+00:00:30.404 --> 00:00:31.453
+with write quorums
+
+00:00:31.265 --> 00:00:32.585
+scoped to individual
+
+00:00:32.397 --> 00:00:33.953
+references and virtual
+
+00:00:33.765 --> 00:00:34.908
+replicas on blob
+
+00:00:34.720 --> 00:00:35.439
+storage
+
+00:00:35.958 --> 00:00:36.972
+Full story on
+
+00:00:36.783 --> 00:00:37.679
+the dashboard

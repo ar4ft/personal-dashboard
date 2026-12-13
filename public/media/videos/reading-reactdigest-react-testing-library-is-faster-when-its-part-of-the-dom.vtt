@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.470
+Your React tests
+
+00:00:01.282 --> 00:00:02.838
+are wasting milliseconds
+
+00:00:03.366 --> 00:00:04.580
+A custom DOM
+
+00:00:04.404 --> 00:00:05.594
+speeds up React
+
+00:00:05.406 --> 00:00:06.868
+Testing Library tests
+
+00:00:06.680 --> 00:00:08.177
+by thirty-two to
+
+00:00:07.989 --> 00:00:09.250
+fifty-four percent
+
+00:00:09.062 --> 00:00:10.311
+on real projects
+
+00:00:10.394 --> 00:00:11.679
+caching queries and
+
+00:00:11.491 --> 00:00:12.670
+running timers on
+
+00:00:12.482 --> 00:00:13.637
+a virtual clock
+
+00:00:14.158 --> 00:00:15.419
+Finding one input
+
+00:00:15.255 --> 00:00:16.233
+among about four
+
+00:00:16.045 --> 00:00:17.377
+thousand elements takes
+
+00:00:17.189 --> 00:00:18.627
+stock Testing Library
+
+00:00:18.439 --> 00:00:19.853
+twelve thousand selector
+
+00:00:19.665 --> 00:00:20.915
+matches and two
+
+00:00:20.726 --> 00:00:22.224
+thousand style lookups
+
+00:00:22.742 --> 00:00:23.567
+On a page
+
+00:00:23.379 --> 00:00:24.475
+with ten thousand
+
+00:00:24.287 --> 00:00:24.947
+elements
+
+00:00:25.148 --> 00:00:26.279
+one query dropped
+
+00:00:26.091 --> 00:00:27.293
+from seven hundred
+
+00:00:27.105 --> 00:00:28.308
+twenty milliseconds
+
+00:00:28.119 --> 00:00:29.015
+to fourteen
+
+00:00:29.251 --> 00:00:30.147
+though the custom
+
+00:00:29.959 --> 00:00:31.397
+DOM skips scripts
+
+00:00:31.457 --> 00:00:33.260
+navigation and layout
+
+00:00:33.798 --> 00:00:34.812
+Full story on
+
+00:00:34.623 --> 00:00:35.519
+the dashboard
