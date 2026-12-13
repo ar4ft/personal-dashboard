@@ -1,0 +1,21 @@
+{
+  "hook": "Big open models, no giant graphics card needed.",
+  "hookText": "Magnitude spreads models across GPU, RAM, SSD",
+  "beats": [
+    {
+      "say": "Magnitude is a free, open source engine that spreads a model across your graphics card, memory, and solid state drive, so big open models run on everyday Macs and PCs.",
+      "visual": 0
+    },
+    {
+      "say": "Only about five percent of a sparse model's experts activate for each token, so Magnitude tiers them across that hardware and prefetches upcoming experts before the graphics card needs them.",
+      "visual": 0,
+      "stat": "~5%",
+      "statLabel": "of experts active per token"
+    },
+    {
+      "say": "It works on Apple Silicon, Nvidia, AMD, Intel, or just a CPU, connects to agents like Codex, and nothing leaves your machine.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

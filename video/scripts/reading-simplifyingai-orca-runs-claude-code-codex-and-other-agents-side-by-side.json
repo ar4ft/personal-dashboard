@@ -1,0 +1,21 @@
+{
+  "hook": "Run every coding agent side by side.",
+  "hookText": "Orca runs Claude Code, Codex, and more",
+  "beats": [
+    {
+      "say": "Orca is a free, open source desktop app for running Claude Code, Codex, Gemini CLI, and about forty other command line agents at once, each in its own copy of your code.",
+      "visual": 0,
+      "stat": "40+",
+      "statLabel": "command line agents supported"
+    },
+    {
+      "say": "Every task gets its own worktree, terminal, and browser tab, so agents never step on each other's changes while you compare their results.",
+      "visual": 1
+    },
+    {
+      "say": "Review each diff, merge the best one, and steer agents from macOS, Windows, Linux, or your phone. Orca is MIT licensed.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
