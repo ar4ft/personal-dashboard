@@ -1,0 +1,23 @@
+{
+  "hook": "Old iPad becomes an always-on dashboard",
+  "hookText": "Old iPad becomes an always-on dashboard",
+  "beats": [
+    {
+      "say": "Glance is an open-source, full-screen wall dashboard built to run around the clock on old iPads.",
+      "visual": 0,
+      "stat": "24/7",
+      "statLabel": "always-on dashboard"
+    },
+    {
+      "say": "It targets hardware like the iPad mini 2, with a 2013 chip and only one gigabyte of RAM, where modern web apps break on old Safari.",
+      "visual": 0,
+      "stat": "1 GB",
+      "statLabel": "RAM on the iPad mini 2"
+    },
+    {
+      "say": "At night it dims into a quiet bedside clock with the date, weather, and a countdown to sunrise.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

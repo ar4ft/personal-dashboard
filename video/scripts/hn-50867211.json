@@ -1,0 +1,21 @@
+{
+  "hook": "Critical security update for Home Assistant",
+  "hookText": "Critical security update for Home Assistant",
+  "beats": [
+    {
+      "say": "Home Assistant 2026.12.2 ships as a critical security update.",
+      "visual": 0,
+      "stat": "2026.12.2",
+      "statLabel": "critical security release"
+    },
+    {
+      "say": "The release is flagged critical, so anyone running Home Assistant should treat updating as urgent rather than routine.",
+      "visual": 0
+    },
+    {
+      "say": "Check your installation, apply the update, and read the release notes for what changed.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

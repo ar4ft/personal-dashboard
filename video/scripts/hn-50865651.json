@@ -1,0 +1,19 @@
+{
+  "hook": "See every connection your Mac makes",
+  "hookText": "See every connection your Mac makes",
+  "beats": [
+    {
+      "say": "Egron is an open-source macOS firewall and network monitor in the spirit of Little Snitch.",
+      "visual": 0
+    },
+    {
+      "say": "It shows which apps on your Mac talk to which servers, lets you block the ones you do not want, and can ask first when something new connects.",
+      "visual": 1
+    },
+    {
+      "say": "Each release lists the commit it was built from and the checksum of the installer, and it is signed and notarized by Apple.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

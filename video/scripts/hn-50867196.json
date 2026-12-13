@@ -1,0 +1,23 @@
+{
+  "hook": "Projection mapping turns board games atmospheric",
+  "hookText": "Projection mapping turns board games atmospheric",
+  "beats": [
+    {
+      "say": "TableTop-Beamer uses atmospheric projection mapping for tabletop board games, projecting effects onto the table itself.",
+      "visual": 0
+    },
+    {
+      "say": "The reference setup pairs a BenQ projector and ceiling holder with a Raspberry Pi 5 and a 4K USB camera with a zoom lens.",
+      "visual": 1,
+      "stat": "Raspberry Pi 5",
+      "statLabel": "in the reference setup"
+    },
+    {
+      "say": "Default streaming runs at 1080p and thirty frames per second, tuned for a Pi 5 and projector on a quiet local network.",
+      "visual": 2,
+      "stat": "1080p",
+      "statLabel": "default stream"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

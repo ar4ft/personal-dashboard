@@ -1,0 +1,25 @@
+{
+  "hook": "Hidden animation burned 3.5 percent of a core",
+  "hookText": "Hidden animation burned 3.5 percent of a core",
+  "beats": [
+    {
+      "say": "Three small bars over a playing station used two to three and a half percent of a core, even covered by the Now Playing sheet.",
+      "visual": 0,
+      "stat": "3.5%",
+      "statLabel": "of a core, hidden"
+    },
+    {
+      "say": "A sheet does not change the scene phase, so the timeline kept ticking about eight times a second where nobody could see it.",
+      "visual": 0,
+      "stat": "8 ticks",
+      "statLabel": "per second behind the sheet"
+    },
+    {
+      "say": "Moving the bars to Core Animation took the main thread to zero percent, visible or covered.",
+      "visual": 0,
+      "stat": "0.0%",
+      "statLabel": "main thread after the fix"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

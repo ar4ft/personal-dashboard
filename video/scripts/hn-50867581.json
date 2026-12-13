@@ -1,0 +1,21 @@
+{
+  "hook": "Wi-Fi authentication bypassed, key recovered in seconds",
+  "hookText": "Wi-Fi authentication bypassed, key recovered in seconds",
+  "beats": [
+    {
+      "say": "A MediaTek access point driver flaw allows WPA2 and WPA3 authentication bypass, SAE key recovery, and pre-auth denial of service.",
+      "visual": 0
+    },
+    {
+      "say": "Unlike the open driver, this one runs authentication, the handshake, SAE and WPS inside the kernel, and an association request can slip past RSN validation.",
+      "visual": 0
+    },
+    {
+      "say": "Searching all two to the thirty-two states takes about ten seconds and gives the key of a captured WPA3 login without the password.",
+      "visual": 0,
+      "stat": "10 seconds",
+      "statLabel": "to recover the WPA3 key"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "Unlocking IKEA's air monitor over I2C",
+  "hookText": "Unlocking IKEA's air monitor over I2C",
+  "beats": [
+    {
+      "say": "IKEA's ALPSTUGA air quality sensor is locked down, so this project writes to its sensor bus directly with a small ESP32 board.",
+      "visual": 0
+    },
+    {
+      "say": "Four thin wires and ESPHome expose every value over Wi-Fi, plus a settable temperature offset IKEA does not offer.",
+      "visual": 1,
+      "stat": "4 wires",
+      "statLabel": "to unlock the sensor"
+    },
+    {
+      "say": "At the default timing, a new offset takes about twenty-five minutes to reach sixty-three percent and seventy-five to apply almost fully.",
+      "visual": 2,
+      "stat": "25 minutes",
+      "statLabel": "to reach 63 percent"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

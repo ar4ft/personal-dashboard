@@ -1,0 +1,23 @@
+{
+  "hook": "Your tests are waiting on fake time",
+  "hookText": "Your tests are waiting on fake time",
+  "beats": [
+    {
+      "say": "NixOS tests run declarative configurations through a Python shell with QEMU as the backend, like Docker Compose but good.",
+      "visual": 0
+    },
+    {
+      "say": "Of the 1,662 files under the NixOS tests, 1,424 wait on something, and orchestration time is the biggest hurdle.",
+      "visual": 1,
+      "stat": "1,424 of 1,662",
+      "statLabel": "test files wait"
+    },
+    {
+      "say": "Rewind runs nearly all of those tests far faster: ninety-one seconds of guest time finished in about two seconds of wall time.",
+      "visual": 0,
+      "stat": "91s to 2s",
+      "statLabel": "guest time to wall time"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

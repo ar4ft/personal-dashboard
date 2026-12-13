@@ -1,0 +1,21 @@
+{
+  "hook": "Emulated G4 beats the real thing fourfold",
+  "hookText": "Emulated G4 beats the real thing fourfold",
+  "beats": [
+    {
+      "say": "Ptolemy is a 3D-accelerated Mac OS 9 and X emulator for Apple Silicon, converting PowerPC code to ARM64.",
+      "visual": 0
+    },
+    {
+      "say": "One emulated G4 scores about 5,100 in Geekbench 2, while the fastest real dual-processor G4 averages about 1,220.",
+      "visual": 1,
+      "stat": "5,100 vs 1,220",
+      "statLabel": "emulated vs real G4 score"
+    },
+    {
+      "say": "Custom drivers control emulated Radeon and Voodoo cards, with 3D graphics processed on the GPU using Metal.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
