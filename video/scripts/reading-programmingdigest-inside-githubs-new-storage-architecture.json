@@ -1,0 +1,21 @@
+{
+  "hook": "Five thousand agents, one repository, no problem",
+  "hookText": "Five thousand agents, one repository, no problem",
+  "beats": [
+    {
+      "say": "GitHub rebuilt its Git storage so thousands of agents can push to a single repository at once, handling thousands of writes per second while reads scale on demand.",
+      "visual": 0
+    },
+    {
+      "say": "In internal testing, five thousand concurrent agents sent seventy-two hundred pushes per second to one repo, with read traffic staying at consistently low latency.",
+      "visual": 1,
+      "stat": "7,200",
+      "statLabel": "pushes per second"
+    },
+    {
+      "say": "The move put ninety-nine point nine nine nine nine nine percent of repositories into Azure, with write quorums scoped to individual references and virtual replicas on blob storage.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

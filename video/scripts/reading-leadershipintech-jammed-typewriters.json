@@ -1,0 +1,21 @@
+{
+  "hook": "AI teams ship more, deploy less",
+  "hookText": "AI teams ship more, deploy less",
+  "beats": [
+    {
+      "say": "Faros AI studied two years of telemetry from about twenty-two thousand developers on four thousand teams, comparing low and high AI adoption inside the same companies.",
+      "visual": 0,
+      "stat": "22,000",
+      "statLabel": "developers studied"
+    },
+    {
+      "say": "High-adoption groups completed sixty-six percent more epics and thirty-four percent more tasks, yet deployed eleven point seven percent less often each week.",
+      "visual": 1
+    },
+    {
+      "say": "Review times grew fivefold and bugs tripled: the extra output stalled between developers and customers, jammed by rituals built to ration scarce engineering time.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

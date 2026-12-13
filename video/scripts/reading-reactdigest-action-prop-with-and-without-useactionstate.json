@@ -1,0 +1,19 @@
+{
+  "hook": "React forms, minus the boilerplate",
+  "hookText": "React forms, minus the boilerplate",
+  "beats": [
+    {
+      "say": "useActionState manages the result and pending status of a form action, so you need fewer separate state variables than with the action prop alone.",
+      "visual": 0
+    },
+    {
+      "say": "It also queues submissions and runs them in order: three quick dispatches from zero calculate one, then two, then three.",
+      "visual": 0
+    },
+    {
+      "say": "With the action prop alone, those same submissions could all read a count of zero and each set it to one, losing increments while async calls run concurrently.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

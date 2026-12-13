@@ -1,0 +1,21 @@
+{
+  "hook": "Over twelve hundred icons, redrawn by hand",
+  "hookText": "Over twelve hundred icons, redrawn by hand",
+  "beats": [
+    {
+      "say": "Pierre has an entirely new icon library after months of design and development, with every icon redrawn at twelve, sixteen, and twenty-four pixels.",
+      "visual": 0,
+      "stat": "1,200+",
+      "statLabel": "icons redrawn"
+    },
+    {
+      "say": "Each size gets its own hand-drawn artwork and stroke width, one pixel at twelve, one and a quarter at sixteen, two at twenty-four, instead of scaling one version.",
+      "visual": 0
+    },
+    {
+      "say": "The build pipeline runs from Figma exports through a manifest to React components and sprites, with a local preview doubling as a QA tool.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

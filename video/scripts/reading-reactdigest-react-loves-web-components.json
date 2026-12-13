@@ -1,0 +1,21 @@
+{
+  "hook": "React finally loves web components",
+  "hookText": "React finally loves web components",
+  "beats": [
+    {
+      "say": "For years React got along worst with web components, scoring near the bottom on the Custom Elements Everywhere test suite.",
+      "visual": 0
+    },
+    {
+      "say": "React nineteen shipped full custom element support, and that score jumped to one hundred percent, making shared design systems practical across frameworks.",
+      "visual": 1,
+      "stat": "100%",
+      "statLabel": "custom elements score"
+    },
+    {
+      "say": "In Firefox, a thousand web components mount in fifty-three milliseconds against a hundred forty-one for the React version, though custom events and server rendering still need care.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

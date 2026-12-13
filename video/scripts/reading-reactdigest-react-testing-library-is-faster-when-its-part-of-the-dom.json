@@ -1,0 +1,21 @@
+{
+  "hook": "Your React tests are wasting milliseconds",
+  "hookText": "Your React tests are wasting milliseconds",
+  "beats": [
+    {
+      "say": "A custom DOM speeds up React Testing Library tests by thirty-two to fifty-four percent on real projects, caching queries and running timers on a virtual clock.",
+      "visual": 0,
+      "stat": "32–54%",
+      "statLabel": "faster tests"
+    },
+    {
+      "say": "Finding one input among about four thousand elements takes stock Testing Library twelve thousand selector matches and two thousand style lookups.",
+      "visual": 1
+    },
+    {
+      "say": "On a page with ten thousand elements, one query dropped from seven hundred twenty milliseconds to fourteen, though the custom DOM skips scripts, navigation, and layout.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
