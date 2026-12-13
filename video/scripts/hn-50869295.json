@@ -1,0 +1,19 @@
+{
+  "hook": "Debian Linux on a 2020 iPad Pro",
+  "hookText": "Debian Linux on a 2020 iPad Pro",
+  "beats": [
+    {
+      "say": "This project runs Debian thirteen with GNOME on an eleven-inch iPad Pro from twenty twenty, powered by Apple's A12Z chip.",
+      "visual": 0
+    },
+    {
+      "say": "iPadOS stays installed, while Linux lives in a file on the same storage and boots tethered each time through a boot ROM exploit run from a small external board.",
+      "visual": 1
+    },
+    {
+      "say": "It builds on Asahi Linux work, including the m1n1 bootloader, kernel drivers, and Mesa's graphics driver.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

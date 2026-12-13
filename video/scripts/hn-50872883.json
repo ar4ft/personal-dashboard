@@ -1,0 +1,19 @@
+{
+  "hook": "Extracting firmware with electromagnetic fault injection",
+  "hookText": "Extracting firmware with electromagnetic fault injection",
+  "beats": [
+    {
+      "say": "This write-up performs an electromagnetic fault injection attack on the microcontroller inside a Bosch Smart Home device.",
+      "visual": 0
+    },
+    {
+      "say": "The pulse glitches the boot process as the chip reads its flash lock bits, reopening the locked debug interface.",
+      "visual": 1
+    },
+    {
+      "say": "With debugging back, the firmware can be extracted, and the underlying vulnerability was already disclosed publicly back in twenty twenty-one, so this is a demonstration, not a fresh zero-day.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

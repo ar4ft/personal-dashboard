@@ -1,0 +1,19 @@
+{
+  "hook": "An OCaml CPU built on an FPGA",
+  "hookText": "An OCaml CPU built on an FPGA",
+  "beats": [
+    {
+      "say": "Zinc implements an OCaml bytecode CPU in hardware on an FPGA board with sixty-three thousand logic cells and one hundred twenty-eight mebibytes of memory.",
+      "visual": 0
+    },
+    {
+      "say": "A stress test ran four point two million instructions with twenty-one garbage collections in just zero point three two seconds.",
+      "visual": 1
+    },
+    {
+      "say": "It is still forty to sixty times slower than a Xeon running the same bytecode, but it really executes OCaml in silicon.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

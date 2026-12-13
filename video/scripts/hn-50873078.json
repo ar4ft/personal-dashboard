@@ -1,0 +1,19 @@
+{
+  "hook": "Memory-safe C, checked at compile time",
+  "hookText": "Memory-safe C, checked at compile time",
+  "beats": [
+    {
+      "say": "Safe C and Safe C plus plus accept a subset of standard C and C plus plus that a compiler can actually check.",
+      "visual": 0
+    },
+    {
+      "say": "The footguns are gone: raw new and delete, pointer math, unchecked casts, and references that outlive what they point to.",
+      "visual": 1
+    },
+    {
+      "say": "Anything it cannot prove safe is an error with a suggested fix, and most fixes are small rewrites into plain standard code.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
