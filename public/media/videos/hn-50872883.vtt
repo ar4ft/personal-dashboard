@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.682
+Extracting Smart Home
+
+00:00:01.494 --> 00:00:02.767
+Device Firmware with
+
+00:00:02.602 --> 00:00:04.111
+Electromagnetic Fault
+
+00:00:03.923 --> 00:00:04.713
+Injection
+
+00:00:05.238 --> 00:00:06.263
+In this post
+
+00:00:06.417 --> 00:00:07.360
+we will perform
+
+00:00:07.219 --> 00:00:08.528
+an Electromagnetic
+
+00:00:08.339 --> 00:00:09.648
+Fault Injection attack
+
+00:00:09.578 --> 00:00:11.370
+against an EFM32
+
+00:00:11.181 --> 00:00:12.749
+microcontroller found
+
+00:00:12.561 --> 00:00:13.374
+in a Bosch
+
+00:00:13.186 --> 00:00:14.353
+Smart Home device
+
+00:00:14.413 --> 00:00:15.544
+to re-open its
+
+00:00:15.368 --> 00:00:16.712
+debugging interface
+
+00:00:16.712 --> 00:00:17.808
+and extract the
+
+00:00:17.620 --> 00:00:18.351
+firmware
+
+00:00:18.886 --> 00:00:20.053
+Unlocking the device
+
+00:00:19.888 --> 00:00:21.185
+is always possible
+
+00:00:21.209 --> 00:00:21.845
+but there's a
+
+00:00:21.657 --> 00:00:22.364
+cost
+
+00:00:22.542 --> 00:00:23.921
+flash and SRAM
+
+00:00:23.733 --> 00:00:25.253
+contens are erased
+
+00:00:25.077 --> 00:00:26.079
+before the device
+
+00:00:25.903 --> 00:00:26.869
+is unlocked
+
+00:00:27.398 --> 00:00:28.907
+With the Electromagnetic
+
+00:00:28.719 --> 00:00:30.157
+Fault Injection technique
+
+00:00:30.346 --> 00:00:31.655
+an attacker induces
+
+00:00:31.466 --> 00:00:32.398
+faults into an
+
+00:00:32.280 --> 00:00:33.435
+Integrated Circuit
+
+00:00:33.389 --> 00:00:34.426
+by generating a
+
+00:00:34.238 --> 00:00:36.089
+local transient magnetic
+
+00:00:35.900 --> 00:00:36.985
+field close to
+
+00:00:36.797 --> 00:00:37.244
+it
+
+00:00:37.782 --> 00:00:38.796
+Full story on
+
+00:00:38.607 --> 00:00:39.503
+the dashboard
