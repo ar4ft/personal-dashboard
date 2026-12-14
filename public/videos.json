@@ -2,6 +2,255 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50888574",
+      "feedId": "hn:50888574",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6c6711441cae0317cdc9f2e83b2954860e8796a0/hn-50888574.mp4",
+      "poster": "media/videos/hn-50888574.jpg",
+      "captions": "media/videos/hn-50888574.vtt",
+      "duration": 36.86,
+      "transcript": "GitHub Sponsors is withholding thousands from developers One developer says GitHub Sponsors took a thousand-dollar fee on a thousand-dollar donation, then fixed that bug quickly after bad publicity. But a bug reported in 2025 is still withholding money. The author tracked over five thousand five hundred Australian dollars unpaid or paid very late, across at least thirteen people. Their own seven hundred fifty dollars was withheld for one hundred thirty-one days, despite sixty-day terms, and arrived only after hassling support. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:14:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50890140",
+      "feedId": "hn:50890140",
+      "title": "GPUI Kit 1.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2448b8375b20b409eea6bdb7eca45498f2a855ab/hn-50890140.mp4",
+      "poster": "media/videos/hn-50890140.jpg",
+      "captions": "media/videos/hn-50890140.vtt",
+      "duration": 34.48,
+      "transcript": "GPUI Kit 1.0 is the first stable release GPUI Kit has reached version one point zero, its first stable release, with a public API that now follows semantic versioning. It moves the default backend to the official standalone GPUI zero point three crates, and adds a driver to control an app's real windows from a script or socket. Components also gain accessibility names, roles, states, and keyboard support, plus whole-word search and an error state for form fields. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:13:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50890715",
+      "feedId": "hn:50890715",
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4eaffc54416c582342775fd17d8b9956951ccab8/hn-50890715.mp4",
+      "poster": "media/videos/hn-50890715.jpg",
+      "captions": "media/videos/hn-50890715.vtt",
+      "duration": 34.82,
+      "transcript": "A Koch snowflake without the exponential blowup Implicit surfaces can represent a depth-N Koch snowflake without an exponential blowup of elements. This post shows an order-N representation. The trick is domain repetition, essentially free in implicit surfaces, plus repeated hexify steps that each add only constant extra terms. It started as a Menger sponge post, until the author found the same trick published fifteen years earlier, so they aimed it at the snowflake instead. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:12:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50891531",
+      "feedId": "hn:50891531",
+      "title": "Recalculating How We Use WebAssembly",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ef1fd8ddc9c65b8417e9794d00779047e330c593/hn-50891531.mp4",
+      "poster": "media/videos/hn-50891531.jpg",
+      "captions": "media/videos/hn-50891531.vtt",
+      "duration": 37.58,
+      "transcript": "AI just changed the case for WebAssembly Everyone should be recalculating how they use WebAssembly. AI absorbs much of the toolchain friction that kept teams away, while creating a need for fast, portable sandboxes. Most people file WebAssembly under browser performance tricks, but portability is the bigger story: write once, compile to a portable target, run fast anywhere. The blockers cleared too. WebAssembly three point zero shipped with garbage collection and sixty-four-bit memory, and WASI zero point three landed with native async. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:11:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50893169",
+      "feedId": "hn:50893169",
+      "title": "Gemini Agent",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://gemini.google/overview/agent/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eb5c4dec70c960c21af864b28a1f43fcbdd48a4d/hn-50893169.mp4",
+      "poster": "media/videos/hn-50893169.jpg",
+      "captions": "media/videos/hn-50893169.vtt",
+      "duration": 35.75,
+      "transcript": "Gemini Agent works in the background for you Google's new Gemini agent puts quick questions, ongoing plans, and background tasks into one continuous conversation. You can talk things through, show it your camera or screen, hand off tasks, then hang up while Gemini finishes the job. It starts free on mobile in over seventy languages. It also sends a tailored morning brief from Gmail and Calendar, and flags conflicts, unpaid bills, or urgent email, while asking before sending, booking, or paying. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:11:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50893372",
+      "feedId": "hn:50893372",
+      "title": "3M open-weight models, and what's inside one",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c0c4ee20487a9a4179ef22021ef7fc3544ad1f7c/hn-50893372.mp4",
+      "poster": "media/videos/hn-50893372.jpg",
+      "captions": "media/videos/hn-50893372.vtt",
+      "duration": 32.3,
+      "transcript": "Three million open-weight models now exist Hugging Face now lists over three million public open-weight models, about three times as many as two years ago. Open-weight means you can download the weights, look inside, change the model, and run it yourself, unlike closed models that stay with their maker. For just one model, Qwen three point five nine B, the community had made three thousand eight hundred twenty-one versions from over seventeen hundred accounts. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:10:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50893397",
+      "feedId": "hn:50893397",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://github.com/gradiated/grad",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9f42ab1073672a18a3cad806d1f5867037756a3d/hn-50893397.mp4",
+      "poster": "media/videos/hn-50893397.jpg",
+      "captions": "media/videos/hn-50893397.vtt",
+      "duration": 34.99,
+      "transcript": "Small trained models can beat frontier models cheaply Grad is an open-source post-training stack for building task-specific models, from one hundred million to twenty-seven billion parameters. Trained on the right context, its makers say a small model can outperform frontier models at often one hundred to one thousand times cheaper cost and latency. It provides a command-line tool and recipes for production data, for routing, safety classifiers, decision models, or embeddings. It is still in beta. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:09:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91451470",
+      "feedId": "reading:inc-91451470",
+      "title": "Apple Is Delaying Its 2 Most Controversial AI Features",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.inc.com/jason-aten/apple-is-delaying-its-2-most-controversial-ai-features/91451470",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a0da7ec89b5d44e249048aaa0d52d86fd0c911b0/reading-inc-91451470.mp4",
+      "poster": "media/videos/reading-inc-91451470.jpg",
+      "captions": "media/videos/reading-inc-91451470.vtt",
+      "duration": 30.43,
+      "transcript": "Apple is delaying its two most controversial AI features Apple released iOS and watchOS twenty-seven point three without Siri Recap and Live Rewind, two AI features announced back in September. Live Rewind lets you double-press the Digital Crown to see a transcript of whatever was said in the previous fifteen seconds. Both stay in beta, with no date for everyone else. The question is whether they are worth the trouble for Apple's privacy brand. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:09:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-a-child-safety-bill-would-make-using-encryption-a-liability-for-co",
+      "feedId": "reading:wired-a-child-safety-bill-would-make-using-encryption-a-liability-for-companies",
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@09bec536d1420be2662f6b95a31243c57bded780/reading-wired-a-child-safety-bill-would-make-using-encryption-a-liability-for-co.mp4",
+      "poster": "media/videos/reading-wired-a-child-safety-bill-would-make-using-encryption-a-liability-for-co.jpg",
+      "captions": "media/videos/reading-wired-a-child-safety-bill-would-make-using-encryption-a-liability-for-co.vtt",
+      "duration": 34.07,
+      "transcript": "A child safety bill could penalize encryption The STOP CSAM Act, attached to a defense bill, would let survivors sue tech platforms and app stores over abuse material they recklessly host or promote. Critics say it would also penalize strong encryption, pushing companies to scan encrypted files, and it bars using Section two thirty to dismiss suits. Companies could defend themselves by removing material within forty-eight hours of learning about it, or two business days for smaller services. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:08:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50894740",
+      "feedId": "hn:50894740",
+      "title": "Simulating iOS and Android",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://peachsim.com/why",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@75f99ad439d8042bdb64cefd7d9db4f7db0c5aac/hn-50894740.mp4",
+      "poster": "media/videos/hn-50894740.jpg",
+      "captions": "media/videos/hn-50894740.vtt",
+      "duration": 37.51,
+      "transcript": "Peach simulates iOS and Android from scratch Peach is a clean-room iOS and Android simulator. It compiles unmodified apps from source against its own implementations of the platform frameworks. That covers UIKit, SwiftUI, and more than one hundred thirty other frameworks, over six hundred sixty thousand lines of Swift, drawn by a C plus plus engine. Its wall holds three hundred five screens from sixty-eight apps, each within one percent of iOS twenty-seven's pixels, and a fifth of a percent apart on average. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:07:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50895017",
+      "feedId": "hn:50895017",
+      "title": "Skydive",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://openai.com/index/meet-skydive/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cb2eeba36932ce808b64bb6caff7ee707d7d262d/hn-50895017.mp4",
+      "poster": "media/videos/hn-50895017.jpg",
+      "captions": "media/videos/hn-50895017.vtt",
+      "duration": 34.19,
+      "transcript": "ChatGPT can now operate your Mac in real time OpenAI's Skydive lets ChatGPT see and operate your Mac. Speak or type what you want, and watch it click, type, and navigate your apps. OpenAI says it runs over ten times faster than ChatGPT's existing computer use, with response times seventeen to twenty-six times faster depending on tier. On a desktop-task benchmark, accuracy was similar, but tasks took about two minutes instead of eleven, over five times faster. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:07:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50896804",
+      "feedId": "hn:50896804",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://github.com/ds-kimi/keytremor",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@35ed107b50e0dbf8c6dfd3d4d245f1d771509aa7/hn-50896804.mp4",
+      "poster": "media/videos/hn-50896804.jpg",
+      "captions": "media/videos/hn-50896804.vtt",
+      "duration": 35.23,
+      "transcript": "Your MacBook can feel what you type Every keystroke shakes your laptop a tiny bit. Apple Silicon MacBooks have a motion sensor any app can read, with no permission prompt. Keytremor trains a small neural network on those vibrations, recorded at eight hundred hertz, and reads your typing back. No microphone, camera, or keylogger. The evaluation used one typist, one MacBook Air, and over seventeen thousand labelled keystrokes across twelve sessions, on a desk, a lap, and a towel. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:06:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-your-calibration-has-an-expiry-date-keeping-a-decision-model-hone",
+      "feedId": "reading:medium-your-calibration-has-an-expiry-date-keeping-a-decision-model-honest-after-launch-b8073692b02b",
+      "title": "Your Calibration Has an Expiry Date: Keeping a Decision Model Honest After Launch",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://pub.towardsai.net/your-calibration-has-an-expiry-date-keeping-a-decision-model-honest-after-launch-b8073692b02b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0c44c55e27daab136482e7172dca04a91dbd0761/reading-medium-your-calibration-has-an-expiry-date-keeping-a-decision-model-hone.mp4",
+      "poster": "media/videos/reading-medium-your-calibration-has-an-expiry-date-keeping-a-decision-model-hone.jpg",
+      "captions": "media/videos/reading-medium-your-calibration-has-an-expiry-date-keeping-a-decision-model-hone.vtt",
+      "duration": 32.2,
+      "transcript": "Your model's calibration expires after launch A decision model's probability is only as good as its calibration, and a temperature fitted in October says nothing about December's tickets. Research shows calibration error rises as data shifts, and post-hoc fixes fitted on old data do not hold up once the distribution moves. The fix is a random audit sample of auto-routed decisions, counting only unbiased labels, so you measure your error rate, not your complaint rate. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:05:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-cache-line-is-the-real-unit-of-performance-b602a7934a5f",
+      "feedId": "reading:medium-the-cache-line-is-the-real-unit-of-performance-b602a7934a5f",
+      "title": "The cache line is the real unit of performance",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@metallic5001/the-cache-line-is-the-real-unit-of-performance-b602a7934a5f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ce0e6e6d5d9466383d968fdea6b659b9e4198152/reading-medium-the-cache-line-is-the-real-unit-of-performance-b602a7934a5f.mp4",
+      "poster": "media/videos/reading-medium-the-cache-line-is-the-real-unit-of-performance-b602a7934a5f.jpg",
+      "captions": "media/videos/reading-medium-the-cache-line-is-the-real-unit-of-performance-b602a7934a5f.vtt",
+      "duration": 35.63,
+      "transcript": "The cache line is the real unit of performance When your program reads a byte, the CPU fetches a sixty-four-byte cache line. Use the neighbours and the read is almost free; ignore them and you wasted the fetch. One loop pulled two cache lines to read eight bytes from each struct. Splitting hot fields into a small struct made it several times faster, same algorithm. The habits are simple: keep hot fields together, prefer arrays when scanning, and pad counters that threads update separately so they never share a line. Full story on the dashboard.",
+      "createdAt": "2026-12-14T23:05:07Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp",
       "feedId": "tldr:neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp",
       "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",

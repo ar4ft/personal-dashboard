@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.529
+AI just changed
+
+00:00:01.341 --> 00:00:02.083
+the case for
+
+00:00:01.895 --> 00:00:02.802
+WebAssembly
+
+00:00:03.318 --> 00:00:04.273
+Everyone should be
+
+00:00:04.085 --> 00:00:05.334
+recalculating how they
+
+00:00:05.146 --> 00:00:06.313
+use WebAssembly
+
+00:00:06.452 --> 00:00:07.725
+AI absorbs much
+
+00:00:07.537 --> 00:00:08.338
+of the toolchain
+
+00:00:08.150 --> 00:00:09.223
+friction that kept
+
+00:00:09.034 --> 00:00:09.812
+teams away
+
+00:00:09.966 --> 00:00:10.815
+while creating a
+
+00:00:10.627 --> 00:00:11.699
+need for fast
+
+00:00:11.770 --> 00:00:13.150
+portable sandboxes
+
+00:00:13.678 --> 00:00:14.821
+Most people file
+
+00:00:14.633 --> 00:00:16.071
+WebAssembly under browser
+
+00:00:15.883 --> 00:00:16.944
+performance tricks
+
+00:00:17.027 --> 00:00:18.394
+but portability is
+
+00:00:18.206 --> 00:00:19.291
+the bigger story
+
+00:00:19.409 --> 00:00:20.847
+write once compile
+
+00:00:20.659 --> 00:00:21.590
+to a portable
+
+00:00:21.402 --> 00:00:22.038
+target
+
+00:00:22.251 --> 00:00:23.619
+run fast anywhere
+
+00:00:24.158 --> 00:00:25.372
+The blockers cleared
+
+00:00:25.184 --> 00:00:25.785
+too
+
+00:00:25.924 --> 00:00:27.350
+WebAssembly three point
+
+00:00:27.162 --> 00:00:28.188
+zero shipped with
+
+00:00:28.000 --> 00:00:29.284
+garbage collection
+
+00:00:29.120 --> 00:00:30.334
+and sixty-four-bit
+
+00:00:30.146 --> 00:00:30.841
+memory
+
+00:00:31.018 --> 00:00:32.197
+and WASI zero
+
+00:00:32.009 --> 00:00:33.188
+point three landed
+
+00:00:32.999 --> 00:00:34.296
+with native async
+
+00:00:34.830 --> 00:00:35.844
+Full story on
+
+00:00:35.655 --> 00:00:36.551
+the dashboard
