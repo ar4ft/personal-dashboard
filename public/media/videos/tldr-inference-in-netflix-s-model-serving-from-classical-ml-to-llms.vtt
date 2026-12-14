@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.812
+Netflix moved model
+
+00:00:01.624 --> 00:00:02.508
+inference out of
+
+00:00:02.319 --> 00:00:03.250
+the JVM
+
+00:00:03.774 --> 00:00:04.835
+Netflix used to
+
+00:00:04.647 --> 00:00:05.778
+run model inference
+
+00:00:05.625 --> 00:00:06.733
+inside the same
+
+00:00:06.545 --> 00:00:07.736
+JVM as its
+
+00:00:07.548 --> 00:00:08.608
+serving workflow
+
+00:00:08.762 --> 00:00:09.587
+and has moved
+
+00:00:09.399 --> 00:00:09.953
+it to a
+
+00:00:09.765 --> 00:00:11.191
+unified service built
+
+00:00:11.003 --> 00:00:11.804
+on Triton
+
+00:00:11.943 --> 00:00:12.780
+It uses the
+
+00:00:12.604 --> 00:00:14.172
+Open Inference Protocol
+
+00:00:14.710 --> 00:00:16.125
+On one recommendation
+
+00:00:15.936 --> 00:00:16.573
+workload
+
+00:00:16.774 --> 00:00:18.047
+the old in-process
+
+00:00:17.859 --> 00:00:19.332
+setup handled only
+
+00:00:19.168 --> 00:00:20.417
+eighty-nine of one
+
+00:00:20.229 --> 00:00:21.773
+hundred twenty incoming
+
+00:00:21.585 --> 00:00:22.988
+requests per second
+
+00:00:23.510 --> 00:00:25.066
+Network overhead accounted
+
+00:00:24.878 --> 00:00:25.750
+for just two
+
+00:00:25.562 --> 00:00:26.752
+milliseconds of the
+
+00:00:26.564 --> 00:00:27.991
+six hundred eighty-one
+
+00:00:27.909 --> 00:00:29.087
+millisecond median
+
+00:00:28.899 --> 00:00:29.665
+latency
+
+00:00:30.198 --> 00:00:31.212
+Full story on
+
+00:00:31.023 --> 00:00:31.919
+the dashboard

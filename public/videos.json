@@ -2,6 +2,278 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp",
+      "feedId": "tldr:neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp",
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://eugeneyan.com/speaking/neurips-2026",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3998bfe9697e5ef596abfd762bad834416a4122b/tldr-neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp.mp4",
+      "poster": "media/videos/tldr-neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp.jpg",
+      "captions": "media/videos/tldr-neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horizons-to-exp.vtt",
+      "duration": 33.83,
+      "transcript": "One eval score hides most of the iceberg A single eval score hides grader errors, infrastructure noise, and unreliability, argues this NeurIPS twenty twenty-six keynote on evals. In one web-agent example, swapping the judge model dropped the score thirteen point five points, from seventy-one point eight to fifty-eight point three percent. The talk pushes beyond one number toward measuring how reliably models pass, since the failing tasks consume the most human time. Full story on the dashboard.",
+      "createdAt": "2026-12-14T15:01:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-inference-in-netflix-s-model-serving-from-classical-ml-to-llms",
+      "feedId": "tldr:inference-in-netflix-s-model-serving-from-classical-ml-to-llms",
+      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@95bc12a2fca7166c413885624fea06216aea7940/tldr-inference-in-netflix-s-model-serving-from-classical-ml-to-llms.mp4",
+      "poster": "media/videos/tldr-inference-in-netflix-s-model-serving-from-classical-ml-to-llms.jpg",
+      "captions": "media/videos/tldr-inference-in-netflix-s-model-serving-from-classical-ml-to-llms.vtt",
+      "duration": 32.95,
+      "transcript": "Netflix moved model inference out of the JVM Netflix used to run model inference inside the same JVM as its serving workflow, and has moved it to a unified service built on Triton. It uses the Open Inference Protocol. On one recommendation workload, the old in-process setup handled only eighty-nine of one hundred twenty incoming requests per second. Network overhead accounted for just two milliseconds of the six hundred eighty-one millisecond median latency. Full story on the dashboard.",
+      "createdAt": "2026-12-14T15:00:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested",
+      "feedId": "tldr:duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested",
+      "title": "DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b1f7b1b7229e614a1a9e77acc106344fccfed7d5/tldr-duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested.mp4",
+      "poster": "media/videos/tldr-duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested.jpg",
+      "captions": "media/videos/tldr-duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested.vtt",
+      "duration": 33.45,
+      "transcript": "DuckDB beat Athena on 316 gigabytes of Parquet In an AWS test, the DuckDB Scales preview ran an aggregation over three hundred sixteen gigabytes of Parquet data in fourteen point six seconds on average. Athena version three took nineteen point two seconds on the same large query, while DuckDB used up to sixteen DPUs across multiple workers. On the smaller two hundred fifty thousand row test, both engines finished in about a second. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:59:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-how-long-does-a-rust-rewrite-take-with-ai",
+      "feedId": "tldr:how-long-does-a-rust-rewrite-take-with-ai",
+      "title": "How long does a Rust rewrite take with AI?",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://genaipod.substack.com/p/migration-factory",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5cf05f54615e020444cd4d1e7297c8bf699d198c/tldr-how-long-does-a-rust-rewrite-take-with-ai.mp4",
+      "poster": "media/videos/tldr-how-long-does-a-rust-rewrite-take-with-ai.jpg",
+      "captions": "media/videos/tldr-how-long-does-a-rust-rewrite-take-with-ai.vtt",
+      "duration": 30.45,
+      "transcript": "Bun rewrote itself in Rust in 11 days Bun merged its rewrite in eleven days, porting five hundred thirty-five thousand lines from Zig to Rust with AI help. GitHub, by contrast, took one hundred one days to port the Copilot runtime to Rust. The comparison shows AI-era rewrites vary wildly, from days for one lead engineer to months for a large platform team. Scope and team size still matter enormously. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:59:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-apple-plans-its-biggest-product-frenzy-ever-for-the-iphone-s-20th-birt",
+      "feedId": "tldr:apple-plans-its-biggest-product-frenzy-ever-for-the-iphone-s-20th-birt",
+      "title": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday",
+      "source": "TLDR",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology",
+        "Wearables"
+      ],
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f9409d778ecd7f01e6272e9be99cd60887dddb57/tldr-apple-plans-its-biggest-product-frenzy-ever-for-the-iphone-s-20th-birt.mp4",
+      "poster": "media/videos/tldr-apple-plans-its-biggest-product-frenzy-ever-for-the-iphone-s-20th-birt.jpg",
+      "captions": "media/videos/tldr-apple-plans-its-biggest-product-frenzy-ever-for-the-iphone-s-20th-birt.vtt",
+      "duration": 29.44,
+      "transcript": "Apple plans its biggest product year ever Apple is planning its biggest-ever new product cycle next year, as twenty twenty-seven marks the iPhone's twentieth anniversary. The company plans major upgrades to nearly every device it sells and the most new iPhones it has ever released in a single year. The unifying theme across all of the new products will be Siri AI, echoing a packed twenty seventeen that brought the iPhone X. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:59:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-introducing-supabase-cli-v3-with-agentic-debugging",
+      "feedId": "tldr:introducing-supabase-cli-v3-with-agentic-debugging",
+      "title": "Introducing Supabase CLI v3 with Agentic Debugging",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c1a028012ee9d200c70dd6ffdea09184cd375325/tldr-introducing-supabase-cli-v3-with-agentic-debugging.mp4",
+      "poster": "media/videos/tldr-introducing-supabase-cli-v3-with-agentic-debugging.jpg",
+      "captions": "media/videos/tldr-introducing-supabase-cli-v3-with-agentic-debugging.vtt",
+      "duration": 35.06,
+      "transcript": "Supabase CLI v3 is built for coding agents Supabase CLI v3 helps coding agents diagnose issues through read-only log access and database queries. That gives agents evidence without giving them write access to production data. Commands that support local execution now target the local stack by default, while remote changes require explicit confirmation. The release also makes pg-delta the default schema diff engine and introduces breaking changes that deployment pipelines must accommodate. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:58:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-server",
+      "feedId": "tldr:linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-server",
+      "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@16a96467176047ce83805274ce6616322aa95747/tldr-linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-server.mp4",
+      "poster": "media/videos/tldr-linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-server.jpg",
+      "captions": "media/videos/tldr-linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-server.vtt",
+      "duration": 33.67,
+      "transcript": "LinkedIn runs Kubernetes on 500,000 bare-metal servers LinkedIn runs self-managed Kubernetes across more than five hundred thousand bare-metal servers, covering stateless, stateful, batch and AI workloads. Most company workloads now run on it. Each data center splits into twenty maintenance zones, so a faulty fleet change affects about five percent of a site. The company can patch the whole fleet in under thirty days, and its clusters run around six thousand nodes each. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:57:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-introducing-grafana-o11y-1-flash-an-open-weight-model-for-oss-observab",
+      "feedId": "tldr:introducing-grafana-o11y-1-flash-an-open-weight-model-for-oss-observab",
+      "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@16acd41c2e07aa4ab859b21e50f2817d131a5f74/tldr-introducing-grafana-o11y-1-flash-an-open-weight-model-for-oss-observab.mp4",
+      "poster": "media/videos/tldr-introducing-grafana-o11y-1-flash-an-open-weight-model-for-oss-observab.jpg",
+      "captions": "media/videos/tldr-introducing-grafana-o11y-1-flash-an-open-weight-model-for-oss-observab.vtt",
+      "duration": 38.87,
+      "transcript": "Grafana open-sources a 27-billion-parameter observability model Grafana Labs released O11y-1 Flash, an open-weight twenty-seven-billion-parameter model for observability agents. It helps agents build dashboards, write queries, and investigate incidents through the Grafana MCP server, running on your own infrastructure. The fine-tuned weights are available under the Apache two point zero license, in full and smaller-memory versions. It completed eighty-one point three percent of benchmark tasks reliably, versus sixty-four point one percent for the best Qwen result. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:57:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-a-language-for-nobody",
+      "feedId": "tldr:a-language-for-nobody",
+      "title": "A Language For Nobody",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@66e7c33cf1e9ce718b6e8a4628c6d3b535edc8cd/tldr-a-language-for-nobody.mp4",
+      "poster": "media/videos/tldr-a-language-for-nobody.jpg",
+      "captions": "media/videos/tldr-a-language-for-nobody.vtt",
+      "duration": 31.79,
+      "transcript": "Agents are building languages nobody else uses This essay looks at agent-built languages such as Blood, a Rust alternative designed around the needs of one team. One such language was reportedly built initially in under twelve hours and already has tens of thousands of commits behind it. The question is what happens when a language fits one codebase cheaply, but fewer people share its tooling, conventions, and maintenance burden. That trade-off is the heart of the piece. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:56:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-the-superpowers-plugin-is-probably-making-your-ai-coding-agent-worse",
+      "feedId": "tldr:the-superpowers-plugin-is-probably-making-your-ai-coding-agent-worse",
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6e7f4706f46eb1362eb52f58bbc4b8ab4ed024e7/tldr-the-superpowers-plugin-is-probably-making-your-ai-coding-agent-worse.mp4",
+      "poster": "media/videos/tldr-the-superpowers-plugin-is-probably-making-your-ai-coding-agent-worse.jpg",
+      "captions": "media/videos/tldr-the-superpowers-plugin-is-probably-making-your-ai-coding-agent-worse.vtt",
+      "duration": 33.07,
+      "transcript": "A popular agent plugin made coding worse A forty-two-issue Codex benchmark found the Superpowers plugin lowered Sol's solve rate from sixty-five point five percent to fifty-four point eight percent. Median estimated token cost per issue also rose from seventy-five cents to two dollars nineteen. Luna improved, but cost and runtime rose for all three tested models, and the bundle test leaves open which instructions helped or hurt. More process is not always better. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:55:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling",
+      "feedId": "tldr:gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7d0e0c2de9574f8ee0ec8076af9f928abeb4fbbc/tldr-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.mp4",
+      "poster": "media/videos/tldr-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.jpg",
+      "captions": "media/videos/tldr-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.vtt",
+      "duration": 35.15,
+      "transcript": "GPT-6.3 Astra animated a pelican from stills In one experiment, GPT-6.3 Astra turned six generated stills into a thirty-second video by writing a C plus plus animation engine. The engine simulated tears and deformed a pelican's legs to make it pedal, while Python generated the score and JavaScript rendered captions. A separate Blender test exposed a limit: the model built only the parts of a parrot visible from the camera, so the animation looked disconnected. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:55:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-vitalik-proposes-sha3-384-for-ethereum-blocks-and-state-to-move-past-1",
+      "feedId": "tldr:vitalik-proposes-sha3-384-for-ethereum-blocks-and-state-to-move-past-1",
+      "title": "Vitalik Proposes SHA3-384 for Ethereum Blocks and State to Move Past 128-Bit Security",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://threadreaderapp.com/thread/2130830849767829834.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@362767c9d5dbb3bc05cb269e1308accade8e17ff/tldr-vitalik-proposes-sha3-384-for-ethereum-blocks-and-state-to-move-past-1.mp4",
+      "poster": "media/videos/tldr-vitalik-proposes-sha3-384-for-ethereum-blocks-and-state-to-move-past-1.jpg",
+      "captions": "media/videos/tldr-vitalik-proposes-sha3-384-for-ethereum-blocks-and-state-to-move-past-1.vtt",
+      "duration": 36.71,
+      "transcript": "Vitalik wants Ethereum hashes upgraded for a century Vitalik Buterin proposes moving Ethereum's execution and consensus layers to SHA3-384, giving forty-eight-byte Merkle branches instead of today's thirty-two-byte hashes. Block structure and the state tree are the hardest primitives to change, yet hardware verifiers and cross-chain light clients need them stable for a hundred years. He wants the twenty twenty-seven to twenty twenty-eight round of changes to be the last, since changeable infrastructure invites pressure to add backdoors. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:54:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-eu-council-and-parliament-reach-political-agreement-on-the-digital-eur",
+      "feedId": "tldr:eu-council-and-parliament-reach-political-agreement-on-the-digital-eur",
+      "title": "EU Council and Parliament Reach Political Agreement on the Digital Euro",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4768a94cd6e3f17ca540407454036da73cfc5f09/tldr-eu-council-and-parliament-reach-political-agreement-on-the-digital-eur.mp4",
+      "poster": "media/videos/tldr-eu-council-and-parliament-reach-political-agreement-on-the-digital-eur.jpg",
+      "captions": "media/videos/tldr-eu-council-and-parliament-reach-political-agreement-on-the-digital-eur.vtt",
+      "duration": 31.96,
+      "transcript": "Europe agrees on a digital euro framework The EU Council and European Parliament reached political agreement on a legal framework for an ECB-issued digital euro that works online and offline. Holding, sending and receiving would be free for consumers, with holding limits set by the ECB under a ceiling defined by the Council. Businesses would have eighteen months after launch to accept it at physical points of sale, and a pilot is expected in twenty twenty-seven. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:53:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-rogo-raises-400m-series-e-at-3-75b-valuation-surpasses-100m-arr",
+      "feedId": "tldr:rogo-raises-400m-series-e-at-3-75b-valuation-surpasses-100m-arr",
+      "title": "Rogo raises $400M Series E at $3.75B valuation, surpasses $100M ARR",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@795f9a20d4f4541916405a4ba2e1414b96ea68fc/tldr-rogo-raises-400m-series-e-at-3-75b-valuation-surpasses-100m-arr.mp4",
+      "poster": "media/videos/tldr-rogo-raises-400m-series-e-at-3-75b-valuation-surpasses-100m-arr.jpg",
+      "captions": "media/videos/tldr-rogo-raises-400m-series-e-at-3-75b-valuation-surpasses-100m-arr.vtt",
+      "duration": 36.19,
+      "transcript": "Rogo raised $400 million at $3.75 billion Rogo raised four hundred million dollars in a Series E co-led by Bessemer Venture Partners and General Catalyst, at a three point seven five billion dollar valuation. The AI financial analysis platform has passed one hundred million dollars in contracted annual recurring revenue, growing nearly six times since January. It now serves more than five hundred financial institutions, including twenty-nine of the world's top thirty banks. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:53:23Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-deepseek-weighs-250b-ipo-valuation-for-2027",
+      "feedId": "tldr:deepseek-weighs-250b-ipo-valuation-for-2027",
+      "title": "DeepSeek weighs $250B IPO valuation for 2027",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9a74c52e684408ec8c8294b272fcc6ae49ea64be/tldr-deepseek-weighs-250b-ipo-valuation-for-2027.mp4",
+      "poster": "media/videos/tldr-deepseek-weighs-250b-ipo-valuation-for-2027.jpg",
+      "captions": "media/videos/tldr-deepseek-weighs-250b-ipo-valuation-for-2027.vtt",
+      "duration": 34.39,
+      "transcript": "DeepSeek may target a $250 billion valuation DeepSeek is reportedly targeting a two hundred fifty billion dollar valuation for a potential IPO on Shanghai's STAR Market in mid twenty twenty-seven. That is nearly triple its ninety billion dollar valuation after a fifteen billion dollar private funding round in October. The bet is that higher model pricing and broader institutional adoption will accelerate revenue growth, but raising prices without losing its competitive edge is the key investor question. Full story on the dashboard.",
+      "createdAt": "2026-12-14T14:52:42Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50869724",
       "feedId": "hn:50869724",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
