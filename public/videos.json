@@ -2,6 +2,132 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50869724",
+      "feedId": "hn:50869724",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5b69d34a44203962f9ac16854d204cf97abfc851/hn-50869724.mp4",
+      "poster": "media/videos/hn-50869724.jpg",
+      "captions": "media/videos/hn-50869724.vtt",
+      "duration": 41.73,
+      "transcript": "An AI agent cracked HDMI encryption for 303 monitors. The agent scanned eight hundred fourteen firmware images across three hundred three monitor models, uncovering twelve private keys and a shared sixteen byte secret in six hundred twenty seven files. It rooted a used OnePlus phone in five and a half hours, then spent over a day writing an HDCP receiver on an FPGA board that decrypted protected four K streams, including Netflix. Revoking those keys could break legal four K playback on up to three hundred three monitor models, so the licensing body's revocation list still has zero entries. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:45:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-57b389d7-7037-46c9-9c7d-f4fc1eeed99e",
+      "feedId": "reading:ft-57b389d7-7037-46c9-9c7d-f4fc1eeed99e",
+      "title": "The people who really write the rules on AI",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2cdb4da3632fe780ca11b828262d1e505f72ed4a/reading-ft-57b389d7-7037-46c9-9c7d-f4fc1eeed99e.mp4",
+      "poster": "media/videos/reading-ft-57b389d7-7037-46c9-9c7d-f4fc1eeed99e.jpg",
+      "captions": "media/videos/reading-ft-57b389d7-7037-46c9-9c7d-f4fc1eeed99e.vtt",
+      "duration": 27.69,
+      "transcript": "Statehouses are writing America's AI rules. The Trump administration opposes robust AI regulation at the federal level, so US statehouses are stepping it up instead. That makes state lawmakers, not Washington, the people who really write the rules on AI for much of the country. The Financial Times profiles the state level push filling the gap left by federal inaction on AI rules. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:45:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-we-converted-an-xcode-project-file-to-json-heres-what-changed-bfa",
+      "feedId": "reading:medium-we-converted-an-xcode-project-file-to-json-heres-what-changed-bfa12c1fdf40",
+      "title": "We converted an Xcode project file to JSON. Here’s what changed",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://levelup.gitconnected.com/we-converted-an-xcode-project-file-to-json-heres-what-changed-bfa12c1fdf40",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@53846c1209de30512b88a336ca050195665705c1/reading-medium-we-converted-an-xcode-project-file-to-json-heres-what-changed-bfa.mp4",
+      "poster": "media/videos/reading-medium-we-converted-an-xcode-project-file-to-json-heres-what-changed-bfa.jpg",
+      "captions": "media/videos/reading-medium-we-converted-an-xcode-project-file-to-json-heres-what-changed-bfa.vtt",
+      "duration": 38.8,
+      "transcript": "598 lines of Xcode config became 204. Converting a small SwiftUI project to Xcode's JSON format shrank its configuration from five hundred ninety eight lines to two hundred four, with no change in functionality. The legacy format connects objects through identifiers in a flat dictionary. The new one is hierarchical, putting a target's name and settings together. The catch: JSON needs Xcode twenty seven or later, so teammates or CI still on Xcode twenty six cannot open a converted project. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:44:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50888073",
+      "feedId": "hn:50888073",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cf4d63a00665b32dec39652d2aed26f04dfef3f6/hn-50888073.mp4",
+      "poster": "media/videos/hn-50888073.jpg",
+      "captions": "media/videos/hn-50888073.vtt",
+      "duration": 36.23,
+      "transcript": "A 25 megabyte log wrote 287 gigabytes. A background task's output file in Google's Antigravity CLI is rewritten in full every second while the command runs, according to this bug report. Over about three and a half hours, that added up to two hundred eighty seven gigabytes written, all for a twenty five megabyte background task log on Linux. It is a reminder that tiny inefficiencies, repeated every second, can quietly hammer a disk. The issue is filed against version one point five point eleven. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:44:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-15-of-the-top-16-iphone-photo-cleaners-declare-data-used-to-track",
+      "feedId": "reading:medium-15-of-the-top-16-iphone-photo-cleaners-declare-data-used-to-track-you-including-all-nine-that-e2c31fa541eb",
+      "title": "15 of the top 16 iPhone photo cleaners declare ‘Data Used to Track You’, including all nine that…",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://medium.com/@mactifosi_16785/15-of-the-top-16-iphone-photo-cleaners-declare-data-used-to-track-you-including-all-nine-that-e2c31fa541eb",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b3200b8cdb732dfb6a1ef33f5a4c5a89b470ce1d/reading-medium-15-of-the-top-16-iphone-photo-cleaners-declare-data-used-to-track.mp4",
+      "poster": "media/videos/reading-medium-15-of-the-top-16-iphone-photo-cleaners-declare-data-used-to-track.jpg",
+      "captions": "media/videos/reading-medium-15-of-the-top-16-iphone-photo-cleaners-declare-data-used-to-track.vtt",
+      "duration": 34.27,
+      "transcript": "15 of 16 photo cleaners declare tracking. Of sixteen top iPhone photo cleaner apps, fifteen declare Data Used to Track You in their App Store privacy labels, most often identifiers. Nine promise your photos stay on the phone or are never uploaded, and all nine still declare tracking. A promise about your photos is not a promise about you. One description even says no tracking, while its label lists purchases, identifiers and usage data. Read the label, not the description. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:43:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467",
+      "feedId": "reading:medium-57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467",
+      "title": "57B Stored, 3B Used: The MoE Maths Inside Qwen4",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@rajeshmane711/57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f3c33737d7f670f8d534c47c27dba266efbaf473/reading-medium-57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467.mp4",
+      "poster": "media/videos/reading-medium-57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467.jpg",
+      "captions": "media/videos/reading-medium-57b-stored-3b-used-the-moe-maths-inside-qwen4-61b7d19dc467.vtt",
+      "duration": 38.15,
+      "transcript": "57 billion stored, only 3 billion used. Qwen4 keeps fifty seven billion weights on disk, yet each token uses only three billion. The name counts thirty five; a lookup table and prediction layer make up the rest. Each of forty layers holds two hundred fifty seven experts but runs nine per token, so experts hold ninety two percent of the main network while most sit idle. That is six gigaflops per token instead of seventy, but memory must hold all fifty seven billion: one hundred fourteen gigabytes in BF sixteen. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:43:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50889013",
+      "feedId": "hn:50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c9035b35e926d95bc69c064b2dc38b62fbd249a9/hn-50889013.mp4",
+      "poster": "media/videos/hn-50889013.jpg",
+      "captions": "media/videos/hn-50889013.vtt",
+      "duration": 28.67,
+      "transcript": "DeepSeek just shipped a new Flash model. DeepSeek has released DeepSeek version four point one Flash, dated twelve fourteen, documented in its API updates page. The Flash line is DeepSeek's fast, efficient tier, and this update lands as the latest entry in the company's API changelog. Developers building on the DeepSeek API can check the updates page for what changed in this release. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:43:06Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50872677",
       "feedId": "hn:50872677",
       "title": "Opus and Sonnet keep breaking written rules in skills",
