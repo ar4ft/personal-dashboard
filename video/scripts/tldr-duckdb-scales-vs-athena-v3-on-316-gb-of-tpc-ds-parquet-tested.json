@@ -1,0 +1,23 @@
+{
+  "hook": "DuckDB beat Athena on 316 gigabytes of Parquet",
+  "hookText": "DuckDB beat Athena on 316 gigabytes of Parquet",
+  "beats": [
+    {
+      "say": "In an AWS test, the DuckDB Scales preview ran an aggregation over three hundred sixteen gigabytes of Parquet data in fourteen point six seconds on average.",
+      "visual": 0,
+      "stat": "14.6s",
+      "statLabel": "DuckDB average"
+    },
+    {
+      "say": "Athena version three took nineteen point two seconds on the same large query, while DuckDB used up to sixteen DPUs across multiple workers.",
+      "visual": 1,
+      "stat": "19.2s",
+      "statLabel": "Athena v3 average"
+    },
+    {
+      "say": "On the smaller two hundred fifty thousand row test, both engines finished in about a second.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

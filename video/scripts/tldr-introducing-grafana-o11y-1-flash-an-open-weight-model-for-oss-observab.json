@@ -1,0 +1,23 @@
+{
+  "hook": "Grafana open-sources a 27-billion-parameter observability model",
+  "hookText": "Grafana open-sources a 27-billion-parameter observability model",
+  "beats": [
+    {
+      "say": "Grafana Labs released O11y-1 Flash, an open-weight twenty-seven-billion-parameter model for observability agents.",
+      "visual": 0,
+      "stat": "27B",
+      "statLabel": "parameters"
+    },
+    {
+      "say": "It helps agents build dashboards, write queries, and investigate incidents through the Grafana MCP server, running on your own infrastructure. The fine-tuned weights are available under the Apache two point zero license, in full and smaller-memory versions.",
+      "visual": 1
+    },
+    {
+      "say": "It completed eighty-one point three percent of benchmark tasks reliably, versus sixty-four point one percent for the best Qwen result.",
+      "visual": 2,
+      "stat": "81.3%",
+      "statLabel": "benchmark tasks reliable"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

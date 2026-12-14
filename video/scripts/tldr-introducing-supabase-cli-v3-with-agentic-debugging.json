@@ -1,0 +1,19 @@
+{
+  "hook": "Supabase CLI v3 is built for coding agents",
+  "hookText": "Supabase CLI v3 is built for coding agents",
+  "beats": [
+    {
+      "say": "Supabase CLI v3 helps coding agents diagnose issues through read-only log access and database queries. That gives agents evidence without giving them write access to production data.",
+      "visual": 0
+    },
+    {
+      "say": "Commands that support local execution now target the local stack by default, while remote changes require explicit confirmation.",
+      "visual": 1
+    },
+    {
+      "say": "The release also makes pg-delta the default schema diff engine and introduces breaking changes that deployment pipelines must accommodate.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

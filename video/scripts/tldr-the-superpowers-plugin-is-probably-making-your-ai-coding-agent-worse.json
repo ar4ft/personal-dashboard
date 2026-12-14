@@ -1,0 +1,23 @@
+{
+  "hook": "A popular agent plugin made coding worse",
+  "hookText": "A popular agent plugin made coding worse",
+  "beats": [
+    {
+      "say": "A forty-two-issue Codex benchmark found the Superpowers plugin lowered Sol's solve rate from sixty-five point five percent to fifty-four point eight percent.",
+      "visual": 0,
+      "stat": "54.8%",
+      "statLabel": "Sol solve rate with plugin"
+    },
+    {
+      "say": "Median estimated token cost per issue also rose from seventy-five cents to two dollars nineteen.",
+      "visual": 1,
+      "stat": "$2.19",
+      "statLabel": "median cost per issue"
+    },
+    {
+      "say": "Luna improved, but cost and runtime rose for all three tested models, and the bundle test leaves open which instructions helped or hurt. More process is not always better.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

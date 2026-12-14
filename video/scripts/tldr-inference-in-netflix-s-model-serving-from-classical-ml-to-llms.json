@@ -1,0 +1,25 @@
+{
+  "hook": "Netflix moved model inference out of the JVM",
+  "hookText": "Netflix moved model inference out of the JVM",
+  "beats": [
+    {
+      "say": "Netflix used to run model inference inside the same JVM as its serving workflow, and has moved it to a unified service built on Triton. It uses the Open Inference Protocol.",
+      "visual": 0,
+      "stat": "Triton",
+      "statLabel": "new serving stack"
+    },
+    {
+      "say": "On one recommendation workload, the old in-process setup handled only eighty-nine of one hundred twenty incoming requests per second.",
+      "visual": 1,
+      "stat": "89/120",
+      "statLabel": "requests handled"
+    },
+    {
+      "say": "Network overhead accounted for just two milliseconds of the six hundred eighty-one millisecond median latency.",
+      "visual": 2,
+      "stat": "2ms",
+      "statLabel": "network overhead"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

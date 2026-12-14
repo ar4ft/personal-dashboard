@@ -1,0 +1,21 @@
+{
+  "hook": "One eval score hides most of the iceberg",
+  "hookText": "One eval score hides most of the iceberg",
+  "beats": [
+    {
+      "say": "A single eval score hides grader errors, infrastructure noise, and unreliability, argues this NeurIPS twenty twenty-six keynote on evals.",
+      "visual": 0
+    },
+    {
+      "say": "In one web-agent example, swapping the judge model dropped the score thirteen point five points, from seventy-one point eight to fifty-eight point three percent.",
+      "visual": 1,
+      "stat": "13.5 pts",
+      "statLabel": "score drop from judge swap"
+    },
+    {
+      "say": "The talk pushes beyond one number toward measuring how reliably models pass, since the failing tasks consume the most human time.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

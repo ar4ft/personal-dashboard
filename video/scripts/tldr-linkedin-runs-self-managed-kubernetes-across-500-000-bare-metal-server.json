@@ -1,0 +1,25 @@
+{
+  "hook": "LinkedIn runs Kubernetes on 500,000 bare-metal servers",
+  "hookText": "LinkedIn runs Kubernetes on 500,000 bare-metal servers",
+  "beats": [
+    {
+      "say": "LinkedIn runs self-managed Kubernetes across more than five hundred thousand bare-metal servers, covering stateless, stateful, batch and AI workloads. Most company workloads now run on it.",
+      "visual": 0,
+      "stat": "500,000+",
+      "statLabel": "bare-metal servers"
+    },
+    {
+      "say": "Each data center splits into twenty maintenance zones, so a faulty fleet change affects about five percent of a site.",
+      "visual": 1,
+      "stat": "20",
+      "statLabel": "maintenance zones"
+    },
+    {
+      "say": "The company can patch the whole fleet in under thirty days, and its clusters run around six thousand nodes each.",
+      "visual": 2,
+      "stat": "30 days",
+      "statLabel": "full fleet patch"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Agents are building languages nobody else uses",
+  "hookText": "Agents are building languages nobody else uses",
+  "beats": [
+    {
+      "say": "This essay looks at agent-built languages such as Blood, a Rust alternative designed around the needs of one team.",
+      "visual": 0
+    },
+    {
+      "say": "One such language was reportedly built initially in under twelve hours and already has tens of thousands of commits behind it.",
+      "visual": 1,
+      "stat": "12 hours",
+      "statLabel": "initial build"
+    },
+    {
+      "say": "The question is what happens when a language fits one codebase cheaply, but fewer people share its tooling, conventions, and maintenance burden. That trade-off is the heart of the piece.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "Bun rewrote itself in Rust in 11 days",
+  "hookText": "Bun rewrote itself in Rust in 11 days",
+  "beats": [
+    {
+      "say": "Bun merged its rewrite in eleven days, porting five hundred thirty-five thousand lines from Zig to Rust with AI help.",
+      "visual": 0,
+      "stat": "11 days",
+      "statLabel": "Bun rewrite"
+    },
+    {
+      "say": "GitHub, by contrast, took one hundred one days to port the Copilot runtime to Rust.",
+      "visual": 1,
+      "stat": "101 days",
+      "statLabel": "GitHub Copilot port"
+    },
+    {
+      "say": "The comparison shows AI-era rewrites vary wildly, from days for one lead engineer to months for a large platform team. Scope and team size still matter enormously.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

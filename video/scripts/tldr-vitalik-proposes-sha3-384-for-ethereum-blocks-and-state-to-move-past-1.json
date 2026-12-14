@@ -1,0 +1,23 @@
+{
+  "hook": "Vitalik wants Ethereum hashes upgraded for a century",
+  "hookText": "Vitalik wants Ethereum hashes upgraded for a century",
+  "beats": [
+    {
+      "say": "Vitalik Buterin proposes moving Ethereum's execution and consensus layers to SHA3-384, giving forty-eight-byte Merkle branches instead of today's thirty-two-byte hashes.",
+      "visual": 0,
+      "stat": "48 bytes",
+      "statLabel": "Merkle branches"
+    },
+    {
+      "say": "Block structure and the state tree are the hardest primitives to change, yet hardware verifiers and cross-chain light clients need them stable for a hundred years.",
+      "visual": 1,
+      "stat": "100 years",
+      "statLabel": "stability needed"
+    },
+    {
+      "say": "He wants the twenty twenty-seven to twenty twenty-eight round of changes to be the last, since changeable infrastructure invites pressure to add backdoors.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
