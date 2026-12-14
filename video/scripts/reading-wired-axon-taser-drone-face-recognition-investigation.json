@@ -1,20 +1,23 @@
 {
-  "hook": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics",
-  "hookText": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics",
+  "hook": "Axon tested tools its own advisers warned against.",
+  "hookText": "Axon's surveillance tests",
   "beats": [
     {
-      "say": "Axon has tested face recognition on body cameras, license plate readers on Ring doorbells and Taser-equipped drones, tools its own ethics advisers warned against, a WIRED investigation finds.",
-      "visual": 1
+      "say": "Axon's face recognition appears capable of identifying people even when an officer's body camera is not actively recording, a WIRED analysis of the company's public code found.",
+      "visual": 0
     },
     {
-      "say": "Archived snapshots show that the feature first appeared sometime around April 2025, well ahead of the public announcement of the Canadian pilot program.",
-      "visual": 2
+      "say": "The watch list prohibits adding people under sixteen, but there are no other safeguards, such as preventing face recognition from being used to enforce civil immigration law.",
+      "visual": 1,
+      "stat": "Under 16",
+      "statLabel": "barred from the watch list"
     },
     {
-      "say": "In 2023, Axon told investors it believed the technology “should” be developed, and that they were the best company to do so.",
-      "visual": 3
+      "say": "Axon also tested license plate readers on Ring doorbells and Taser equipped drones, a system first announced in twenty twenty two that its ethics advisers warned against.",
+      "visual": 0,
+      "stat": "2022",
+      "statLabel": "Taser drone first announced"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

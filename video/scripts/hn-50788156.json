@@ -1,0 +1,21 @@
+{
+  "hook": "Etcd, rebuilt in Rust on object storage.",
+  "hookText": "SlateDB: etcd in Rust",
+  "beats": [
+    {
+      "say": "SlateDB is an embedded storage engine built as a log structured merge tree, and this project builds an etcd style system in Rust on top of it.",
+      "visual": 0
+    },
+    {
+      "say": "Unlike traditional engines, SlateDB writes data to object storage like S3 or Google Cloud Storage, giving bottomless capacity, high durability and easy replication.",
+      "visual": 1
+    },
+    {
+      "say": "The trade off is higher latency and API cost than local disk. New versions ship roughly every two months under the Apache license.",
+      "visual": 0,
+      "stat": "2 months",
+      "statLabel": "between new versions"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

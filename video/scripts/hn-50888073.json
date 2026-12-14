@@ -1,0 +1,25 @@
+{
+  "hook": "A 25 megabyte log wrote 287 gigabytes.",
+  "hookText": "287 GB written for a 25 MB log",
+  "beats": [
+    {
+      "say": "A background task's output file in Google's Antigravity CLI is rewritten in full every second while the command runs, according to this bug report.",
+      "visual": 0,
+      "stat": "1 s",
+      "statLabel": "rewrite interval"
+    },
+    {
+      "say": "Over about three and a half hours, that added up to two hundred eighty seven gigabytes written, all for a twenty five megabyte background task log on Linux.",
+      "visual": 0,
+      "stat": "287 GB",
+      "statLabel": "written in about 3.5 hours"
+    },
+    {
+      "say": "It is a reminder that tiny inefficiencies, repeated every second, can quietly hammer a disk. The issue is filed against version one point five point eleven.",
+      "visual": 0,
+      "stat": "25 MB",
+      "statLabel": "size of the log itself"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

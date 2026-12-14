@@ -1,22 +1,25 @@
 {
-  "hook": "Opus and Sonnet keep breaking written rules in skills",
-  "hookText": "Opus and Sonnet keep breaking written rules in skills",
+  "hook": "Frontier models keep breaking your written rules.",
+  "hookText": "Opus and Sonnet break skill rules",
   "beats": [
     {
-      "say": "Claude Opus and Sonnet keep breaking written rules in skills, and the author argues for turning off the 'superpowers' that frontier models add.",
-      "visual": 1
+      "say": "Forty two real issues ran through Codex with three models, each with and without the Superpowers plugin: thirty from Longtail SWE, twelve from SWE bench Live.",
+      "visual": 0,
+      "stat": "42",
+      "statLabel": "real issues tested"
     },
     {
-      "say": "With Superpowers, Sol solved 54.8% of them instead of 65.5%, and its median cost per issue rose from $0.75 to $2.19.",
+      "say": "With Superpowers, the strongest model solved fifty four point eight percent instead of sixty five point five, and median cost nearly tripled, to two dollars nineteen per issue.",
       "visual": 0,
       "stat": "54.8%",
-      "statLabel": "them instead"
+      "statLabel": "solved, down from 65.5%"
     },
     {
-      "say": "Since 26 October a small extension has logged every tool call it blocked, and the count reached 3,787 by 13 December.",
-      "visual": 1
+      "say": "Only Luna, the weakest model, improved, rising from twenty seven point four to thirty four point five percent. Sometimes extra rules just get in the way.",
+      "visual": 0,
+      "stat": "$2.19",
+      "statLabel": "median cost per issue"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

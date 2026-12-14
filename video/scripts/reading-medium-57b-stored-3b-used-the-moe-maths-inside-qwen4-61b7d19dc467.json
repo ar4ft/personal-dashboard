@@ -1,0 +1,25 @@
+{
+  "hook": "57 billion stored, only 3 billion used.",
+  "hookText": "The MoE maths inside Qwen4",
+  "beats": [
+    {
+      "say": "Qwen4 keeps fifty seven billion weights on disk, yet each token uses only three billion. The name counts thirty five; a lookup table and prediction layer make up the rest.",
+      "visual": 0,
+      "stat": "57B",
+      "statLabel": "weights in the checkpoint"
+    },
+    {
+      "say": "Each of forty layers holds two hundred fifty seven experts but runs nine per token, so experts hold ninety two percent of the main network while most sit idle.",
+      "visual": 0,
+      "stat": "9 of 257",
+      "statLabel": "experts used per token"
+    },
+    {
+      "say": "That is six gigaflops per token instead of seventy, but memory must hold all fifty seven billion: one hundred fourteen gigabytes in BF sixteen.",
+      "visual": 0,
+      "stat": "6 GFLOPs",
+      "statLabel": "per token, not 70"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

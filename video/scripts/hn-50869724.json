@@ -1,0 +1,25 @@
+{
+  "hook": "An AI agent cracked HDMI encryption for 303 monitors.",
+  "hookText": "AI cracks HDCP 2.x",
+  "beats": [
+    {
+      "say": "The agent scanned eight hundred fourteen firmware images across three hundred three monitor models, uncovering twelve private keys and a shared sixteen byte secret in six hundred twenty seven files.",
+      "visual": 0,
+      "stat": "814",
+      "statLabel": "firmware images scanned"
+    },
+    {
+      "say": "It rooted a used OnePlus phone in five and a half hours, then spent over a day writing an HDCP receiver on an FPGA board that decrypted protected four K streams, including Netflix.",
+      "visual": 0,
+      "stat": "12",
+      "statLabel": "private keys found"
+    },
+    {
+      "say": "Revoking those keys could break legal four K playback on up to three hundred three monitor models, so the licensing body's revocation list still has zero entries.",
+      "visual": 0,
+      "stat": "0",
+      "statLabel": "keys revoked so far"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

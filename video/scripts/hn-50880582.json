@@ -1,20 +1,25 @@
 {
-  "hook": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS",
-  "hookText": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS",
+  "hook": "Checksums won the filesystem wars.",
+  "hookText": "Checksums won, late 2026",
   "beats": [
     {
-      "say": "A late-2026 survey of checksumming filesystems, Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS, and how data integrity won.",
-      "visual": 1
+      "say": "A late twenty twenty six benchmark compared Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS across six hundred eighteen CI runs plus three real hardware setups, each run three times.",
+      "visual": 0,
+      "stat": "618",
+      "statLabel": "CI runs in the benchmark"
     },
     {
-      "say": "The most complete integrity story: end-to-end checksums, RAIDZ/dRAID with no write hole, native encryption and quick rebuilds, 4-6 s on NVMe and 42-59 s on HDD, versus 83-119 s for md.",
-      "visual": 2
+      "say": "OpenZFS offered the most complete integrity story: end to end checksums, no RAID write hole, native encryption, and rebuilds in four to six seconds on NVMe.",
+      "visual": 1,
+      "stat": "4-6 s",
+      "statLabel": "NVMe rebuild time"
     },
     {
-      "say": "Deleting 500 snapshots takes 20 s on NVMe and 2.5 minutes on HDD, versus 0.1-3 s for Btrfs and ZFS.",
-      "visual": 3
+      "say": "But trade offs remain: speed dropped thirty to forty three percent after only ten snapshots in one test, and LVM snapshots were the worst performer of all.",
+      "visual": 2,
+      "stat": "30-43%",
+      "statLabel": "speed drop after 10 snapshots"
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

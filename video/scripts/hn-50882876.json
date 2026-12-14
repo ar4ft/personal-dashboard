@@ -1,20 +1,23 @@
 {
-  "hook": "I’m leaving Canonical and planning to support open source software",
-  "hookText": "I’m leaving Canonical and planning to support open source software",
+  "hook": "Leaving Canonical to back open source in Namibia.",
+  "hookText": "Leaving Canonical after five years",
   "beats": [
     {
-      "say": "The author is leaving Canonical and plans to support open source software in Namibia. In the event all the interviews were illuminating and enjoyable.",
-      "visual": 1
+      "say": "After five and a half years at Canonical, as director of engineering and head of documentation, his last day will be the thirty first of December, twenty twenty six.",
+      "visual": 0,
+      "stat": "5.5",
+      "statLabel": "years at Canonical"
     },
     {
-      "say": "When I joined, there were four people in documentation in a company of 650.",
+      "say": "His documentation team grew from a handful to forty people out of sixteen hundred fifty, several times faster than the company as a whole.",
+      "visual": 0,
+      "stat": "40",
+      "statLabel": "people on the docs team"
+    },
+    {
+      "say": "For twenty twenty seven, his plan is a sustained, dedicated effort to help make a difference through open source software in Namibia, part of Africa's growing open source movement.",
       "visual": 0
-    },
-    {
-      "say": "2021, 2026¶ I have had the time of my life working at Canonical. Future documentation headcount and the number of open technical author roles in particular have also grown faster.",
-      "visual": 1
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }

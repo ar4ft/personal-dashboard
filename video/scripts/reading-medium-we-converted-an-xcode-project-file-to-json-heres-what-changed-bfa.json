@@ -1,0 +1,23 @@
+{
+  "hook": "598 lines of Xcode config became 204.",
+  "hookText": "Xcode project file, now JSON",
+  "beats": [
+    {
+      "say": "Converting a small SwiftUI project to Xcode's JSON format shrank its configuration from five hundred ninety eight lines to two hundred four, with no change in functionality.",
+      "visual": 0,
+      "stat": "598 to 204",
+      "statLabel": "lines of configuration"
+    },
+    {
+      "say": "The legacy format connects objects through identifiers in a flat dictionary. The new one is hierarchical, putting a target's name and settings together.",
+      "visual": 0
+    },
+    {
+      "say": "The catch: JSON needs Xcode twenty seven or later, so teammates or CI still on Xcode twenty six cannot open a converted project.",
+      "visual": 0,
+      "stat": "Xcode 27",
+      "statLabel": "minimum version required"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

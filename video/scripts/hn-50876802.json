@@ -1,20 +1,19 @@
 {
-  "hook": "First steps on a new server",
+  "hook": "Your new server needs these first steps.",
   "hookText": "First steps on a new server",
   "beats": [
     {
-      "say": "A practical walkthrough of the first steps to take when setting up a new server. SSH keys § Copy your public key to the server from your local machine.5 5 If you don’t have a key.",
-      "visual": 1
+      "say": "Start with a clean Linux install, one large root partition plus big swap, and check your DNS records before anything else. A VPS, a Raspberry Pi or a dedicated box will do.",
+      "visual": 0
     },
     {
-      "say": "Clean Linux install with one large root partition plus big swap.1 1 Predicting future partitioning needs is easy for a desktop, but can be difficult for a server.",
-      "visual": 2
+      "say": "Copy your SSH public key to the server, then turn on automatic security updates so patches never depend on remembering to log in every few days.",
+      "visual": 0
     },
     {
-      "say": "Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short 213.32.19.229 $ dig alvarezrosa.com AAAA +short 2001:41d0:305:2100:.",
+      "say": "Finally, enable HTTPS with Let's Encrypt: Certbot obtains free certificates, rewrites the nginx configuration for you, and sets up automatic renewal.",
       "visual": 0
     }
   ],
-  "outro": "Full story on the dashboard.",
-  "auto": true
+  "outro": "Full story on the dashboard."
 }
