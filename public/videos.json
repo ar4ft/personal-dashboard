@@ -2,6 +2,113 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50872677",
+      "feedId": "hn:50872677",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3894c748a587dd9011497eea36493a7a9c73c40c/hn-50872677.mp4",
+      "poster": "media/videos/hn-50872677.jpg",
+      "captions": "media/videos/hn-50872677.vtt",
+      "duration": 36.93,
+      "transcript": "Opus and Sonnet keep breaking written rules in skills Claude Opus and Sonnet keep breaking written rules in skills, and the author argues for turning off the 'superpowers' that frontier models add. With Superpowers, Sol solved 54.8% of them instead of 65.5%, and its median cost per issue rose from $0.75 to $2.19. Since 26 October a small extension has logged every tool call it blocked, and the count reached 3,787 by 13 December. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:13:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50876802",
+      "feedId": "hn:50876802",
+      "title": "First steps on a new server",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a342173f0a294f1939515fb18353ac3803171368/hn-50876802.mp4",
+      "poster": "media/videos/hn-50876802.jpg",
+      "captions": "media/videos/hn-50876802.vtt",
+      "duration": 43.87,
+      "transcript": "First steps on a new server A practical walkthrough of the first steps to take when setting up a new server. SSH keys Copy your public key to the server from your local machine.5 5 If you don’t have a key. Clean Linux install with one large root partition plus big swap.1 1 Predicting future partitioning needs is easy for a desktop, but can be difficult for a server. Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short 213.32.19.229 $ dig alvarezrosa.com AAAA +short 2001:41d0:305:2100:. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:12:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50880582",
+      "feedId": "hn:50880582",
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c66275765907ebe582bc9f9749d6976f583a34e/hn-50880582.mp4",
+      "poster": "media/videos/hn-50880582.jpg",
+      "captions": "media/videos/hn-50880582.vtt",
+      "duration": 49.19,
+      "transcript": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS A late-2026 survey of checksumming filesystems, Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS, and how data integrity won. The most complete integrity story: end-to-end checksums, RAIDZ/dRAID with no write hole, native encryption and quick rebuilds, 4-6 s on NVMe and 42-59 s on HDD, versus 83-119 s for md. Deleting 500 snapshots takes 20 s on NVMe and 2.5 minutes on HDD, versus 0.1-3 s for Btrfs and ZFS. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:11:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50881180",
+      "feedId": "hn:50881180",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e0e798871a6719683a67699c0c0afb7e13504bc0/hn-50881180.mp4",
+      "poster": "media/videos/hn-50881180.jpg",
+      "captions": "media/videos/hn-50881180.vtt",
+      "duration": 50.8,
+      "transcript": "Native macOS on OnePlus Pad 2 Pro The OnePlus Pad 2 Pro runs macOS directly, with touch, a pressure-sensitive stylus and the magnetic keyboard; the CPU performance of its Snapdragon 8 Elite sits between Apple M2 and M3. If you work with an AI coding assistant, paste the prompt below: 请先完整阅读 GB12/16 GB安装还是无损升级目标系统布局与自定义分区大小确认后再帮我在当前主机构建并刷入一加平板 2 Pro 原生 macOS. Touch-enabled macOS: a 13.2-inch 3.4K touchscreen at 120 Hz. Original code is BSD-2-Clause-Patent, XNU patches APSL-2.0, code taken from Linux GPL-2.0-only, Mesa/Turnip patches MIT, project images CC-BY-4.0. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:10:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50882876",
+      "feedId": "hn:50882876",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a652661eb4651b7cc67de8bccec9093a26a5bf3a/hn-50882876.mp4",
+      "poster": "media/videos/hn-50882876.jpg",
+      "captions": "media/videos/hn-50882876.vtt",
+      "duration": 34.07,
+      "transcript": "I’m leaving Canonical and planning to support open source software The author is leaving Canonical and plans to support open source software in Namibia. In the event all the interviews were illuminating and enjoyable. When I joined, there were four people in documentation in a company of 650. 2021, 2026 I have had the time of my life working at Canonical. Future documentation headcount and the number of open technical author roles in particular have also grown faster. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:10:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-axon-taser-drone-face-recognition-investigation",
+      "feedId": "reading:wired-axon-taser-drone-face-recognition-investigation",
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2251b1321fffb96d46e53d84ea0b0d424091a6ba/reading-wired-axon-taser-drone-face-recognition-investigation.mp4",
+      "poster": "media/videos/reading-wired-axon-taser-drone-face-recognition-investigation.jpg",
+      "captions": "media/videos/reading-wired-axon-taser-drone-face-recognition-investigation.vtt",
+      "duration": 38.56,
+      "transcript": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Axon has tested face recognition on body cameras, license plate readers on Ring doorbells and Taser-equipped drones, tools its own ethics advisers warned against, a WIRED investigation finds. Archived snapshots show that the feature first appeared sometime around April 2025, well ahead of the public announcement of the Canadian pilot program. In 2023, Axon told investors it believed the technology “should” be developed, and that they were the best company to do so. Full story on the dashboard.",
+      "createdAt": "2026-12-14T13:09:37Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-wired-in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-",
       "feedId": "reading:wired-in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question",
       "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",

@@ -1,0 +1,20 @@
+{
+  "hook": "First steps on a new server",
+  "hookText": "First steps on a new server",
+  "beats": [
+    {
+      "say": "A practical walkthrough of the first steps to take when setting up a new server. SSH keys § Copy your public key to the server from your local machine.5 5 If you don’t have a key.",
+      "visual": 1
+    },
+    {
+      "say": "Clean Linux install with one large root partition plus big swap.1 1 Predicting future partitioning needs is easy for a desktop, but can be difficult for a server.",
+      "visual": 2
+    },
+    {
+      "say": "Wait a few minutes, then verify both. $ dig alvarezrosa.com A +short 213.32.19.229 $ dig alvarezrosa.com AAAA +short 2001:41d0:305:2100:.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}

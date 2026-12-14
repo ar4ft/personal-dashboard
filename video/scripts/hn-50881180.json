@@ -1,0 +1,22 @@
+{
+  "hook": "Native macOS on OnePlus Pad 2 Pro",
+  "hookText": "Native macOS on OnePlus Pad 2 Pro",
+  "beats": [
+    {
+      "say": "The OnePlus Pad 2 Pro runs macOS directly, with touch, a pressure-sensitive stylus and the magnetic keyboard; the CPU performance of its Snapdragon 8 Elite sits between Apple M2 and M3.",
+      "visual": 1
+    },
+    {
+      "say": "If you work with an AI coding assistant, paste the prompt below: 请先完整阅读 GB、12/16 GB）、安装还是无损升级、目标系统布局与自定义分区大小，确认后再帮我在当前主机构建并刷入一加平板 2 Pro 原生 macOS。.",
+      "visual": 2
+    },
+    {
+      "say": "Touch-enabled macOS: a 13.2-inch 3.4K touchscreen at 120 Hz. Original code is BSD-2-Clause-Patent, XNU patches APSL-2.0, code taken from Linux GPL-2.0-only, Mesa/Turnip patches MIT, project images CC-BY-4.0.",
+      "visual": 3,
+      "stat": "3.4K",
+      "statLabel": "touchscreen"
+    }
+  ],
+  "outro": "Full story on the dashboard.",
+  "auto": true
+}
