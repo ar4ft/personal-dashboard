@@ -1,0 +1,23 @@
+{
+  "hook": "Your MacBook can feel what you type",
+  "hookText": "Your MacBook can feel what you type",
+  "beats": [
+    {
+      "say": "Every keystroke shakes your laptop a tiny bit. Apple Silicon MacBooks have a motion sensor any app can read, with no permission prompt.",
+      "visual": 0
+    },
+    {
+      "say": "Keytremor trains a small neural network on those vibrations, recorded at eight hundred hertz, and reads your typing back. No microphone, camera, or keylogger.",
+      "visual": 1,
+      "stat": "800 Hz",
+      "statLabel": "motion sensor rate"
+    },
+    {
+      "say": "The evaluation used one typist, one MacBook Air, and over seventeen thousand labelled keystrokes across twelve sessions, on a desk, a lap, and a towel.",
+      "visual": 2,
+      "stat": "17,458",
+      "statLabel": "labelled keystrokes"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

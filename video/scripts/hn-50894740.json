@@ -1,0 +1,23 @@
+{
+  "hook": "Peach simulates iOS and Android from scratch",
+  "hookText": "Peach simulates iOS and Android from scratch",
+  "beats": [
+    {
+      "say": "Peach is a clean-room iOS and Android simulator. It compiles unmodified apps from source against its own implementations of the platform frameworks.",
+      "visual": 0
+    },
+    {
+      "say": "That covers UIKit, SwiftUI, and more than one hundred thirty other frameworks, over six hundred sixty thousand lines of Swift, drawn by a C plus plus engine.",
+      "visual": 1,
+      "stat": "660k+",
+      "statLabel": "lines of Swift"
+    },
+    {
+      "say": "Its wall holds three hundred five screens from sixty-eight apps, each within one percent of iOS twenty-seven's pixels, and a fifth of a percent apart on average.",
+      "visual": 2,
+      "stat": "305",
+      "statLabel": "screens from 68 apps"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

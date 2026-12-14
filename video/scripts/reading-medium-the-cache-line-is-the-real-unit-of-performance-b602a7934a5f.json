@@ -1,0 +1,23 @@
+{
+  "hook": "The cache line is the real unit of performance",
+  "hookText": "The cache line is the real unit of performance",
+  "beats": [
+    {
+      "say": "When your program reads a byte, the CPU fetches a sixty-four-byte cache line. Use the neighbours and the read is almost free; ignore them and you wasted the fetch.",
+      "visual": 0,
+      "stat": "64 bytes",
+      "statLabel": "per cache line"
+    },
+    {
+      "say": "One loop pulled two cache lines to read eight bytes from each struct. Splitting hot fields into a small struct made it several times faster, same algorithm.",
+      "visual": 0,
+      "stat": "8 bytes",
+      "statLabel": "read per two lines"
+    },
+    {
+      "say": "The habits are simple: keep hot fields together, prefer arrays when scanning, and pad counters that threads update separately so they never share a line.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

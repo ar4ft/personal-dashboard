@@ -1,0 +1,21 @@
+{
+  "hook": "AI just changed the case for WebAssembly",
+  "hookText": "AI just changed the case for WebAssembly",
+  "beats": [
+    {
+      "say": "Everyone should be recalculating how they use WebAssembly. AI absorbs much of the toolchain friction that kept teams away, while creating a need for fast, portable sandboxes.",
+      "visual": 0
+    },
+    {
+      "say": "Most people file WebAssembly under browser performance tricks, but portability is the bigger story: write once, compile to a portable target, run fast anywhere.",
+      "visual": 1
+    },
+    {
+      "say": "The blockers cleared too. WebAssembly three point zero shipped with garbage collection and sixty-four-bit memory, and WASI zero point three landed with native async.",
+      "visual": 0,
+      "stat": "3.0",
+      "statLabel": "WebAssembly shipped"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

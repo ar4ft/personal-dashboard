@@ -1,0 +1,19 @@
+{
+  "hook": "Your model's calibration expires after launch",
+  "hookText": "Your model's calibration expires after launch",
+  "beats": [
+    {
+      "say": "A decision model's probability is only as good as its calibration, and a temperature fitted in October says nothing about December's tickets.",
+      "visual": 0
+    },
+    {
+      "say": "Research shows calibration error rises as data shifts, and post-hoc fixes fitted on old data do not hold up once the distribution moves.",
+      "visual": 0
+    },
+    {
+      "say": "The fix is a random audit sample of auto-routed decisions, counting only unbiased labels, so you measure your error rate, not your complaint rate.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

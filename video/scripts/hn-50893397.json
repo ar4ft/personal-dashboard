@@ -1,0 +1,23 @@
+{
+  "hook": "Small trained models can beat frontier models cheaply",
+  "hookText": "Small trained models can beat frontier models cheaply",
+  "beats": [
+    {
+      "say": "Grad is an open-source post-training stack for building task-specific models, from one hundred million to twenty-seven billion parameters.",
+      "visual": 0,
+      "stat": "100M–27B",
+      "statLabel": "parameter models"
+    },
+    {
+      "say": "Trained on the right context, its makers say a small model can outperform frontier models at often one hundred to one thousand times cheaper cost and latency.",
+      "visual": 1,
+      "stat": "100–1000×",
+      "statLabel": "cheaper, often"
+    },
+    {
+      "say": "It provides a command-line tool and recipes for production data, for routing, safety classifiers, decision models, or embeddings. It is still in beta.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

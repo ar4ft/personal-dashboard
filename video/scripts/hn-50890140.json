@@ -1,0 +1,21 @@
+{
+  "hook": "GPUI Kit 1.0 is the first stable release",
+  "hookText": "GPUI Kit 1.0 is the first stable release",
+  "beats": [
+    {
+      "say": "GPUI Kit has reached version one point zero, its first stable release, with a public API that now follows semantic versioning.",
+      "visual": 0,
+      "stat": "1.0",
+      "statLabel": "first stable release"
+    },
+    {
+      "say": "It moves the default backend to the official standalone GPUI zero point three crates, and adds a driver to control an app's real windows from a script or socket.",
+      "visual": 0
+    },
+    {
+      "say": "Components also gain accessibility names, roles, states, and keyboard support, plus whole-word search and an error state for form fields.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

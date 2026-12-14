@@ -1,0 +1,21 @@
+{
+  "hook": "A Koch snowflake without the exponential blowup",
+  "hookText": "A Koch snowflake without the exponential blowup",
+  "beats": [
+    {
+      "say": "Implicit surfaces can represent a depth-N Koch snowflake without an exponential blowup of elements. This post shows an order-N representation.",
+      "visual": 0
+    },
+    {
+      "say": "The trick is domain repetition, essentially free in implicit surfaces, plus repeated hexify steps that each add only constant extra terms.",
+      "visual": 1
+    },
+    {
+      "say": "It started as a Menger sponge post, until the author found the same trick published fifteen years earlier, so they aimed it at the snowflake instead.",
+      "visual": 2,
+      "stat": "15 years",
+      "statLabel": "earlier, same trick"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
