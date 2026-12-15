@@ -2,6 +2,272 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-mozilla-gpt-6-cyber-146-firefox-bugs",
+      "feedId": "tldr:mozilla-gpt-6-cyber-146-firefox-bugs",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@223940ed439b30b4aa0ef4ea57483ffce8aa459c/tldr-mozilla-gpt-6-cyber-146-firefox-bugs.mp4",
+      "poster": "media/videos/tldr-mozilla-gpt-6-cyber-146-firefox-bugs.jpg",
+      "captions": "media/videos/tldr-mozilla-gpt-6-cyber-146-firefox-bugs.vtt",
+      "duration": 35.06,
+      "transcript": "AI found 146 Firefox bugs in three weeks Mozilla used an agentic workflow powered by GPT-6 Cyber to identify one hundred forty-six Firefox vulnerabilities in three weeks. Seventeen of those issues were high severity, a haul that would normally take far longer to surface. The pipeline combines fuzzing tools, a second AI agent to verify findings, and human engineers reviewing every patch. Defenders will need strong deduplication to handle the new volume. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:21:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-critical-windows-vulnerability-mass-exploitation-nemesiis",
+      "feedId": "tldr:critical-windows-vulnerability-mass-exploitation-nemesiis",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5c876b6ba8ede9a632ac77b5701df37920388cb7/tldr-critical-windows-vulnerability-mass-exploitation-nemesiis.mp4",
+      "poster": "media/videos/tldr-critical-windows-vulnerability-mass-exploitation-nemesiis.jpg",
+      "captions": "media/videos/tldr-critical-windows-vulnerability-mass-exploitation-nemesiis.vtt",
+      "duration": 35.54,
+      "transcript": "A 9.8 Windows flaw, exploited within hours Microsoft patched an ASP.NET vulnerability dubbed NemesIIS, rated nine point eight, and public exploit code emerged within hours. Huntress reported more than three thousand compromised servers across two thousand seven hundred twenty-four organizations. Attackers steal cloud secrets and install webshells, and those backdoors can persist even after the vulnerability is patched. Patching alone is simply not enough for systems that were already exposed. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:20:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-samsung-co-packaged-optics-4nm-iedm",
+      "feedId": "tldr:samsung-co-packaged-optics-4nm-iedm",
+      "title": "Samsung shows a co-packaged optics engine with a 4 nm electronic chip at IEDM",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://picmagazine.net/article/126045/Samsung_demonstrates_4nm_optical_engine",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3f05c2b9d22ac635d2bbc44414503dab75d065d1/tldr-samsung-co-packaged-optics-4nm-iedm.mp4",
+      "poster": "media/videos/tldr-samsung-co-packaged-optics-4nm-iedm.jpg",
+      "captions": "media/videos/tldr-samsung-co-packaged-optics-4nm-iedm.vtt",
+      "duration": 34.99,
+      "transcript": "Samsung bonds photonics to a 4 nm chip Samsung showed a co-packaged optics prototype bonding a photonic chip to an electronic chip on its four nanometer process. Seven of eight channels carried a combined two hundred twenty-four gigabits per second, while the eighth carried timing. Samsung plans thermocompression bonding in twenty twenty-seven, hybrid copper bonding in twenty twenty-eight, and a full service in twenty twenty-nine. It is Samsung's answer to TSMC's competing co-packaged optics roadmap. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:20:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-karman-320m-co2-heat-pumps-data-centers",
+      "feedId": "tldr:karman-320m-co2-heat-pumps-data-centers",
+      "title": "Karman raises $320M for rocket-style CO2 heat pumps to cool data centers",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9a64fed2342c713bb96d4682d425a971e16fd359/tldr-karman-320m-co2-heat-pumps-data-centers.mp4",
+      "poster": "media/videos/tldr-karman-320m-co2-heat-pumps-data-centers.jpg",
+      "captions": "media/videos/tldr-karman-320m-co2-heat-pumps-data-centers.vtt",
+      "duration": 34.99,
+      "transcript": "Rocket tech to cool AI data centers Karman raised three hundred twenty million dollars for heat pumps that push GPU heat out of data centers using CO2, no water needed. Its compressor borrows from rocket engine design, and one unit moves ten megawatts of heat, replacing five chillers. The company says it uses ten percent less power and eighty percent less space, with first deliveries in summer twenty twenty-seven. Demand already tops three gigawatts of units, the company reports. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:19:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-introducing-clef-2-workers-ai",
+      "feedId": "tldr:introducing-clef-2-workers-ai",
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@08b162bc4795b0df2e029c1184e3851d262b97c3/tldr-introducing-clef-2-workers-ai.mp4",
+      "poster": "media/videos/tldr-introducing-clef-2-workers-ai.jpg",
+      "captions": "media/videos/tldr-introducing-clef-2-workers-ai.vtt",
+      "duration": 30.69,
+      "transcript": "Clef 2 goes open weights on Workers AI Cloudflare's Clef 2 decision model is now available with open weights on Hugging Face under an Apache two point zero license. It is more accurate and faster than the original Clef, while staying at exactly the same price. The multimodal model now takes up to thirty-two images per request, up from just four in the previous version. It still does not accept audio or video inputs, though. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:19:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-introducing-phonon-nano",
+      "feedId": "tldr:introducing-phonon-nano",
+      "title": "Introducing Phonon Nano",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.fermionresearch.com/research/phonon-nano/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5a3b038e9af3061006c0650e8adccd70e3a437cd/tldr-introducing-phonon-nano.mp4",
+      "poster": "media/videos/tldr-introducing-phonon-nano.jpg",
+      "captions": "media/videos/tldr-introducing-phonon-nano.vtt",
+      "duration": 31.72,
+      "transcript": "An 8.4 MB model beats Whisper-base Phonon Nano is an English speech recognition model that fits in just eight point four megabytes. It beats both one hundred forty-five megabyte Whisper-base checkpoints on the AMI meeting corpus at every noise level. It emits nothing on digital silence, and transcribes an hour of audio in one point eight seconds on an M5 MacBook Pro. Small, fast, on-device transcription keeps getting harder to ignore. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:18:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-inkling-2-mini-base",
+      "feedId": "tldr:inkling-2-mini-base",
+      "title": "Inkling 2 Mini Base",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@560001c1b37e6c9dfcc1fc0f856dcd18d2f8d197/tldr-inkling-2-mini-base.mp4",
+      "poster": "media/videos/tldr-inkling-2-mini-base.jpg",
+      "captions": "media/videos/tldr-inkling-2-mini-base.vtt",
+      "duration": 31.87,
+      "transcript": "Inkling 2 Mini's base model goes open Thinking Machines released Inkling 2 Mini Base, the checkpoint its chat model was post-trained from, with open weights. The release is meant to support open research into model character and alignment, not to serve as a chat assistant. It is available on Hugging Face and Tinker, giving researchers a small, capable base for cost-effective post-training experiments. Open base models like this make alignment research far more reproducible. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:18:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-xai-point-and-chat-grok-bot",
+      "feedId": "reading:simplifyingai-xai-point-and-chat-grok-bot",
+      "title": "xAI adds Point and Chat to Grok Bot",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://grok.com/product/bot/changelog",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3ba79d04056814d7f75a9102064e5dfb0fed23b9/reading-simplifyingai-xai-point-and-chat-grok-bot.mp4",
+      "poster": "media/videos/reading-simplifyingai-xai-point-and-chat-grok-bot.jpg",
+      "captions": "media/videos/reading-simplifyingai-xai-point-and-chat-grok-bot.vtt",
+      "duration": 29.87,
+      "transcript": "Point at your screen, ask Grok Bot xAI added Point and Chat to Grok Bot, letting you point at anything on your Mac screen and ask about it. Select a Slack thread, a spreadsheet table, or a calendar day, with no copying into a separate chat window. The same release adds interactive street maps to Pages and lets Grok Bot edit an existing Google Slides deck. It opens from the menu bar or a keyboard shortcut on Mac. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:17:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-us-agencies-ai-hacking-wave",
+      "feedId": "reading:techbrew-us-agencies-ai-hacking-wave",
+      "title": "US space, energy and patent agencies hit by new AI hacking wave",
+      "source": "Tech Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c98a956de88193e6a8c3e66266d6cb52201e9f6/reading-techbrew-us-agencies-ai-hacking-wave.mp4",
+      "poster": "media/videos/reading-techbrew-us-agencies-ai-hacking-wave.jpg",
+      "captions": "media/videos/reading-techbrew-us-agencies-ai-hacking-wave.vtt",
+      "duration": 33.62,
+      "transcript": "AI hackers breached about 80 US agencies About eighty US government agencies were reportedly breached by attackers using AI tools and a Microsoft vulnerability. NASA, the Department of Energy, and the National Park Service were among those hit, per Reuters' review of the logs. The security firms that found those logs put the total potential victims above three hundred, far beyond the confirmed count. It is still unclear exactly what the attackers managed to steal. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:17:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-your-postmortems-are-your-best-eval-set",
+      "feedId": "tldr:your-postmortems-are-your-best-eval-set",
+      "title": "Your postmortems are your best eval set",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@63fd32b8fb0d8419a5949e6d60fc6503493c5167/tldr-your-postmortems-are-your-best-eval-set.mp4",
+      "poster": "media/videos/tldr-your-postmortems-are-your-best-eval-set.jpg",
+      "captions": "media/videos/tldr-your-postmortems-are-your-best-eval-set.vtt",
+      "duration": 29.85,
+      "transcript": "Your postmortems are your best eval set Every operational failure your team writes up is a ready-made test case for the AI systems you ship. Turning a postmortem into a private eval transforms everyday operational friction into a continuously compounding test suite. Instead of inventing synthetic scenarios, you measure your agents against the incidents that actually hurt in production. Your worst days become the benchmark your next release must pass. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:17:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-go-contributions-in-the-llm-era",
+      "feedId": "tldr:go-contributions-in-the-llm-era",
+      "title": "Go contributions in the LLM era",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://go.dev/blog/llm-era",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@25776d618d4431d24f0eb2b4838cec02b86c8ae2/tldr-go-contributions-in-the-llm-era.mp4",
+      "poster": "media/videos/tldr-go-contributions-in-the-llm-era.jpg",
+      "captions": "media/videos/tldr-go-contributions-in-the-llm-era.vtt",
+      "duration": 34.1,
+      "transcript": "Go contributions doubled in the LLM era The Go team says total change lists have more than doubled in three months compared with last year. Casual contributions tripled, but their acceptance rate halved, dropping to just thirty percent. Go now requires contributors to review and understand their submissions, including AI-generated code, before asking for review. The flood of generated code is reshaping open source review for maintainers everywhere, including the biggest projects. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:16:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-webkit-features-for-safari-27-3",
+      "feedId": "tldr:webkit-features-for-safari-27-3",
+      "title": "WebKit features for Safari 27.3",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@95bfef12b07109c7d41ef08f9d68fb85b668669d/tldr-webkit-features-for-safari-27-3.mp4",
+      "poster": "media/videos/tldr-webkit-features-for-safari-27-3.jpg",
+      "captions": "media/videos/tldr-webkit-features-for-safari-27-3.vtt",
+      "duration": 36.64,
+      "transcript": "Safari 27.3: 87 features, 435 bug fixes WebKit's Safari twenty-seven point three release adds eighty-seven features and fixes four hundred thirty-five bugs. Developers can now use JavaScript's Temporal API for dates and times, long a pain point in web apps. Custom CSS functions arrive too, defined with the new at-function rule, expanding what stylesheets can compute natively. A viewport setting also keeps fixed message bars visible above the on-screen keyboard when it opens. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:16:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-circle-march-2027-post-quantum-key-hardening",
+      "feedId": "tldr:circle-march-2027-post-quantum-key-hardening",
+      "title": "Circle sets March 2027 target for post-quantum key hardening",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@31d24a76b26fb27414df4a0e90ed88c3a8eba15c/tldr-circle-march-2027-post-quantum-key-hardening.mp4",
+      "poster": "media/videos/tldr-circle-march-2027-post-quantum-key-hardening.jpg",
+      "captions": "media/videos/tldr-circle-march-2027-post-quantum-key-hardening.vtt",
+      "duration": 35.87,
+      "transcript": "Circle sets a March 2027 quantum deadline Circle targets March thirty-first, twenty twenty-seven to harden its most sensitive keys against quantum attacks. The work covers administration, minting, and custody keys across USDC, EURC, Arc, and its other products. Arc mainnet already verifies post-quantum signatures, and Circle wants the wider ecosystem ready by the same date. Most existing accounts cannot migrate their keys until native post-quantum signing support finally ships for them. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:15:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-kraken-launches-onchain-borrow-usdc-bitcoin",
+      "feedId": "tldr:kraken-launches-onchain-borrow-usdc-bitcoin",
+      "title": "Kraken launches Onchain Borrow for USDC loans against bitcoin",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@913088545235123ceb85f20c039f2399e74c1515/tldr-kraken-launches-onchain-borrow-usdc-bitcoin.mp4",
+      "poster": "media/videos/tldr-kraken-launches-onchain-borrow-usdc-bitcoin.jpg",
+      "captions": "media/videos/tldr-kraken-launches-onchain-borrow-usdc-bitcoin.vtt",
+      "duration": 33.76,
+      "transcript": "Borrow USDC against your bitcoin on Kraken Kraken launched Onchain Borrow, letting eligible Pro users take USDC loans against their bitcoin holdings. Funds come from Tydro, an Aave version three based protocol on Kraken's Ink layer two, not from Kraken itself. The rate is currently six point five percent, borrowing caps at eighty-four percent of collateral, with no repayment schedule. Collateral is wrapped and deposited through the user's own embedded self-custody wallet on Ink. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:15:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-video-games-tetris-hinder-ai-cyberattacks",
+      "feedId": "tldr:video-games-tetris-hinder-ai-cyberattacks",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@30d1b7c123b06dfec1dd66c790b7918de7862e79/tldr-video-games-tetris-hinder-ai-cyberattacks.mp4",
+      "poster": "media/videos/tldr-video-games-tetris-hinder-ai-cyberattacks.jpg",
+      "captions": "media/videos/tldr-video-games-tetris-hinder-ai-cyberattacks.vtt",
+      "duration": 35.01,
+      "transcript": "Tetris can derail AI cyberattacks Tracebit planted playable Tetris, Space Invaders, and Frogger in an AWS environment, promising access keys to winners. Offensive AI agents wrote game-playing programs instead of attacking, completing twenty-one percent fewer confirmed objectives. They also took two point seven times longer and spent about double, though some advanced agents ignored the games. Honeypot distractions may become a real, cheap new layer of defense against autonomous agents. Full story on the dashboard.",
+      "createdAt": "2026-12-15T15:14:54Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50865952",
       "feedId": "hn:50865952",
       "title": "Mecari – Japanese pronunciation and pitch accent predictor",
