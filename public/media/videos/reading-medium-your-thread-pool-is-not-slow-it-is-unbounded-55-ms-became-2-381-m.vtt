@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.859
+Fifty-five milliseconds
+
+00:00:01.671 --> 00:00:02.849
+became two point
+
+00:00:02.661 --> 00:00:03.628
+four seconds
+
+00:00:04.158 --> 00:00:05.502
+A sixteen-thread pool
+
+00:00:05.314 --> 00:00:06.363
+serving about two
+
+00:00:06.175 --> 00:00:07.530
+hundred ninety requests
+
+00:00:07.389 --> 00:00:08.391
+a second held
+
+00:00:08.203 --> 00:00:09.700
+fifty-five millisecond
+
+00:00:09.512 --> 00:00:10.808
+median latency at
+
+00:00:10.632 --> 00:00:11.834
+two hundred fifty
+
+00:00:11.741 --> 00:00:12.966
+requests a second
+
+00:00:13.486 --> 00:00:14.582
+At three hundred
+
+00:00:14.394 --> 00:00:15.419
+fifty a second
+
+00:00:15.526 --> 00:00:16.740
+just twenty percent
+
+00:00:16.564 --> 00:00:17.589
+over capacity
+
+00:00:17.849 --> 00:00:19.370
+median latency jumped
+
+00:00:19.182 --> 00:00:20.243
+to two thousand
+
+00:00:20.054 --> 00:00:21.339
+three hundred eighty-one
+
+00:00:21.151 --> 00:00:22.059
+milliseconds
+
+00:00:22.248 --> 00:00:22.978
+with a queue
+
+00:00:22.790 --> 00:00:23.875
+peaking at one
+
+00:00:23.686 --> 00:00:25.113
+thousand three hundred
+
+00:00:24.925 --> 00:00:26.009
+twenty tasks
+
+00:00:26.534 --> 00:00:27.713
+Every request was
+
+00:00:27.525 --> 00:00:28.904
+eventually served and
+
+00:00:28.716 --> 00:00:29.611
+no error was
+
+00:00:29.447 --> 00:00:30.449
+ever returned
+
+00:00:30.588 --> 00:00:31.767
+A bounded queue
+
+00:00:31.602 --> 00:00:33.193
+rejected eighteen percent
+
+00:00:33.005 --> 00:00:33.830
+immediately
+
+00:00:33.984 --> 00:00:35.116
+the rest answered
+
+00:00:34.927 --> 00:00:35.670
+fast
+
+00:00:36.198 --> 00:00:37.212
+Full story on
+
+00:00:37.023 --> 00:00:37.919
+the dashboard

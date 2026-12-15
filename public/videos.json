@@ -2,6 +2,236 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-xtool-f1-ultra-review",
+      "feedId": "reading:abakcus-xtool-f1-ultra-review",
+      "title": "xTool F1 Ultra: 20 Things Engineers and Mathematicians Make",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/xtool-f1-ultra-review",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eaa82f33e8bf05480441f17c3eae0367bdb8cafa/reading-abakcus-xtool-f1-ultra-review.mp4",
+      "poster": "media/videos/reading-abakcus-xtool-f1-ultra-review.jpg",
+      "captions": "media/videos/reading-abakcus-xtool-f1-ultra-review.vtt",
+      "duration": 35.97,
+      "transcript": "Twenty projects from one desktop laser The xTool F1 Ultra pairs a twenty-watt fiber laser for metal with a twenty-watt blue diode for wood, slate, leather and acrylic. Abakcus lists ten mathematician projects, from a brass slide rule to Penrose tiles, and ten engineer projects, including a circuit board before lunch. The fiber spot is zero point zero three millimeters wide, finer than a hair, and mirrors steer the beam at up to ten metres a second. Every project is an afternoon's work or less. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:12:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50906026",
+      "feedId": "hn:50906026",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/cleett/amda",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@db066da08fa99fdaa40e548bf0db62209f48bf15/hn-50906026.mp4",
+      "poster": "media/videos/hn-50906026.jpg",
+      "captions": "media/videos/hn-50906026.vtt",
+      "duration": 40.94,
+      "transcript": "CUDA binaries on AMD GPUs, no ROCm AMDA runs unmodified CUDA binaries on AMD GPUs with zero ROCm, zero nvcc and zero external crates, in a ten megabyte pure Rust runtime. It talks directly to the Linux GPU device instead of the ten to twenty-five gigabyte HIP and ROCm stack, with CUDA, cuBLAS and NCCL shims. The author claims up to one point two eight times stock ROCm on llama dot cpp decode for a small Qwen model. It is an independent open-source project, not affiliated with NVIDIA or AMD. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:12:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50906148",
+      "feedId": "hn:50906148",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/tenderlove/zruby",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0962f071ea00b93133bf251efaac001f1c5fc285/hn-50906148.mp4",
+      "poster": "media/videos/hn-50906148.jpg",
+      "captions": "media/videos/hn-50906148.vtt",
+      "duration": 38.66,
+      "transcript": "Ruby, rebuilt in Zig, trades features for speed ZRuby is a Ruby implementation written in Zig, built on the Prism parser and the MMTk garbage collector, targeting Ruby four point one. Its goal is high speed on large Ruby applications, combining ahead-of-time compilation with a speculative JIT, though it is slower than CRuby today. Do not expect one hundred percent compatibility: common code should work very well, rare features may not. About two thousand nine hundred seventy of three thousand seven hundred ninety ruby spec files already run in CI. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:11:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50906326",
+      "feedId": "hn:50906326",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.19018",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b91666dff95bdc2b0ca198c39ff20c7c7659a051/hn-50906326.mp4",
+      "poster": "media/videos/hn-50906326.jpg",
+      "captions": "media/videos/hn-50906326.vtt",
+      "duration": 37.24,
+      "transcript": "LLM memory that evolves like a hypergraph HarnessKG improves an LLM by evolving its external memory, structured as a knowledge hypergraph, instead of changing the frozen model. Memory candidates are modified, evaluated by the model itself on validation data, and kept only when there is empirical evidence of improvement. Across medical, chemical and legal benchmarks it beat prompting without memory and the retrieval methods evaluated. The selected hypergraphs even improved a second frozen model when transferred unchanged. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:11:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-science-corp-living-brain-implant",
+      "feedId": "reading:wired-science-corp-living-brain-implant",
+      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "Wearables"
+      ],
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3632073c58c6ea41364ffdd4065b73f57ea28dca/reading-wired-science-corp-living-brain-implant.mp4",
+      "poster": "media/videos/reading-wired-science-corp-living-brain-implant.jpg",
+      "captions": "media/videos/reading-wired-science-corp-living-brain-implant.vtt",
+      "duration": 36.14,
+      "transcript": "A brain implant made of living cells Science Corp. is combining living, engineered brain cells with an electronic implant to control dopamine release for Parkinson's disease. CEO Max Hodak cofounded Neuralink in twenty sixteen, left in twenty twenty-one, and has raised more than nine hundred million dollars since founding Science. The implants are about half a millimeter in diameter and could extend up to twenty millimeters long. The company plans to begin evaluating its engineered neurons in people in twenty twenty-eight. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:10:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50906571",
+      "feedId": "hn:50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://github.com/lostfnm/hotd0g",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4dd9c64b8fac9b2fefe54211efad07eda9fee16f/hn-50906571.mp4",
+      "poster": "media/videos/hn-50906571.jpg",
+      "captions": "media/videos/hn-50906571.vtt",
+      "duration": 38.75,
+      "transcript": "An iOS zero-day, dropped after five months Hotd0g is a sandbox escape for iOS fifteen point zero through twenty-seven point three, and as of writing it is still a zero day. The researcher says they reported the vulnerability on July twenty-fourth, five months ago, and the report never moved. A fall twenty twenty-six fix estimate simply disappeared one day. The exploit can read and write mobile-owned files under containers, media and library, excluding Keychain, TCC and live Health data. They did not want to drop it as a zero day. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:09:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50906767",
+      "feedId": "hn:50906767",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4aeeab9d84d10825e25c158bde0d2d9117c33b02/hn-50906767.mp4",
+      "poster": "media/videos/hn-50906767.jpg",
+      "captions": "media/videos/hn-50906767.vtt",
+      "duration": 42.04,
+      "transcript": "Two AI SDKs added seventy-five megabytes A small Go project using LLM APIs compiled to over one hundred megabytes, and seventy-five of that came from the Anthropic and OpenAI SDKs. The author only makes basic LLM calls, yet Go dead-code elimination did not strip the unused SDK code away. Runtime reflection and SDK design choices both play a role. Removing one template package cut Anthropic from twenty-five to eight megabytes and OpenAI from fifty-one to twenty-five. Large parts of both libraries are generated from API specifications, the author notes. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:09:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50906969",
+      "feedId": "hn:50906969",
+      "title": "Sprites 2",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a4efddd03236bf07082d51b513dda7b2b8dc3d0/hn-50906969.mp4",
+      "poster": "media/videos/hn-50906969.jpg",
+      "captions": "media/videos/hn-50906969.vtt",
+      "duration": 36.31,
+      "transcript": "Sprites 2 adds forking and per-service URLs Fly.io's Sprites two gives each named service its own public or private URL, handling port mapping without a reverse proxy. Checkpoint a Sprite once, then fork it into many independent Sprites; a fork copies the disk, not memory or running processes. Bring your own container image, durable or ephemeral disks, scheduled automations and strict egress policies. For now it runs only in Virginia, with no automatic migration from Sprites one. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:08:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50907779",
+      "feedId": "hn:50907779",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cdfe8c2552738fa5e7e64adce5f17ba3ccdaf2dd/hn-50907779.mp4",
+      "poster": "media/videos/hn-50907779.jpg",
+      "captions": "media/videos/hn-50907779.vtt",
+      "duration": 39.02,
+      "transcript": "Fibmalloc bets on a Fibonacci forest allocator Fibmalloc is a header-only C plus plus twenty-three malloc for game engines, servers and compute workers with predictable memory demand. It uses per-worker size-class runs for small objects and a Fibonacci buddy allocator for page-sized grants, with dedicated mappings for huge requests. Per-worker arenas, guard pages and out-of-band metadata round out the design, plus libc drop-in symbols. It supports freestanding builds on amd64, i386, ARMv7 and AArch64. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:08:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50908817",
+      "feedId": "hn:50908817",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@155974fc9c9229c6e688802c9875f701157f16e5/hn-50908817.mp4",
+      "poster": "media/videos/hn-50908817.jpg",
+      "captions": "media/videos/hn-50908817.vtt",
+      "duration": 38.2,
+      "transcript": "Lyria 4 plans the song before generating Google DeepMind introduced Lyria four, a music model built to work like a collaborator in the studio rather than a prompt box. It first maps a structured, timestamped song plan, sections, tempo, instrumentation and lyrics, for tracks from forty-five seconds up to five minutes. Upload a drum beat or hum a melody, then revise one section or instrument while keeping the rest. It is rolling out in Flow Music, the Gemini API, AI Studio and the Gemini app for Ultra subscribers. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:07:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50909348",
+      "feedId": "hn:50909348",
+      "title": "OpenPilot 1.0",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5291e829634a6521d8e29729cb4f42a65ca528a6/hn-50909348.mp4",
+      "poster": "media/videos/hn-50909348.jpg",
+      "captions": "media/videos/hn-50909348.vtt",
+      "duration": 38.75,
+      "transcript": "OpenPilot 1.0 learned from ten million minutes Ten years after the alpha, openpilot one point zero steers, accelerates and brakes from one end-to-end driving model. Nobody wrote rules for red lights, lane lines or curves. It picked those up from ten million minutes of human driving, and sleep detection is now always on. It supports three hundred thirty-five cars from twenty-six brands, including Toyota, Hyundai, Ford and Rivian, and plugs in with comma four in five minutes. The research, datasets and code are all public. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:07:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-your-thread-pool-is-not-slow-it-is-unbounded-55-ms-became-2-381-m",
+      "feedId": "reading:medium-your-thread-pool-is-not-slow-it-is-unbounded-55-ms-became-2-381-ms-at-350-requests-a-second-999633baa7ac",
+      "title": "Your Thread Pool Is Not Slow, It Is Unbounded: 55 ms Became 2,381 ms at 350 Requests a Second",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/engineering-playbook/your-thread-pool-is-not-slow-it-is-unbounded-55-ms-became-2-381-ms-at-350-requests-a-second-999633baa7ac",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@183250c38c51823d272ad12ae7b986d7949c0e19/reading-medium-your-thread-pool-is-not-slow-it-is-unbounded-55-ms-became-2-381-m.mp4",
+      "poster": "media/videos/reading-medium-your-thread-pool-is-not-slow-it-is-unbounded-55-ms-became-2-381-m.jpg",
+      "captions": "media/videos/reading-medium-your-thread-pool-is-not-slow-it-is-unbounded-55-ms-became-2-381-m.vtt",
+      "duration": 38.95,
+      "transcript": "Fifty-five milliseconds became two point four seconds A sixteen-thread pool serving about two hundred ninety requests a second held fifty-five millisecond median latency at two hundred fifty requests a second. At three hundred fifty a second, just twenty percent over capacity, median latency jumped to two thousand three hundred eighty-one milliseconds, with a queue peaking at one thousand three hundred twenty tasks. Every request was eventually served and no error was ever returned. A bounded queue rejected eighteen percent immediately; the rest answered fast. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:06:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-llms-decide-before-they-speak-what-i-found-after-opening-4-open-w",
+      "feedId": "reading:medium-llms-decide-before-they-speak-what-i-found-after-opening-4-open-weight-models-on-a-single-laptop-e90bddde6965",
+      "title": "LLMs Decide Before They Speak: What I Found After Opening 4 Open-Weight Models on a Single Laptop…",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@thcookieh/llms-decide-before-they-speak-what-i-found-after-opening-4-open-weight-models-on-a-single-laptop-e90bddde6965",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7ccab9766ef0488d2c72a6b4d3c91fe4c104ccd8/reading-medium-llms-decide-before-they-speak-what-i-found-after-opening-4-open-w.mp4",
+      "poster": "media/videos/reading-medium-llms-decide-before-they-speak-what-i-found-after-opening-4-open-w.jpg",
+      "captions": "media/videos/reading-medium-llms-decide-before-they-speak-what-i-found-after-opening-4-open-w.vtt",
+      "duration": 39.88,
+      "transcript": "The final layer was wrong eighty-three percent Twenty-four layer-by-layer sweeps across Qwen, Gemma, Llama and DeepSeek models on one laptop GPU asked where a yes-or-no decision is actually ready. In twenty of twenty-four sweeps, an earlier layer tied or beat the final layer, because last layers specialize for predicting the next token. One Gemma score fell from eighty-seven to fifty-six point five percent. At layer zero every architecture sat near chance, around forty-eight percent. Use early layers for routing and safety, the full model only for text. Full story on the dashboard.",
+      "createdAt": "2026-12-15T23:06:07Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-mozilla-gpt-6-cyber-146-firefox-bugs",
       "feedId": "tldr:mozilla-gpt-6-cyber-146-firefox-bugs",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",

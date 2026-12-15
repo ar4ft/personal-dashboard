@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.635
+Fibmalloc bets on
+
+00:00:01.447 --> 00:00:02.861
+a Fibonacci forest
+
+00:00:02.673 --> 00:00:03.510
+allocator
+
+00:00:04.038 --> 00:00:05.134
+Fibmalloc is a
+
+00:00:04.946 --> 00:00:06.278
+header-only C plus
+
+00:00:06.090 --> 00:00:07.611
+plus twenty-three malloc
+
+00:00:07.422 --> 00:00:08.471
+for game engines
+
+00:00:08.578 --> 00:00:09.969
+servers and compute
+
+00:00:09.781 --> 00:00:11.243
+workers with predictable
+
+00:00:11.055 --> 00:00:12.174
+memory demand
+
+00:00:12.694 --> 00:00:13.861
+It uses per-worker
+
+00:00:13.673 --> 00:00:14.899
+size-class runs for
+
+00:00:14.710 --> 00:00:15.925
+small objects and
+
+00:00:15.736 --> 00:00:16.892
+a Fibonacci buddy
+
+00:00:16.703 --> 00:00:18.212
+allocator for page-sized
+
+00:00:18.024 --> 00:00:18.637
+grants
+
+00:00:18.744 --> 00:00:20.205
+with dedicated mappings
+
+00:00:20.017 --> 00:00:21.361
+for huge requests
+
+00:00:21.878 --> 00:00:23.623
+Per-worker arenas guard
+
+00:00:23.435 --> 00:00:24.955
+pages and out-of-band
+
+00:00:24.767 --> 00:00:25.969
+metadata round out
+
+00:00:25.781 --> 00:00:26.547
+the design
+
+00:00:26.678 --> 00:00:27.903
+plus libc drop-in
+
+00:00:27.715 --> 00:00:28.434
+symbols
+
+00:00:28.573 --> 00:00:29.964
+It supports freestanding
+
+00:00:29.776 --> 00:00:31.603
+builds on amd64
+
+00:00:31.734 --> 00:00:33.007
+i386
+
+00:00:33.184 --> 00:00:35.743
+ARMv7 and AArch64
+
+00:00:36.270 --> 00:00:37.284
+Full story on
+
+00:00:37.095 --> 00:00:37.991
+the dashboard

@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.599
+LLM memory that
+
+00:00:01.411 --> 00:00:02.189
+evolves like a
+
+00:00:02.001 --> 00:00:02.956
+hypergraph
+
+00:00:03.486 --> 00:00:04.960
+HarnessKG improves
+
+00:00:04.771 --> 00:00:05.938
+an LLM by
+
+00:00:05.797 --> 00:00:07.200
+evolving its external
+
+00:00:07.012 --> 00:00:07.636
+memory
+
+00:00:07.837 --> 00:00:08.792
+structured as a
+
+00:00:08.604 --> 00:00:09.971
+knowledge hypergraph
+
+00:00:10.113 --> 00:00:11.269
+instead of changing
+
+00:00:11.080 --> 00:00:12.129
+the frozen model
+
+00:00:12.670 --> 00:00:13.931
+Memory candidates are
+
+00:00:13.743 --> 00:00:14.545
+modified
+
+00:00:14.710 --> 00:00:15.795
+evaluated by the
+
+00:00:15.606 --> 00:00:16.691
+model itself on
+
+00:00:16.503 --> 00:00:17.634
+validation data
+
+00:00:17.776 --> 00:00:18.884
+and kept only
+
+00:00:18.696 --> 00:00:19.261
+when there is
+
+00:00:19.073 --> 00:00:20.417
+empirical evidence
+
+00:00:20.264 --> 00:00:21.266
+of improvement
+
+00:00:21.806 --> 00:00:23.692
+Across medical chemical
+
+00:00:23.516 --> 00:00:24.848
+and legal benchmarks
+
+00:00:24.660 --> 00:00:25.721
+it beat prompting
+
+00:00:25.532 --> 00:00:26.770
+without memory and
+
+00:00:26.594 --> 00:00:27.784
+the retrieval methods
+
+00:00:27.596 --> 00:00:28.515
+evaluated
+
+00:00:28.655 --> 00:00:30.270
+The selected hypergraphs
+
+00:00:30.176 --> 00:00:31.154
+even improved a
+
+00:00:30.966 --> 00:00:32.310
+second frozen model
+
+00:00:32.157 --> 00:00:33.972
+when transferred unchanged
+
+00:00:34.494 --> 00:00:35.508
+Full story on
+
+00:00:35.319 --> 00:00:36.215
+the dashboard
