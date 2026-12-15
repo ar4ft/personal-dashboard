@@ -1,0 +1,23 @@
+{
+  "hook": "Go contributions doubled in the LLM era",
+  "hookText": "Go contributions doubled in the LLM era",
+  "beats": [
+    {
+      "say": "The Go team says total change lists have more than doubled in three months compared with last year.",
+      "visual": 0,
+      "stat": "2x+",
+      "statLabel": "change lists"
+    },
+    {
+      "say": "Casual contributions tripled, but their acceptance rate halved, dropping to just thirty percent.",
+      "visual": 0,
+      "stat": "30%",
+      "statLabel": "acceptance rate"
+    },
+    {
+      "say": "Go now requires contributors to review and understand their submissions, including AI-generated code, before asking for review. The flood of generated code is reshaping open source review for maintainers everywhere, including the biggest projects.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

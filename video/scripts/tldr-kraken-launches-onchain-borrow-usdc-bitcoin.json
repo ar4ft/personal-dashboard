@@ -1,0 +1,21 @@
+{
+  "hook": "Borrow USDC against your bitcoin on Kraken",
+  "hookText": "Borrow USDC against your bitcoin on Kraken",
+  "beats": [
+    {
+      "say": "Kraken launched Onchain Borrow, letting eligible Pro users take USDC loans against their bitcoin holdings.",
+      "visual": 0
+    },
+    {
+      "say": "Funds come from Tydro, an Aave version three based protocol on Kraken's Ink layer two, not from Kraken itself.",
+      "visual": 0
+    },
+    {
+      "say": "The rate is currently six point five percent, borrowing caps at eighty-four percent of collateral, with no repayment schedule. Collateral is wrapped and deposited through the user's own embedded self-custody wallet on Ink.",
+      "visual": 0,
+      "stat": "84%",
+      "statLabel": "borrowing cap"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

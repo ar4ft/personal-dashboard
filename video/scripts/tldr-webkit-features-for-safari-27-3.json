@@ -1,0 +1,21 @@
+{
+  "hook": "Safari 27.3: 87 features, 435 bug fixes",
+  "hookText": "Safari 27.3: 87 features, 435 bug fixes",
+  "beats": [
+    {
+      "say": "WebKit's Safari twenty-seven point three release adds eighty-seven features and fixes four hundred thirty-five bugs.",
+      "visual": 0,
+      "stat": "87",
+      "statLabel": "new features"
+    },
+    {
+      "say": "Developers can now use JavaScript's Temporal API for dates and times, long a pain point in web apps.",
+      "visual": 1
+    },
+    {
+      "say": "Custom CSS functions arrive too, defined with the new at-function rule, expanding what stylesheets can compute natively. A viewport setting also keeps fixed message bars visible above the on-screen keyboard when it opens.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

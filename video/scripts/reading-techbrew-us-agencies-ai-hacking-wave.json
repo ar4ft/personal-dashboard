@@ -1,0 +1,23 @@
+{
+  "hook": "AI hackers breached about 80 US agencies",
+  "hookText": "AI hackers breached about 80 US agencies",
+  "beats": [
+    {
+      "say": "About eighty US government agencies were reportedly breached by attackers using AI tools and a Microsoft vulnerability.",
+      "visual": 0,
+      "stat": "~80",
+      "statLabel": "agencies breached"
+    },
+    {
+      "say": "NASA, the Department of Energy, and the National Park Service were among those hit, per Reuters' review of the logs.",
+      "visual": 0
+    },
+    {
+      "say": "The security firms that found those logs put the total potential victims above three hundred, far beyond the confirmed count. It is still unclear exactly what the attackers managed to steal.",
+      "visual": 0,
+      "stat": "300+",
+      "statLabel": "potential victims"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

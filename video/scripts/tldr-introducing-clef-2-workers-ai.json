@@ -1,0 +1,21 @@
+{
+  "hook": "Clef 2 goes open weights on Workers AI",
+  "hookText": "Clef 2 goes open weights on Workers AI",
+  "beats": [
+    {
+      "say": "Cloudflare's Clef 2 decision model is now available with open weights on Hugging Face under an Apache two point zero license.",
+      "visual": 0
+    },
+    {
+      "say": "It is more accurate and faster than the original Clef, while staying at exactly the same price.",
+      "visual": 0
+    },
+    {
+      "say": "The multimodal model now takes up to thirty-two images per request, up from just four in the previous version. It still does not accept audio or video inputs, though.",
+      "visual": 0,
+      "stat": "32",
+      "statLabel": "images per request"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

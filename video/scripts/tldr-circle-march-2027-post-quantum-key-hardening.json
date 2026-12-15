@@ -1,0 +1,21 @@
+{
+  "hook": "Circle sets a March 2027 quantum deadline",
+  "hookText": "Circle sets a March 2027 quantum deadline",
+  "beats": [
+    {
+      "say": "Circle targets March thirty-first, twenty twenty-seven to harden its most sensitive keys against quantum attacks.",
+      "visual": 0,
+      "stat": "Mar 2027",
+      "statLabel": "hardening target"
+    },
+    {
+      "say": "The work covers administration, minting, and custody keys across USDC, EURC, Arc, and its other products.",
+      "visual": 1
+    },
+    {
+      "say": "Arc mainnet already verifies post-quantum signatures, and Circle wants the wider ecosystem ready by the same date. Most existing accounts cannot migrate their keys until native post-quantum signing support finally ships for them.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "An 8.4 MB model beats Whisper-base",
+  "hookText": "An 8.4 MB model beats Whisper-base",
+  "beats": [
+    {
+      "say": "Phonon Nano is an English speech recognition model that fits in just eight point four megabytes.",
+      "visual": 0,
+      "stat": "8.4 MB",
+      "statLabel": "model size"
+    },
+    {
+      "say": "It beats both one hundred forty-five megabyte Whisper-base checkpoints on the AMI meeting corpus at every noise level.",
+      "visual": 1,
+      "stat": "145 MB",
+      "statLabel": "Whisper-base size"
+    },
+    {
+      "say": "It emits nothing on digital silence, and transcribes an hour of audio in one point eight seconds on an M5 MacBook Pro. Small, fast, on-device transcription keeps getting harder to ignore.",
+      "visual": 2,
+      "stat": "1.8s",
+      "statLabel": "per hour of audio"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

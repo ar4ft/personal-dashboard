@@ -1,0 +1,23 @@
+{
+  "hook": "AI found 146 Firefox bugs in three weeks",
+  "hookText": "AI found 146 Firefox bugs in three weeks",
+  "beats": [
+    {
+      "say": "Mozilla used an agentic workflow powered by GPT-6 Cyber to identify one hundred forty-six Firefox vulnerabilities in three weeks.",
+      "visual": 0,
+      "stat": "146",
+      "statLabel": "Firefox bugs found"
+    },
+    {
+      "say": "Seventeen of those issues were high severity, a haul that would normally take far longer to surface.",
+      "visual": 0,
+      "stat": "17",
+      "statLabel": "high-severity issues"
+    },
+    {
+      "say": "The pipeline combines fuzzing tools, a second AI agent to verify findings, and human engineers reviewing every patch. Defenders will need strong deduplication to handle the new volume.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
