@@ -1,0 +1,21 @@
+{
+  "hook": "One hundred pull requests a day, by design.",
+  "hookText": "Principles of loop engineering",
+  "beats": [
+    {
+      "say": "Loop engineering means designing loops that let AI work autonomously, evaluate results, and correct themselves, repeatedly.",
+      "visual": 0
+    },
+    {
+      "say": "Nine principles cover backpressure, one owner per output, measurable purpose, stop triggers and a kill switch. If a queue already has five hundred pull requests piled up, the loop pauses instead of producing more.",
+      "visual": 0
+    },
+    {
+      "say": "The payoff is throughput: on the day he merged one hundred pull requests, twenty-three automerged, and lifting to two hundred came from improving automerge, not reviewing more.",
+      "visual": 1,
+      "stat": "100 PRs",
+      "statLabel": "merged in a day"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "GTA Online loaded slowly because of one bad loop.",
+  "hookText": "Cutting GTA Online loading times by 70%",
+  "beats": [
+    {
+      "say": "Seven years after release, GTA Online still took minutes to load, maxing out a single CPU core while disk, network and GPU sat idle. A poll suggested the issue mildly annoyed more than eighty percent of players.",
+      "visual": 0
+    },
+    {
+      "say": "Profiling the running process pointed at inefficient code scanning a ten-megabyte data file over and over.",
+      "visual": 0
+    },
+    {
+      "say": "Fixing that bottleneck cut loading times by seventy percent, in a reverse-engineering story that became a classic.",
+      "visual": 1,
+      "stat": "70%",
+      "statLabel": "faster loading"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

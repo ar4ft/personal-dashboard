@@ -1,0 +1,21 @@
+{
+  "hook": "A million tokens: seventeen gigabytes, or five hundred fifty.",
+  "hookText": "What 1M tokens cost in GPU memory",
+  "beats": [
+    {
+      "say": "Give a seven-billion-parameter model a million-token context, and its KV cache takes seventeen gigabytes or five hundred fifty, depending on one config number: how many key-value heads it keeps.",
+      "visual": 0
+    },
+    {
+      "say": "Mistral's shape with thirty-two KV heads needs about five hundred fifty gigabytes; with eight, about one hundred thirty-seven; DeepSeek's compressed MLA design, about seventy-four.",
+      "visual": 0
+    },
+    {
+      "say": "At long context the cache, not the weights, decides how many requests fit on your GPU at once.",
+      "visual": 0,
+      "stat": "550 GB",
+      "statLabel": "worst-case KV cache"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

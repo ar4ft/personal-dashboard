@@ -1,0 +1,21 @@
+{
+  "hook": "Your GPU is ninety percent idle. Speculate instead.",
+  "hookText": "Speculative decoding explained",
+  "beats": [
+    {
+      "say": "Run a seventy-billion-parameter model at batch size one on an H100, and its tensor cores sit idle roughly ninety percent of the time.",
+      "visual": 0
+    },
+    {
+      "say": "Each token streams one hundred forty gigabytes of weights from memory, so a small drafter proposes tokens ahead and the big model verifies them in one parallel pass.",
+      "visual": 0
+    },
+    {
+      "say": "That delivers two to three point five times lower latency, with rejection sampling guaranteeing exactly the target model's output distribution.",
+      "visual": 0,
+      "stat": "2–3.5×",
+      "statLabel": "lower latency"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Will that model fit your GPU? Calculate it.",
+  "hookText": "LLM Memory Calculator",
+  "beats": [
+    {
+      "say": "Sebastian Raschka's LLM Memory Calculator estimates weight and KV-cache memory, and finds the highest-scoring models inside your GPU budget.",
+      "visual": 0
+    },
+    {
+      "say": "For Qwen3 8B in BF16, the weights alone are about sixteen gigabytes, and a thirty-two-thousand-token context caches seventy-three thousand elements per token.",
+      "visual": 0
+    },
+    {
+      "say": "It even handles mixture-of-experts models, keeping all thirty billion parameters in the calculation because the next token may use different experts.",
+      "visual": 1,
+      "stat": "73,728",
+      "statLabel": "cached elements per token"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

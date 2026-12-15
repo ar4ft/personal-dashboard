@@ -1,0 +1,21 @@
+{
+  "hook": "An agent read his env file. Then came the bill.",
+  "hookText": "Hacked, then hardening local security",
+  "beats": [
+    {
+      "say": "A developer woke to an OpenAI alert: suspicious activity, and a forty-dollar bill beyond his limit. His API key had been stolen from his local machine.",
+      "visual": 0
+    },
+    {
+      "say": "The likely path: an agent session read a plaintext env file, and the key travelled through an LLM router to a provider.",
+      "visual": 0
+    },
+    {
+      "say": "Now he hardens his local setup, with install scripts off, a seven-day minimum release age, and far more care around agent access.",
+      "visual": 0,
+      "stat": "$40",
+      "statLabel": "beyond his limit"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
