@@ -1,0 +1,21 @@
+{
+  "hook": "An iOS zero-day, dropped after five months",
+  "hookText": "An iOS zero-day, dropped after five months",
+  "beats": [
+    {
+      "say": "Hotd0g is a sandbox escape for iOS fifteen point zero through twenty-seven point three, and as of writing it is still a zero day.",
+      "visual": 0,
+      "stat": "iOS 27.3",
+      "statLabel": "still unpatched"
+    },
+    {
+      "say": "The researcher says they reported the vulnerability on July twenty-fourth, five months ago, and the report never moved. A fall twenty twenty-six fix estimate simply disappeared one day.",
+      "visual": 0
+    },
+    {
+      "say": "The exploit can read and write mobile-owned files under containers, media and library, excluding Keychain, TCC and live Health data. They did not want to drop it as a zero day.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "LLM memory that evolves like a hypergraph",
+  "hookText": "LLM memory that evolves like a hypergraph",
+  "beats": [
+    {
+      "say": "HarnessKG improves an LLM by evolving its external memory, structured as a knowledge hypergraph, instead of changing the frozen model.",
+      "visual": 0
+    },
+    {
+      "say": "Memory candidates are modified, evaluated by the model itself on validation data, and kept only when there is empirical evidence of improvement.",
+      "visual": 0
+    },
+    {
+      "say": "Across medical, chemical and legal benchmarks it beat prompting without memory and the retrieval methods evaluated. The selected hypergraphs even improved a second frozen model when transferred unchanged.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

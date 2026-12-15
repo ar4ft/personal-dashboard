@@ -1,0 +1,25 @@
+{
+  "hook": "Fifty-five milliseconds became two point four seconds",
+  "hookText": "Fifty-five milliseconds became two point four seconds",
+  "beats": [
+    {
+      "say": "A sixteen-thread pool serving about two hundred ninety requests a second held fifty-five millisecond median latency at two hundred fifty requests a second.",
+      "visual": 0,
+      "stat": "55 ms",
+      "statLabel": "below capacity"
+    },
+    {
+      "say": "At three hundred fifty a second, just twenty percent over capacity, median latency jumped to two thousand three hundred eighty-one milliseconds, with a queue peaking at one thousand three hundred twenty tasks.",
+      "visual": 0,
+      "stat": "2,381 ms",
+      "statLabel": "median latency"
+    },
+    {
+      "say": "Every request was eventually served and no error was ever returned. A bounded queue rejected eighteen percent immediately; the rest answered fast.",
+      "visual": 0,
+      "stat": "18%",
+      "statLabel": "rejected, bounded"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Ruby, rebuilt in Zig, trades features for speed",
+  "hookText": "Ruby, rebuilt in Zig, trades features for speed",
+  "beats": [
+    {
+      "say": "ZRuby is a Ruby implementation written in Zig, built on the Prism parser and the MMTk garbage collector, targeting Ruby four point one.",
+      "visual": 0
+    },
+    {
+      "say": "Its goal is high speed on large Ruby applications, combining ahead-of-time compilation with a speculative JIT, though it is slower than CRuby today.",
+      "visual": 0
+    },
+    {
+      "say": "Do not expect one hundred percent compatibility: common code should work very well, rare features may not. About two thousand nine hundred seventy of three thousand seven hundred ninety ruby spec files already run in CI.",
+      "visual": 0,
+      "stat": "2,970",
+      "statLabel": "spec files in CI"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "The final layer was wrong eighty-three percent",
+  "hookText": "The final layer was wrong eighty-three percent",
+  "beats": [
+    {
+      "say": "Twenty-four layer-by-layer sweeps across Qwen, Gemma, Llama and DeepSeek models on one laptop GPU asked where a yes-or-no decision is actually ready.",
+      "visual": 0,
+      "stat": "24",
+      "statLabel": "layer sweeps"
+    },
+    {
+      "say": "In twenty of twenty-four sweeps, an earlier layer tied or beat the final layer, because last layers specialize for predicting the next token. One Gemma score fell from eighty-seven to fifty-six point five percent.",
+      "visual": 0,
+      "stat": "83%",
+      "statLabel": "earlier layer wins"
+    },
+    {
+      "say": "At layer zero every architecture sat near chance, around forty-eight percent. Use early layers for routing and safety, the full model only for text.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

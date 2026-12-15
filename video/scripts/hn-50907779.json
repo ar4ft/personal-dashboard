@@ -1,0 +1,19 @@
+{
+  "hook": "Fibmalloc bets on a Fibonacci forest allocator",
+  "hookText": "Fibmalloc bets on a Fibonacci forest allocator",
+  "beats": [
+    {
+      "say": "Fibmalloc is a header-only C plus plus twenty-three malloc for game engines, servers and compute workers with predictable memory demand.",
+      "visual": 0
+    },
+    {
+      "say": "It uses per-worker size-class runs for small objects and a Fibonacci buddy allocator for page-sized grants, with dedicated mappings for huge requests.",
+      "visual": 1
+    },
+    {
+      "say": "Per-worker arenas, guard pages and out-of-band metadata round out the design, plus libc drop-in symbols. It supports freestanding builds on amd64, i386, ARMv7 and AArch64.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

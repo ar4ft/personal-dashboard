@@ -1,0 +1,21 @@
+{
+  "hook": "Two AI SDKs added seventy-five megabytes",
+  "hookText": "Two AI SDKs added seventy-five megabytes",
+  "beats": [
+    {
+      "say": "A small Go project using LLM APIs compiled to over one hundred megabytes, and seventy-five of that came from the Anthropic and OpenAI SDKs.",
+      "visual": 0,
+      "stat": "75 MB",
+      "statLabel": "from two SDKs"
+    },
+    {
+      "say": "The author only makes basic LLM calls, yet Go dead-code elimination did not strip the unused SDK code away. Runtime reflection and SDK design choices both play a role.",
+      "visual": 0
+    },
+    {
+      "say": "Removing one template package cut Anthropic from twenty-five to eight megabytes and OpenAI from fifty-one to twenty-five. Large parts of both libraries are generated from API specifications, the author notes.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

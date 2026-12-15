@@ -1,0 +1,23 @@
+{
+  "hook": "CUDA binaries on AMD GPUs, no ROCm",
+  "hookText": "CUDA binaries on AMD GPUs, no ROCm",
+  "beats": [
+    {
+      "say": "AMDA runs unmodified CUDA binaries on AMD GPUs with zero ROCm, zero nvcc and zero external crates, in a ten megabyte pure Rust runtime.",
+      "visual": 0,
+      "stat": "10 MB",
+      "statLabel": "pure Rust"
+    },
+    {
+      "say": "It talks directly to the Linux GPU device instead of the ten to twenty-five gigabyte HIP and ROCm stack, with CUDA, cuBLAS and NCCL shims.",
+      "visual": 0
+    },
+    {
+      "say": "The author claims up to one point two eight times stock ROCm on llama dot cpp decode for a small Qwen model. It is an independent open-source project, not affiliated with NVIDIA or AMD.",
+      "visual": 0,
+      "stat": "1.28x",
+      "statLabel": "claimed decode"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "OpenPilot 1.0 learned from ten million minutes",
+  "hookText": "OpenPilot 1.0 learned from ten million minutes",
+  "beats": [
+    {
+      "say": "Ten years after the alpha, openpilot one point zero steers, accelerates and brakes from one end-to-end driving model.",
+      "visual": 0
+    },
+    {
+      "say": "Nobody wrote rules for red lights, lane lines or curves. It picked those up from ten million minutes of human driving, and sleep detection is now always on.",
+      "visual": 1,
+      "stat": "10M min",
+      "statLabel": "human driving"
+    },
+    {
+      "say": "It supports three hundred thirty-five cars from twenty-six brands, including Toyota, Hyundai, Ford and Rivian, and plugs in with comma four in five minutes. The research, datasets and code are all public.",
+      "visual": 2,
+      "stat": "335",
+      "statLabel": "cars supported"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

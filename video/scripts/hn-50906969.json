@@ -1,0 +1,19 @@
+{
+  "hook": "Sprites 2 adds forking and per-service URLs",
+  "hookText": "Sprites 2 adds forking and per-service URLs",
+  "beats": [
+    {
+      "say": "Fly.io's Sprites two gives each named service its own public or private URL, handling port mapping without a reverse proxy.",
+      "visual": 0
+    },
+    {
+      "say": "Checkpoint a Sprite once, then fork it into many independent Sprites; a fork copies the disk, not memory or running processes.",
+      "visual": 0
+    },
+    {
+      "say": "Bring your own container image, durable or ephemeral disks, scheduled automations and strict egress policies. For now it runs only in Virginia, with no automatic migration from Sprites one.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
