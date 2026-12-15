@@ -2,6 +2,255 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50865952",
+      "feedId": "hn:50865952",
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://google.github.io/mecari/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b3965b6aa56566862cf5663f3fe5bd84ad760254/hn-50865952.mp4",
+      "poster": "media/videos/hn-50865952.jpg",
+      "captions": "media/videos/hn-50865952.vtt",
+      "duration": 29.59,
+      "transcript": "Google built a pitch-accent predictor for Japanese. Mecari is a Google project that predicts Japanese pronunciation and pitch accent. Its pitch models can predict pitch accent phrase boundaries and down-pitch positions in the text. It works across readings, pronunciation and Tenji representations of the language. All of its models target Tokyo Standard Japanese, the standard variety learners usually aim for. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:15:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-why-are-manhole-covers-round",
+      "feedId": "reading:abakcus-why-are-manhole-covers-round",
+      "title": "Why Are Manhole Covers Round? The Math Behind It",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/why-are-manhole-covers-round",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4223326325f2a7f170bf7152b85745938ca9492f/reading-abakcus-why-are-manhole-covers-round.mp4",
+      "poster": "media/videos/reading-abakcus-why-are-manhole-covers-round.jpg",
+      "captions": "media/videos/reading-abakcus-why-are-manhole-covers-round.vtt",
+      "duration": 35.73,
+      "transcript": "A Reuleaux triangle lid wouldn't fall in either. A round cover can't fall through its own hole, because a circle is the same width in every direction. A square is one point four one four times wider across its corners, so it can slip through diagonally. The Reuleaux triangle shares that constant-width property, and would need about ten percent less iron, but it fits in only three positions and rolls badly. Japan, meanwhile, turned the round lid into art, with roughly twelve thousand different painted manhole cover designs. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:14:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50891904",
+      "feedId": "hn:50891904",
+      "title": "LLM Memory Calculator",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@84b3ce277d3d3ae75a038e54435fb01bc195dde8/hn-50891904.mp4",
+      "poster": "media/videos/hn-50891904.jpg",
+      "captions": "media/videos/hn-50891904.vtt",
+      "duration": 35.61,
+      "transcript": "Will that model fit your GPU? Calculate it. Sebastian Raschka's LLM Memory Calculator estimates weight and KV-cache memory, and finds the highest-scoring models inside your GPU budget. For Qwen3 8B in BF16, the weights alone are about sixteen gigabytes, and a thirty-two-thousand-token context caches seventy-three thousand elements per token. It even handles mixture-of-experts models, keeping all thirty billion parameters in the calculation because the next token may use different experts. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:14:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50893491",
+      "feedId": "hn:50893491",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a9e217c4a116091b27ad8c783f0e30e05207bf0a/hn-50893491.mp4",
+      "poster": "media/videos/hn-50893491.jpg",
+      "captions": "media/videos/hn-50893491.vtt",
+      "duration": 36.55,
+      "transcript": "The spyware's code came from a US firm. Lighthouse Reports investigates Kryptos Logic, a US cybersecurity firm founded in 2008 outside Los Angeles. The same firm once helped find the kill switch buried in the WannaCry ransomware in 2017. It reports the firm provided the code which powered Intellexa's Predator spyware, fuelling a global hacking spree. The story traces the secretive zero-day industry, where exploits travel through brokers to intelligence agencies and surveillance companies. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:13:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50893962",
+      "feedId": "hn:50893962",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5136a3fc0d11a51224458cec23927615a008655a/hn-50893962.mp4",
+      "poster": "media/videos/hn-50893962.jpg",
+      "captions": "media/videos/hn-50893962.vtt",
+      "duration": 34.96,
+      "transcript": "GTA Online loaded slowly because of one bad loop. Seven years after release, GTA Online still took minutes to load, maxing out a single CPU core while disk, network and GPU sat idle. A poll suggested the issue mildly annoyed more than eighty percent of players. Profiling the running process pointed at inefficient code scanning a ten-megabyte data file over and over. Fixing that bottleneck cut loading times by seventy percent, in a reverse-engineering story that became a classic. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:13:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50894458",
+      "feedId": "hn:50894458",
+      "title": "Permission received from Arm to keep running this site",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d4ed168936caa7c4a1253ca050e4d534df0a9381/hn-50894458.mp4",
+      "poster": "media/videos/hn-50894458.jpg",
+      "captions": "media/videos/hn-50894458.vtt",
+      "duration": 30.81,
+      "transcript": "Arm said yes. The docs site stays. This community site documents Arm's Armv8-A and Armv9-A architectures, and it recently received a takedown notice. Thanks to a massive community response, its author Jon got in touch with the right people at Arm. Arm gave permission to keep running the site, so the searchable instruction and register reference is here to stay. Its search lets you jump straight to any instruction or system register. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:12:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50895210",
+      "feedId": "hn:50895210",
+      "title": "I got hacked and now treat local security with more care",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c9265501326f604c5981c1bc0d1ee01fe75070c5/hn-50895210.mp4",
+      "poster": "media/videos/hn-50895210.jpg",
+      "captions": "media/videos/hn-50895210.vtt",
+      "duration": 34.17,
+      "transcript": "An agent read his env file. Then came the bill. A developer woke to an OpenAI alert: suspicious activity, and a forty-dollar bill beyond his limit. His API key had been stolen from his local machine. The likely path: an agent session read a plaintext env file, and the key travelled through an LLM router to a provider. Now he hardens his local setup, with install scripts off, a seven-day minimum release age, and far more care around agent access. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:12:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50895419",
+      "feedId": "hn:50895419",
+      "title": "Technical Review at Oxide",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e070fe30d7fef89c07a446f8d90036a8b64883ee/hn-50895419.mp4",
+      "poster": "media/videos/hn-50895419.jpg",
+      "captions": "media/videos/hn-50895419.vtt",
+      "duration": 34.77,
+      "transcript": "At Oxide, review is a value, not a gate. Oxide's new RFD lays out how technical review works there, from informal idea checks to line-by-line code review. In an LLM age, they argue, it has become fashionable to call the artifact beneath human review. Oxide disagrees: the code, schematic, layout and supply chain all matter. Review starts with self-review, and the responsible engineer still decides what changes to make, with empathy on both sides. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:11:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50899093",
+      "feedId": "hn:50899093",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1e62b1f0fff240356c1dedfd241f7b4a8faabecf/hn-50899093.mp4",
+      "poster": "media/videos/hn-50899093.jpg",
+      "captions": "media/videos/hn-50899093.vtt",
+      "duration": 32.71,
+      "transcript": "Fourteen point five million lines of Lean, verified. Andrew Sutherland at MIT independently checked fifteen Lean projects against forty-one statements published on December seventh. Together they come to over one hundred thousand modules and fourteen point five million lines of Lean, on top of Mathlib. All forty-one statements pass every finished check, depending only on Lean's three standard axioms, though whether the statements say what was intended is a separate question. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:11:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-elon-musk-space-data-center-energy-math",
+      "feedId": "reading:wired-elon-musk-space-data-center-energy-math",
+      "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6ceb5c03b86e51b1bf7cab2bb21299c745cd89c1/reading-wired-elon-musk-space-data-center-energy-math.mp4",
+      "poster": "media/videos/reading-wired-elon-musk-space-data-center-energy-math.jpg",
+      "captions": "media/videos/reading-wired-elon-musk-space-data-center-energy-math.vtt",
+      "duration": 30.4,
+      "transcript": "A million data centers in orbit? Do the math. SpaceX has permission to build a million space data centers, chasing free solar power of about one thousand watts per square meter. But getting there costs energy: one four-thousand-kilogram satellite at a five-hundred-kilometer orbit needs about one point one seven times ten to the eleventh joules. WIRED runs the launch math to ask whether that free orbital energy is really free. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:10:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50903585",
+      "feedId": "hn:50903585",
+      "title": "Principles of Loop Engineering",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@327adec3495b60220bbef931b48e56f66cc7eb71/hn-50903585.mp4",
+      "poster": "media/videos/hn-50903585.jpg",
+      "captions": "media/videos/hn-50903585.vtt",
+      "duration": 39.23,
+      "transcript": "One hundred pull requests a day, by design. Loop engineering means designing loops that let AI work autonomously, evaluate results, and correct themselves, repeatedly. Nine principles cover backpressure, one owner per output, measurable purpose, stop triggers and a kill switch. If a queue already has five hundred pull requests piled up, the loop pauses instead of producing more. The payoff is throughput: on the day he merged one hundred pull requests, twenty-three automerged, and lifting to two hundred came from improving automerge, not reviewing more. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:10:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-what-1m-tokens-cost-in-gpu-memory-mha-vs-gqa-vs-mla-8d96a5d71969",
+      "feedId": "reading:medium-what-1m-tokens-cost-in-gpu-memory-mha-vs-gqa-vs-mla-8d96a5d71969",
+      "title": "What 1M Tokens Cost in GPU Memory: MHA vs GQA vs MLA",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@rajeshmane711/what-1m-tokens-cost-in-gpu-memory-mha-vs-gqa-vs-mla-8d96a5d71969",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@927c78280b2aa8a336d3323d90d7538a62dfad5b/reading-medium-what-1m-tokens-cost-in-gpu-memory-mha-vs-gqa-vs-mla-8d96a5d71969.mp4",
+      "poster": "media/videos/reading-medium-what-1m-tokens-cost-in-gpu-memory-mha-vs-gqa-vs-mla-8d96a5d71969.jpg",
+      "captions": "media/videos/reading-medium-what-1m-tokens-cost-in-gpu-memory-mha-vs-gqa-vs-mla-8d96a5d71969.vtt",
+      "duration": 38.56,
+      "transcript": "A million tokens: seventeen gigabytes, or five hundred fifty. Give a seven-billion-parameter model a million-token context, and its KV cache takes seventeen gigabytes or five hundred fifty, depending on one config number: how many key-value heads it keeps. Mistral's shape with thirty-two KV heads needs about five hundred fifty gigabytes; with eight, about one hundred thirty-seven; DeepSeek's compressed MLA design, about seventy-four. At long context the cache, not the weights, decides how many requests fit on your GPU at once. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:09:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-speculative-decoding-explained-breaking-the-llm-memory-wall-witho",
+      "feedId": "reading:medium-speculative-decoding-explained-breaking-the-llm-memory-wall-without-losing-quality-5f722de19312",
+      "title": "Speculative Decoding Explained: Breaking the LLM Memory Wall Without Losing Quality",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://subashpalvel.medium.com/speculative-decoding-explained-breaking-the-llm-memory-wall-without-losing-quality-5f722de19312",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4361b4778e18eca5702244240644977a5d83c419/reading-medium-speculative-decoding-explained-breaking-the-llm-memory-wall-witho.mp4",
+      "poster": "media/videos/reading-medium-speculative-decoding-explained-breaking-the-llm-memory-wall-witho.jpg",
+      "captions": "media/videos/reading-medium-speculative-decoding-explained-breaking-the-llm-memory-wall-witho.vtt",
+      "duration": 35.73,
+      "transcript": "Your GPU is ninety percent idle. Speculate instead. Run a seventy-billion-parameter model at batch size one on an H100, and its tensor cores sit idle roughly ninety percent of the time. Each token streams one hundred forty gigabytes of weights from memory, so a small drafter proposes tokens ahead and the big model verifies them in one parallel pass. That delivers two to three point five times lower latency, with rejection sampling guaranteeing exactly the target model's output distribution. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:08:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-never-calls-home-4a89731d5eb6",
+      "feedId": "reading:medium-never-calls-home-4a89731d5eb6",
+      "title": "Never calls home",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "url": "https://medium.com/@bhumibhuva18/never-calls-home-4a89731d5eb6",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ca35d165158500f715a8892925be86c0c275e4c6/reading-medium-never-calls-home-4a89731d5eb6.mp4",
+      "poster": "media/videos/reading-medium-never-calls-home-4a89731d5eb6.jpg",
+      "captions": "media/videos/reading-medium-never-calls-home-4a89731d5eb6.vtt",
+      "duration": 22.94,
+      "transcript": "An AI assistant that never calls home. This piece builds your own AI assistant that runs on your device, using Swift and Apple's Foundation Models. Because the model runs locally, the assistant never calls home to a server with your data. It is a practical look at what on-device AI on Apple platforms can do today. Full story on the dashboard.",
+      "createdAt": "2026-12-15T13:08:27Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50888574",
       "feedId": "hn:50888574",
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",

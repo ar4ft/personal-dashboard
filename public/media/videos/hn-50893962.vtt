@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.859
+GTA Online loaded
+
+00:00:01.671 --> 00:00:02.838
+slowly because of
+
+00:00:02.650 --> 00:00:03.710
+one bad loop
+
+00:00:04.230 --> 00:00:05.491
+Seven years after
+
+00:00:05.303 --> 00:00:07.189
+release GTA Online
+
+00:00:07.025 --> 00:00:08.003
+still took minutes
+
+00:00:07.815 --> 00:00:08.475
+to load
+
+00:00:08.605 --> 00:00:09.406
+maxing out a
+
+00:00:09.218 --> 00:00:10.597
+single CPU core
+
+00:00:10.409 --> 00:00:11.222
+while disk
+
+00:00:11.364 --> 00:00:12.685
+network and GPU
+
+00:00:12.497 --> 00:00:13.322
+sat idle
+
+00:00:13.461 --> 00:00:14.710
+A poll suggested
+
+00:00:14.522 --> 00:00:15.583
+the issue mildly
+
+00:00:15.395 --> 00:00:16.738
+annoyed more than
+
+00:00:16.763 --> 00:00:17.705
+eighty percent of
+
+00:00:17.517 --> 00:00:18.271
+players
+
+00:00:18.814 --> 00:00:19.910
+Profiling the running
+
+00:00:19.722 --> 00:00:21.019
+process pointed at
+
+00:00:20.925 --> 00:00:22.363
+inefficient code scanning
+
+00:00:22.175 --> 00:00:23.436
+a ten-megabyte data
+
+00:00:23.248 --> 00:00:24.167
+file over and
+
+00:00:23.979 --> 00:00:24.521
+over
+
+00:00:25.046 --> 00:00:26.402
+Fixing that bottleneck
+
+00:00:26.213 --> 00:00:27.428
+cut loading times
+
+00:00:27.239 --> 00:00:28.560
+by seventy percent
+
+00:00:28.749 --> 00:00:30.057
+in a reverse-engineering
+
+00:00:29.869 --> 00:00:30.989
+story that became
+
+00:00:30.801 --> 00:00:31.696
+a classic
+
+00:00:32.214 --> 00:00:33.228
+Full story on
+
+00:00:33.039 --> 00:00:33.935
+the dashboard

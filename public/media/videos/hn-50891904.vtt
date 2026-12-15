@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.199
+Will that model
+
+00:00:01.010 --> 00:00:02.059
+fit your GPU
+
+00:00:02.199 --> 00:00:03.177
+Calculate it
+
+00:00:03.702 --> 00:00:05.164
+Sebastian Raschka's
+
+00:00:05.011 --> 00:00:06.673
+LLM Memory Calculator
+
+00:00:06.485 --> 00:00:07.546
+estimates weight
+
+00:00:07.570 --> 00:00:09.197
+and KV-cache memory
+
+00:00:09.362 --> 00:00:10.199
+and finds the
+
+00:00:10.011 --> 00:00:11.449
+highest-scoring models
+
+00:00:11.344 --> 00:00:12.699
+inside your GPU
+
+00:00:12.511 --> 00:00:13.194
+budget
+
+00:00:13.726 --> 00:00:14.940
+For Qwen3 8B
+
+00:00:14.752 --> 00:00:15.872
+in BF16
+
+00:00:16.108 --> 00:00:17.075
+the weights alone
+
+00:00:16.886 --> 00:00:17.959
+are about sixteen
+
+00:00:17.771 --> 00:00:18.537
+gigabytes
+
+00:00:18.608 --> 00:00:20.259
+and a thirty-two-thousand-token
+
+00:00:20.070 --> 00:00:21.933
+context caches seventy-three
+
+00:00:21.745 --> 00:00:22.924
+thousand elements per
+
+00:00:22.735 --> 00:00:23.431
+token
+
+00:00:23.966 --> 00:00:25.050
+It even handles
+
+00:00:24.862 --> 00:00:26.006
+mixture-of-experts
+
+00:00:25.817 --> 00:00:26.489
+models
+
+00:00:26.560 --> 00:00:27.774
+keeping all thirty
+
+00:00:27.586 --> 00:00:28.753
+billion parameters
+
+00:00:28.565 --> 00:00:29.649
+in the calculation
+
+00:00:29.591 --> 00:00:30.451
+because the next
+
+00:00:30.263 --> 00:00:31.336
+token may use
+
+00:00:31.148 --> 00:00:32.326
+different experts
+
+00:00:32.862 --> 00:00:33.876
+Full story on
+
+00:00:33.687 --> 00:00:34.583
+the dashboard

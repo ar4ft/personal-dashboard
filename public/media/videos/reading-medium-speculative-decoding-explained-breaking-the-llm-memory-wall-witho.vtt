@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.529
+Your GPU is
+
+00:00:01.341 --> 00:00:02.684
+ninety percent idle
+
+00:00:02.824 --> 00:00:04.215
+Speculate instead
+
+00:00:04.734 --> 00:00:06.432
+Run a seventy-billion-parameter
+
+00:00:06.243 --> 00:00:07.316
+model at batch
+
+00:00:07.140 --> 00:00:08.118
+size one on
+
+00:00:07.930 --> 00:00:09.297
+an H100
+
+00:00:09.404 --> 00:00:10.335
+and its tensor
+
+00:00:10.147 --> 00:00:11.585
+cores sit idle
+
+00:00:11.397 --> 00:00:12.729
+roughly ninety percent
+
+00:00:12.541 --> 00:00:13.295
+of the time
+
+00:00:13.822 --> 00:00:15.048
+Each token streams
+
+00:00:14.860 --> 00:00:16.062
+one hundred forty
+
+00:00:15.874 --> 00:00:17.017
+gigabytes of weights
+
+00:00:16.829 --> 00:00:17.654
+from memory
+
+00:00:17.879 --> 00:00:18.763
+so a small
+
+00:00:18.574 --> 00:00:20.095
+drafter proposes tokens
+
+00:00:19.907 --> 00:00:20.484
+ahead
+
+00:00:20.532 --> 00:00:21.215
+and the big
+
+00:00:21.027 --> 00:00:22.347
+model verifies them
+
+00:00:22.159 --> 00:00:23.185
+in one parallel
+
+00:00:22.997 --> 00:00:23.668
+pass
+
+00:00:24.206 --> 00:00:25.432
+That delivers two
+
+00:00:25.244 --> 00:00:26.210
+to three point
+
+00:00:26.022 --> 00:00:27.012
+five times lower
+
+00:00:26.824 --> 00:00:27.531
+latency
+
+00:00:27.626 --> 00:00:29.005
+with rejection sampling
+
+00:00:28.817 --> 00:00:30.267
+guaranteeing exactly
+
+00:00:30.079 --> 00:00:31.257
+the target model's
+
+00:00:31.081 --> 00:00:32.460
+output distribution
+
+00:00:32.982 --> 00:00:33.996
+Full story on
+
+00:00:33.807 --> 00:00:34.703
+the dashboard

@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.552
+A million tokens
+
+00:00:01.683 --> 00:00:03.038
+seventeen gigabytes
+
+00:00:03.062 --> 00:00:04.371
+or five hundred
+
+00:00:04.183 --> 00:00:04.878
+fifty
+
+00:00:05.406 --> 00:00:06.986
+Give a seven-billion-parameter
+
+00:00:06.798 --> 00:00:08.212
+model a million-token
+
+00:00:08.024 --> 00:00:08.825
+context
+
+00:00:08.920 --> 00:00:09.887
+and its KV
+
+00:00:09.698 --> 00:00:11.184
+cache takes seventeen
+
+00:00:10.996 --> 00:00:12.457
+gigabytes or five
+
+00:00:12.269 --> 00:00:13.189
+hundred fifty
+
+00:00:13.295 --> 00:00:14.250
+depending on one
+
+00:00:14.062 --> 00:00:14.969
+config number
+
+00:00:15.194 --> 00:00:16.266
+how many key-value
+
+00:00:16.078 --> 00:00:17.068
+heads it keeps
+
+00:00:17.590 --> 00:00:18.757
+Mistral's shape with
+
+00:00:18.569 --> 00:00:20.031
+thirty-two KV heads
+
+00:00:19.842 --> 00:00:20.950
+needs about five
+
+00:00:20.762 --> 00:00:22.200
+hundred fifty gigabytes
+
+00:00:22.319 --> 00:00:23.108
+with eight
+
+00:00:23.298 --> 00:00:24.382
+about one hundred
+
+00:00:24.194 --> 00:00:25.054
+thirty-seven
+
+00:00:25.255 --> 00:00:26.599
+DeepSeek's compressed
+
+00:00:26.434 --> 00:00:27.472
+MLA design
+
+00:00:27.578 --> 00:00:28.781
+about seventy-four
+
+00:00:29.318 --> 00:00:30.556
+At long context
+
+00:00:30.368 --> 00:00:31.428
+the cache not
+
+00:00:31.240 --> 00:00:31.876
+the weights
+
+00:00:32.077 --> 00:00:33.174
+decides how many
+
+00:00:32.985 --> 00:00:34.023
+requests fit on
+
+00:00:33.834 --> 00:00:34.848
+your GPU at
+
+00:00:34.660 --> 00:00:35.285
+once
+
+00:00:35.814 --> 00:00:36.828
+Full story on
+
+00:00:36.639 --> 00:00:37.535
+the dashboard
