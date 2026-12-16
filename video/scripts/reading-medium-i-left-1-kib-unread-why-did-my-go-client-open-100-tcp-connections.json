@@ -1,0 +1,25 @@
+{
+  "hook": "One unread kilobyte, one hundred connections",
+  "hookText": "A Go connection-pool mystery",
+  "beats": [
+    {
+      "say": "Adding a Content-Length header made this Go client's connection count jump from one to 100, even though every response was the same 512 kilobyte error.",
+      "visual": 0,
+      "stat": "100",
+      "statLabel": "connections instead of one"
+    },
+    {
+      "say": "Go 1.27 drains unread response bodies after close, but only when the declared length passes a 256 kilobyte limit, which this response failed.",
+      "visual": 0,
+      "stat": "256 KiB",
+      "statLabel": "drain limit in Go 1.27"
+    },
+    {
+      "say": "The chunked version, with unknown length, passed the check and reused its connection. The fix: read the final kilobyte yourself.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

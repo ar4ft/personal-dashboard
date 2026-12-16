@@ -1,0 +1,25 @@
+{
+  "hook": "Three tiny transformers, trained from scratch",
+  "hookText": "LoomNano runs in your browser",
+  "beats": [
+    {
+      "say": "LoomNano is three small transformers trained from scratch, built for digit tasks and English character prediction, with an offline browser demo.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "tiny transformers"
+    },
+    {
+      "say": "The smallest model got all 114,597 test prompts right, including knowing when to stop, and training the one-million version took about 44 seconds.",
+      "visual": 0,
+      "stat": "114,597",
+      "statLabel": "test prompts, all correct"
+    },
+    {
+      "say": "You can load the one-million and ten-million checkpoints, give both the same opening line, and compare how they continue it.",
+      "visual": 0,
+      "stat": "44 seconds",
+      "statLabel": "to train LoomNano-1M"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "Don't Allow did not stop the camera",
+  "hookText": "iOS camera permission bypass, now fixed",
+  "beats": [
+    {
+      "say": "A researcher found an iOS flaw where an app the user had refused camera access got live camera frames anyway.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "The trick involved sending the source token of a camera source made for another app, slipping past the in-app permission check.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Apple fixed the issue, CVE-2026-86990, on 26 October 2026 across iOS, iPadOS, macOS and visionOS updates. Updating your device is the protection here.",
+      "visual": 0,
+      "stat": "CVE-2026-86990",
+      "statLabel": "fixed October 26, 2026"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

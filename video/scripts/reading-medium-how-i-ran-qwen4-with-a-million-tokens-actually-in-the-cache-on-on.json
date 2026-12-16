@@ -1,0 +1,25 @@
+{
+  "hook": "A million tokens on one 24 gigabyte GPU",
+  "hookText": "Qwen4 keeps 86 percent of its speed",
+  "beats": [
+    {
+      "say": "This run filled Qwen4's cache with over a million tokens on a single 24 gigabyte GPU, and still generated 142 tokens per second.",
+      "visual": 0,
+      "stat": "142 tok/s",
+      "statLabel": "at a full million tokens"
+    },
+    {
+      "say": "That is 86 percent of its short-context speed, helped by thirty of forty layers whose state does not grow with context.",
+      "visual": 0,
+      "stat": "86%",
+      "statLabel": "speed kept from 2K to 1M"
+    },
+    {
+      "say": "The catch: filling that cache cold took 14.2 minutes, and the run ended with just 18.7 megabytes of video memory free.",
+      "visual": 0,
+      "stat": "14.2 min",
+      "statLabel": "cold fill time"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

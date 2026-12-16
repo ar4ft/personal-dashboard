@@ -1,0 +1,25 @@
+{
+  "hook": "Gemini Titanium hits 92.2 percent on SEC-bench",
+  "hookText": "Google's frontier cyber defense model",
+  "beats": [
+    {
+      "say": "Google's Gemini Titanium is a frontier cybersecurity model built for cyber defense, and it scored 85.2 percent accuracy on real customer alert benchmarks.",
+      "visual": 0,
+      "stat": "85.2%",
+      "statLabel": "real alert accuracy"
+    },
+    {
+      "say": "On SEC-bench Pro it reached a leading 92.2 percent pass at one, while running more than 2.3 times faster than the prior top-scoring model.",
+      "visual": 1,
+      "stat": "92.2%",
+      "statLabel": "SEC-bench Pro pass@1"
+    },
+    {
+      "say": "Google says integrating Titanium into Chrome's vulnerability pipeline, which landed over 2,000 security fixes in 2026, should speed up patching further.",
+      "visual": 2,
+      "stat": "2,000+",
+      "statLabel": "Chrome fixes in 2026"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

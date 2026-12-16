@@ -1,0 +1,25 @@
+{
+  "hook": "Redis breach: 26 customer databases taken",
+  "hookText": "8.4 MB of backups retrieved",
+  "beats": [
+    {
+      "say": "Redis has confirmed a breach of its development systems, disclosing the details in a post on December 16, 2026.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "The attacker retrieved 8.4 megabytes of backup data from 26 entry-level Redis databases bought through third-party services.",
+      "visual": 1,
+      "stat": "8.4 MB",
+      "statLabel": "of backups taken"
+    },
+    {
+      "say": "In response, Redis replaced its open-source signing key, created separate keys for APT and RPM, and disabled GitHub Actions across 208 repositories. Customers should follow Redis's published guidance now.",
+      "visual": 2,
+      "stat": "208",
+      "statLabel": "repositories locked down"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

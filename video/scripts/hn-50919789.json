@@ -1,0 +1,25 @@
+{
+  "hook": "Freeing the Unix linker from libc",
+  "hookText": "One loader for glibc, musl and FreeBSD",
+  "beats": [
+    {
+      "say": "On Unix-like systems the dynamic linker is tightly coupled with the C library, so a custom loader forces you to bring your own libc too.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "This paper defines a small public interface between them, then reorganizes glibc, musl and FreeBSD's libc around it without changing their ABIs.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "C libraries reorganized"
+    },
+    {
+      "say": "The authors even wrote a loader from scratch that works with all three, adding features like whole-program analysis at load time.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
