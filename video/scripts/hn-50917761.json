@@ -1,0 +1,23 @@
+{
+  "hook": "Radiology AI fails most full CT reports",
+  "hookText": "Radiology AI fails most full CT reports",
+  "beats": [
+    {
+      "say": "Ten years after Geoffrey Hinton said stop training radiologists, a blinded benchmark tested eight frontier and medical AI models across three hundred fifty-six scans.",
+      "visual": 0,
+      "stat": "356",
+      "statLabel": "scans tested"
+    },
+    {
+      "say": "On seventy full chest and abdominal CT reports, the other frontier models produced major errors in eighty-nine to ninety-three percent of reports.",
+      "visual": 1,
+      "stat": "81–93%",
+      "statLabel": "major-error reports"
+    },
+    {
+      "say": "Narrow checklists looked strong, catching around ninety percent of limb fractures, but full reports averaged missed findings and false findings on every scan.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

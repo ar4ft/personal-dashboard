@@ -1,0 +1,25 @@
+{
+  "hook": "Thirty billion decisions, now answered faster",
+  "hookText": "Thirty billion decisions, now answered faster",
+  "beats": [
+    {
+      "say": "Google's Gemini Decision 2 returns probability scores for fixed questions about text, images, audio, video or PDFs in one step, instead of writing text word by word.",
+      "visual": 0,
+      "stat": "79",
+      "statLabel": "Decision Index score"
+    },
+    {
+      "say": "It ties for the top spot on the Artificial Analysis Decision Index at seventy-nine, with latency down to one hundred twenty to one hundred seventy milliseconds.",
+      "visual": 1,
+      "stat": "120–170 ms",
+      "statLabel": "API latency"
+    },
+    {
+      "say": "Teams have already scored more than thirty billion decisions through the API, priced at ten cents per million input tokens and zero for output.",
+      "visual": 0,
+      "stat": "30B+",
+      "statLabel": "decisions scored"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

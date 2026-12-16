@@ -1,0 +1,23 @@
+{
+  "hook": "Agent logs now compress far faster",
+  "hookText": "Agent logs now compress far faster",
+  "beats": [
+    {
+      "say": "Voyage AI built ilogs, a practical language-model compressor, because agent logs are growing far faster than the storage budgets meant to keep them.",
+      "visual": 0
+    },
+    {
+      "say": "It co-optimizes the model and engine, pruning Qwen three from twenty-eight layers to thirteen and fine-tuning it on agent logs, system logs and general text.",
+      "visual": 1,
+      "stat": "28 → 13",
+      "statLabel": "model layers"
+    },
+    {
+      "say": "On an M5 Max laptop it runs about eleven times slower than on an H100, yet still faster than paq8px, and its archives unzip exactly.",
+      "visual": 0,
+      "stat": "11x",
+      "statLabel": "slower than H100"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

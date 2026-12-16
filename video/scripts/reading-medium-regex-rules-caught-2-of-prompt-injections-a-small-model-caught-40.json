@@ -1,0 +1,23 @@
+{
+  "hook": "Regex caught two percent of injections",
+  "hookText": "Regex caught two percent of injections",
+  "beats": [
+    {
+      "say": "The author measured an open-source LLM guardrail on public labelled data instead of trusting its own design targets.",
+      "visual": 0
+    },
+    {
+      "say": "Pattern rules caught just two percent of prompt injections in one dataset, while a small local model caught forty percent and still missed most.",
+      "visual": 0,
+      "stat": "2% vs 40%",
+      "statLabel": "injections caught"
+    },
+    {
+      "say": "The model cost about four hundred thirty milliseconds per kilobyte on one CPU thread, so the advice is simple: treat any detector as one layer, not a security boundary.",
+      "visual": 0,
+      "stat": "430 ms",
+      "statLabel": "per kilobyte"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

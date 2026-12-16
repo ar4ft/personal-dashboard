@@ -1,0 +1,21 @@
+{
+  "hook": "ChatGPT experience, model on your hardware",
+  "hookText": "ChatGPT experience, model on your hardware",
+  "beats": [
+    {
+      "say": "LocalGPT puts a ChatGPT-style app on iPhone and Android while the model runs on your own computer, not a cloud service.",
+      "visual": 0
+    },
+    {
+      "say": "It connects to Ollama, llama.cpp, LM Studio or vLLM, pairing by QR code, with each code working once and expiring after ten minutes.",
+      "visual": 1,
+      "stat": "10 min",
+      "statLabel": "pairing code life"
+    },
+    {
+      "say": "You can dictate, work with files and search past chats, while the app keeps your key in the iOS Keychain or Android secure storage.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

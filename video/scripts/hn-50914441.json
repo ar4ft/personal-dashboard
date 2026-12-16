@@ -1,0 +1,21 @@
+{
+  "hook": "AI attack tools collect on tech debt",
+  "hookText": "AI attack tools collect on tech debt",
+  "beats": [
+    {
+      "say": "Easy AI cyberattack platforms are causing breaches not through novel zero-days, but by rapidly finding buried misconfigurations, vulnerabilities and exposed credentials.",
+      "visual": 0
+    },
+    {
+      "say": "The FBI warns about ARTEX, an autonomous penetration-testing tool released on GitHub in July, now forked into several dozen copycat variants.",
+      "visual": 1
+    },
+    {
+      "say": "One actor planted backdoor web shells on eighty-one United States government servers in under thirteen hours, using a vulnerability patched only a day earlier.",
+      "visual": 2,
+      "stat": "81",
+      "statLabel": "government servers"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
