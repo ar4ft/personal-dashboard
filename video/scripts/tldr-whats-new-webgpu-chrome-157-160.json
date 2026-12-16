@@ -1,0 +1,25 @@
+{
+  "hook": "WebGPU shaders just got atomic superpowers",
+  "hookText": "WebGPU atomics in Chrome 157 to 160",
+  "beats": [
+    {
+      "say": "Chrome 157 to 160 brings new WebGPU features, including a neat trick for renderers tracking the closest triangle per pixel.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "On supported devices, a shader can pack depth and triangle ID into two 32-bit values.",
+      "visual": 1,
+      "stat": "32-bit",
+      "statLabel": "packed values"
+    },
+    {
+      "say": "Then it updates both together in one atomic operation, instead of juggling separate writes that can race each other.",
+      "visual": 0,
+      "stat": "1",
+      "statLabel": "atomic operation"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

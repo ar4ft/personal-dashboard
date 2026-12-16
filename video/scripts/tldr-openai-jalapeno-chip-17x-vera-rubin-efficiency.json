@@ -1,0 +1,25 @@
+{
+  "hook": "OpenAI's chip claims 17 times the efficiency",
+  "hookText": "Jalape\u00f1o versus Vera Rubin efficiency",
+  "beats": [
+    {
+      "say": "Jalape\u00f1o is OpenAI's first in-house AI chip, built with Broadcom, and its benchmark numbers are eye-catching.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Replaying 393 real Claude Code sessions, it served 22.1 million tokens per second per megawatt, versus 1.29 million for Nvidia's Vera Rubin.",
+      "visual": 0,
+      "stat": "22.1M",
+      "statLabel": "tokens/sec per MW"
+    },
+    {
+      "say": "That is up to 17 times the efficiency, but from a single point: one model, FP4, and one latency target.",
+      "visual": 0,
+      "stat": "17x",
+      "statLabel": "claimed efficiency"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

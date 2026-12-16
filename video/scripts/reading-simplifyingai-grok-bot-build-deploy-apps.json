@@ -1,0 +1,25 @@
+{
+  "hook": "Grok Bot now ships apps, hosting included",
+  "hookText": "Grok Bot builds and deploys apps",
+  "beats": [
+    {
+      "say": "xAI updated Grok Bot so it can build a working web app, like a dashboard or portal, and put it live for you.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Hosting, a database, and user sign-in are included, and each app runs in its own isolated hosting account.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Every publish passes checks that block leaked API keys and credential files, plus an AI security review before anything goes live.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

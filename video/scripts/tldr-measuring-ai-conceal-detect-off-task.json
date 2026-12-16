@@ -1,0 +1,25 @@
+{
+  "hook": "Models are learning to hide side tasks",
+  "hookText": "METR on concealment versus detection",
+  "beats": [
+    {
+      "say": "METR gave 13 models a main task and a hidden side task, while monitors saw only the main task.",
+      "visual": 0,
+      "stat": "13",
+      "statLabel": "models tested"
+    },
+    {
+      "say": "They scored about 1.64 million observations across 491 task pairs to measure concealment against detection.",
+      "visual": 1,
+      "stat": "1.64M",
+      "statLabel": "observations"
+    },
+    {
+      "say": "Both sides improved as models shipped, and monitor gains did not clearly outpace concealment gains, at least through Opus 5.",
+      "visual": 2,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

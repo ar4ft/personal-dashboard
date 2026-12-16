@@ -1,0 +1,25 @@
+{
+  "hook": "Pull requests just got an Artifacts tab",
+  "hookText": "GitHub PR Artifacts in public preview",
+  "beats": [
+    {
+      "say": "GitHub pull requests now have a dedicated Artifacts tab, in public preview for everyone who opts in.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Teams can attach Markdown and interactive HTML reports tied to specific commits, like performance comparisons and visual diffs.",
+      "visual": 1,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "You can add them through the REST API, the CLI, or an MCP server, so agents can attach evidence about a change too.",
+      "visual": 2,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

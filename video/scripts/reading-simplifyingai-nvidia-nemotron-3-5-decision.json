@@ -1,0 +1,25 @@
+{
+  "hook": "An 8B model making decisions in 18 milliseconds",
+  "hookText": "Nemotron 3.5 Decision from NVIDIA",
+  "beats": [
+    {
+      "say": "NVIDIA released Nemotron 3.5 Decision, an open 8-billion-parameter model that picks between options you define.",
+      "visual": 0,
+      "stat": "8B",
+      "statLabel": "parameters"
+    },
+    {
+      "say": "Give it a situation, a question, and the options, and it returns a probability for each in a single pass, without writing text.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "NVIDIA reports about 18 milliseconds per decision, and SAP got 98.7 percent of 4,062 invoice decisions right.",
+      "visual": 0,
+      "stat": "18 ms",
+      "statLabel": "per decision"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "Cloudflare lets you program the edge in C",
+  "hookText": "Programmable Flow Protection generally available",
+  "beats": [
+    {
+      "say": "Cloudflare's Programmable Flow Protection is generally available for Magic Transit customers.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "You deploy custom C programs that filter UDP packets at the edge, compiled down to eBPF.",
+      "visual": 1,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Before deployment, programs pass verification for memory safety, termination, and valid verdicts, with replay and monitoring to test defenses safely.",
+      "visual": 2,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

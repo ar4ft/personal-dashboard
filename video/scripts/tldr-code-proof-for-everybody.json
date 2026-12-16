@@ -1,0 +1,25 @@
+{
+  "hook": "AI proofs that code is safe for every input",
+  "hookText": "Meta's code-proof agent skill",
+  "beats": [
+    {
+      "say": "Meta released code-proof, an agent skill that helps AI models prove code meets a safety rule.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Not just for tested inputs, but for every possible input, which is the hard version of the problem.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "The proofs are checked in the Lean proof assistant, so a machine verifies the argument rather than trusting the model.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

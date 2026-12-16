@@ -1,0 +1,25 @@
+{
+  "hook": "Your AI agent logged in as you",
+  "hookText": "AI identity risk on Tailscale",
+  "beats": [
+    {
+      "say": "Meta's Muse agent logs into Tailscale with the user's full identity, not an identity of its own.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "That gives it unrestricted network access, and its actions are indistinguishable from yours in audit logs.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Admins can enforce safer as-itself access with auth keys, device approval settings, and specific policy tags.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

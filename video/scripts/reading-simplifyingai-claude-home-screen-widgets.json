@@ -1,0 +1,25 @@
+{
+  "hook": "Claude builds your Home Screen widgets now",
+  "hookText": "Claude Home Screen widgets in beta",
+  "beats": [
+    {
+      "say": "Anthropic launched Home Screen widgets that Claude builds from your description, such as meeting notes or a scoreboard.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "They are in beta on Pro, Max, and Ultra, for iOS 26.4 or later and Android 12 or later.",
+      "visual": 1,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Each widget pulls from one connected app or approved websites and updates every 15 to 60 minutes, even with the app closed.",
+      "visual": 2,
+      "stat": "15-60 min",
+      "statLabel": "update interval"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

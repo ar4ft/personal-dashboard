@@ -1,0 +1,25 @@
+{
+  "hook": "A worm is mass-exploiting IIS servers",
+  "hookText": "NemesIIS worm, CVSS 9.8",
+  "beats": [
+    {
+      "say": "NemesIIS Autohunt is a self-spreading worm exploiting a critical ASP.NET flaw, CVE-2026-142748, rated 9.8.",
+      "visual": 0,
+      "stat": "9.8",
+      "statLabel": "CVSS score"
+    },
+    {
+      "say": "It allows unauthenticated remote code execution on IIS servers, and the worm scans random network blocks on ports 80 and 443.",
+      "visual": 1,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "Huntress reported 3,395 affected servers, with payloads including Cobalt Strike, Mallox, and Sorry ransomware.",
+      "visual": 2,
+      "stat": "3,395",
+      "statLabel": "affected servers"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
