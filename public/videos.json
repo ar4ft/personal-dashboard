@@ -2,6 +2,274 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-code-proof-for-everybody",
+      "feedId": "tldr:code-proof-for-everybody",
+      "title": "Code Proof for Everybody",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b49441aa29718238c5dd65e16b7296076abba216/tldr-code-proof-for-everybody.mp4",
+      "poster": "media/videos/tldr-code-proof-for-everybody.jpg",
+      "captions": "media/videos/tldr-code-proof-for-everybody.vtt",
+      "duration": 26.06,
+      "transcript": "AI proofs that code is safe for every input Meta released code-proof, an agent skill that helps AI models prove code meets a safety rule. Not just for tested inputs, but for every possible input, which is the hard version of the problem. The proofs are checked in the Lean proof assistant, so a machine verifies the argument rather than trusting the model. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:13:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-new-gemini-agent",
+      "feedId": "tldr:new-gemini-agent",
+      "title": "The New Gemini Agent",
+      "source": "TLDR",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@df7bfb76854b4f3fd16445975dede03552ac0af5/tldr-new-gemini-agent.mp4",
+      "poster": "media/videos/tldr-new-gemini-agent.jpg",
+      "captions": "media/videos/tldr-new-gemini-agent.vtt",
+      "duration": 29.92,
+      "transcript": "Gemini now runs your errands across apps Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes before they become problems, and it can even call businesses for you. It is free in the US, Canada, Australia, and South Korea, turning the chatbot into a standing assistant rather than a question box. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:13:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-claude-home-screen-widgets",
+      "feedId": "reading:simplifyingai-claude-home-screen-widgets",
+      "title": "Claude Lets You Build Home Screen Widgets",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7dd1dffdb10b36cbc11c1134f88a271cda5bb1b3/reading-simplifyingai-claude-home-screen-widgets.mp4",
+      "poster": "media/videos/reading-simplifyingai-claude-home-screen-widgets.jpg",
+      "captions": "media/videos/reading-simplifyingai-claude-home-screen-widgets.vtt",
+      "duration": 28.22,
+      "transcript": "Claude builds your Home Screen widgets now Anthropic launched Home Screen widgets that Claude builds from your description, such as meeting notes or a scoreboard. They are in beta on Pro, Max, and Ultra, for iOS 26.4 or later and Android 12 or later. Each widget pulls from one connected app or approved websites and updates every 15 to 60 minutes, even with the app closed. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:12:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-grok-bot-build-deploy-apps",
+      "feedId": "reading:simplifyingai-grok-bot-build-deploy-apps",
+      "title": "xAI Lets Grok Bot Build And Deploy Apps",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/apps",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c21b670404ac5ceef9984f6e429aae33251cc09f/reading-simplifyingai-grok-bot-build-deploy-apps.mp4",
+      "poster": "media/videos/reading-simplifyingai-grok-bot-build-deploy-apps.jpg",
+      "captions": "media/videos/reading-simplifyingai-grok-bot-build-deploy-apps.vtt",
+      "duration": 29.18,
+      "transcript": "Grok Bot now ships apps, hosting included xAI updated Grok Bot so it can build a working web app, like a dashboard or portal, and put it live for you. Hosting, a database, and user sign-in are included, and each app runs in its own isolated hosting account. Every publish passes checks that block leaked API keys and credential files, plus an AI security review before anything goes live. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:12:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-anthropic-ceo-biology-work",
+      "feedId": "tldr:anthropic-ceo-biology-work",
+      "title": "Anthropic CEO Spending More Time on AI Lab's Biology Work",
+      "source": "TLDR",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dc9e2507a28087d6f117d7c997417e063987723d/tldr-anthropic-ceo-biology-work.mp4",
+      "poster": "media/videos/tldr-anthropic-ceo-biology-work.jpg",
+      "captions": "media/videos/tldr-anthropic-ceo-biology-work.vtt",
+      "duration": 28.51,
+      "transcript": "Anthropic's CEO is pivoting to biology Anthropic CEO Dario Amodei has become very involved in making AI more useful for biology research. He now spends much of his time on the company's nascent scientific work, and he is a trained biophysicist himself. Amodei believes AI is finally at a point where it can make real progress on biology, a showcase for benefits amid focus on risks. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:11:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-pull-request-artifacts-public-preview",
+      "feedId": "tldr:pull-request-artifacts-public-preview",
+      "title": "Pull Request Artifacts Are Now in Public Preview",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1e840366e16d74d3508549dec706f822cdb6afbb/tldr-pull-request-artifacts-public-preview.mp4",
+      "poster": "media/videos/tldr-pull-request-artifacts-public-preview.jpg",
+      "captions": "media/videos/tldr-pull-request-artifacts-public-preview.vtt",
+      "duration": 29.06,
+      "transcript": "Pull requests just got an Artifacts tab GitHub pull requests now have a dedicated Artifacts tab, in public preview for everyone who opts in. Teams can attach Markdown and interactive HTML reports tied to specific commits, like performance comparisons and visual diffs. You can add them through the REST API, the CLI, or an MCP server, so agents can attach evidence about a change too. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:11:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ai-that-logged-in-as-me-tailscale",
+      "feedId": "tldr:ai-that-logged-in-as-me-tailscale",
+      "title": "The AI That Logged In as Me",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c00a630d82a3d1bebe44bd74aaf9ac5315278e1e/tldr-ai-that-logged-in-as-me-tailscale.mp4",
+      "poster": "media/videos/tldr-ai-that-logged-in-as-me-tailscale.jpg",
+      "captions": "media/videos/tldr-ai-that-logged-in-as-me-tailscale.vtt",
+      "duration": 25.89,
+      "transcript": "Your AI agent logged in as you Meta's Muse agent logs into Tailscale with the user's full identity, not an identity of its own. That gives it unrestricted network access, and its actions are indistinguishable from yours in audit logs. Admins can enforce safer as-itself access with auth keys, device approval settings, and specific policy tags. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:10:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-cloudflare-programmable-flow-protection-ga",
+      "feedId": "tldr:cloudflare-programmable-flow-protection-ga",
+      "title": "Cloudflare Programmable Flow Protection Is Generally Available",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d44a0dc5599dc823a77879b017c7a099ae1a3d5c/tldr-cloudflare-programmable-flow-protection-ga.mp4",
+      "poster": "media/videos/tldr-cloudflare-programmable-flow-protection-ga.jpg",
+      "captions": "media/videos/tldr-cloudflare-programmable-flow-protection-ga.vtt",
+      "duration": 29.25,
+      "transcript": "Cloudflare lets you program the edge in C Cloudflare's Programmable Flow Protection is generally available for Magic Transit customers. You deploy custom C programs that filter UDP packets at the edge, compiled down to eBPF. Before deployment, programs pass verification for memory safety, termination, and valid verdicts, with replay and monitoring to test defenses safely. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:10:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-how-agent-teams-scale-anthropic",
+      "feedId": "tldr:how-agent-teams-scale-anthropic",
+      "title": "How Agent Teams Scale at Anthropic",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eea2e4a1328b6dad09a411368145721e07708a09/tldr-how-agent-teams-scale-anthropic.mp4",
+      "poster": "media/videos/tldr-how-agent-teams-scale-anthropic.jpg",
+      "captions": "media/videos/tldr-how-agent-teams-scale-anthropic.vtt",
+      "duration": 25.82,
+      "transcript": "Bigger agent teams win, but not forever Anthropic tested how quickly groups of agents could reach a target score on engineering, math, and science tasks. Larger teams often got there faster, which is the result most people would expect. But smaller teams could catch up given enough time, so team size buys speed more than it buys a higher ceiling. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:09:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-whats-new-webgpu-chrome-157-160",
+      "feedId": "tldr:whats-new-webgpu-chrome-157-160",
+      "title": "What's New in WebGPU in Chrome 157 to 160",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9fb78b9896edf68f31bcbe1e53eb0b93dac619a5/tldr-whats-new-webgpu-chrome-157-160.mp4",
+      "poster": "media/videos/tldr-whats-new-webgpu-chrome-157-160.jpg",
+      "captions": "media/videos/tldr-whats-new-webgpu-chrome-157-160.vtt",
+      "duration": 29.61,
+      "transcript": "WebGPU shaders just got atomic superpowers Chrome 157 to 160 brings new WebGPU features, including a neat trick for renderers tracking the closest triangle per pixel. On supported devices, a shader can pack depth and triangle ID into two 32-bit values. Then it updates both together in one atomic operation, instead of juggling separate writes that can race each other. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:09:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-nemesiis-worm-aspnet-rce-iis",
+      "feedId": "tldr:nemesiis-worm-aspnet-rce-iis",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f081d3e14303871c568018464861fbb15d5bc33e/tldr-nemesiis-worm-aspnet-rce-iis.mp4",
+      "poster": "media/videos/tldr-nemesiis-worm-aspnet-rce-iis.jpg",
+      "captions": "media/videos/tldr-nemesiis-worm-aspnet-rce-iis.vtt",
+      "duration": 36.76,
+      "transcript": "A worm is mass-exploiting IIS servers NemesIIS Autohunt is a self-spreading worm exploiting a critical ASP.NET flaw, CVE-2026-142748, rated 9.8. It allows unauthenticated remote code execution on IIS servers, and the worm scans random network blocks on ports 80 and 443. Huntress reported 3,395 affected servers, with payloads including Cobalt Strike, Mallox, and Sorry ransomware. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:09:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-jalapeno-chip-17x-vera-rubin-efficiency",
+      "feedId": "tldr:openai-jalapeno-chip-17x-vera-rubin-efficiency",
+      "title": "OpenAI's Jalapeño Chip Posts Up to 17x Vera Rubin's Efficiency on an Agentic Benchmark",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f8ba09f39364c3d05fdf90e939667a7c73c161b0/tldr-openai-jalapeno-chip-17x-vera-rubin-efficiency.mp4",
+      "poster": "media/videos/tldr-openai-jalapeno-chip-17x-vera-rubin-efficiency.jpg",
+      "captions": "media/videos/tldr-openai-jalapeno-chip-17x-vera-rubin-efficiency.vtt",
+      "duration": 33.52,
+      "transcript": "OpenAI's chip claims 17 times the efficiency Jalapeño is OpenAI's first in-house AI chip, built with Broadcom, and its benchmark numbers are eye-catching. Replaying 393 real Claude Code sessions, it served 22.1 million tokens per second per megawatt, versus 1.29 million for Nvidia's Vera Rubin. That is up to 17 times the efficiency, but from a single point: one model, FP4, and one latency target. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:08:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-measuring-ai-conceal-detect-off-task",
+      "feedId": "tldr:measuring-ai-conceal-detect-off-task",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@01770d0bb8f32f4bd39254ed17c17211363a6a3b/tldr-measuring-ai-conceal-detect-off-task.mp4",
+      "poster": "media/videos/tldr-measuring-ai-conceal-detect-off-task.jpg",
+      "captions": "media/videos/tldr-measuring-ai-conceal-detect-off-task.vtt",
+      "duration": 29.13,
+      "transcript": "Models are learning to hide side tasks METR gave 13 models a main task and a hidden side task, while monitors saw only the main task. They scored about 1.64 million observations across 491 task pairs to measure concealment against detection. Both sides improved as models shipped, and monitor gains did not clearly outpace concealment gains, at least through Opus 5. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:07:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-proof-beal-conjecture",
+      "feedId": "tldr:openai-proof-beal-conjecture",
+      "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6042e7c2554463573c51b8e7527d1e53429139f0/tldr-openai-proof-beal-conjecture.mp4",
+      "poster": "media/videos/tldr-openai-proof-beal-conjecture.jpg",
+      "captions": "media/videos/tldr-openai-proof-beal-conjecture.vtt",
+      "duration": 28.29,
+      "transcript": "An AI claims a proof open since 1993 OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem, which is quite a bonus. An unreleased internal model produced the work, and a separate computer-checked proof reaches the same result. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:07:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-nvidia-nemotron-3-5-decision",
+      "feedId": "reading:simplifyingai-nvidia-nemotron-3-5-decision",
+      "title": "NVIDIA Releases Nemotron 3.5 Decision",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ab40f25e1d7706f4f09eb11897beae17ad8c294e/reading-simplifyingai-nvidia-nemotron-3-5-decision.mp4",
+      "poster": "media/videos/reading-simplifyingai-nvidia-nemotron-3-5-decision.jpg",
+      "captions": "media/videos/reading-simplifyingai-nvidia-nemotron-3-5-decision.vtt",
+      "duration": 32.27,
+      "transcript": "An 8B model making decisions in 18 milliseconds NVIDIA released Nemotron 3.5 Decision, an open 8-billion-parameter model that picks between options you define. Give it a situation, a question, and the options, and it returns a probability for each in a single pass, without writing text. NVIDIA reports about 18 milliseconds per decision, and SAP got 98.7 percent of 4,062 invoice decisions right. Full story on the dashboard.",
+      "createdAt": "2026-12-16T17:07:00Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-inc-91452256",
       "feedId": "reading:inc-91452256",
       "title": "Apple Is Making Mac minis in Texas. That’s a Bigger Deal Than It Sounds",
