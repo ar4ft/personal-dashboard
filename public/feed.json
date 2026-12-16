@@ -68695,6 +68695,259 @@
       "url": "https://abakcus.com/articles/shannon-masters-thesis",
       "createdAt": "2026-12-16T00:00:00Z",
       "updatedAt": "2026-12-16T00:00:00Z"
+    },
+    {
+      "id": "tldr:new-gemini-agent",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The New Gemini Agent",
+      "description": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia, and South Korea.",
+      "content": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia, and South Korea.\n\n[Read the article](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "createdAt": "2026-12-15T14:56:46Z",
+      "updatedAt": "2026-12-15T14:56:46Z"
+    },
+    {
+      "id": "reading:simplifyingai-grok-bot-build-deploy-apps",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "xAI Lets Grok Bot Build And Deploy Apps",
+      "description": "xAI updated Grok Bot so it can build a working web app and put it live with hosting, a database and user sign-in included. Each app runs in its own isolated hosting account, and every publish passes checks that block leaked API keys and credential files, plus an AI security review.",
+      "content": "xAI updated Grok Bot so it can build a working web app and put it live with hosting, a database and user sign-in included. Each app runs in its own isolated hosting account, and every publish passes checks that block leaked API keys and credential files, plus an AI security review.\n\n[Read the article](https://docs.grok.com/build/agents-window/cloud-agent/apps)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/apps",
+      "createdAt": "2026-12-15T15:57:29Z",
+      "updatedAt": "2026-12-15T15:57:29Z"
+    },
+    {
+      "id": "reading:simplifyingai-claude-home-screen-widgets",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Claude Lets You Build Home Screen Widgets",
+      "description": "Anthropic launched Home Screen widgets that Claude builds from your description, in beta on Pro, Max and Ultra for iOS 26.4 or later and Android 12 or later. Each widget can pull from one connected app or approved websites and updates every 15 to 60 minutes with the app closed.",
+      "content": "Anthropic launched Home Screen widgets that Claude builds from your description, in beta on Pro, Max and Ultra for iOS 26.4 or later and Android 12 or later. Each widget can pull from one connected app or approved websites and updates every 15 to 60 minutes with the app closed.\n\n[Read the article](https://claude.com/changelog/home-screen-widgets-from-claude)",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "createdAt": "2026-12-15T15:57:29Z",
+      "updatedAt": "2026-12-15T15:57:29Z"
+    },
+    {
+      "id": "tldr:pull-request-artifacts-public-preview",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Pull Request Artifacts Are Now in Public Preview",
+      "description": "GitHub pull requests now have an Artifacts tab for Markdown and interactive HTML reports tied to specific commits. Teams can attach performance comparisons, visual diffs, architecture diagrams, and review summaries through the REST API, CLI, or MCP server.",
+      "content": "GitHub pull requests now have an Artifacts tab for Markdown and interactive HTML reports tied to specific commits. Teams can attach performance comparisons, visual diffs, architecture diagrams, and review summaries through the REST API, CLI, or MCP server.\n\n[Read the article](https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "createdAt": "2026-12-16T12:07:54Z",
+      "updatedAt": "2026-12-16T12:07:54Z"
+    },
+    {
+      "id": "tldr:anthropic-ceo-biology-work",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anthropic CEO Spending More Time on AI Lab's Biology Work",
+      "description": "Anthropic CEO Dario Amodei has become very involved in the company's efforts to make AI more useful for biology research, and now spends much of his time on its nascent scientific work. Amodei is a trained biophysicist who believes AI is at a point where it can actually make progress on biology.",
+      "content": "Anthropic CEO Dario Amodei has become very involved in the company's efforts to make AI more useful for biology research, and now spends much of his time on its nascent scientific work. Amodei is a trained biophysicist who believes AI is at a point where it can actually make progress on biology.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
+      "createdAt": "2026-12-16T12:07:54Z",
+      "updatedAt": "2026-12-16T12:07:54Z"
+    },
+    {
+      "id": "tldr:whats-new-webgpu-chrome-157-160",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What's New in WebGPU in Chrome 157 to 160",
+      "description": "On supported devices, a WebGPU shader can now pack depth and triangle ID into two 32-bit values and update them together in one atomic operation. That helps a renderer track which triangle is closest to the camera at each pixel.",
+      "content": "On supported devices, a WebGPU shader can now pack depth and triangle ID into two 32-bit values and update them together in one atomic operation. That helps a renderer track which triangle is closest to the camera at each pixel.\n\n[Read the article](https://developer.chrome.com/blog/new-in-webgpu-157-160)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160",
+      "createdAt": "2026-12-16T12:53:22Z",
+      "updatedAt": "2026-12-16T12:53:22Z"
+    },
+    {
+      "id": "tldr:how-agent-teams-scale-anthropic",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How Agent Teams Scale at Anthropic",
+      "description": "Anthropic tested how quickly groups of agents could reach a target score on engineering, math, and science tasks. Larger teams often got there faster, but smaller teams could catch up given enough time.",
+      "content": "Anthropic tested how quickly groups of agents could reach a target score on engineering, math, and science tasks. Larger teams often got there faster, but smaller teams could catch up given enough time.\n\n[Read the article](https://www.anthropic.com/institute/scaling-agents)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "createdAt": "2026-12-16T12:53:22Z",
+      "updatedAt": "2026-12-16T12:53:22Z"
+    },
+    {
+      "id": "tldr:cloudflare-programmable-flow-protection-ga",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Cloudflare Programmable Flow Protection Is Generally Available",
+      "description": "Cloudflare's Programmable Flow Protection lets Magic Transit customers deploy custom C programs that filter UDP packets at the edge. Programs compile to eBPF and pass verification for memory safety, termination, and valid verdicts before deployment.",
+      "content": "Cloudflare's Programmable Flow Protection lets Magic Transit customers deploy custom C programs that filter UDP packets at the edge. Programs compile to eBPF and pass verification for memory safety, termination, and valid verdicts before deployment.\n\n[Read the article](https://blog.cloudflare.com/programmable-flow-protection-ga/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "createdAt": "2026-12-16T12:46:38Z",
+      "updatedAt": "2026-12-16T12:46:38Z"
+    },
+    {
+      "id": "tldr:ai-that-logged-in-as-me-tailscale",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The AI That Logged In as Me",
+      "description": "Meta's Muse agent logs into Tailscale with the user's full identity, giving it unrestricted access to the network and making its actions indistinguishable from the user in audit logs. Admins can enforce safer 'as itself' access using auth keys, device approval settings, and specific policy tags.",
+      "content": "Meta's Muse agent logs into Tailscale with the user's full identity, giving it unrestricted access to the network and making its actions indistinguishable from the user in audit logs. Admins can enforce safer 'as itself' access using auth keys, device approval settings, and specific policy tags.\n\n[Read the article](https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy",
+      "createdAt": "2026-12-16T12:46:38Z",
+      "updatedAt": "2026-12-16T12:46:38Z"
+    },
+    {
+      "id": "tldr:openai-jalapeno-chip-17x-vera-rubin-efficiency",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI's Jalapeño Chip Posts Up to 17x Vera Rubin's Efficiency on an Agentic Benchmark",
+      "description": "Jalapeño is OpenAI's first in-house AI chip, built with Broadcom. On SemiAnalysis's AgentX benchmark, replaying 393 real Claude Code sessions, it served 22.1M tokens per second per megawatt versus Nvidia Vera Rubin NVL72's 1.29M at the same ~4.4s P90 latency, though that ratio comes from a single model, FP4, and one latency target.",
+      "content": "Jalapeño is OpenAI's first in-house AI chip, built with Broadcom. On SemiAnalysis's AgentX benchmark, replaying 393 real Claude Code sessions, it served 22.1M tokens per second per megawatt versus Nvidia Vera Rubin NVL72's 1.29M at the same ~4.4s P90 latency, though that ratio comes from a single model, FP4, and one latency target.\n\n[Read the article](https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+      "createdAt": "2026-12-16T14:44:55Z",
+      "updatedAt": "2026-12-16T14:44:55Z"
+    },
+    {
+      "id": "tldr:nemesiis-worm-aspnet-rce-iis",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "description": "NemesIIS Autohunt is a worm exploiting CVE-2026-142748 (CVSS 9.8), an unauthenticated RCE flaw on IIS and ASP.NET servers, scanning random /16 blocks on ports 80 and 443. Huntress reported 3,395 affected servers, with payloads including Cobalt Strike, Mallox, and Sorry ransomware.",
+      "content": "NemesIIS Autohunt is a worm exploiting CVE-2026-142748 (CVSS 9.8), an unauthenticated RCE flaw on IIS and ASP.NET servers, scanning random /16 blocks on ports 80 and 443. Huntress reported 3,395 affected servers, with payloads including Cobalt Strike, Mallox, and Sorry ransomware.\n\n[Read the article](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "createdAt": "2026-12-16T14:39:52Z",
+      "updatedAt": "2026-12-16T14:39:52Z"
+    },
+    {
+      "id": "tldr:openai-proof-beal-conjecture",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI Presents a Proposed Proof of Beal's Conjecture",
+      "description": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993, which as a special case gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result.",
+      "content": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993, which as a special case gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result.\n\n[Read the article](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "createdAt": "2026-12-16T15:16:26Z",
+      "updatedAt": "2026-12-16T15:16:26Z"
+    },
+    {
+      "id": "reading:simplifyingai-nvidia-nemotron-3-5-decision",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "NVIDIA Releases Nemotron 3.5 Decision",
+      "description": "NVIDIA released Nemotron 3.5 Decision, an open 8B model that picks between options you define, like which tool to call or whether an action is safe, returning a probability for each in a single pass. NVIDIA reports about 18 ms per decision on one RTX PRO 6000, and SAP got 98.7% of 4,062 invoice decisions right.",
+      "content": "NVIDIA released Nemotron 3.5 Decision, an open 8B model that picks between options you define, like which tool to call or whether an action is safe, returning a probability for each in a single pass. NVIDIA reports about 18 ms per decision on one RTX PRO 6000, and SAP got 98.7% of 4,062 invoice decisions right.\n\n[Read the article](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "createdAt": "2026-12-16T16:06:58Z",
+      "updatedAt": "2026-12-16T16:06:58Z"
+    },
+    {
+      "id": "tldr:code-proof-for-everybody",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Code Proof for Everybody",
+      "description": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant.",
+      "content": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant.\n\n[Read the article](https://research.meta.ai/blog/code-proof-for-everybody)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+      "createdAt": "2026-12-15T14:56:46Z",
+      "updatedAt": "2026-12-15T14:56:46Z"
+    },
+    {
+      "id": "tldr:measuring-ai-conceal-detect-off-task",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "description": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both concealment and detection improved as models shipped, and monitor gains did not clearly outpace concealment gains, at least through Opus 5.",
+      "content": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both concealment and detection improved as models shipped, and monitor gains did not clearly outpace concealment gains, at least through Opus 5.\n\n[Read the article](https://metr.org/blog/2026-12-15-monitorability/)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "createdAt": "2026-12-16T15:16:26Z",
+      "updatedAt": "2026-12-16T15:16:26Z"
     }
   ]
 }
