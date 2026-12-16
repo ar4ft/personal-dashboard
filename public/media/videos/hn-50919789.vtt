@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.328
+Freeing the Unix
+
+00:00:01.140 --> 00:00:02.284
+linker from libc
+
+00:00:02.814 --> 00:00:04.405
+On Unix-like systems
+
+00:00:04.229 --> 00:00:05.396
+the dynamic linker
+
+00:00:05.220 --> 00:00:06.516
+is tightly coupled
+
+00:00:06.328 --> 00:00:06.964
+with the C
+
+00:00:06.776 --> 00:00:07.578
+library
+
+00:00:07.790 --> 00:00:08.674
+so a custom
+
+00:00:08.486 --> 00:00:09.571
+loader forces you
+
+00:00:09.382 --> 00:00:10.101
+to bring your
+
+00:00:09.913 --> 00:00:11.068
+own libc too
+
+00:00:11.590 --> 00:00:12.922
+This paper defines
+
+00:00:12.734 --> 00:00:13.700
+a small public
+
+00:00:13.512 --> 00:00:14.809
+interface between them
+
+00:00:14.939 --> 00:00:16.814
+then reorganizes glibc
+
+00:00:17.050 --> 00:00:18.689
+musl and FreeBSD's
+
+00:00:18.500 --> 00:00:19.431
+libc around it
+
+00:00:19.243 --> 00:00:20.328
+without changing their
+
+00:00:20.140 --> 00:00:20.882
+ABIs
+
+00:00:21.422 --> 00:00:22.506
+The authors even
+
+00:00:22.318 --> 00:00:23.143
+wrote a loader
+
+00:00:22.955 --> 00:00:24.016
+from scratch that
+
+00:00:23.828 --> 00:00:24.676
+works with all
+
+00:00:24.488 --> 00:00:25.113
+three
+
+00:00:25.302 --> 00:00:26.551
+adding features like
+
+00:00:26.375 --> 00:00:27.754
+whole-program analysis
+
+00:00:27.566 --> 00:00:28.580
+at load time
+
+00:00:29.118 --> 00:00:30.132
+Full story on
+
+00:00:29.943 --> 00:00:30.839
+the dashboard

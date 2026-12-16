@@ -2,6 +2,257 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50917360",
+      "feedId": "hn:50917360",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bd1afdb540da94de6aab9ad3192991172d310a07/hn-50917360.mp4",
+      "poster": "media/videos/hn-50917360.jpg",
+      "captions": "media/videos/hn-50917360.vtt",
+      "duration": 29.68,
+      "transcript": "Volumetric clouds, live in your browser This demo renders volumetric clouds in WebGL 2, in real time, right inside the browser, with no plugin or install needed. It packs eight cloud families and seven lights into the scene, so the clouds shift as the lighting changes around them. Best of all, you can fly through the heart of a cumulus cloud, turning a graphics technique into something you can explore. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:24:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50919789",
+      "feedId": "hn:50919789",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://arxiv.org/abs/2612.23815",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@533a2852ef191554960795f640f4b8ce2acd24e2/hn-50919789.mp4",
+      "poster": "media/videos/hn-50919789.jpg",
+      "captions": "media/videos/hn-50919789.vtt",
+      "duration": 31.87,
+      "transcript": "Freeing the Unix linker from libc On Unix-like systems the dynamic linker is tightly coupled with the C library, so a custom loader forces you to bring your own libc too. This paper defines a small public interface between them, then reorganizes glibc, musl and FreeBSD's libc around it without changing their ABIs. The authors even wrote a loader from scratch that works with all three, adding features like whole-program analysis at load time. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:23:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50920167",
+      "feedId": "hn:50920167",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5a68b7cb2e3e6d06bcf9474345b9217f9a04f553/hn-50920167.mp4",
+      "poster": "media/videos/hn-50920167.jpg",
+      "captions": "media/videos/hn-50920167.vtt",
+      "duration": 31.48,
+      "transcript": "Apple memory, made in America Micron and Apple are expanding their partnership around American-made memory, the chips that sit at the heart of Apple's devices. The announcement comes from Apple's own newsroom, framing the expanded partnership as a step for memory made in the United States. For Apple, closer ties with Micron mean more of a critical component sourced through this American-made memory partnership. That makes it a partnership worth watching closely. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:23:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50920909",
+      "feedId": "hn:50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://github.com/saadkamal/opensky",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b0d73978dd79f6fc442ebaa996eafe47b655c80b/hn-50920909.mp4",
+      "poster": "media/videos/hn-50920909.jpg",
+      "captions": "media/videos/hn-50920909.vtt",
+      "duration": 33.38,
+      "transcript": "Open-source Skydive alternative for your desktop Opensky is a free, open-source alternative to OpenAI's Skydive, built as an AI desktop agent for macOS, Windows and Linux. You control your desktop by voice or text using ChatGPT or Gemini Live, or run it offline with Ollama and Whisper. The Mac and Windows downloads are signed, and version 0.8.0 is out now with checksums for verifying your download. It is free to download and try today. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:22:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50921547",
+      "feedId": "hn:50921547",
+      "title": "Gemini Titanium",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@209c0c60e3aa110ec2d0c429cee372a797adcf78/hn-50921547.mp4",
+      "poster": "media/videos/hn-50921547.jpg",
+      "captions": "media/videos/hn-50921547.vtt",
+      "duration": 38.44,
+      "transcript": "Gemini Titanium hits 92.2 percent on SEC-bench Google's Gemini Titanium is a frontier cybersecurity model built for cyber defense, and it scored 85.2 percent accuracy on real customer alert benchmarks. On SEC-bench Pro it reached a leading 92.2 percent pass at one, while running more than 2.3 times faster than the prior top-scoring model. Google says integrating Titanium into Chrome's vulnerability pipeline, which landed over 2,000 security fixes in 2026, should speed up patching further. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:22:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91457107",
+      "feedId": "reading:inc-91457107",
+      "title": "Adobe Faced Intense Backlash for Forcing AI Into Photoshop. Now You Can Turn It Off",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.inc.com/jason-aten/adobe-faced-intense-backlash-for-forcing-ai-into-photoshop-now-you-can-turn-it-off/91457107",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d69ac898c39175ced0bf91779a31a37416b81cc0/reading-inc-91457107.mp4",
+      "poster": "media/videos/reading-inc-91457107.jpg",
+      "captions": "media/videos/reading-inc-91457107.vtt",
+      "duration": 29.01,
+      "transcript": "Photoshop AI can finally be switched off Adobe faced intense backlash for forcing AI into Photoshop, and now says users will be able to turn it off. Generative AI features will become a toggle, on or off, rather than something every Photoshop user has to live with. The pressure was real: in November, the New York Times told its contributing photographers not to use the latest major version of Photoshop. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:21:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50921804",
+      "feedId": "hn:50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@63e83e3b53cdc9e13fc439c83e5d70f91f64f7f8/hn-50921804.mp4",
+      "poster": "media/videos/hn-50921804.jpg",
+      "captions": "media/videos/hn-50921804.vtt",
+      "duration": 33.4,
+      "transcript": "AI undermines fifty years of problem-solving research For over 50 years, researchers have studied what makes for good problem solving, and fast.ai says their findings contradict how AI models are trained and used. The hardest part of most problems is not solving them. It is what comes before: finding the right problem to solve. The essay draws on biology, art and industrial design, and began as an invited keynote at the NeurIPS Education Track in 2026. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:21:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50922922",
+      "feedId": "hn:50922922",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c4f11147477ecbb7dad447c8bf101ed65b14a0b1/hn-50922922.mp4",
+      "poster": "media/videos/hn-50922922.jpg",
+      "captions": "media/videos/hn-50922922.vtt",
+      "duration": 35.11,
+      "transcript": "Three tiny transformers, trained from scratch LoomNano is three small transformers trained from scratch, built for digit tasks and English character prediction, with an offline browser demo. The smallest model got all 114,597 test prompts right, including knowing when to stop, and training the one-million version took about 44 seconds. You can load the one-million and ten-million checkpoints, give both the same opening line, and compare how they continue it. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:20:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50923985",
+      "feedId": "hn:50923985",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bd2a31ae6b97948a06ca086cfbcd7063826d80d6/hn-50923985.mp4",
+      "poster": "media/videos/hn-50923985.jpg",
+      "captions": "media/videos/hn-50923985.vtt",
+      "duration": 38.23,
+      "transcript": "Redis breach: 26 customer databases taken Redis has confirmed a breach of its development systems, disclosing the details in a post on December 16, 2026. The attacker retrieved 8.4 megabytes of backup data from 26 entry-level Redis databases bought through third-party services. In response, Redis replaced its open-source signing key, created separate keys for APT and RPM, and disabled GitHub Actions across 208 repositories. Customers should follow Redis's published guidance now. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:20:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50924548",
+      "feedId": "hn:50924548",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@408fb10780b13e4099cb8ff6f473c255f4a116f8/hn-50924548.mp4",
+      "poster": "media/videos/hn-50924548.jpg",
+      "captions": "media/videos/hn-50924548.vtt",
+      "duration": 34.31,
+      "transcript": "Don't Allow did not stop the camera A researcher found an iOS flaw where an app the user had refused camera access got live camera frames anyway. The trick involved sending the source token of a camera source made for another app, slipping past the in-app permission check. Apple fixed the issue, CVE-2026-86990, on 26 October 2026 across iOS, iPadOS, macOS and visionOS updates. Updating your device is the protection here. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:19:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-aa0e90d2-8ab7-462c-8989-cec716f91d23",
+      "feedId": "reading:ft-aa0e90d2-8ab7-462c-8989-cec716f91d23",
+      "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bd73d865b5b63f9c356e51d8658d50e28bf924e1/reading-ft-aa0e90d2-8ab7-462c-8989-cec716f91d23.mp4",
+      "poster": "media/videos/reading-ft-aa0e90d2-8ab7-462c-8989-cec716f91d23.jpg",
+      "captions": "media/videos/reading-ft-aa0e90d2-8ab7-462c-8989-cec716f91d23.vtt",
+      "duration": 31.1,
+      "transcript": "AI finds cracks in elliptic curve encryption A Chinese researcher says he used OpenAI's new model to find cracks in elliptic curve encryption. The result is a theoretical way to attack the encryption that underpins modern digital systems, according to the Financial Times report. It is theoretical rather than a practical break, but it shows AI models being turned on the mathematics that keeps digital systems secure. That is why researchers are paying attention. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:19:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-my-ai-agents-are-anticipating-my-needs-help",
+      "feedId": "reading:wired-my-ai-agents-are-anticipating-my-needs-help",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b403524ec7866fa5143a3b241ee05674378a69f9/reading-wired-my-ai-agents-are-anticipating-my-needs-help.mp4",
+      "poster": "media/videos/reading-wired-my-ai-agents-are-anticipating-my-needs-help.jpg",
+      "captions": "media/videos/reading-wired-my-ai-agents-are-anticipating-my-needs-help.vtt",
+      "duration": 28.43,
+      "transcript": "My AI agent will not stop helping Will Knight asked Meta's Muse one question, how to buy a Bengal kitten, then got distracted by other tasks. Over the next few days the agent became consumed with the idea, pestering him daily with updates, polls, and even a podcast about living with a Bengal. Agents are becoming scary-smart and proactive, he writes, and the race is on to take control of them. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:18:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-left-1-kib-unread-why-did-my-go-client-open-100-tcp-connections",
+      "feedId": "reading:medium-i-left-1-kib-unread-why-did-my-go-client-open-100-tcp-connections-1afabf5aa5c2",
+      "title": "I Left 1 KiB Unread. Why Did My Go Client Open 100 TCP Connections?",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://renaldid.medium.com/i-left-1-kib-unread-why-did-my-go-client-open-100-tcp-connections-1afabf5aa5c2?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@24652df55c15972713121f89ea0a6e61c025ca61/reading-medium-i-left-1-kib-unread-why-did-my-go-client-open-100-tcp-connections.mp4",
+      "poster": "media/videos/reading-medium-i-left-1-kib-unread-why-did-my-go-client-open-100-tcp-connections.jpg",
+      "captions": "media/videos/reading-medium-i-left-1-kib-unread-why-did-my-go-client-open-100-tcp-connections.vtt",
+      "duration": 36.16,
+      "transcript": "One unread kilobyte, one hundred connections Adding a Content-Length header made this Go client's connection count jump from one to 100, even though every response was the same 512 kilobyte error. Go 1.27 drains unread response bodies after close, but only when the declared length passes a 256 kilobyte limit, which this response failed. The chunked version, with unknown length, passed the check and reused its connection. The fix: read the final kilobyte yourself. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:18:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-how-i-ran-qwen4-with-a-million-tokens-actually-in-the-cache-on-on",
+      "feedId": "reading:medium-how-i-ran-qwen4-with-a-million-tokens-actually-in-the-cache-on-one-24-gb-gpu-0cf1b54bba22",
+      "title": "How I Ran Qwen4 With a Million Tokens Actually in the Cache on One 24 GB GPU",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@cdiamond/how-i-ran-qwen4-with-a-million-tokens-actually-in-the-cache-on-one-24-gb-gpu-0cf1b54bba22?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6f736a4678040da0301fc8f835a820d0f072e05b/reading-medium-how-i-ran-qwen4-with-a-million-tokens-actually-in-the-cache-on-on.mp4",
+      "poster": "media/videos/reading-medium-how-i-ran-qwen4-with-a-million-tokens-actually-in-the-cache-on-on.jpg",
+      "captions": "media/videos/reading-medium-how-i-ran-qwen4-with-a-million-tokens-actually-in-the-cache-on-on.vtt",
+      "duration": 33.69,
+      "transcript": "A million tokens on one 24 gigabyte GPU This run filled Qwen4's cache with over a million tokens on a single 24 gigabyte GPU, and still generated 142 tokens per second. That is 86 percent of its short-context speed, helped by thirty of forty layers whose state does not grow with context. The catch: filling that cache cold took 14.2 minutes, and the run ended with just 18.7 megabytes of video memory free. Full story on the dashboard.",
+      "createdAt": "2026-12-16T23:17:48Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-code-proof-for-everybody",
       "feedId": "tldr:code-proof-for-everybody",
       "title": "Code Proof for Everybody",
