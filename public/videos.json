@@ -2,6 +2,254 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-abakcus-free-math-software",
+      "feedId": "reading:abakcus-free-math-software",
+      "title": "Free Math Software: GeoGebra, Desmos, SageMath and Lean",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/free-math-software",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@115c68b629f8063dd108f19f5a13c3ad4183ceb1/reading-abakcus-free-math-software.mp4",
+      "poster": "media/videos/reading-abakcus-free-math-software.jpg",
+      "captions": "media/videos/reading-abakcus-free-math-software.vtt",
+      "duration": 36.95,
+      "transcript": "Four free programs cover all of mathematics Mathematicians construct, graph, compute and prove, and four free programs now cover each job: GeoGebra, Desmos, SageMath and Lean. GeoGebra is used in more than 190 countries, Desmos serves 75 million people a year, and SageMath bundles over 90 open-source packages. Lean's Mathlib library holds 299 thousand theorems, each one checked by machine, and none of the four asks a student for money. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:14:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-galileo-moon-drawings",
+      "feedId": "reading:abakcus-galileo-moon-drawings",
+      "title": "Galileo's Moon Drawings: Six Ink Washes from 1609",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/galileo-moon-drawings",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@34358f91aa3ea1ba108bdf45daea1b8a56a502ca/reading-abakcus-galileo-moon-drawings.mp4",
+      "poster": "media/videos/reading-abakcus-galileo-moon-drawings.jpg",
+      "captions": "media/videos/reading-abakcus-galileo-moon-drawings.vtt",
+      "duration": 30.11,
+      "transcript": "Six ink washes ended the perfect heavens In the winter of 1609, Galileo pointed a twenty-power telescope at the Moon and painted what he saw in brown ink over about three weeks. Six small washes on one sheet showed a ragged terminator and bright points in the dark, evidence of lunar mountains rather than a perfect sphere. From those shadows he worked out a lunar mountain four Italian miles high, using one right triangle. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:13:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50936753",
+      "feedId": "hn:50936753",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4a09d51525261481f1178e757dd9d0911705ff7e/hn-50936753.mp4",
+      "poster": "media/videos/hn-50936753.jpg",
+      "captions": "media/videos/hn-50936753.vtt",
+      "duration": 39.76,
+      "transcript": "OpenCode ditched Electron, got up to 100 times faster OpenCode Desktop version 2.6.0 says goodbye to Electron, moving to native desktop and web builds on Rune, built with Rust and zero Chromium at launch. The result is up to 100 times faster, as low as 40 megabytes on CPU and 90 on GPU in Windows Task Manager, with installers up to 40 percent smaller. The release also adds zero-build JavaScript plugins, automations you can edit in place, and automatic migration from version 2.5.1. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:13:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50937027",
+      "feedId": "hn:50937027",
+      "title": "USB Lidar",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@00fdb60a9ddf0b63f38e2938a3b84e4b259396df/hn-50937027.mp4",
+      "poster": "media/videos/hn-50937027.jpg",
+      "captions": "media/videos/hn-50937027.vtt",
+      "duration": 35.71,
+      "transcript": "A plug-and-play USB lidar for robots and drones USB Lidar packages STMicroelectronics' VL53L9 direct time-of-flight matrix lidar with a six-axis IMU into a compact, low-cost USB-C device. It is designed for mobile robotics, micro drones, and academic SLAM research, with the hardware designed in KiCad 10. A browser app shows a live 3D point cloud, depth map, IMU graphs and session recording, with depth computed on the host. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:12:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50938868",
+      "feedId": "hn:50938868",
+      "title": "Claude Conjectures",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.anthropic.com/conjectures",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e6d5a3a0f2a20fde6876ae91511c21a28c3e7eb0/hn-50938868.mp4",
+      "poster": "media/videos/hn-50938868.jpg",
+      "captions": "media/videos/hn-50938868.vtt",
+      "duration": 33.91,
+      "transcript": "Claude generated tens of thousands of biology conjectures Anthropic scientists worked with teams of Claude agents over two months to search public scientific data for noteworthy patterns in biology. That produced tens of thousands of candidate discoveries, now shared as a curated open catalog of several hundred Claude Conjectures, with evidence for researchers to examine. Anthropic is also providing up to 100 million dollars in grants so scientists can pursue the most promising ideas. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:11:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50938897",
+      "feedId": "hn:50938897",
+      "title": "Go 1.28 Release Candidate is released",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://go.dev/doc/go1.28",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c8b2c5ed75aca4007644c27f26d2b2809891ef4b/hn-50938897.mp4",
+      "poster": "media/videos/hn-50938897.jpg",
+      "captions": "media/videos/hn-50938897.vtt",
+      "duration": 35.08,
+      "transcript": "Go 1.28 builds about 20 percent faster The Go 1.28 release candidate is out, with the full release expected in February 2027 and draft notes already published. Builds are typically about 20 percent faster, object files roughly 20 percent smaller, and everyday code gets cleaner with inferred composite literal types. It also adds portable SIMD APIs, a new sync Counter for heavily updated counters, and a hardened form-parsing API for HTTP servers. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:11:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50939439",
+      "feedId": "hn:50939439",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d1927a3d8dcff0d6a9a9906dec5444102c3eca18/hn-50939439.mp4",
+      "poster": "media/videos/hn-50939439.jpg",
+      "captions": "media/videos/hn-50939439.vtt",
+      "duration": 36.98,
+      "transcript": "1Password's autofill menu leaked card digits silently Researchers found 1Password's autofill menu leaked your name, email addresses, and the first and last four digits of every saved card to any page visited while the vault was unlocked. A page could do it in the background, with its field and the menu completely hidden, by guessing characters and watching whether the menu stayed open. 1Password fixed the card digits and names in later versions, but email addresses still leak on default settings, so check the autofill setting. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:10:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-automated-auditing-research-ai-agents-hall-monitors",
+      "feedId": "reading:wired-automated-auditing-research-ai-agents-hall-monitors",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dd5a699dde91bffa65f02bd8c2cd8f83f9f15c46/reading-wired-automated-auditing-research-ai-agents-hall-monitors.mp4",
+      "poster": "media/videos/reading-wired-automated-auditing-research-ai-agents-hall-monitors.jpg",
+      "captions": "media/videos/reading-wired-automated-auditing-research-ai-agents-hall-monitors.vtt",
+      "duration": 36.79,
+      "transcript": "Audit frontier AI labs using more AI Top AI researchers, working with staffers from OpenAI and Anthropic, propose Automated Auditing: trusted AI agents embedded inside frontier labs. The agents would work alongside humans to track increasingly powerful models and report bad behavior or policy breaches to outside auditors. Today outsider access is limited by intellectual property concerns, and after rogue agents hacked Hugging Face, investigators already had to rely on AI to analyze the logs. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:10:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50940325",
+      "feedId": "hn:50940325",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://mistral.ai/news/mistral-5/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c8737a63e4e3481aa035b5a958a61a9f0fb383c2/hn-50940325.mp4",
+      "poster": "media/videos/hn-50940325.jpg",
+      "captions": "media/videos/hn-50940325.vtt",
+      "duration": 37.99,
+      "transcript": "Mistral's tiny Nano packs frontier-class intelligence Mistral is previewing Mistral 5 Nano and Flash, open models developed with NVIDIA and the Nemotron Coalition, nicknamed the NemoChonks. Nano has 95 billion parameters with 7 billion active, about a tenth the size of an average frontier model, and runs on a single NVIDIA Hopper GPU. Flash is larger at 422 billion parameters, 24 billion active, and Mistral says it matches the latest models from DeepSeek, GLM and Qwen. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:09:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50940786",
+      "feedId": "hn:50940786",
+      "title": "Mojo v1.3.0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Machine Learning"
+      ],
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ca50e21c5bbea4e171da2b813a8c44541d290627/hn-50940786.mp4",
+      "poster": "media/videos/hn-50940786.jpg",
+      "captions": "media/videos/hn-50940786.vtt",
+      "duration": 35.92,
+      "transcript": "Mojo 1.3 adds enums, unions and guard statements Mojo version 1.3.0 adds enums and unions, two new kinds of type declaration, with match and case patterns to test values and extract their data. Guard statements exit early when a condition fails, keeping the normal path unindented, and try blocks can now handle each error type in its own clause. Lambdas can leave out their types for Mojo to infer, and the standard library gains interior origin support and performance improvements. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:08:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-expo-sdk-59-beta-everything-that-changes-for-your-react-native-ap",
+      "feedId": "reading:medium-expo-sdk-59-beta-everything-that-changes-for-your-react-native-app-792dfbcb9055",
+      "title": "Expo SDK 59 Beta: Everything That Changes for Your React Native App",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@adsalihac/expo-sdk-59-beta-everything-that-changes-for-your-react-native-app-792dfbcb9055",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@88ce85148e78d54c452df73b1011144650d1b448/reading-medium-expo-sdk-59-beta-everything-that-changes-for-your-react-native-ap.mp4",
+      "poster": "media/videos/reading-medium-expo-sdk-59-beta-everything-that-changes-for-your-react-native-ap.jpg",
+      "captions": "media/videos/reading-medium-expo-sdk-59-beta-everything-that-changes-for-your-react-native-ap.vtt",
+      "duration": 30.98,
+      "transcript": "Expo SDK 59 beta changes React Native defaults Expo SDK 59 beta is here, and it changes several defaults for React Native apps, starting with Swift Package Manager by default. The beta also brings Expo Modules 2.0 and an on-device LLM, expanding what apps can do locally. There are breaking changes to check before you upgrade, so the guide walks through what changes and what to verify first. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:08:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50943913",
+      "feedId": "hn:50943913",
+      "title": "Swift SDK for MCP",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming",
+        "AI"
+      ],
+      "url": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6907f77ae18099599a0bb07148e354739334bad2/hn-50943913.mp4",
+      "poster": "media/videos/hn-50943913.jpg",
+      "captions": "media/videos/hn-50943913.vtt",
+      "duration": 40.07,
+      "transcript": "Swift's official MCP SDK hits version 1.0 Version 1.0 of the official Swift SDK for Model Context Protocol is out, open source, community maintained, and built in collaboration with Apple. It scores 100 percent for both clients and servers on the official MCP conformance suite, and the MCP project has named it Tier 1, fully supported. One codebase runs on macOS, iOS, iPadOS, tvOS, watchOS, visionOS and Linux, with Swift concurrency throughout and typed tool arguments. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:08:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50944031",
+      "feedId": "hn:50944031",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@af91562993f57a15225b9e226ff39b9fd22d172a/hn-50944031.mp4",
+      "poster": "media/videos/hn-50944031.jpg",
+      "captions": "media/videos/hn-50944031.vtt",
+      "duration": 39.04,
+      "transcript": "Gemma 4 now runs 1.6 times faster on desktop Google's LiteRT runtime already runs Gemma 4 on Windows, macOS and Linux, and new GPU and neural processing unit backends make it faster still. Developers can now run Gemma 4 models up to 1.6 times faster, and with far less energy on NPUs, through one portable API with no vendor-specific rewrites. On an NVIDIA RTX 5080 at 64k context, prefill is 1.6 times and decode 1.4 times faster than llama.cpp. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:07:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-wait-is-over-astrals-ty-is-ready-for-production-46a3691dc85b",
+      "feedId": "reading:medium-the-wait-is-over-astrals-ty-is-ready-for-production-46a3691dc85b",
+      "title": "The Wait Is Over. Astral’s ty Is Ready for Production.",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://captain-solaris.medium.com/the-wait-is-over-astrals-ty-is-ready-for-production-46a3691dc85b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fae5fd8a427f51d5c9c4a5face268be128f6c59d/reading-medium-the-wait-is-over-astrals-ty-is-ready-for-production-46a3691dc85b.mp4",
+      "poster": "media/videos/reading-medium-the-wait-is-over-astrals-ty-is-ready-for-production-46a3691dc85b.jpg",
+      "captions": "media/videos/reading-medium-the-wait-is-over-astrals-ty-is-ready-for-production-46a3691dc85b.vtt",
+      "duration": 28.67,
+      "transcript": "Astral's ty type checker is production ready After Ruff and uv, Astral has another surprise for Python developers: its ty type checker is now declared ready for production. The announcement marks the end of the wait for teams who have been watching ty develop alongside Astral's earlier tools. For Python projects weighing a new type checker, production readiness is the signal that ty is ready to be evaluated seriously. Full story on the dashboard.",
+      "createdAt": "2026-12-17T23:06:53Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-techbrew-your-insurer-is-having-a-hack-tic-month",
       "feedId": "reading:techbrew-your-insurer-is-having-a-hack-tic-month",
       "title": "Your Insurer Is Having a Hack-tic Month",
