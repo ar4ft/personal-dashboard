@@ -1,0 +1,25 @@
+{
+  "hook": "A friend request could hack your WeChat",
+  "hookText": "Zero-click spyware, now patched",
+  "beats": [
+    {
+      "say": "Researchers at the Citizen Lab found that WeChat and Weixin users were vulnerable to weaponized friend requests that could remotely access the Android apps, with zero clicks from the target.",
+      "visual": 0,
+      "stat": "0",
+      "statLabel": "clicks needed"
+    },
+    {
+      "say": "The scale was enormous: the two apps have a combined one point four billion plus monthly active users, according to developer Tencent.",
+      "visual": 1,
+      "stat": "1.4B+",
+      "statLabel": "monthly users"
+    },
+    {
+      "say": "The bugs are now patched, and the research ties the exposed testing server behind the exploit chain to the spyware firm Candiru.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

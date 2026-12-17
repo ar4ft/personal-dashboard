@@ -1,0 +1,25 @@
+{
+  "hook": "Nobody fully knows why bicycles balance",
+  "hookText": "The physics puzzle in every bike",
+  "beats": [
+    {
+      "say": "Push a riderless bicycle and it balances itself: in nineteen seventy, David Jones timed one staying up about twenty seconds, ten times longer than standing still.",
+      "visual": 0,
+      "stat": "20s",
+      "statLabel": "riderless, 1970 test"
+    },
+    {
+      "say": "The standard test bicycle balances with nobody on it only between about fifteen and twenty-two kilometres per hour, and describing even the simplest bicycle takes twenty-five numbers.",
+      "visual": 1,
+      "stat": "15–22 km/h",
+      "statLabel": "balance window"
+    },
+    {
+      "say": "In twenty eleven, a Delft bicycle with negative trail broke both textbook rules and still stayed up: everybody knows how to ride a bike, nobody knows how it works.",
+      "visual": 2,
+      "stat": "−4mm",
+      "statLabel": "trail on the Delft bike"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

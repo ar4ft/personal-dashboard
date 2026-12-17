@@ -1,0 +1,25 @@
+{
+  "hook": "Critical PHP security release lands today",
+  "hookText": "PHP: upgrade promptly this afternoon",
+  "beats": [
+    {
+      "say": "The PHP security team has announced security releases scheduled for Thursday, December seventeenth, between two and two thirty in the afternoon UTC.",
+      "visual": 0,
+      "stat": "14:00 UTC",
+      "statLabel": "release window"
+    },
+    {
+      "say": "The releases address vulnerabilities affecting all supported PHP versions, and the highest severity rating is critical, though those issues need non-default configuration or uncommon setups.",
+      "visual": 1,
+      "stat": "CRITICAL",
+      "statLabel": "highest severity"
+    },
+    {
+      "say": "Technical details and fixed version numbers arrive with the releases, and users are strongly encouraged to prepare to upgrade promptly once they are available.",
+      "visual": 2,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

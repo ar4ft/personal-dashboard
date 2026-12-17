@@ -1,0 +1,25 @@
+{
+  "hook": "Every Linux kernel since 2018, escalatable",
+  "hookText": "Dirty Wrap: root from any user",
+  "beats": [
+    {
+      "say": "A new vulnerability, nicknamed Dirty Wrap, lets any unprivileged user escalate to root on Linux kernels from version four point twenty through seven point four release candidate six.",
+      "visual": 0,
+      "stat": "v4.20+",
+      "statLabel": "kernels affected"
+    },
+    {
+      "say": "The flaw sits in the kernel TLS module, overwriting the page cache of a file the attacker can only read, confirmed on six major distributions.",
+      "visual": 0,
+      "stat": "6",
+      "statLabel": "distros confirmed"
+    },
+    {
+      "say": "Fixes shipped for all supported stable branches on December fourteenth, and until a fixed kernel is installed, the advice is to stop the TLS module from loading at all.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

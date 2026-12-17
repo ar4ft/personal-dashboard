@@ -1,0 +1,25 @@
+{
+  "hook": "System Data ballooned to fifty gigabytes",
+  "hookText": "What is eating your iPhone storage?",
+  "beats": [
+    {
+      "say": "For a year and a half, one developer's iPhone System Data kept ballooning from about ten gigabytes to fifty, roughly every four months.",
+      "visual": 0,
+      "stat": "50 GB",
+      "statLabel": "System Data"
+    },
+    {
+      "say": "The only fix he had found was backing up, factory resetting, and restoring, while the phone never said what was actually using all that space.",
+      "visual": 1,
+      "stat": "",
+      "statLabel": ""
+    },
+    {
+      "say": "He finally cracked it with an Apple developer logging profile, Disk Space Diagnostics, which reports exactly how much storage every file uses, including the hidden System Data files.",
+      "visual": 0,
+      "stat": "",
+      "statLabel": ""
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

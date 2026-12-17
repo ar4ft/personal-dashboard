@@ -1,0 +1,25 @@
+{
+  "hook": "The password was literally md5",
+  "hookText": "PgBouncer fixes ten CVEs at once",
+  "beats": [
+    {
+      "say": "PgBouncer one point twenty-six point two fixes ten security issues, and the headline flaw is almost comic: for some users, the valid password was simply the string md5.",
+      "visual": 0,
+      "stat": "10",
+      "statLabel": "CVEs fixed"
+    },
+    {
+      "say": "When the authentication query returned no password, older versions stored md5 as that user's password, so an unauthenticated attacker who knew the role name could log in with it.",
+      "visual": 0,
+      "stat": "md5",
+      "statLabel": "the password"
+    },
+    {
+      "say": "The release also fixes empty-password SCRAM logins and wrong access-rule checks for replication connections, so upgrading this connection pooler should not wait.",
+      "visual": 0,
+      "stat": "1.26.2",
+      "statLabel": "fixed version"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
