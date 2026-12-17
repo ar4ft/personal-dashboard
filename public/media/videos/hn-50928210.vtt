@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.694
+Every Linux kernel
+
+00:00:01.517 --> 00:00:03.109
+since 2018
+
+00:00:03.168 --> 00:00:04.088
+escalatable
+
+00:00:04.614 --> 00:00:05.958
+A new vulnerability
+
+00:00:06.029 --> 00:00:07.290
+nicknamed Dirty Wrap
+
+00:00:07.385 --> 00:00:08.776
+lets any unprivileged
+
+00:00:08.588 --> 00:00:09.767
+user escalate to
+
+00:00:09.590 --> 00:00:10.569
+root on Linux
+
+00:00:10.381 --> 00:00:11.630
+kernels from version
+
+00:00:11.442 --> 00:00:12.632
+four point twenty
+
+00:00:12.550 --> 00:00:13.717
+through seven point
+
+00:00:13.529 --> 00:00:14.932
+four release candidate
+
+00:00:14.744 --> 00:00:15.451
+six
+
+00:00:15.982 --> 00:00:16.948
+The flaw sits
+
+00:00:16.760 --> 00:00:17.515
+in the kernel
+
+00:00:17.326 --> 00:00:18.540
+TLS module
+
+00:00:18.659 --> 00:00:19.790
+overwriting the page
+
+00:00:19.602 --> 00:00:20.309
+cache of a
+
+00:00:20.121 --> 00:00:21.335
+file the attacker
+
+00:00:21.147 --> 00:00:22.232
+can only read
+
+00:00:22.421 --> 00:00:23.753
+confirmed on six
+
+00:00:23.565 --> 00:00:25.015
+major distributions
+
+00:00:25.550 --> 00:00:26.646
+Fixes shipped for
+
+00:00:26.470 --> 00:00:27.649
+all supported stable
+
+00:00:27.460 --> 00:00:28.675
+branches on December
+
+00:00:28.486 --> 00:00:29.264
+fourteenth
+
+00:00:29.383 --> 00:00:30.184
+and until a
+
+00:00:29.996 --> 00:00:30.939
+fixed kernel is
+
+00:00:30.750 --> 00:00:31.505
+installed
+
+00:00:31.682 --> 00:00:32.590
+the advice is
+
+00:00:32.401 --> 00:00:33.120
+to stop the
+
+00:00:32.932 --> 00:00:34.335
+TLS module from
+
+00:00:34.147 --> 00:00:35.125
+loading at all
+
+00:00:35.646 --> 00:00:36.660
+Full story on
+
+00:00:36.471 --> 00:00:37.367
+the dashboard

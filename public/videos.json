@@ -2,6 +2,248 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50921498",
+      "feedId": "hn:50921498",
+      "title": "What's using all my System Data on iOS?",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6588959b8cc01d2e01002d592b90f1bf8a6b8c3d/hn-50921498.mp4",
+      "poster": "media/videos/hn-50921498.jpg",
+      "captions": "media/videos/hn-50921498.vtt",
+      "duration": 34.72,
+      "transcript": "System Data ballooned to fifty gigabytes For a year and a half, one developer's iPhone System Data kept ballooning from about ten gigabytes to fifty, roughly every four months. The only fix he had found was backing up, factory resetting, and restoring, while the phone never said what was actually using all that space. He finally cracked it with an Apple developer logging profile, Disk Space Diagnostics, which reports exactly how much storage every file uses, including the hidden System Data files. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:20:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50924202",
+      "feedId": "hn:50924202",
+      "title": "The end of Anna's Archive",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://annas-archive.gl/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@65fa87f95b00c17a1cb6042ca1e706ee0af32537/hn-50924202.mp4",
+      "poster": "media/videos/hn-50924202.jpg",
+      "captions": "media/videos/hn-50924202.vtt",
+      "duration": 28.58,
+      "transcript": "Anna's Archive says this is the end Anna's Archive has announced its end, in a post that immediately became the biggest story on Hacker News today. The announcement drew more than eight hundred comments, a sign of how many readers relied on the archive and wanted to know what happens next. The site itself carries the announcement, and the discussion is where readers are piecing together what its closure means for access to books and papers. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:20:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50925121",
+      "feedId": "hn:50925121",
+      "title": "Upcoming Critical PHP Security Release",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.php.net/archive/2026.php",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3f20b9f57d184a3959391de383044478cae97b2a/hn-50925121.mp4",
+      "poster": "media/videos/hn-50925121.jpg",
+      "captions": "media/videos/hn-50925121.vtt",
+      "duration": 36.38,
+      "transcript": "Critical PHP security release lands today The PHP security team has announced security releases scheduled for Thursday, December seventeenth, between two and two thirty in the afternoon UTC. The releases address vulnerabilities affecting all supported PHP versions, and the highest severity rating is critical, though those issues need non-default configuration or uncommon setups. Technical details and fixed version numbers arrive with the releases, and users are strongly encouraged to prepare to upgrade promptly once they are available. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:19:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50925154",
+      "feedId": "hn:50925154",
+      "title": "Own Your Phone",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.ownyourphone.org/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c02bb0bd796c7e59ae39becdf89a354b2a20863d/hn-50925154.mp4",
+      "poster": "media/videos/hn-50925154.jpg",
+      "captions": "media/videos/hn-50925154.vtt",
+      "duration": 36.45,
+      "transcript": "You bought the phone, not permission Own Your Phone is pushing for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or warranty loss. The group argues locked bootloaders create planned obsolescence: when updates stop, working phones become insecure and get discarded, even though another operating system could keep them alive. Its roadmap aims for one million verified signatures across the European Union, then a debate in the European Parliament on binding law. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:19:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50925298",
+      "feedId": "hn:50925298",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b5e58a2b4a580fa27480ce751dea5ee8c6e839c/hn-50925298.mp4",
+      "poster": "media/videos/hn-50925298.jpg",
+      "captions": "media/videos/hn-50925298.vtt",
+      "duration": 41.42,
+      "transcript": "Gemini now listens, watches, and talks Google has introduced Gemini Live One and Gemini Live Duplex One, built for natural, real-time audio and video conversation on an upgraded Gemini foundation. Live One is the production voice-agent model, spanning more than seventy languages and two thousand voices, with stronger multilingual task completion and smoother narration during multi-step tool calls. Duplex One is Google's first full-duplex model: it can see, listen, and talk at the same time, chiming in and reacting live, and it debuts at number one on a speech-to-speech index. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:18:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50926931",
+      "feedId": "hn:50926931",
+      "title": "Windscribe Is Leaving Canada",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a94145d934cb120e72a29ffbbc20d10b114eb57/hn-50926931.mp4",
+      "poster": "media/videos/hn-50926931.jpg",
+      "captions": "media/videos/hn-50926931.vtt",
+      "duration": 35.63,
+      "transcript": "After eleven years, Windscribe leaves Canada Windscribe says that after nearly eleven years in Canada, it is leaving, rather than weaken the privacy protections its users rely on. The trigger is Bill C-22, the Lawful Access Act, which became law on December sixteenth and could force the company to store up to six months of user metadata in silence. Windscribe says it has never had logs to hand over about its one hundred fifteen million users, because those logs have never existed, and it intends to keep it that way. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:18:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-why-bicycles-stay-upright",
+      "feedId": "reading:abakcus-why-bicycles-stay-upright",
+      "title": "Why Doesn't a Bicycle Fall Over? Nobody Fully Knows",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/why-bicycles-stay-upright",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ea160dd53438c5a72bd7721f7e36fd2e68ea9331/reading-abakcus-why-bicycles-stay-upright.mp4",
+      "poster": "media/videos/reading-abakcus-why-bicycles-stay-upright.jpg",
+      "captions": "media/videos/reading-abakcus-why-bicycles-stay-upright.vtt",
+      "duration": 38.73,
+      "transcript": "Nobody fully knows why bicycles balance Push a riderless bicycle and it balances itself: in nineteen seventy, David Jones timed one staying up about twenty seconds, ten times longer than standing still. The standard test bicycle balances with nobody on it only between about fifteen and twenty-two kilometres per hour, and describing even the simplest bicycle takes twenty-five numbers. In twenty eleven, a Delft bicycle with negative trail broke both textbook rules and still stayed up: everybody knows how to ride a bike, nobody knows how it works. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:17:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50928210",
+      "feedId": "hn:50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@74cbbc3ad27494a07f0d7cf7da7b3b8d78f63ac3/hn-50928210.mp4",
+      "poster": "media/videos/hn-50928210.jpg",
+      "captions": "media/videos/hn-50928210.vtt",
+      "duration": 38.39,
+      "transcript": "Every Linux kernel since 2018, escalatable A new vulnerability, nicknamed Dirty Wrap, lets any unprivileged user escalate to root on Linux kernels from version four point twenty through seven point four release candidate six. The flaw sits in the kernel TLS module, overwriting the page cache of a file the attacker can only read, confirmed on six major distributions. Fixes shipped for all supported stable branches on December fourteenth, and until a fixed kernel is installed, the advice is to stop the TLS module from loading at all. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:16:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50928992",
+      "feedId": "hn:50928992",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8a349bd1ddc462750ee90bc2cebb711e4451cc0a/hn-50928992.mp4",
+      "poster": "media/videos/hn-50928992.jpg",
+      "captions": "media/videos/hn-50928992.vtt",
+      "duration": 38.25,
+      "transcript": "The password was literally md5 PgBouncer one point twenty-six point two fixes ten security issues, and the headline flaw is almost comic: for some users, the valid password was simply the string md5. When the authentication query returned no password, older versions stored md5 as that user's password, so an unauthenticated attacker who knew the role name could log in with it. The release also fixes empty-password SCRAM logins and wrong access-rule checks for replication connections, so upgrading this connection pooler should not wait. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:15:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "feedId": "reading:ft-7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "title": "Sergey Brin’s remaking of Google",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@52932f28164b1b929655c1cd8928fe1312ff3088/reading-ft-7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0.mp4",
+      "poster": "media/videos/reading-ft-7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0.jpg",
+      "captions": "media/videos/reading-ft-7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0.vtt",
+      "duration": 31.22,
+      "transcript": "Sergey Brin is remaking Google The Financial Times profiles Sergey Brin's remaking of Google, a founder once again shaping the company he co-created. It is a story about how Google is being rebuilt from the inside, and what Brin's renewed presence means for its direction in the artificial-intelligence era. For anyone watching the contest between the big technology labs, how Google reorganizes itself around its founder is a signal worth reading closely. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:15:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-dell-xps-13-vs-macbook-air",
+      "feedId": "reading:wired-dell-xps-13-vs-macbook-air",
+      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0f94dc03eda3680360a2a14fd56d034504c09685/reading-wired-dell-xps-13-vs-macbook-air.mp4",
+      "poster": "media/videos/reading-wired-dell-xps-13-vs-macbook-air.jpg",
+      "captions": "media/videos/reading-wired-dell-xps-13-vs-macbook-air.vtt",
+      "duration": 36.07,
+      "transcript": "The XPS 13 undercuts the MacBook Air Wired tested every version of the revamped Dell XPS thirteen against the MacBook Air, and the Dell starts at just seven hundred dollars with eight gigabytes of memory. Configured with sixteen gigabytes, it is nine hundred dollars, while the thirteen-inch MacBook Air with the M5 chip starts at one thousand two hundred ninety-nine. Once memory and storage match, the XPS can run one hundred to three hundred dollars cheaper, with one big caveat in performance. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:14:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-a-malicious-friend-request-could-hack-wechat-accounts-with-zero-cl",
+      "feedId": "reading:wired-a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks",
+      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9359a8d8eac4c9693330f5bd292b6f20e4f1c249/reading-wired-a-malicious-friend-request-could-hack-wechat-accounts-with-zero-cl.mp4",
+      "poster": "media/videos/reading-wired-a-malicious-friend-request-could-hack-wechat-accounts-with-zero-cl.jpg",
+      "captions": "media/videos/reading-wired-a-malicious-friend-request-could-hack-wechat-accounts-with-zero-cl.vtt",
+      "duration": 32.35,
+      "transcript": "A friend request could hack your WeChat Researchers at the Citizen Lab found that WeChat and Weixin users were vulnerable to weaponized friend requests that could remotely access the Android apps, with zero clicks from the target. The scale was enormous: the two apps have a combined one point four billion plus monthly active users, according to developer Tencent. The bugs are now patched, and the research ties the exposed testing server behind the exploit chain to the spyware firm Candiru. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:14:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-logistic-regression-explained-understanding-binary-classification",
+      "feedId": "reading:medium-logistic-regression-explained-understanding-binary-classification-from-first-principles-b7d0e13e1ed9",
+      "title": "Logistic Regression Explained: Understanding Binary Classification from First Principles",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@s.aditya1317/logistic-regression-explained-understanding-binary-classification-from-first-principles-b7d0e13e1ed9",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a80a15242c97142158fdaa476b000e39b1e42e6f/reading-medium-logistic-regression-explained-understanding-binary-classification.mp4",
+      "poster": "media/videos/reading-medium-logistic-regression-explained-understanding-binary-classification.jpg",
+      "captions": "media/videos/reading-medium-logistic-regression-explained-understanding-binary-classification.vtt",
+      "duration": 34.82,
+      "transcript": "Binary classification, from first principles Logistic regression is one of the first models every machine-learning practitioner meets, and this piece rebuilds it from first principles instead of treating it as a black box. The goal is binary classification: turning inputs into a principled answer to a yes-or-no question, with the reasoning made explicit at every step. Understanding why the model works, not just how to call it, is what makes the classic techniques worth revisiting even in the age of giant neural networks. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:13:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-core-motion-in-ios-mastering-accelerometer-gyroscope-device-motio",
+      "feedId": "reading:medium-core-motion-in-ios-mastering-accelerometer-gyroscope-device-motion-and-sensor-fusion-with-swift-cda9a0b88ab9",
+      "title": "Core Motion in iOS: Mastering Accelerometer, Gyroscope, Device Motion and Sensor Fusion with Swift",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@abhisekprusty977/core-motion-in-ios-mastering-accelerometer-gyroscope-device-motion-and-sensor-fusion-with-swift-cda9a0b88ab9",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0d281b61e47cdd88da3504bc65d00960c4a1c433/reading-medium-core-motion-in-ios-mastering-accelerometer-gyroscope-device-motio.mp4",
+      "poster": "media/videos/reading-medium-core-motion-in-ios-mastering-accelerometer-gyroscope-device-motio.jpg",
+      "captions": "media/videos/reading-medium-core-motion-in-ios-mastering-accelerometer-gyroscope-device-motio.vtt",
+      "duration": 34.24,
+      "transcript": "Your iPhone knows exactly how it moves This Swift guide takes on Core Motion in iOS, the framework behind the accelerometer, gyroscope, and device-motion data your apps can read. The hard part is sensor fusion: combining those raw signals into a stable picture of how the device is actually moving and oriented. For anyone building fitness, navigation, or augmented-reality features, mastering that pipeline is the difference between jittery guesses and smooth, trustworthy motion. Full story on the dashboard.",
+      "createdAt": "2026-12-17T13:13:06Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50917360",
       "feedId": "hn:50917360",
       "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
