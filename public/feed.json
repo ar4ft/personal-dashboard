@@ -69439,6 +69439,256 @@
       "url": "https://abakcus.com/articles/why-bicycles-stay-upright",
       "createdAt": "2026-12-17T00:00:00Z",
       "updatedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "tldr:a-framework-for-anonymizing-unstructured-data",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "description": "Meta developed a framework for anonymizing unstructured AI training data that detects personal information and assesses whether combinations of details could narrow someone's identity to fewer than 100 people. It replaces high-risk details with synthetic data designed to preserve linguistic patterns, cultural context, and factual consistency.",
+      "content": "Meta developed a framework for anonymizing unstructured AI training data that detects personal information and assesses whether combinations of details could narrow someone's identity to fewer than 100 people. It replaces high-risk details with synthetic data designed to preserve linguistic patterns, cultural context, and factual consistency.\n\n[Read the article](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "createdAt": "2026-12-17T11:29:07Z",
+      "updatedAt": "2026-12-17T11:29:07Z"
+    },
+    {
+      "id": "tldr:forecasting-weather-with-hugging-face-transformers",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Forecasting Weather with Hugging Face Transformers",
+      "description": "Google DeepMind's WeatherNext 2 is now available in Hugging Face Transformers, enabling users to generate global weather forecasts and quantify uncertainty using multiple simulations. The tutorial demonstrates how to estimate extreme wind probabilities and fine-tune the model to predict ocean wave heights.",
+      "content": "Google DeepMind's WeatherNext 2 is now available in Hugging Face Transformers, enabling users to generate global weather forecasts and quantify uncertainty using multiple simulations. The tutorial demonstrates how to estimate extreme wind probabilities and fine-tune the model to predict ocean wave heights.\n\n[Read the article](https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers",
+      "createdAt": "2026-12-17T11:29:07Z",
+      "updatedAt": "2026-12-17T11:29:07Z"
+    },
+    {
+      "id": "tldr:anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+      "description": "Anthropic and Arm have partnered to work on the MHS software standard, which allows AI tools to work better with robotics, science, manufacturing, and other hardware. The project aims to help AI agents remotely operate machinery.",
+      "content": "Anthropic and Arm have partnered to work on the MHS software standard, which allows AI tools to work better with robotics, science, manufacturing, and other hardware. The project aims to help AI agents remotely operate machinery.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+      "createdAt": "2026-12-17T12:18:22Z",
+      "updatedAt": "2026-12-17T12:18:22Z"
+    },
+    {
+      "id": "tldr:apple-scales-back-vision-pro-sales",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset's Future",
+      "description": "The Apple Vision Pro headset is no longer available to order from Apple's online store for pickup at 99% of its retail locations in the US.",
+      "content": "The Apple Vision Pro headset is no longer available to order from Apple's online store for pickup at 99% of its retail locations in the US.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup)",
+      "topics": [
+        "Wearables",
+        "iOS / Mac Apps"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup",
+      "createdAt": "2026-12-17T12:18:22Z",
+      "updatedAt": "2026-12-17T12:18:22Z"
+    },
+    {
+      "id": "tldr:anthropic-has-a-new-remote-browser-in-claude",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anthropic Has a New Remote Browser in Claude",
+      "description": "Anthropic has been gradually rolling out a remote browser option in Claude as a beta on the Pro, Max, and Ultra plans.",
+      "content": "Anthropic has been gradually rolling out a remote browser option in Claude as a beta on the Pro, Max, and Ultra plans.\n\n[Read the article](https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/",
+      "createdAt": "2026-12-17T12:18:22Z",
+      "updatedAt": "2026-12-17T12:18:22Z"
+    },
+    {
+      "id": "tldr:go-vs-rust-under-the-hood",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Go vs. Rust Under the Hood",
+      "description": "Two goroutines increment the same field without a lock: Go compiles the code and its race detector can flag the conflicting writes at runtime, while Rust's borrow checker rejects the equivalent code before it runs because both threads need exclusive access to the same field.",
+      "content": "Two goroutines increment the same field without a lock: Go compiles the code and its race detector can flag the conflicting writes at runtime, while Rust's borrow checker rejects the equivalent code before it runs because both threads need exclusive access to the same field.\n\n[Read the article](https://planetscale.com/blog/go-vs-rust)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://planetscale.com/blog/go-vs-rust",
+      "createdAt": "2026-12-17T12:44:54Z",
+      "updatedAt": "2026-12-17T12:44:54Z"
+    },
+    {
+      "id": "tldr:tanstack-hotkeys-1-0",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "TanStack Hotkeys 1.0",
+      "description": "The team behind TanStack Hotkeys explains why matching shortcuts by character alone can break Ctrl+K on a Korean keyboard.",
+      "content": "The team behind TanStack Hotkeys explains why matching shortcuts by character alone can break Ctrl+K on a Korean keyboard.\n\n[Read the article](https://tanstack.com/blog/announcing-tanstack-hotkeys-v1)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+      "createdAt": "2026-12-17T12:44:54Z",
+      "updatedAt": "2026-12-17T12:44:54Z"
+    },
+    {
+      "id": "tldr:the-claude-api-gets-a-rust-sdk",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The Claude API Gets a Rust SDK",
+      "description": "Anthropic's public beta Rust SDK for the Claude API supports typed requests, streaming responses, and OpenTelemetry tracing.",
+      "content": "Anthropic's public beta Rust SDK for the Claude API supports typed requests, streaming responses, and OpenTelemetry tracing.\n\n[Read the article](https://claude.com/changelog/rust-sdk-for-claude-api)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "createdAt": "2026-12-17T12:44:54Z",
+      "updatedAt": "2026-12-17T12:44:54Z"
+    },
+    {
+      "id": "tldr:nubank-launches-nubank-for-ai",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Nubank Launches Nubank for AI to Connect Accounts with AI Agents",
+      "description": "Nubank now lets customers in Brazil connect outside assistants such as ChatGPT to their accounts, granting access to balances, transactions, and card limits, permission to prepare Pix payments at participating merchants, or both. Every payment still requires approval in the Nubank app, and customers can set limits, track agent activity, and revoke access.",
+      "content": "Nubank now lets customers in Brazil connect outside assistants such as ChatGPT to their accounts, granting access to balances, transactions, and card limits, permission to prepare Pix payments at participating merchants, or both. Every payment still requires approval in the Nubank app, and customers can set limits, track agent activity, and revoke access.\n\n[Read the article](https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://thepaypers.com/payments/news/nubank-launches-nubank-for-ai-to-connect-accounts-with-ai-agents",
+      "createdAt": "2026-12-17T14:21:28Z",
+      "updatedAt": "2026-12-17T14:21:28Z"
+    },
+    {
+      "id": "tldr:ramp-at-78b-and-the-future-of-ai-native-companies",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Ramp at $78B and the Future of AI-Native Companies",
+      "description": "Ramp CEO Eric Glyman argues that AI is making headcount a poor measure of company capacity as smaller teams take on increasingly complex work. Ramp's internal AI tools have reduced model costs by 30% and now generate 74% of its merged pull requests.",
+      "content": "Ramp CEO Eric Glyman argues that AI is making headcount a poor measure of company capacity as smaller teams take on increasingly complex work. Ramp's internal AI tools have reduced model costs by 30% and now generate 74% of its merged pull requests.\n\n[Read the article](https://threadreaderapp.com/thread/2133205388413558896.html)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://threadreaderapp.com/thread/2133205388413558896.html",
+      "createdAt": "2026-12-17T14:21:28Z",
+      "updatedAt": "2026-12-17T14:21:28Z"
+    },
+    {
+      "id": "tldr:cisco-asa-and-ftd-flaw-cve-2026-131524-exploited-at-cvss-10",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Cisco ASA and FTD Flaw CVE-2026-131524 Exploited at CVSS 10",
+      "description": "Cisco reports active exploitation of CVE-2026-131524, a CVSS 10.0 flaw in the VPN web server of ASA and FTD firewalls. Unauthenticated attackers send crafted HTTP requests to execute code as root, devices with SSL VPN or IKEv2 client services enabled are exposed, and there is no workaround.",
+      "content": "Cisco reports active exploitation of CVE-2026-131524, a CVSS 10.0 flaw in the VPN web server of ASA and FTD firewalls. Unauthenticated attackers send crafted HTTP requests to execute code as root, devices with SSL VPN or IKEv2 client services enabled are exposed, and there is no workaround.\n\n[Read the article](https://shiftdelete.net/en/cisco-asa-ftd-vpn-flaw-cve-2026-131524-exploited-cvss-10)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://shiftdelete.net/en/cisco-asa-ftd-vpn-flaw-cve-2026-131524-exploited-cvss-10",
+      "createdAt": "2026-12-17T14:38:00Z",
+      "updatedAt": "2026-12-17T14:38:00Z"
+    },
+    {
+      "id": "tldr:new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-root",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "description": "A newly discovered Linux kernel exploit could enable unprivileged local users to escalate privileges to root on affected systems. The flaw in the kTLS module could allow an attacker to force the kernel to overwrite a file's page cache.",
+      "content": "A newly discovered Linux kernel exploit could enable unprivileged local users to escalate privileges to root on affected systems. The flaw in the kTLS module could allow an attacker to force the kernel to overwrite a file's page cache.\n\n[Read the article](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "createdAt": "2026-12-17T14:38:00Z",
+      "updatedAt": "2026-12-17T14:38:00Z"
+    },
+    {
+      "id": "tldr:hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "HOTD0G Lets Malicious iPhone Apps Break Out of Apple's Sandbox",
+      "description": "Security researcher Simon Munch disclosed a vulnerability affecting devices running iOS 15.0 through the iOS 27.3 release candidate. A malicious app could exploit a missing authorization check, combined with a separate vulnerability in Apple's photo handling system, to access other apps' files.",
+      "content": "Security researcher Simon Munch disclosed a vulnerability affecting devices running iOS 15.0 through the iOS 27.3 release candidate. A malicious app could exploit a missing authorization check, combined with a separate vulnerability in Apple's photo handling system, to access other apps' files.\n\n[Read the article](https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+      "createdAt": "2026-12-17T14:38:00Z",
+      "updatedAt": "2026-12-17T14:38:00Z"
+    },
+    {
+      "id": "reading:morningbrew-states-sue-ai-companies-for-going-2-fast-2-furious",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "States Sue AI Companies for Going 2 Fast 2 Furious",
+      "description": "Four states jointly sued Anthropic, OpenAI, Meta, SpaceX, Google/Alphabet, and several Chinese AI companies, alleging their pursuit of the next top model is risky. The attorneys general seek independent safety oversight, a pause on training and releasing high-risk models until they are guaranteed safe, whistleblower protection, and safety-incident disclosures.",
+      "content": "Four states jointly sued Anthropic, OpenAI, Meta, SpaceX, Google/Alphabet, and several Chinese AI companies, alleging their pursuit of the next top model is risky. The attorneys general seek independent safety oversight, a pause on training and releasing high-risk models until they are guaranteed safe, whistleblower protection, and safety-incident disclosures.\n\n[Read the article](https://www.morningbrew.com/stories/states-sue-ai-companies-for-going-2-fast-2-furious)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Morning Brew",
+      "url": "https://www.morningbrew.com/stories/states-sue-ai-companies-for-going-2-fast-2-furious",
+      "createdAt": "2026-12-17T10:19:38Z",
+      "updatedAt": "2026-12-17T10:19:38Z"
+    },
+    {
+      "id": "reading:techbrew-your-insurer-is-having-a-hack-tic-month",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Your Insurer Is Having a Hack-tic Month",
+      "description": "Four major US insurance and retirement companies have disclosed cyberattacks in recent weeks, and at least one has said the attacks were AI-driven. Allstate pulled its own systems offline to contain an attack, MetLife said some data was exposed, Athene said hackers got personal information on a substantial number of people, and Principal Financial restored core systems after a 12-day outage.",
+      "content": "Four major US insurance and retirement companies have disclosed cyberattacks in recent weeks, and at least one has said the attacks were AI-driven. Allstate pulled its own systems offline to contain an attack, MetLife said some data was exposed, Athene said hackers got personal information on a substantial number of people, and Principal Financial restored core systems after a 12-day outage.\n\n[Read the article](https://www.techbrew.com/stories/your-insurer-is-having-a-hack-tic-month)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.techbrew.com/stories/your-insurer-is-having-a-hack-tic-month",
+      "createdAt": "2026-12-16T19:00:54Z",
+      "updatedAt": "2026-12-16T19:00:54Z"
     }
   ]
 }
