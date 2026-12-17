@@ -1,0 +1,21 @@
+{
+  "hook": "1Password's autofill menu leaked card digits silently",
+  "hookText": "1Password's autofill menu leaked card digits silently",
+  "beats": [
+    {
+      "say": "Researchers found 1Password's autofill menu leaked your name, email addresses, and the first and last four digits of every saved card to any page visited while the vault was unlocked.",
+      "visual": 0,
+      "stat": "8 digits",
+      "statLabel": "of each card leaked"
+    },
+    {
+      "say": "A page could do it in the background, with its field and the menu completely hidden, by guessing characters and watching whether the menu stayed open.",
+      "visual": 1
+    },
+    {
+      "say": "1Password fixed the card digits and names in later versions, but email addresses still leak on default settings, so check the autofill setting.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

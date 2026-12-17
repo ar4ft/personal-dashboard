@@ -1,0 +1,21 @@
+{
+  "hook": "A plug-and-play USB lidar for robots and drones",
+  "hookText": "A plug-and-play USB lidar for robots and drones",
+  "beats": [
+    {
+      "say": "USB Lidar packages STMicroelectronics' VL53L9 direct time-of-flight matrix lidar with a six-axis IMU into a compact, low-cost USB-C device.",
+      "visual": 0,
+      "stat": "6-axis",
+      "statLabel": "IMU built in"
+    },
+    {
+      "say": "It is designed for mobile robotics, micro drones, and academic SLAM research, with the hardware designed in KiCad 10.",
+      "visual": 1
+    },
+    {
+      "say": "A browser app shows a live 3D point cloud, depth map, IMU graphs and session recording, with depth computed on the host.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

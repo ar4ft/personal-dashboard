@@ -1,0 +1,21 @@
+{
+  "hook": "Mojo 1.3 adds enums, unions and guard statements",
+  "hookText": "Mojo 1.3 adds enums, unions and guard statements",
+  "beats": [
+    {
+      "say": "Mojo version 1.3.0 adds enums and unions, two new kinds of type declaration, with match and case patterns to test values and extract their data.",
+      "visual": 0,
+      "stat": "v1.3.0",
+      "statLabel": "Mojo release"
+    },
+    {
+      "say": "Guard statements exit early when a condition fails, keeping the normal path unindented, and try blocks can now handle each error type in its own clause.",
+      "visual": 0
+    },
+    {
+      "say": "Lambdas can leave out their types for Mojo to infer, and the standard library gains interior origin support and performance improvements.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

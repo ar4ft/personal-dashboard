@@ -1,0 +1,21 @@
+{
+  "hook": "Mistral's tiny Nano packs frontier-class intelligence",
+  "hookText": "Mistral's tiny Nano packs frontier-class intelligence",
+  "beats": [
+    {
+      "say": "Mistral is previewing Mistral 5 Nano and Flash, open models developed with NVIDIA and the Nemotron Coalition, nicknamed the NemoChonks.",
+      "visual": 0,
+      "stat": "95B",
+      "statLabel": "Nano parameters, 7B active"
+    },
+    {
+      "say": "Nano has 95 billion parameters with 7 billion active, about a tenth the size of an average frontier model, and runs on a single NVIDIA Hopper GPU.",
+      "visual": 1
+    },
+    {
+      "say": "Flash is larger at 422 billion parameters, 24 billion active, and Mistral says it matches the latest models from DeepSeek, GLM and Qwen.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

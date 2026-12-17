@@ -1,0 +1,21 @@
+{
+  "hook": "Gemma 4 now runs 1.6 times faster on desktop",
+  "hookText": "Gemma 4 now runs 1.6 times faster on desktop",
+  "beats": [
+    {
+      "say": "Google's LiteRT runtime already runs Gemma 4 on Windows, macOS and Linux, and new GPU and neural processing unit backends make it faster still.",
+      "visual": 0,
+      "stat": "1.6×",
+      "statLabel": "faster Gemma 4 on desktop"
+    },
+    {
+      "say": "Developers can now run Gemma 4 models up to 1.6 times faster, and with far less energy on NPUs, through one portable API with no vendor-specific rewrites.",
+      "visual": 0
+    },
+    {
+      "say": "On an NVIDIA RTX 5080 at 64k context, prefill is 1.6 times and decode 1.4 times faster than llama.cpp.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

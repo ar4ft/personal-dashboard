@@ -1,0 +1,21 @@
+{
+  "hook": "Go 1.28 builds about 20 percent faster",
+  "hookText": "Go 1.28 builds about 20 percent faster",
+  "beats": [
+    {
+      "say": "The Go 1.28 release candidate is out, with the full release expected in February 2027 and draft notes already published.",
+      "visual": 0,
+      "stat": "20%",
+      "statLabel": "faster builds, typically"
+    },
+    {
+      "say": "Builds are typically about 20 percent faster, object files roughly 20 percent smaller, and everyday code gets cleaner with inferred composite literal types.",
+      "visual": 1
+    },
+    {
+      "say": "It also adds portable SIMD APIs, a new sync Counter for heavily updated counters, and a hardened form-parsing API for HTTP servers.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
