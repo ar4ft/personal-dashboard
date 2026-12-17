@@ -1,0 +1,21 @@
+{
+  "hook": "Deleting names is not enough to anonymize data.",
+  "hookText": "Names removed, identity remains",
+  "beats": [
+    {
+      "say": "Meta built a framework for anonymizing unstructured AI training data, detecting personal information hidden inside ordinary text.",
+      "visual": 0
+    },
+    {
+      "say": "It also checks whether combinations of details could narrow someone's identity to fewer than one hundred people, a much stricter test than removing obvious identifiers.",
+      "visual": 0,
+      "stat": "<100",
+      "statLabel": "people to narrow identity to"
+    },
+    {
+      "say": "High-risk details are replaced with synthetic data meant to preserve linguistic patterns, cultural context, and factual consistency for training.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

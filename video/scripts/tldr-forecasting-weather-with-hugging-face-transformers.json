@@ -1,0 +1,21 @@
+{
+  "hook": "WeatherNext 2 now runs inside Hugging Face Transformers.",
+  "hookText": "Global forecasts, many simulations",
+  "beats": [
+    {
+      "say": "Google DeepMind's WeatherNext 2 is available in Hugging Face Transformers, so users can generate global weather forecasts and quantify uncertainty with multiple simulations.",
+      "visual": 0
+    },
+    {
+      "say": "The tutorial shows how to estimate extreme wind probabilities, and how to fine-tune the model to predict ocean wave heights instead.",
+      "visual": 0
+    },
+    {
+      "say": "After fine-tuning, temperature and wind errors dropped fifteen to thirty percent against reanalysis data, while one pressure measure got five to nine percent worse.",
+      "visual": 0,
+      "stat": "15–30%",
+      "statLabel": "lower temperature and wind errors"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

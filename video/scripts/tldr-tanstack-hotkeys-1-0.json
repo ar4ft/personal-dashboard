@@ -1,0 +1,25 @@
+{
+  "hook": "Ctrl K breaks on a Korean keyboard. Here's why.",
+  "hookText": "Hotkeys are harder than they look",
+  "beats": [
+    {
+      "say": "TanStack Hotkeys reached version one, and its team explains why matching shortcuts by character alone can break Control K on a Korean keyboard.",
+      "visual": 0,
+      "stat": "1.0",
+      "statLabel": "TanStack Hotkeys release"
+    },
+    {
+      "say": "Their layout tables generate over one hundred thousand key presses in tests, verifying reachability, AltGr behavior, and zero accidental collisions.",
+      "visual": 1,
+      "stat": "106,774",
+      "statLabel": "key presses in the test suite"
+    },
+    {
+      "say": "The library is about eleven kilobytes gzipped, trading size for shortcuts that survive real keyboard layouts worldwide.",
+      "visual": 2,
+      "stat": "11.2 kB",
+      "statLabel": "gzipped library size"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

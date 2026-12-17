@@ -1,0 +1,19 @@
+{
+  "hook": "The Claude API now speaks Rust, officially.",
+  "hookText": "Typed requests, streaming, tracing",
+  "beats": [
+    {
+      "say": "Anthropic released a Rust SDK for the Claude API in public beta, installable from crates dot io with cargo add anthropic.",
+      "visual": 0
+    },
+    {
+      "say": "Requests and responses are typed, and it supports streaming, structured outputs, retries, pagination, and tracing with OpenTelemetry.",
+      "visual": 1
+    },
+    {
+      "say": "It works across the Claude API, Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry, though minor releases may include breaking changes before version one point zero.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "A malicious iPhone app can read other apps' files.",
+  "hookText": "HOTD0G breaks the sandbox",
+  "beats": [
+    {
+      "say": "Researcher Simon Munch disclosed HOTD0G, a vulnerability affecting devices running iOS fifteen through the iOS twenty-seven point three release candidate.",
+      "visual": 0
+    },
+    {
+      "say": "A malicious app exploits a missing authorization check plus a flaw in Apple's photo handling to access other apps' files.",
+      "visual": 0
+    },
+    {
+      "say": "Munch reported it to Apple in July, then released it publicly after Apple made no progress on the report.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

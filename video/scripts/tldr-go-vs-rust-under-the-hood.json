@@ -1,0 +1,19 @@
+{
+  "hook": "Go catches this race at runtime. Rust refuses it.",
+  "hookText": "Same bug, two philosophies",
+  "beats": [
+    {
+      "say": "Two goroutines increment the same field without a lock. Go compiles the code, and its race detector can flag the conflicting writes at runtime.",
+      "visual": 0
+    },
+    {
+      "say": "Rust's borrow checker rejects the equivalent code before it runs, because both threads need exclusive access to the same field.",
+      "visual": 1
+    },
+    {
+      "say": "That is the trade in miniature: Go trusts you and checks later, Rust makes the compiler prove safety up front.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

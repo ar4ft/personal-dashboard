@@ -1,0 +1,23 @@
+{
+  "hook": "Four insurers hacked in weeks, one attack AI-driven.",
+  "hookText": "Your 401(k) portal went dark",
+  "beats": [
+    {
+      "say": "Four major US insurance and retirement companies disclosed cyberattacks in recent weeks, and at least one said the attacks were AI-driven.",
+      "visual": 0,
+      "stat": "4",
+      "statLabel": "insurers disclosing attacks"
+    },
+    {
+      "say": "Allstate pulled its own systems offline, MetLife exposed some data, and Athene lost personal information on a substantial number of people.",
+      "visual": 1
+    },
+    {
+      "say": "Principal Financial restored core systems after a twelve-day outage that shut down call centers and its website alike.",
+      "visual": 2,
+      "stat": "12 days",
+      "statLabel": "Principal Financial outage"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
