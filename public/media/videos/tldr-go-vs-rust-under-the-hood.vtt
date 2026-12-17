@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.352
+Go catches this
+
+00:00:01.164 --> 00:00:02.342
+race at runtime
+
+00:00:02.482 --> 00:00:03.731
+Rust refuses it
+
+00:00:04.254 --> 00:00:05.728
+Two goroutines increment
+
+00:00:05.539 --> 00:00:06.647
+the same field
+
+00:00:06.459 --> 00:00:07.414
+without a lock
+
+00:00:07.553 --> 00:00:08.531
+Go compiles the
+
+00:00:08.343 --> 00:00:09.451
+code and its
+
+00:00:09.263 --> 00:00:10.430
+race detector can
+
+00:00:10.242 --> 00:00:11.491
+flag the conflicting
+
+00:00:11.303 --> 00:00:12.541
+writes at runtime
+
+00:00:13.078 --> 00:00:14.292
+Rust's borrow checker
+
+00:00:14.104 --> 00:00:15.306
+rejects the equivalent
+
+00:00:15.118 --> 00:00:16.049
+code before it
+
+00:00:15.861 --> 00:00:16.438
+runs
+
+00:00:16.557 --> 00:00:17.795
+because both threads
+
+00:00:17.606 --> 00:00:19.068
+need exclusive access
+
+00:00:18.880 --> 00:00:19.658
+to the same
+
+00:00:19.470 --> 00:00:20.118
+field
+
+00:00:20.654 --> 00:00:21.396
+That is the
+
+00:00:21.208 --> 00:00:22.269
+trade in miniature
+
+00:00:22.446 --> 00:00:23.495
+Go trusts you
+
+00:00:23.307 --> 00:00:24.345
+and checks later
+
+00:00:24.569 --> 00:00:25.335
+Rust makes the
+
+00:00:25.147 --> 00:00:26.750
+compiler prove safety
+
+00:00:26.562 --> 00:00:27.352
+up front
+
+00:00:27.870 --> 00:00:28.884
+Full story on
+
+00:00:28.695 --> 00:00:29.591
+the dashboard

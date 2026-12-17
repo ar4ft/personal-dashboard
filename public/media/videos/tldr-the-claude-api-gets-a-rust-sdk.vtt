@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.470
+The Claude API
+
+00:00:01.282 --> 00:00:02.531
+now speaks Rust
+
+00:00:02.414 --> 00:00:03.203
+officially
+
+00:00:03.726 --> 00:00:04.917
+Anthropic released
+
+00:00:04.776 --> 00:00:05.978
+a Rust SDK
+
+00:00:05.813 --> 00:00:06.579
+for the Claude
+
+00:00:06.438 --> 00:00:07.747
+API in public
+
+00:00:07.559 --> 00:00:08.101
+beta
+
+00:00:08.301 --> 00:00:09.775
+installable from crates
+
+00:00:09.587 --> 00:00:10.600
+dot io with
+
+00:00:10.412 --> 00:00:12.110
+cargo add anthropic
+
+00:00:12.646 --> 00:00:14.108
+Requests and responses
+
+00:00:13.920 --> 00:00:14.638
+are typed
+
+00:00:14.769 --> 00:00:15.664
+and it supports
+
+00:00:15.476 --> 00:00:16.230
+streaming
+
+00:00:16.325 --> 00:00:17.480
+structured outputs
+
+00:00:17.587 --> 00:00:18.471
+retries
+
+00:00:18.507 --> 00:00:20.499
+pagination and tracing
+
+00:00:20.311 --> 00:00:21.584
+with OpenTelemetry
+
+00:00:22.118 --> 00:00:23.085
+It works across
+
+00:00:22.896 --> 00:00:24.110
+the Claude API
+
+00:00:24.217 --> 00:00:25.408
+Amazon Bedrock
+
+00:00:25.432 --> 00:00:26.705
+Claude Platform on
+
+00:00:26.528 --> 00:00:27.483
+AWS
+
+00:00:27.554 --> 00:00:28.839
+Google Cloud and
+
+00:00:28.675 --> 00:00:29.889
+Microsoft Foundry
+
+00:00:30.102 --> 00:00:31.363
+though minor releases
+
+00:00:31.175 --> 00:00:32.342
+may include breaking
+
+00:00:32.153 --> 00:00:33.698
+changes before version
+
+00:00:33.498 --> 00:00:34.606
+one point zero
+
+00:00:35.142 --> 00:00:36.156
+Full story on
+
+00:00:35.967 --> 00:00:36.863
+the dashboard
