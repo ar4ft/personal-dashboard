@@ -1,0 +1,21 @@
+{
+  "hook": "Free post-quantum certificates, forever, from Europe.",
+  "hookText": "Magnolia: a post-quantum CA",
+  "beats": [
+    {
+      "say": "Geomys is building Magnolia, a public post-quantum certification authority operated in Europe, and the certificates it issues will be free forever.",
+      "visual": 0
+    },
+    {
+      "say": "The trick is size: a traditional post-quantum certificate chain would run about thirteen kilobytes, while their equivalent can be as small as twenty-three hundred bytes.",
+      "visual": 0,
+      "stat": "2,300 bytes",
+      "statLabel": "smallest certificate chain"
+    },
+    {
+      "say": "Their hardware security modules are, they say, the most post-quantum-ready they have encountered, down to FIPS level three validation.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

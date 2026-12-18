@@ -1,0 +1,19 @@
+{
+  "hook": "Any process can ask macOS for the master key.",
+  "hookText": "macOS keychain master key leak",
+  "beats": [
+    {
+      "say": "On macOS, securityd hands the System keychain master key to any process that asks, with no prompt at all.",
+      "visual": 0
+    },
+    {
+      "say": "The call succeeds for non-admin and sandboxed callers alike, and the recovered key enables offline decryption of System keychain items.",
+      "visual": 0
+    },
+    {
+      "say": "Chain the two proof-of-concept programs together and you can decrypt the Wi-Fi passwords straight out of the keychain file.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

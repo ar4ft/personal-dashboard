@@ -1,0 +1,21 @@
+{
+  "hook": "Sorting strings can take hours, not seconds.",
+  "hookText": "Quadratic string sorting",
+  "beats": [
+    {
+      "say": "Sorting a hundred megabytes of strings should take a few seconds, and usually it does.",
+      "visual": 0,
+      "stat": "100 MB",
+      "statLabel": "of strings"
+    },
+    {
+      "say": "But specially prepared, utterly ordinary-looking files make GCC and Clang's sort crawl for hours, and Rust's sort for over an hour.",
+      "visual": 0
+    },
+    {
+      "say": "The trap sits in the standard libraries of all three, waiting for the wrong input shape. And the input files look completely ordinary, which is exactly what makes the slowdown so unsettling.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

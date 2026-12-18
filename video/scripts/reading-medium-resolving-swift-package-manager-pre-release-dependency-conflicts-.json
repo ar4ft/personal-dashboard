@@ -1,0 +1,19 @@
+{
+  "hook": "One beta dependency can deadlock your whole graph.",
+  "hookText": "SwiftPM pre-release conflicts",
+  "beats": [
+    {
+      "say": "Swift Package Manager isolates pre-release versions: a normal version range deliberately omits beta candidates unless it explicitly targets them.",
+      "visual": 0
+    },
+    {
+      "say": "So if your app wants a beta library while another dependency asks for the stable range, the intersection is empty and resolution aborts.",
+      "visual": 0
+    },
+    {
+      "say": "The supported escape hatch is a local path override, which SwiftPM treats with absolute authority over every transitive constraint.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

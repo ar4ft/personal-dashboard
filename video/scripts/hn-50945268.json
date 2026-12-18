@@ -1,0 +1,25 @@
+{
+  "hook": "Robots just jumped from seconds to minutes.",
+  "hookText": "π1: physical task horizon",
+  "beats": [
+    {
+      "say": "Physical Intelligence's new robot model, pi one, can handle tasks needing just under seven minutes of expert human work.",
+      "visual": 0,
+      "stat": "~7 minutes",
+      "statLabel": "physical task horizon"
+    },
+    {
+      "say": "Its predecessor from eight months ago managed thirty-nine seconds, and the one before that, eight seconds.",
+      "visual": 0,
+      "stat": "39 seconds",
+      "statLabel": "previous model"
+    },
+    {
+      "say": "That is ten times as much human work per task, tested on three hundred prompts in cluttered scenes the model had never seen. The longest tasks were entirely novel, with objects bought only for the evaluation.",
+      "visual": 0,
+      "stat": "300",
+      "statLabel": "evaluation prompts"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

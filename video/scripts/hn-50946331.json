@@ -1,0 +1,21 @@
+{
+  "hook": "Four million lines of proof for Signal.",
+  "hookText": "Verifying Signal, machine-code level",
+  "beats": [
+    {
+      "say": "Researchers have formally verified Signal's security at the machine-code level, checking the compiled code, not just the protocol on paper.",
+      "visual": 0
+    },
+    {
+      "say": "The proofs run to about four million lines of Lean, resting on roughly fifteen thousand lines of human-vetted, Signal-specific specifications.",
+      "visual": 0,
+      "stat": "4.0M lines",
+      "statLabel": "of Lean proof"
+    },
+    {
+      "say": "Humans and AI agents wrote the specifications together, while autonomous agents produced the machine-checked proofs. That combination is what finally let formal verification scale to real-world software.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

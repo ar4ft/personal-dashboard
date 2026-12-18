@@ -1,0 +1,23 @@
+{
+  "hook": "LTE on a five-dollar chip, no SIM card.",
+  "hookText": "NoModem: LTE on an ESP32-S3",
+  "beats": [
+    {
+      "say": "NoModem runs LTE on a five-dollar ESP32-S3, with no modem chip and no SIM card, doing the cellular work in software.",
+      "visual": 0,
+      "stat": "$5",
+      "statLabel": "ESP32-S3 board"
+    },
+    {
+      "say": "You can flash it from your browser in one click, then run a self-test that checks thirty cells against built-in test signals.",
+      "visual": 1
+    },
+    {
+      "say": "It searches each burst in forty-one milliseconds and identifies it in about half a second, on hardware that costs less than lunch.",
+      "visual": 2,
+      "stat": "41 ms",
+      "statLabel": "per-burst search"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

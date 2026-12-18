@@ -1,0 +1,23 @@
+{
+  "hook": "A model that thinks it is 1999.",
+  "hookText": "Relic-Y2K, cutoff 1999",
+  "beats": [
+    {
+      "say": "Relic-Y2K is a new language model trained with a knowledge cutoff of the thirty-first of December, nineteen ninety-nine.",
+      "visual": 0,
+      "stat": "1999",
+      "statLabel": "knowledge cutoff"
+    },
+    {
+      "say": "Ask it about later discoveries and it answers from the twentieth century, guessing at gene counts and gravitational waves it never read about.",
+      "visual": 0
+    },
+    {
+      "say": "It very rarely commits to the modern answer: one final answer in five thousand picks it, after seven point six million tokens.",
+      "visual": 0,
+      "stat": "1 in 5,000",
+      "statLabel": "picks the modern answer"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "Someone finally claimed Pangram's false-positive bounty.",
+  "hookText": "Pangram bounty claimed",
+  "beats": [
+    {
+      "say": "Pangram's bounty for a false positive has been claimed, after a search through more than two hundred fourteen million words of online fiction.",
+      "visual": 0,
+      "stat": "214M words",
+      "statLabel": "of fiction filtered"
+    },
+    {
+      "say": "The winner used classifiers and forty-three subagents to narrow thirty-four point six million web pages down to nine thousand seven hundred ninety-three texts.",
+      "visual": 1,
+      "stat": "43",
+      "statLabel": "subagents"
+    },
+    {
+      "say": "None of those produced a passing false positive, so they followed a different trail: an AI transcription of an audio file.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
