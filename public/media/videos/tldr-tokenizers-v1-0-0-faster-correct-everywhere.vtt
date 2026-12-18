@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.824
+Tokenizers just got
+
+00:00:01.635 --> 00:00:02.967
+fifty times faster
+
+00:00:03.486 --> 00:00:04.759
+Hugging Face released
+
+00:00:04.571 --> 00:00:06.905
+version 1.0.0 of its
+
+00:00:06.717 --> 00:00:08.202
+tokenizers library
+
+00:00:08.356 --> 00:00:09.193
+up to fifty
+
+00:00:09.005 --> 00:00:10.195
+times faster than
+
+00:00:10.007 --> 00:00:11.210
+the previous stable
+
+00:00:11.021 --> 00:00:11.752
+release
+
+00:00:11.891 --> 00:00:12.846
+It produces the
+
+00:00:12.658 --> 00:00:13.931
+same token IDs
+
+00:00:13.743 --> 00:00:15.959
+in 99.99 percent of
+
+00:00:15.771 --> 00:00:16.549
+encodes
+
+00:00:17.086 --> 00:00:18.159
+The team replaced
+
+00:00:17.970 --> 00:00:19.008
+the regex engine
+
+00:00:18.820 --> 00:00:20.222
+with custom SIMD
+
+00:00:20.034 --> 00:00:21.248
+splitters covering
+
+00:00:21.060 --> 00:00:22.203
+the main tokenizer
+
+00:00:22.015 --> 00:00:22.828
+families
+
+00:00:22.968 --> 00:00:24.771
+Those include GPT-2
+
+00:00:24.913 --> 00:00:26.800
+Llama 3 gpt-oss
+
+00:00:26.765 --> 00:00:28.050
+Mistral Tekken and
+
+00:00:27.861 --> 00:00:29.347
+Kimi K2 patterns
+
+00:00:29.870 --> 00:00:30.636
+It works in
+
+00:00:30.448 --> 00:00:31.261
+Python
+
+00:00:31.450 --> 00:00:32.900
+Rust and JavaScript
+
+00:00:32.936 --> 00:00:33.537
+and a new
+
+00:00:33.349 --> 00:00:34.551
+WebAssembly version
+
+00:00:34.363 --> 00:00:35.601
+runs in browsers
+
+00:00:35.740 --> 00:00:36.919
+Three months passed
+
+00:00:36.730 --> 00:00:37.673
+between the first
+
+00:00:37.485 --> 00:00:38.746
+release candidate and
+
+00:00:38.558 --> 00:00:39.513
+this release
+
+00:00:40.038 --> 00:00:41.052
+Full story on
+
+00:00:40.863 --> 00:00:41.759
+the dashboard

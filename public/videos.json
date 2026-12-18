@@ -2,6 +2,272 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-testing-the-limits-of-inference-scaling-for-mathematics",
+      "feedId": "tldr:testing-the-limits-of-inference-scaling-for-mathematics",
+      "title": "Testing the Limits of Inference Scaling for Mathematics",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1349361ac02a28c0464c7c4f5771177de6522200/tldr-testing-the-limits-of-inference-scaling-for-mathematics.mp4",
+      "poster": "media/videos/tldr-testing-the-limits-of-inference-scaling-for-mathematics.jpg",
+      "captions": "media/videos/tldr-testing-the-limits-of-inference-scaling-for-mathematics.vtt",
+      "duration": 39.79,
+      "transcript": "Bigger budgets kept solving unsolved math Epoch AI gave models much bigger budgets on hard, unsolved math problems, in an experiment costing about 4.5 million dollars. The gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution. Budgets reached thirty-two times the benchmark default of three hundred dollars per problem. But waiting beat scaling: a single three-hundred-dollar attempt by the newer model solved twelve percent, more than its predecessor managed at ninety-six hundred dollars per problem. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:25:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-tokenizers-v1-0-0-faster-correct-everywhere",
+      "feedId": "tldr:tokenizers-v1-0-0-faster-correct-everywhere",
+      "title": "Tokenizers v1.0.0: Faster. Correct. Everywhere",
+      "source": "TLDR",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7072695bbcef2e7ac97eb9a089292f77b6cd7c79/tldr-tokenizers-v1-0-0-faster-correct-everywhere.mp4",
+      "poster": "media/videos/tldr-tokenizers-v1-0-0-faster-correct-everywhere.jpg",
+      "captions": "media/videos/tldr-tokenizers-v1-0-0-faster-correct-everywhere.vtt",
+      "duration": 42.79,
+      "transcript": "Tokenizers just got fifty times faster Hugging Face released version 1.0.0 of its tokenizers library, up to fifty times faster than the previous stable release. It produces the same token IDs in 99.99 percent of encodes. The team replaced the regex engine with custom SIMD splitters covering the main tokenizer families. Those include GPT-2, Llama 3, gpt-oss, Mistral Tekken and Kimi K2 patterns. It works in Python, Rust and JavaScript, and a new WebAssembly version runs in browsers. Three months passed between the first release candidate and this release. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:25:03Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-perplexity-releases-hydra-1-flash",
+      "feedId": "reading:simplifyingai-perplexity-releases-hydra-1-flash",
+      "title": "Perplexity Releases Hydra 1 Flash",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bc0ac75a49fb7c7cdebc1d9d11b41b1addf0a9cf/reading-simplifyingai-perplexity-releases-hydra-1-flash.mp4",
+      "poster": "media/videos/reading-simplifyingai-perplexity-releases-hydra-1-flash.jpg",
+      "captions": "media/videos/reading-simplifyingai-perplexity-releases-hydra-1-flash.vtt",
+      "duration": 38.15,
+      "transcript": "An open model that researches in teams Perplexity released Hydra 1 Flash, an open-weight research model splitting tasks across agents on the live web. Weights and harness are MIT licensed. One agent divides the work while the rest coordinate over a common message board. It was trained with teams of four, and Perplexity also tested teams of eight and sixteen. Hydra is a 321 billion parameter mixture-of-experts model, eight experts active per token. Legal research reportedly drops from nearly an hour to under five minutes. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:24:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-meta-launches-muse-video-2-and-muse-image-2",
+      "feedId": "reading:simplifyingai-meta-launches-muse-video-2-and-muse-image-2",
+      "title": "Meta Launches Muse Video 2 And Muse Image 2",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4ad9553a1055cc7a52f889ed59415cb7be39982e/reading-simplifyingai-meta-launches-muse-video-2-and-muse-image-2.mp4",
+      "poster": "media/videos/reading-simplifyingai-meta-launches-muse-video-2-and-muse-image-2.jpg",
+      "captions": "media/videos/reading-simplifyingai-meta-launches-muse-video-2-and-muse-image-2.vtt",
+      "duration": 39.16,
+      "transcript": "One prompt, a thirty-second multi-shot clip Meta released Muse Video 2 and Muse Image 2 for generating and editing video and images. They roll out across the Muse app, Meta Model API, Instagram, Edits and WhatsApp. Video 2 builds multi-shot clips with synced sound, up to thirty seconds from one prompt. It can extend a clip seamlessly and edit footage in plain language. Image 2 improves realism, text and editing, keeping the same person consistent. Pricing is eight cents per video second, one cent per image. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:23:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-thisweekinrust-ferridriver",
+      "feedId": "reading:thisweekinrust-ferridriver",
+      "title": "ferridriver",
+      "source": "This Week in Rust",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/salamaashoush/ferridriver",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ea4614d2b4007a6e36b669619a991f5190361684/reading-thisweekinrust-ferridriver.mp4",
+      "poster": "media/videos/reading-thisweekinrust-ferridriver.jpg",
+      "captions": "media/videos/reading-thisweekinrust-ferridriver.vtt",
+      "duration": 37.7,
+      "transcript": "Browser automation in Rust, no Node required This Week in Rust's crate of the week is ferridriver, a Rust implementation of the Playwright browser automation API. No Node or Bun is involved in the run path. It covers Chromium, Firefox, Playwright WebKit, Safari, Ladybird and Lightpanda behind one surface. Protocols include CDP, WebDriver BiDi and classic WebDriver. The runner's own overhead is twenty-seven times lower in its test. A worker is a thread with a QuickJS virtual machine, not a Node process. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:23:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-adults-want-an-ai-opt-out-too",
+      "feedId": "reading:techbrew-adults-want-an-ai-opt-out-too",
+      "title": "Adults Want an AI Opt-Out Too",
+      "source": "Tech Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.techbrew.com/stories/adults-want-an-ai-opt-out-too",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b7e93f9cd5b9ba87a3e97c990cfc178f07f10ad1/reading-techbrew-adults-want-an-ai-opt-out-too.mp4",
+      "poster": "media/videos/reading-techbrew-adults-want-an-ai-opt-out-too.jpg",
+      "captions": "media/videos/reading-techbrew-adults-want-an-ai-opt-out-too.vtt",
+      "duration": 33.76,
+      "transcript": "Adults want an AI off switch too Google will let schools and parents turn off AI in Search under a one-billion-dollar FTC settlement. Many adults want the same control. Adobe is letting Photoshop users turn off generative AI features, with other apps to follow. Canva also let slide makers disable generative AI tools before Thanksgiving. Sixty percent of US adults in a Pew survey want more control over AI in their lives. Google shows no sign of offering adults AI-free Search. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:22:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-aiweekly-chemical-clue-leads-custom-ai-model-to-new-family-of-supercondu",
+      "feedId": "reading:aiweekly-chemical-clue-leads-custom-ai-model-to-new-family-of-superconductors",
+      "title": "Chemical Clue Leads Custom AI Model to New Family of Superconductors",
+      "source": "True Positive Weekly",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@04a9a0c7d9eaa5fd187ec05b8a83881e5b30b393/reading-aiweekly-chemical-clue-leads-custom-ai-model-to-new-family-of-supercondu.mp4",
+      "poster": "media/videos/reading-aiweekly-chemical-clue-leads-custom-ai-model-to-new-family-of-supercondu.jpg",
+      "captions": "media/videos/reading-aiweekly-chemical-clue-leads-custom-ai-model-to-new-family-of-supercondu.vtt",
+      "duration": 38.75,
+      "transcript": "AI predicted a superconductor, and it worked Physicists lack a general rule for when crystals superconduct. A Cornell model trained on a century of data handed chemists a target that worked. The model predicted a compound of platinum, lead and bismuth would become superconducting at 2.93 Kelvin. That is less than three degrees above absolute zero. Researchers call it the first quantitative agreement between predicted and measured superconductivity temperature in a material. It points to AI-powered materials science finding candidates experiments missed. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:21:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-morningbrew-openais-possible-privacy-headache-machine",
+      "feedId": "reading:morningbrew-openais-possible-privacy-headache-machine",
+      "title": "OpenAI's Possible Privacy-Headache Machine",
+      "source": "Morning Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.morningbrew.com/stories/openais-possible-privacy-headache-machine",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@10e1b028060efde5c553bdb18bb6f6f9fcbf50a8/reading-morningbrew-openais-possible-privacy-headache-machine.mp4",
+      "poster": "media/videos/reading-morningbrew-openais-possible-privacy-headache-machine.jpg",
+      "captions": "media/videos/reading-morningbrew-openais-possible-privacy-headache-machine.vtt",
+      "duration": 37.0,
+      "transcript": "Can this model really read shredded documents? Unverified videos claim OpenAI's GPT-6.3 Astra can piece together private information relatively easily. OpenAI has not confirmed or commented on those claims. The Verge tested the claims and got mixed results. Password guessing and lipreading looked questionable, but the model decoded writing from pen movements. Another video showed it reconstructing four cross-cut shredded documents in about twenty minutes. The Verge did not try that one, so treat the scariest claims carefully. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:21:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-aws-waf-expands-its-ip-reputation-rules-for-ai-driven-attacks",
+      "feedId": "tldr:aws-waf-expands-its-ip-reputation-rules-for-ai-driven-attacks",
+      "title": "AWS WAF Expands Its IP Reputation Rules for AI-Driven Attacks",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@928d51c4102055bc946f18c57b8bc641b90d3680/tldr-aws-waf-expands-its-ip-reputation-rules-for-ai-driven-attacks.mp4",
+      "poster": "media/videos/tldr-aws-waf-expands-its-ip-reputation-rules-for-ai-driven-attacks.jpg",
+      "captions": "media/videos/tldr-aws-waf-expands-its-ip-reputation-rules-for-ai-driven-attacks.vtt",
+      "duration": 38.18,
+      "transcript": "AWS WAF now tracks AI attack infrastructure AWS added IP addresses associated with automated attack infrastructure to its managed WAF reputation list. Customers already using the rule group get the updated indicators automatically. The change is aimed at AI-driven attacks hitting web applications. It complements AWS Network Firewall threat detection at the network layer. Together, teams get coverage at both the application and network layers. Existing users of the managed rule group do not need to rebuild their rules to receive it. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:20:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-what-happens-after-an-agent-pull-request-merges",
+      "feedId": "tldr:what-happens-after-an-agent-pull-request-merges",
+      "title": "What Happens After an Agent Pull Request Merges",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@41ab1d1657d3ec598de632754833aabdcb9057cf/tldr-what-happens-after-an-agent-pull-request-merges.mp4",
+      "poster": "media/videos/tldr-what-happens-after-an-agent-pull-request-merges.jpg",
+      "captions": "media/videos/tldr-what-happens-after-an-agent-pull-request-merges.vtt",
+      "duration": 38.68,
+      "transcript": "Agent pull requests needed more fixes Across two hundred public repositories, 13.7 percent of agent-written pull requests needed a fix or revert within twenty-eight days of merging. For human-written ones, the figure was seven percent. Agent pull requests were also twice as likely to be large. That size difference explains much of the raw gap in bad merges. Comparing similar-sized changes in the same repository, the gap narrowed to 1.1 percentage points. At equal size, that difference was statistically indistinguishable from zero. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:19:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-announcing-typescript-7-1",
+      "feedId": "tldr:announcing-typescript-7-1",
+      "title": "Announcing TypeScript 7.1",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2530b424e26cdb464724319231763cc1f47f19b5/tldr-announcing-typescript-7-1.mp4",
+      "poster": "media/videos/tldr-announcing-typescript-7-1.jpg",
+      "captions": "media/videos/tldr-announcing-typescript-7-1.vtt",
+      "duration": 42.64,
+      "transcript": "TypeScript 7.1 brings a new compiler API Microsoft announced TypeScript 7.1, with better speed and memory usage. It also improves the API and gives content mapper packages more powerful features and defaults. Ambient module declarations can now specify import attributes, so a tool can tell whether a CSS import returns text or a CSSStyleSheet. The new compiler API offers synchronous and Promise-based clients. TypeScript 7.1 also supports es2026 as a stable target and library option. A new option controls dynamic import extension rewriting. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:19:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-zcash-activates-nu8-with-quantum-resistant-transparent-addresses",
+      "feedId": "tldr:zcash-activates-nu8-with-quantum-resistant-transparent-addresses",
+      "title": "Zcash Activates NU8 With Quantum-Resistant Transparent Addresses",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fd8d2bda698b8bae49ae8c20a54504fd9d2c9b85/tldr-zcash-activates-nu8-with-quantum-resistant-transparent-addresses.mp4",
+      "poster": "media/videos/tldr-zcash-activates-nu8-with-quantum-resistant-transparent-addresses.jpg",
+      "captions": "media/videos/tldr-zcash-activates-nu8-with-quantum-resistant-transparent-addresses.vtt",
+      "duration": 46.46,
+      "transcript": "Zcash switched on quantum-resistant addresses Zcash Network Upgrade 8 went live on mainnet at block 3,685,000 on December 17. It adds an address format for post-quantum transparent payments. The addresses rely on Bonsai, a hash-based scheme derived from SPHINCS plus, targeting 160-bit security. Its signatures are 7,812 bytes, under half the comparable NIST variant. Early uptake was tiny: of roughly 12.1 million ZEC in the transparent pool, just 2.64 ZEC sat in post-quantum addresses that morning. The upgrade also closes the Sapling pool to new deposits. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:18:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-blockchain-powered-malware-open-vsx-extensions-ethereum-c2",
+      "feedId": "tldr:blockchain-powered-malware-open-vsx-extensions-ethereum-c2",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum Into C2",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0285b0fbcc67651413c7456c973e96cad9e69208/tldr-blockchain-powered-malware-open-vsx-extensions-ethereum-c2.mp4",
+      "poster": "media/videos/tldr-blockchain-powered-malware-open-vsx-extensions-ethereum-c2.jpg",
+      "captions": "media/videos/tldr-blockchain-powered-malware-open-vsx-extensions-ethereum-c2.vtt",
+      "duration": 37.34,
+      "transcript": "Sixteen editor extensions hid malware in Ethereum Unit 42 tied sixteen typosquatted Open VSX Solidity extensions to a single campaign. Their more than two hundred thousand installs were likely bot-inflated. Each extension worked as a real linter while setting up persistence. It used a LaunchAgent on macOS, a systemd user service on Linux, or a Run key on Windows. On Windows, the payload URL was not hardcoded in the extension. It was read from the Ethereum blockchain, turning the chain into command and control. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:17:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-badfriend-candiru-zero-click-exploit-android-wechat",
+      "feedId": "tldr:badfriend-candiru-zero-click-exploit-android-wechat",
+      "title": "BADFRIEND: A Look at Candiru's In-the-Wild Zero-Click Exploit Against Android WeChat Users",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@041e3511acff9f0e8bfa59eec6608f76da5a7594/tldr-badfriend-candiru-zero-click-exploit-android-wechat.mp4",
+      "poster": "media/videos/tldr-badfriend-candiru-zero-click-exploit-android-wechat.jpg",
+      "captions": "media/videos/tldr-badfriend-candiru-zero-click-exploit-android-wechat.vtt",
+      "duration": 40.65,
+      "transcript": "A friend request was enough to break WeChat Citizen Lab reconstructed BADFRIEND, a Candiru zero-click exploit against Android WeChat users. It gained full app privileges from a friend request and the victim opening the app. The chain used six logic bugs and no memory corruption. An unescaped avatar URL was injected through server XML into an unsafe SQL query on the client. Following disclosure to Tencent, the chain was mitigated server-side by at least October 10, 2026. Full client fixes appeared in WeChat's 8.0.80 family of releases. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:17:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-hackers-breach-us-justice-department-emergency-alert-system",
+      "feedId": "tldr:hackers-breach-us-justice-department-emergency-alert-system",
+      "title": "Hackers Breach US Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e92b69d397f525eeefca91586e6d9f585f950a7c/tldr-hackers-breach-us-justice-department-emergency-alert-system.mp4",
+      "poster": "media/videos/tldr-hackers-breach-us-justice-department-emergency-alert-system.jpg",
+      "captions": "media/videos/tldr-hackers-breach-us-justice-department-emergency-alert-system.vtt",
+      "duration": 39.5,
+      "transcript": "Hackers copied files from a DOJ alert system Attackers copied files from a Justice Department emergency alert system on December 10. The files are believed to include employee phone numbers and text communications. The wave exploits NemesIIS, an unauthenticated IIS and ASP.NET code execution flaw patched on December 8. A single web request, with no login, could run code on a server. The department took the system offline and says it was already being retired. Attackers left web shells on eighty-one US government servers in under thirteen hours. Full story on the dashboard.",
+      "createdAt": "2026-12-18T15:16:28Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50926093",
       "feedId": "hn:50926093",
       "title": "Evolving a Coding Font for Astigmatism",
