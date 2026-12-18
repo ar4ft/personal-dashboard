@@ -2,6 +2,221 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50951473",
+      "feedId": "hn:50951473",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI",
+        "Programming"
+      ],
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0ef6f29729bee827419e1e524a8624faa2d33f85/hn-50951473.mp4",
+      "poster": "media/videos/hn-50951473.jpg",
+      "captions": "media/videos/hn-50951473.vtt",
+      "duration": 27.81,
+      "transcript": "Apple's models, inside Wolfram Language. A Wolfram Community contribution shows using Apple's foundation models directly inside Wolfram Language sessions. The post was selected by Wolfram's Editorial Board for its Staff Picks, a mark of featured contributions in the community. For Mac and Wolfram users, it points to Apple's on-device models becoming part of a computational notebook workflow. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:23:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "feedId": "reading:wired-a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fd458499960eb0725c9f458a84ecec5151e63893/reading-wired-a-kill-switch-for-ai-chips-is-a-security-nightmare.mp4",
+      "poster": "media/videos/reading-wired-a-kill-switch-for-ai-chips-is-a-security-nightmare.jpg",
+      "captions": "media/videos/reading-wired-a-kill-switch-for-ai-chips-is-a-security-nightmare.vtt",
+      "duration": 29.97,
+      "transcript": "A kill switch inside every AI chip? The US Commerce Secretary said a coming rule would require tracking software on advanced chips, with a kill switch that bricks them in China. Congress is already considering the Chip Security Act, which would use ping-based verification to estimate where cutting-edge chips are located. Nvidia opposes kill switches, arguing single-point controls make technology vulnerable to hackers rather than safer. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:22:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50953208",
+      "feedId": "hn:50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cf8f36fc466c09a93ee8b71168394e4035a32cd2/hn-50953208.mp4",
+      "poster": "media/videos/hn-50953208.jpg",
+      "captions": "media/videos/hn-50953208.vtt",
+      "duration": 30.95,
+      "transcript": "ChatGPT can now listen, speak and see. OpenAI calls GPT-Live-1.2 its smartest and most natural sounding voice model yet, now with native support for full-duplex video. It can watch your camera or shared phone screen while listening and responding, for step by step guidance or translating written text in real time. Fifteen new voices bring the total to forty-one unique voices across eleven languages in ChatGPT. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:22:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50953345",
+      "feedId": "hn:50953345",
+      "title": "Anthropic's Rattle Language",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://github.com/anthropics/rattle",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a518c9c6b30cf3634190c366a1c162939c91c99a/hn-50953345.mp4",
+      "poster": "media/videos/hn-50953345.jpg",
+      "captions": "media/videos/hn-50953345.vtt",
+      "duration": 34.43,
+      "transcript": "A language that proves code to the bytes. Rattle is Anthropic's Rust-like, dependently typed research language, built for end-to-end verification of general purpose programs down to the executable bytes. It aims for ten times faster debug builds than Rust, with under one hundred milliseconds from an edit to a binary in incremental mode. Anthropic warns it is a research preview, not security audited, and currently only supports x86-64 Linux with no glibc. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:21:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50953587",
+      "feedId": "hn:50953587",
+      "title": "Gemini Helium",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5aa6fdb45b9a113e238bbd9362f82427152375ec/hn-50953587.mp4",
+      "poster": "media/videos/hn-50953587.jpg",
+      "captions": "media/videos/hn-50953587.vtt",
+      "duration": 33.52,
+      "transcript": "Same intelligence, over 40% fewer tokens. Google says Gemini Helium matches Gemini Hydrogen's top intelligence score at its default thinking setting, while using over forty percent fewer output tokens. In Google's internal live coding tests, it lowered estimated costs by twenty to thirty percent and completed coding turns up to two times faster. It has a one million token context window, priced at a dollar fifty per million input tokens and seven fifty per million output. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:21:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91458276",
+      "feedId": "reading:inc-91458276",
+      "title": "Claude’s New Widgets Are Forcing the Future of the iPhone, Whether Apple Likes It or Not",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "url": "https://www.inc.com/jason-aten/claudes-new-widgets-are-forcing-the-future-of-the-iphone-whether-apple-likes-it-or-not/91458276",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@05b6bd66ac5c8d10bfc252b7676313c20c6217d1/reading-inc-91458276.mp4",
+      "poster": "media/videos/reading-inc-91458276.jpg",
+      "captions": "media/videos/reading-inc-91458276.vtt",
+      "duration": 24.79,
+      "transcript": "Claude widgets beat Siri to the iPhone future. Inc argues Claude's new widgets are forcing the future of the iPhone, whether Apple likes it or not. The piece says Claude Widgets is what Apple should have given users with Siri and Apple Intelligence. It is a sharp take on who gets to define the next iPhone interface: Apple, or the AI assistants running on it. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:20:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50956530",
+      "feedId": "hn:50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1ed5f62f7bc118ada2b3102aba0dcd56adcc0a8d/hn-50956530.mp4",
+      "poster": "media/videos/hn-50956530.jpg",
+      "captions": "media/videos/hn-50956530.vtt",
+      "duration": 37.19,
+      "transcript": "107.9 tokens a second on one 3090. This project runs Mistral 5 Nano, a ninety-five billion parameter model, at one hundred seven point nine tokens per second on a single RTX 3090. The setup used one 3090, a Ryzen 9 processor, sixty-four gigabytes of memory and Windows 11, built on llama dot cpp. Version one point one processed prompts three point six to four point two times faster than version one across four, sixteen and thirty-two K contexts. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:20:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50957123",
+      "feedId": "hn:50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f6db132a2c4fa8c94d007b97979f9b1bab7dbebc/hn-50957123.mp4",
+      "poster": "media/videos/hn-50957123.jpg",
+      "captions": "media/videos/hn-50957123.vtt",
+      "duration": 34.43,
+      "transcript": "CockroachDB source is going private. Cockroach Labs says new versions of CockroachDB will no longer be published to its public repository, and Pebble, its storage engine, moves too. The company cites AI: language models can surface implementation details and attack surfaces at a scale that changes the security calculus of source availability. CockroachDB began open source, moved to the Business Source License in twenty nineteen, then its own software license in twenty twenty-four. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:19:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50957517",
+      "feedId": "hn:50957517",
+      "title": "Muse Glimmer 30B",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b954fe830d692402c06fc7b7a6541c18bc53ba9/hn-50957517.mp4",
+      "poster": "media/videos/hn-50957517.jpg",
+      "captions": "media/videos/hn-50957517.vtt",
+      "duration": 26.25,
+      "transcript": "Meta puts a 30B model on stage. Meta's developer site now lists Muse Glimmer, a thirty billion parameter model, as a new entry in its model lineup. The listing itself is the news here: a fresh thirty B model from Meta, presented for developers to explore. Details beyond the name and size are on Meta's model page, linked from the dashboard story. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:19:23Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50957839",
+      "feedId": "hn:50957839",
+      "title": "Immich v4.0",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3de402f95841b3db4776247d064613d46cebd726/hn-50957839.mp4",
+      "poster": "media/videos/hn-50957839.jpg",
+      "captions": "media/videos/hn-50957839.vtt",
+      "duration": 30.95,
+      "transcript": "Immich 4.0 lands before the holidays. Immich version four point zero is out, with passkeys, Apprise notifications, HDR preview images and bulk tag updates on the web. FUTO Backups has also entered public beta inside this release, and the team invites users to try it and report back. It includes breaking changes and an easier migration path to newer Postgres versions, with Postgres nineteen now encouraged. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:18:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50958066",
+      "feedId": "hn:50958066",
+      "title": "Bun v1.5",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://bun.com/blog/bun-v1.5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5b82bf575ebaa6b882235eea7d9e9e21df7de417/hn-50958066.mp4",
+      "poster": "media/videos/hn-50958066.jpg",
+      "captions": "media/videos/hn-50958066.vtt",
+      "duration": 30.83,
+      "transcript": "Bun 1.5 compiles TypeScript to machine code. Bun one point five compiles TypeScript and JavaScript to machine code ahead of time, npm packages included, into a native executable. A compiled Express server starts three point five times faster than on Bun's JIT and uses thirty-nine percent less memory. Bun also gains a built-in type checker, linter and formatter, and the team says it closed over one thousand three hundred issues. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:18:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-history-of-mathematics-timeline",
+      "feedId": "reading:abakcus-history-of-mathematics-timeline",
+      "title": "History of Mathematics Timeline: 45,000 Years in 223 Moments",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/history-of-mathematics-timeline",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8cd10fe901332bd4dd3c9f29fd9e4152ca243662/reading-abakcus-history-of-mathematics-timeline.mp4",
+      "poster": "media/videos/reading-abakcus-history-of-mathematics-timeline.jpg",
+      "captions": "media/videos/reading-abakcus-history-of-mathematics-timeline.vtt",
+      "duration": 31.87,
+      "transcript": "45,000 years of math in 223 moments. Abakcus charts forty-five thousand years of mathematics in two hundred twenty-three dated moments, across ten eras and eight fields. It starts with tally marks on bone, passes through Babylonian tablets and Greek proofs, and ends with computer-checked proofs. One hundred twenty-three larger dots mark the turning points, and forty-seven moments open a longer Abakcus piece. Full story on the dashboard.",
+      "createdAt": "2026-12-18T23:17:55Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-testing-the-limits-of-inference-scaling-for-mathematics",
       "feedId": "tldr:testing-the-limits-of-inference-scaling-for-mathematics",
       "title": "Testing the Limits of Inference Scaling for Mathematics",
