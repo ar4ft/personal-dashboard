@@ -1,0 +1,21 @@
+{
+  "hook": "Zcash switched on quantum-resistant addresses",
+  "hookText": "Zcash switched on quantum-resistant addresses",
+  "beats": [
+    {
+      "say": "Zcash Network Upgrade 8 went live on mainnet at block 3,685,000 on December 17. It adds an address format for post-quantum transparent payments.",
+      "visual": 0,
+      "stat": "7,812",
+      "statLabel": "bytes per Bonsai signature"
+    },
+    {
+      "say": "The addresses rely on Bonsai, a hash-based scheme derived from SPHINCS plus, targeting 160-bit security. Its signatures are 7,812 bytes, under half the comparable NIST variant.",
+      "visual": 1
+    },
+    {
+      "say": "Early uptake was tiny: of roughly 12.1 million ZEC in the transparent pool, just 2.64 ZEC sat in post-quantum addresses that morning. The upgrade also closes the Sapling pool to new deposits.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

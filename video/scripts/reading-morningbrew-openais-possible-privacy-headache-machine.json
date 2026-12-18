@@ -1,0 +1,21 @@
+{
+  "hook": "Can this model really read shredded documents?",
+  "hookText": "Can this model really read shredded documents?",
+  "beats": [
+    {
+      "say": "Unverified videos claim OpenAI's GPT-6.3 Astra can piece together private information relatively easily. OpenAI has not confirmed or commented on those claims.",
+      "visual": 0,
+      "stat": "20 min",
+      "statLabel": "claimed shredder reconstruction time"
+    },
+    {
+      "say": "The Verge tested the claims and got mixed results. Password guessing and lipreading looked questionable, but the model decoded writing from pen movements.",
+      "visual": 1
+    },
+    {
+      "say": "Another video showed it reconstructing four cross-cut shredded documents in about twenty minutes. The Verge did not try that one, so treat the scariest claims carefully.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

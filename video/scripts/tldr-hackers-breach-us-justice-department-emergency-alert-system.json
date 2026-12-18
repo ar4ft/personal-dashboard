@@ -1,0 +1,21 @@
+{
+  "hook": "Hackers copied files from a DOJ alert system",
+  "hookText": "Hackers copied files from a DOJ alert system",
+  "beats": [
+    {
+      "say": "Attackers copied files from a Justice Department emergency alert system on December 10. The files are believed to include employee phone numbers and text communications.",
+      "visual": 0,
+      "stat": "81",
+      "statLabel": "government servers got web shells"
+    },
+    {
+      "say": "The wave exploits NemesIIS, an unauthenticated IIS and ASP.NET code execution flaw patched on December 8. A single web request, with no login, could run code on a server.",
+      "visual": 1
+    },
+    {
+      "say": "The department took the system offline and says it was already being retired. Attackers left web shells on eighty-one US government servers in under thirteen hours.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

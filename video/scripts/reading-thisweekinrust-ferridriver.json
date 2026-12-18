@@ -1,0 +1,21 @@
+{
+  "hook": "Browser automation in Rust, no Node required",
+  "hookText": "Browser automation in Rust, no Node required",
+  "beats": [
+    {
+      "say": "This Week in Rust's crate of the week is ferridriver, a Rust implementation of the Playwright browser automation API. No Node or Bun is involved in the run path.",
+      "visual": 0,
+      "stat": "27x",
+      "statLabel": "lower runner overhead"
+    },
+    {
+      "say": "It covers Chromium, Firefox, Playwright WebKit, Safari, Ladybird and Lightpanda behind one surface. Protocols include CDP, WebDriver BiDi and classic WebDriver.",
+      "visual": 1
+    },
+    {
+      "say": "The runner's own overhead is twenty-seven times lower in its test. A worker is a thread with a QuickJS virtual machine, not a Node process.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

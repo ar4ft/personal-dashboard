@@ -1,0 +1,21 @@
+{
+  "hook": "Agent pull requests needed more fixes",
+  "hookText": "Agent pull requests needed more fixes",
+  "beats": [
+    {
+      "say": "Across two hundred public repositories, 13.7 percent of agent-written pull requests needed a fix or revert within twenty-eight days of merging. For human-written ones, the figure was seven percent.",
+      "visual": 0,
+      "stat": "13.7%",
+      "statLabel": "of agent PRs needed a fix or revert"
+    },
+    {
+      "say": "Agent pull requests were also twice as likely to be large. That size difference explains much of the raw gap in bad merges.",
+      "visual": 1
+    },
+    {
+      "say": "Comparing similar-sized changes in the same repository, the gap narrowed to 1.1 percentage points. At equal size, that difference was statistically indistinguishable from zero.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

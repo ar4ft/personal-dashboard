@@ -1,0 +1,19 @@
+{
+  "hook": "TypeScript 7.1 brings a new compiler API",
+  "hookText": "TypeScript 7.1 brings a new compiler API",
+  "beats": [
+    {
+      "say": "Microsoft announced TypeScript 7.1, with better speed and memory usage. It also improves the API and gives content mapper packages more powerful features and defaults.",
+      "visual": 0
+    },
+    {
+      "say": "Ambient module declarations can now specify import attributes, so a tool can tell whether a CSS import returns text or a CSSStyleSheet. The new compiler API offers synchronous and Promise-based clients.",
+      "visual": 1
+    },
+    {
+      "say": "TypeScript 7.1 also supports es2026 as a stable target and library option. A new option controls dynamic import extension rewriting.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

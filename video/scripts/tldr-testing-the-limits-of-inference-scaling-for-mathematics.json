@@ -1,0 +1,21 @@
+{
+  "hook": "Bigger budgets kept solving unsolved math",
+  "hookText": "Bigger budgets kept solving unsolved math",
+  "beats": [
+    {
+      "say": "Epoch AI gave models much bigger budgets on hard, unsolved math problems, in an experiment costing about 4.5 million dollars. The gains held as runs got longer and more agents worked together.",
+      "visual": 0,
+      "stat": "6",
+      "statLabel": "previously unsolved problems solved"
+    },
+    {
+      "say": "The models solved six problems with no previously published solution. Budgets reached thirty-two times the benchmark default of three hundred dollars per problem.",
+      "visual": 1
+    },
+    {
+      "say": "But waiting beat scaling: a single three-hundred-dollar attempt by the newer model solved twelve percent, more than its predecessor managed at ninety-six hundred dollars per problem.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

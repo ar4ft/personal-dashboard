@@ -1,0 +1,19 @@
+{
+  "hook": "AWS WAF now tracks AI attack infrastructure",
+  "hookText": "AWS WAF now tracks AI attack infrastructure",
+  "beats": [
+    {
+      "say": "AWS added IP addresses associated with automated attack infrastructure to its managed WAF reputation list. Customers already using the rule group get the updated indicators automatically.",
+      "visual": 0
+    },
+    {
+      "say": "The change is aimed at AI-driven attacks hitting web applications. It complements AWS Network Firewall threat detection at the network layer.",
+      "visual": 1
+    },
+    {
+      "say": "Together, teams get coverage at both the application and network layers. Existing users of the managed rule group do not need to rebuild their rules to receive it.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

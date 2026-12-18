@@ -1,0 +1,21 @@
+{
+  "hook": "An open model that researches in teams",
+  "hookText": "An open model that researches in teams",
+  "beats": [
+    {
+      "say": "Perplexity released Hydra 1 Flash, an open-weight research model splitting tasks across agents on the live web. Weights and harness are MIT licensed.",
+      "visual": 0,
+      "stat": "321B",
+      "statLabel": "parameters, 8 experts active"
+    },
+    {
+      "say": "One agent divides the work while the rest coordinate over a common message board. It was trained with teams of four, and Perplexity also tested teams of eight and sixteen.",
+      "visual": 1
+    },
+    {
+      "say": "Hydra is a 321 billion parameter mixture-of-experts model, eight experts active per token. Legal research reportedly drops from nearly an hour to under five minutes.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

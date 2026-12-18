@@ -1,0 +1,21 @@
+{
+  "hook": "Tokenizers just got fifty times faster",
+  "hookText": "Tokenizers just got fifty times faster",
+  "beats": [
+    {
+      "say": "Hugging Face released version 1.0.0 of its tokenizers library, up to fifty times faster than the previous stable release. It produces the same token IDs in 99.99 percent of encodes.",
+      "visual": 0,
+      "stat": "50x",
+      "statLabel": "faster than 0.23"
+    },
+    {
+      "say": "The team replaced the regex engine with custom SIMD splitters covering the main tokenizer families. Those include GPT-2, Llama 3, gpt-oss, Mistral Tekken and Kimi K2 patterns.",
+      "visual": 1
+    },
+    {
+      "say": "It works in Python, Rust and JavaScript, and a new WebAssembly version runs in browsers. Three months passed between the first release candidate and this release.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
