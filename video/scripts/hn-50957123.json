@@ -1,0 +1,21 @@
+{
+  "hook": "CockroachDB source is going private.",
+  "hookText": "CockroachDB goes closed source",
+  "beats": [
+    {
+      "say": "Cockroach Labs says new versions of CockroachDB will no longer be published to its public repository, and Pebble, its storage engine, moves too.",
+      "visual": 0
+    },
+    {
+      "say": "The company cites AI: language models can surface implementation details and attack surfaces at a scale that changes the security calculus of source availability.",
+      "visual": 0
+    },
+    {
+      "say": "CockroachDB began open source, moved to the Business Source License in twenty nineteen, then its own software license in twenty twenty-four.",
+      "visual": 0,
+      "stat": "2019",
+      "statLabel": "Business Source License"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

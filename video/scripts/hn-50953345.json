@@ -1,0 +1,21 @@
+{
+  "hook": "A language that proves code to the bytes.",
+  "hookText": "Anthropic's Rattle language",
+  "beats": [
+    {
+      "say": "Rattle is Anthropic's Rust-like, dependently typed research language, built for end-to-end verification of general purpose programs down to the executable bytes.",
+      "visual": 0
+    },
+    {
+      "say": "It aims for ten times faster debug builds than Rust, with under one hundred milliseconds from an edit to a binary in incremental mode.",
+      "visual": 0,
+      "stat": "10x",
+      "statLabel": "faster debug builds aim"
+    },
+    {
+      "say": "Anthropic warns it is a research preview, not security audited, and currently only supports x86-64 Linux with no glibc.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

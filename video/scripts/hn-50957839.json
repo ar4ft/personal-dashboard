@@ -1,0 +1,21 @@
+{
+  "hook": "Immich 4.0 lands before the holidays.",
+  "hookText": "Immich v4.0 released",
+  "beats": [
+    {
+      "say": "Immich version four point zero is out, with passkeys, Apprise notifications, HDR preview images and bulk tag updates on the web.",
+      "visual": 0
+    },
+    {
+      "say": "FUTO Backups has also entered public beta inside this release, and the team invites users to try it and report back.",
+      "visual": 1
+    },
+    {
+      "say": "It includes breaking changes and an easier migration path to newer Postgres versions, with Postgres nineteen now encouraged.",
+      "visual": 2,
+      "stat": "v4.0",
+      "statLabel": "major release"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

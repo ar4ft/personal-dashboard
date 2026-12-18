@@ -1,0 +1,25 @@
+{
+  "hook": "107.9 tokens a second on one 3090.",
+  "hookText": "Mistral 5 Nano on one RTX 3090",
+  "beats": [
+    {
+      "say": "This project runs Mistral 5 Nano, a ninety-five billion parameter model, at one hundred seven point nine tokens per second on a single RTX 3090.",
+      "visual": 0,
+      "stat": "107.9",
+      "statLabel": "tokens per second"
+    },
+    {
+      "say": "The setup used one 3090, a Ryzen 9 processor, sixty-four gigabytes of memory and Windows 11, built on llama dot cpp.",
+      "visual": 1,
+      "stat": "95B",
+      "statLabel": "parameter model"
+    },
+    {
+      "say": "Version one point one processed prompts three point six to four point two times faster than version one across four, sixteen and thirty-two K contexts.",
+      "visual": 2,
+      "stat": "4.2x",
+      "statLabel": "faster prompt processing"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

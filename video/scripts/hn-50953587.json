@@ -1,0 +1,25 @@
+{
+  "hook": "Same intelligence, over 40% fewer tokens.",
+  "hookText": "Gemini Helium arrives",
+  "beats": [
+    {
+      "say": "Google says Gemini Helium matches Gemini Hydrogen's top intelligence score at its default thinking setting, while using over forty percent fewer output tokens.",
+      "visual": 0,
+      "stat": "40%+",
+      "statLabel": "fewer output tokens"
+    },
+    {
+      "say": "In Google's internal live coding tests, it lowered estimated costs by twenty to thirty percent and completed coding turns up to two times faster.",
+      "visual": 1,
+      "stat": "2x",
+      "statLabel": "faster coding turns"
+    },
+    {
+      "say": "It has a one million token context window, priced at a dollar fifty per million input tokens and seven fifty per million output.",
+      "visual": 2,
+      "stat": "1M",
+      "statLabel": "token context window"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

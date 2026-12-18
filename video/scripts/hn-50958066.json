@@ -1,0 +1,23 @@
+{
+  "hook": "Bun 1.5 compiles TypeScript to machine code.",
+  "hookText": "Bun v1.5 ahead-of-time compiler",
+  "beats": [
+    {
+      "say": "Bun one point five compiles TypeScript and JavaScript to machine code ahead of time, npm packages included, into a native executable.",
+      "visual": 0
+    },
+    {
+      "say": "A compiled Express server starts three point five times faster than on Bun's JIT and uses thirty-nine percent less memory.",
+      "visual": 0,
+      "stat": "3.5x",
+      "statLabel": "faster server startup"
+    },
+    {
+      "say": "Bun also gains a built-in type checker, linter and formatter, and the team says it closed over one thousand three hundred issues.",
+      "visual": 0,
+      "stat": "1,300+",
+      "statLabel": "issues closed"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
