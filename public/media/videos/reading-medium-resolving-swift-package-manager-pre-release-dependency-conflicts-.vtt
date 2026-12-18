@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.788
+One beta dependency
+
+00:00:01.600 --> 00:00:02.578
+can deadlock your
+
+00:00:02.390 --> 00:00:03.227
+whole graph
+
+00:00:03.750 --> 00:00:05.483
+Swift Package Manager
+
+00:00:05.318 --> 00:00:06.650
+isolates pre-release
+
+00:00:06.462 --> 00:00:07.146
+versions
+
+00:00:07.370 --> 00:00:08.632
+a normal version
+
+00:00:08.443 --> 00:00:09.622
+range deliberately
+
+00:00:09.434 --> 00:00:11.002
+omits beta candidates
+
+00:00:11.014 --> 00:00:12.405
+unless it explicitly
+
+00:00:12.217 --> 00:00:13.172
+targets them
+
+00:00:13.702 --> 00:00:14.515
+So if your
+
+00:00:14.327 --> 00:00:15.034
+app wants a
+
+00:00:14.846 --> 00:00:16.060
+beta library while
+
+00:00:15.872 --> 00:00:17.003
+another dependency
+
+00:00:16.815 --> 00:00:17.652
+asks for the
+
+00:00:17.464 --> 00:00:18.430
+stable range
+
+00:00:18.619 --> 00:00:19.987
+the intersection is
+
+00:00:19.893 --> 00:00:21.390
+empty and resolution
+
+00:00:21.202 --> 00:00:21.980
+aborts
+
+00:00:22.502 --> 00:00:23.740
+The supported escape
+
+00:00:23.552 --> 00:00:24.400
+hatch is a
+
+00:00:24.212 --> 00:00:25.721
+local path override
+
+00:00:25.863 --> 00:00:27.454
+which SwiftPM treats
+
+00:00:27.266 --> 00:00:28.881
+with absolute authority
+
+00:00:28.693 --> 00:00:30.202
+over every transitive
+
+00:00:30.014 --> 00:00:30.839
+constraint
+
+00:00:31.374 --> 00:00:32.388
+Full story on
+
+00:00:32.199 --> 00:00:33.095
+the dashboard

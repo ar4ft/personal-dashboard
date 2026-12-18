@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.517
+Any process can
+
+00:00:01.329 --> 00:00:02.460
+ask macOS for
+
+00:00:02.272 --> 00:00:03.215
+the master key
+
+00:00:03.750 --> 00:00:04.823
+On macOS
+
+00:00:04.894 --> 00:00:06.084
+securityd hands the
+
+00:00:05.896 --> 00:00:07.405
+System keychain master
+
+00:00:07.217 --> 00:00:08.018
+key to any
+
+00:00:07.830 --> 00:00:09.033
+process that asks
+
+00:00:09.104 --> 00:00:10.271
+with no prompt
+
+00:00:10.083 --> 00:00:10.719
+at all
+
+00:00:11.254 --> 00:00:12.386
+The call succeeds
+
+00:00:12.197 --> 00:00:13.447
+for non-admin and
+
+00:00:13.259 --> 00:00:14.791
+sandboxed callers alike
+
+00:00:14.957 --> 00:00:15.853
+and the recovered
+
+00:00:15.664 --> 00:00:17.032
+key enables offline
+
+00:00:16.844 --> 00:00:18.199
+decryption of System
+
+00:00:18.011 --> 00:00:19.119
+keychain items
+
+00:00:19.646 --> 00:00:20.495
+Chain the two
+
+00:00:20.306 --> 00:00:21.709
+proof-of-concept programs
+
+00:00:21.521 --> 00:00:22.204
+together
+
+00:00:22.370 --> 00:00:22.959
+and you can
+
+00:00:22.771 --> 00:00:23.973
+decrypt the Wi-Fi
+
+00:00:23.785 --> 00:00:24.929
+passwords straight
+
+00:00:24.740 --> 00:00:25.223
+out of the
+
+00:00:25.035 --> 00:00:26.096
+keychain file
+
+00:00:26.622 --> 00:00:27.636
+Full story on
+
+00:00:27.447 --> 00:00:28.343
+the dashboard

@@ -2,6 +2,271 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50926093",
+      "feedId": "hn:50926093",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9fce034d1a3cdb39140b3ab471320388fe6acadc/hn-50926093.mp4",
+      "poster": "media/videos/hn-50926093.jpg",
+      "captions": "media/videos/hn-50926093.vtt",
+      "duration": 29.3,
+      "transcript": "A coding font evolved for astigmatic eyes. Astigmo is a coding font with five hundred thirty-eight glyphs, evolved specifically for eyes with astigmatism. It was trained on four hundred sixty-five real fonts, each example shown as a three-letter strip with simulated blur at a random angle and strength. The optimizer fades strokes in and out until letterforms stay distinct even when your vision smears them. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:14:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50942178",
+      "feedId": "hn:50942178",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8260e77b4d0e4c73993474c1ab0c93acb80fa3f3/hn-50942178.mp4",
+      "poster": "media/videos/hn-50942178.jpg",
+      "captions": "media/videos/hn-50942178.vtt",
+      "duration": 34.65,
+      "transcript": "Free post-quantum certificates, forever, from Europe. Geomys is building Magnolia, a public post-quantum certification authority operated in Europe, and the certificates it issues will be free forever. The trick is size: a traditional post-quantum certificate chain would run about thirteen kilobytes, while their equivalent can be as small as twenty-three hundred bytes. Their hardware security modules are, they say, the most post-quantum-ready they have encountered, down to FIPS level three validation. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:14:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50943225",
+      "feedId": "hn:50943225",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4916875f45829c7ec3d10d297a76bd60866ef2cf/hn-50943225.mp4",
+      "poster": "media/videos/hn-50943225.jpg",
+      "captions": "media/videos/hn-50943225.vtt",
+      "duration": 29.37,
+      "transcript": "Any process can ask macOS for the master key. On macOS, securityd hands the System keychain master key to any process that asks, with no prompt at all. The call succeeds for non-admin and sandboxed callers alike, and the recovered key enables offline decryption of System keychain items. Chain the two proof-of-concept programs together and you can decrypt the Wi-Fi passwords straight out of the keychain file. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:13:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50944080",
+      "feedId": "hn:50944080",
+      "title": "Pangram Bounty Claimed",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c7983a7640b06aca67119edff782326eaff8bd2/hn-50944080.mp4",
+      "poster": "media/videos/hn-50944080.jpg",
+      "captions": "media/videos/hn-50944080.vtt",
+      "duration": 32.37,
+      "transcript": "Someone finally claimed Pangram's false-positive bounty. Pangram's bounty for a false positive has been claimed, after a search through more than two hundred fourteen million words of online fiction. The winner used classifiers and forty-three subagents to narrow thirty-four point six million web pages down to nine thousand seven hundred ninety-three texts. None of those produced a passing false positive, so they followed a different trail: an AI transcription of an audio file. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:12:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-mit-opencourseware-math-courses",
+      "feedId": "reading:abakcus-mit-opencourseware-math-courses",
+      "title": "40 Free MIT OpenCourseWare Math Courses, in Order",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/mit-opencourseware-math-courses",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@af6fba0a078f8fc54b60ebc0e1b42ba4818594f1/reading-abakcus-mit-opencourseware-math-courses.mp4",
+      "poster": "media/videos/reading-abakcus-mit-opencourseware-math-courses.jpg",
+      "captions": "media/videos/reading-abakcus-mit-opencourseware-math-courses.vtt",
+      "duration": 30.98,
+      "transcript": "MIT's whole math department, free, in order. MIT OpenCourseWare holds more than twenty-five hundred courses, and a hundred sixty-five of them are mathematics, free with no sign-up. Abakcus arranges forty of those math courses into one path of seven stages, from a first look at calculus to the door of graduate school. Twenty come with filmed lectures, and the eighteen-course core path adds up to about twenty-seven hundred hours of work. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:12:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50945268",
+      "feedId": "hn:50945268",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.pi.website/blog/pi1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6498a475e6351f8b49f0707c71c07370254d2664/hn-50945268.mp4",
+      "poster": "media/videos/hn-50945268.jpg",
+      "captions": "media/videos/hn-50945268.vtt",
+      "duration": 34.31,
+      "transcript": "Robots just jumped from seconds to minutes. Physical Intelligence's new robot model, pi one, can handle tasks needing just under seven minutes of expert human work. Its predecessor from eight months ago managed thirty-nine seconds, and the one before that, eight seconds. That is ten times as much human work per task, tested on three hundred prompts in cluttered scenes the model had never seen. The longest tasks were entirely novel, with objects bought only for the evaluation. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:11:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50946046",
+      "feedId": "hn:50946046",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/tczajka/slow-sort",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c6d468a8f0e1686e0e3fc8d5af0d1f05fc363127/hn-50946046.mp4",
+      "poster": "media/videos/hn-50946046.jpg",
+      "captions": "media/videos/hn-50946046.vtt",
+      "duration": 31.77,
+      "transcript": "Sorting strings can take hours, not seconds. Sorting a hundred megabytes of strings should take a few seconds, and usually it does. But specially prepared, utterly ordinary-looking files make GCC and Clang's sort crawl for hours, and Rust's sort for over an hour. The trap sits in the standard libraries of all three, waiting for the wrong input shape. And the input files look completely ordinary, which is exactly what makes the slowdown so unsettling. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:11:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50946331",
+      "feedId": "hn:50946331",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://arxiv.org/abs/2612.26424",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5d10cfb45360bdf923943344d60a82feb0ca4226/hn-50946331.mp4",
+      "poster": "media/videos/hn-50946331.jpg",
+      "captions": "media/videos/hn-50946331.vtt",
+      "duration": 36.4,
+      "transcript": "Four million lines of proof for Signal. Researchers have formally verified Signal's security at the machine-code level, checking the compiled code, not just the protocol on paper. The proofs run to about four million lines of Lean, resting on roughly fifteen thousand lines of human-vetted, Signal-specific specifications. Humans and AI agents wrote the specifications together, while autonomous agents produced the machine-checked proofs. That combination is what finally let formal verification scale to real-world software. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:10:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50946994",
+      "feedId": "hn:50946994",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.gr.inc/releases/relic",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@82d8d4f5c18fb198996af53d2a820642c4edb83b/hn-50946994.mp4",
+      "poster": "media/videos/hn-50946994.jpg",
+      "captions": "media/videos/hn-50946994.vtt",
+      "duration": 30.5,
+      "transcript": "A model that thinks it is 1999. Relic-Y2K is a new language model trained with a knowledge cutoff of the thirty-first of December, nineteen ninety-nine. Ask it about later discoveries and it answers from the twentieth century, guessing at gene counts and gravitational waves it never read about. It very rarely commits to the modern answer: one final answer in five thousand picks it, after seven point six million tokens. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:10:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "feedId": "reading:ft-162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "title": "Anthropic debates whether AI chatbot might deserve rights",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e3d8638db5f6f61f9d7a42839cec9bd9f066ecac/reading-ft-162b3a6b-db18-4194-8e7f-29e41be50ebd.mp4",
+      "poster": "media/videos/reading-ft-162b3a6b-db18-4194-8e7f-29e41be50ebd.jpg",
+      "captions": "media/videos/reading-ft-162b3a6b-db18-4194-8e7f-29e41be50ebd.vtt",
+      "duration": 32.9,
+      "transcript": "Could a chatbot one day deserve rights? Inside Anthropic, staff have debated whether an AI chatbot might one day deserve rights of its own. The discussion, reported by the Financial Times, asks whether sentient AI could be entitled to moral rights and welfare considerations. It is a hypothetical for now, but the company building the models is already arguing about how it would treat them. For a question once confined to philosophy seminars, that is a remarkable place for it to surface. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:09:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50947421",
+      "feedId": "hn:50947421",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8e344950b1b8e3a540a1b9563533b2dd8d4b40c5/hn-50947421.mp4",
+      "poster": "media/videos/hn-50947421.jpg",
+      "captions": "media/videos/hn-50947421.vtt",
+      "duration": 32.06,
+      "transcript": "LTE on a five-dollar chip, no SIM card. NoModem runs LTE on a five-dollar ESP32-S3, with no modem chip and no SIM card, doing the cellular work in software. You can flash it from your browser in one click, then run a self-test that checks thirty cells against built-in test signals. It searches each burst in forty-one milliseconds and identifies it in about half a second, on hardware that costs less than lunch. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:09:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50948271",
+      "feedId": "hn:50948271",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.28743",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@532024512f59e62098857fad9aaac0c4c93a4e82/hn-50948271.mp4",
+      "poster": "media/videos/hn-50948271.jpg",
+      "captions": "media/videos/hn-50948271.vtt",
+      "duration": 31.55,
+      "transcript": "Agents do the work. What should students learn? Introductory machine learning courses were designed for a time when students applied, and partly implemented, the methods themselves. Since twenty twenty-five, AI agents can carry out that work on their own, so this paper argues understanding stays, producing shrinks, and judging grows. Judging means setting the goal, checking the result, and answering for it, yet most course modules never assess it. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:08:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50948647",
+      "feedId": "hn:50948647",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@56c7559d6a5c1180d17b8853c15d9c31dc2efbc9/hn-50948647.mp4",
+      "poster": "media/videos/hn-50948647.jpg",
+      "captions": "media/videos/hn-50948647.vtt",
+      "duration": 31.82,
+      "transcript": "The right answer, zero credit: benchmarks lie. On one retrieval task, a model returns the right code at rank one and gets zero credit, because it picked an uncredited duplicate copy. Merging those duplicates lifts its score from zero point six seven eight to zero point eight five five, without the model changing at all. Hamel Husain's tour of broken answer keys and harness quirks shows how much of a benchmark score is bookkeeping, not intelligence. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:07:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "feedId": "reading:wired-duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4cb6658c9fe32a59097dc3c327134ac0551f5d0a/reading-wired-duolingo-went-ai-first-some-power-users-are-rage-quitting.mp4",
+      "poster": "media/videos/reading-wired-duolingo-went-ai-first-some-power-users-are-rage-quitting.jpg",
+      "captions": "media/videos/reading-wired-duolingo-went-ai-first-some-power-users-are-rage-quitting.vtt",
+      "duration": 35.97,
+      "transcript": "Duolingo went AI-first. Power users are quitting. Duolingo's chief executive announced in twenty twenty-five that it would become an AI-first company, and some devoted users are rage-quitting. They complain of errors, mandatory games, and time-wasting sidequests, with one saying the app feels like a mobile game that accidentally teaches a few words. Free users also say they are constantly nagged to upgrade to a paid tier. Yet even as the backlash grows, Duolingo's daily user base continues to grow too. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:07:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-resolving-swift-package-manager-pre-release-dependency-conflicts-",
+      "feedId": "reading:medium-resolving-swift-package-manager-pre-release-dependency-conflicts-via-local-overrides-a6f6467cf8b2",
+      "title": "Resolving Swift Package Manager Pre-Release Dependency Conflicts via Local Overrides",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@jaharoni/resolving-swift-package-manager-pre-release-dependency-conflicts-via-local-overrides-a6f6467cf8b2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@776b6da44cfa321af8d1dac2ad954d81d2d1182c/reading-medium-resolving-swift-package-manager-pre-release-dependency-conflicts-.mp4",
+      "poster": "media/videos/reading-medium-resolving-swift-package-manager-pre-release-dependency-conflicts-.jpg",
+      "captions": "media/videos/reading-medium-resolving-swift-package-manager-pre-release-dependency-conflicts-.vtt",
+      "duration": 34.12,
+      "transcript": "One beta dependency can deadlock your whole graph. Swift Package Manager isolates pre-release versions: a normal version range deliberately omits beta candidates unless it explicitly targets them. So if your app wants a beta library while another dependency asks for the stable range, the intersection is empty and resolution aborts. The supported escape hatch is a local path override, which SwiftPM treats with absolute authority over every transitive constraint. Full story on the dashboard.",
+      "createdAt": "2026-12-18T13:06:44Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-abakcus-free-math-software",
       "feedId": "reading:abakcus-free-math-software",
       "title": "Free Math Software: GeoGebra, Desmos, SageMath and Lean",
