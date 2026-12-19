@@ -1,0 +1,21 @@
+{
+  "hook": "Same benchmark scores. Very different coding sessions.",
+  "hookText": "Neon vs Opus in Devin",
+  "beats": [
+    {
+      "say": "Devin routed some sessions from Opus five point five to Google's Gemini four Neon, and users reported a better experience despite similar coding benchmark scores.",
+      "visual": 0
+    },
+    {
+      "say": "Neon finished more of what users asked, drew fewer corrections, and stayed in scope, while Opus still excelled at verification and interface work.",
+      "visual": 1
+    },
+    {
+      "say": "In one test, Neon updated the ticket in six of six runs. Opus did so in none, pointing to multi-model setups that prioritize user experience.",
+      "visual": 2,
+      "stat": "6 of 6",
+      "statLabel": "ticket updates by Neon"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

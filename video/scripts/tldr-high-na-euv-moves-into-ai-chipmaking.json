@@ -1,0 +1,23 @@
+{
+  "hook": "One exposure instead of three, forty steps to ten.",
+  "hookText": "High-NA EUV chipmaking",
+  "beats": [
+    {
+      "say": "High-NA EUV raises lens numerical aperture from zero point three three to zero point five five, so finer features print in a single exposure.",
+      "visual": 0,
+      "stat": "0.55",
+      "statLabel": "numerical aperture"
+    },
+    {
+      "say": "Intel cut one pattern from three exposures and about forty process steps to one exposure and fewer than ten steps.",
+      "visual": 1,
+      "stat": "40 to <10",
+      "statLabel": "process steps"
+    },
+    {
+      "say": "Intel already runs High-NA on some eighteen A layers. Samsung targets High-NA DRAM in twenty twenty-eight, and TSMC follows in twenty thirty.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

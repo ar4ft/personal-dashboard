@@ -1,0 +1,23 @@
+{
+  "hook": "The back of the chip is becoming prime real estate.",
+  "hookText": "Backside power delivery",
+  "beats": [
+    {
+      "say": "Backside power moves a chip's power wiring under the transistors, leaving the front layers free for signals.",
+      "visual": 0
+    },
+    {
+      "say": "Intel already ships it on eighteen A, claiming six percent more performance or fifteen percent less power, with TSMC and Samsung following.",
+      "visual": 0,
+      "stat": "6%",
+      "statLabel": "more performance on Intel 18A"
+    },
+    {
+      "say": "At IEDM, direct backside contacts cut resistance by twelve to twenty percent, and backside DRAM simulations showed seventy-nine percent less energy for some AI inference.",
+      "visual": 0,
+      "stat": "79%",
+      "statLabel": "less energy in DRAM simulations"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

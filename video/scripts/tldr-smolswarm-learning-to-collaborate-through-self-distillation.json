@@ -1,0 +1,21 @@
+{
+  "hook": "Four trained agents matched sixteen untrained ones.",
+  "hookText": "SmolSwarm self-distillation",
+  "beats": [
+    {
+      "say": "Hugging Face's SmolSwarm trains AI agents to collaborate through a shared message board, instead of just adding more agents.",
+      "visual": 0
+    },
+    {
+      "say": "It fine-tunes Qwen three point five nine B on transcripts of its own successful teamwork, a simple form of self-distillation.",
+      "visual": 1
+    },
+    {
+      "say": "A team of four post-trained agents matched sixteen base-model agents on accuracy, while using substantially fewer tokens. The full recipe is open. That is the open recipe.",
+      "visual": 2,
+      "stat": "4 vs 16",
+      "statLabel": "agents for similar accuracy"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

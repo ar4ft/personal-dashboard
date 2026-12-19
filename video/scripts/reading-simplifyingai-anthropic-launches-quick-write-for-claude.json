@@ -1,0 +1,21 @@
+{
+  "hook": "Dictate into almost any app, through Claude.",
+  "hookText": "Claude quick write",
+  "beats": [
+    {
+      "say": "Anthropic launched quick write in beta in the Claude desktop app, so you can talk instead of type in almost any app or website.",
+      "visual": 0
+    },
+    {
+      "say": "Hold a shortcut and speak, and the text appears where your cursor is. Claude can tidy corrections, draft replies, or shorten selected text.",
+      "visual": 1
+    },
+    {
+      "say": "It works on Mac, Windows, and Linux, listens only while you hold the shortcut, and dictation now covers sixty languages, up from twenty-three.",
+      "visual": 2,
+      "stat": "60",
+      "statLabel": "dictation languages"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

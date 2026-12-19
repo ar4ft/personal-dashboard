@@ -1,0 +1,23 @@
+{
+  "hook": "Chip defects, turned into four-bit memory cells.",
+  "hookText": "4 bits per memory cell",
+  "beats": [
+    {
+      "say": "Chipmakers normally fight tiny gaps in oxide layers as defects. A KAIST-led team used them as templates instead.",
+      "visual": 0
+    },
+    {
+      "say": "Sulfur fed through the gaps reacts with tin to grow tin monosulfide nanopillars that act as memristors, each holding at least sixteen conductance levels.",
+      "visual": 0,
+      "stat": "16",
+      "statLabel": "conductance levels per pillar"
+    },
+    {
+      "say": "That is enough for four bits where a standard binary cell stores one, and it held up across a one hundred device array.",
+      "visual": 0,
+      "stat": "4 bits",
+      "statLabel": "per cell"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
