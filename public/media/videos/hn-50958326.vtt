@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.682
+Next-token prediction
+
+00:00:01.506 --> 00:00:02.177
+in under a
+
+00:00:01.989 --> 00:00:03.015
+millisecond
+
+00:00:03.534 --> 00:00:04.831
+A hybrid predictor
+
+00:00:04.643 --> 00:00:05.857
+combines a decision
+
+00:00:05.668 --> 00:00:06.505
+tree over the
+
+00:00:06.317 --> 00:00:07.885
+four preceding tokens
+
+00:00:07.697 --> 00:00:08.864
+with a nearest-neighbour
+
+00:00:08.675 --> 00:00:10.302
+search over eighty-three
+
+00:00:10.114 --> 00:00:11.364
+point seven million
+
+00:00:11.175 --> 00:00:12.142
+hidden states
+
+00:00:12.670 --> 00:00:13.519
+Timed end to
+
+00:00:13.330 --> 00:00:14.332
+end on one
+
+00:00:14.144 --> 00:00:15.122
+CPU core
+
+00:00:15.312 --> 00:00:16.101
+it predicts the
+
+00:00:15.913 --> 00:00:16.938
+next token with
+
+00:00:16.892 --> 00:00:18.436
+accuracy zero point
+
+00:00:18.248 --> 00:00:19.462
+three three three
+
+00:00:19.274 --> 00:00:20.311
+in zero point
+
+00:00:20.123 --> 00:00:21.691
+seven six milliseconds
+
+00:00:22.214 --> 00:00:23.617
+The same transformer
+
+00:00:23.429 --> 00:00:24.843
+run plainly reaches
+
+00:00:24.667 --> 00:00:25.834
+only zero point
+
+00:00:25.646 --> 00:00:26.530
+two five one
+
+00:00:26.341 --> 00:00:27.178
+accuracy
+
+00:00:27.238 --> 00:00:28.511
+and takes longer
+
+00:00:28.370 --> 00:00:29.254
+at one point
+
+00:00:29.065 --> 00:00:30.504
+one nine milliseconds
+
+00:00:31.038 --> 00:00:32.052
+Full story on
+
+00:00:31.863 --> 00:00:32.759
+the dashboard

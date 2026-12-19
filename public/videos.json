@@ -2,6 +2,237 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50924597",
+      "feedId": "hn:50924597",
+      "title": "Making Firecracker Deterministic",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c0ff9794841f72aab2ea07f7f6879fe9192d7149/hn-50924597.mp4",
+      "poster": "media/videos/hn-50924597.jpg",
+      "captions": "media/videos/hn-50924597.vtt",
+      "duration": 33.04,
+      "transcript": "They made Firecracker replay byte for byte. Trigger dot dev runs tasks in Firecracker micro virtual machines, where host time and randomness made timing bugs appear once in a few thousand runs. Now time comes from a virtual clock and everything random comes from a single seed, so the same code and seed replay byte for byte identically. Getting there meant fixing forty-three sources of nondeterminism, and the testing has already found two real bugs ordinary tests missed. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:15:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50958326",
+      "feedId": "hn:50958326",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.28930",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@585f359a53ea9e19ac64152029e1f05a2743dc52/hn-50958326.mp4",
+      "poster": "media/videos/hn-50958326.jpg",
+      "captions": "media/videos/hn-50958326.vtt",
+      "duration": 33.79,
+      "transcript": "Next-token prediction in under a millisecond. A hybrid predictor combines a decision tree over the four preceding tokens with a nearest-neighbour search over eighty-three point seven million hidden states. Timed end to end on one CPU core, it predicts the next token with accuracy zero point three three three in zero point seven six milliseconds. The same transformer run plainly reaches only zero point two five one accuracy, and takes longer, at one point one nine milliseconds. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:14:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50958822",
+      "feedId": "hn:50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@671a1b550793f2613d4f57abe7c55b417f289602/hn-50958822.mp4",
+      "poster": "media/videos/hn-50958822.jpg",
+      "captions": "media/videos/hn-50958822.vtt",
+      "duration": 31.72,
+      "transcript": "A formally verified parser still has three bugs. Rattle is Anthropic's new Rust-like language, and its parser is formally verified against its grammar specification. The proof checks, but the specification says something slightly different from what its authors probably meant, so three kinds of valid-looking programs get rejected. One example: a hint before a character literal breaks a match arm, while the same hint before a plain number is accepted just fine. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:14:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50960211",
+      "feedId": "hn:50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@483c1ee540527cc5aa0cc919b5e39769ad667b1c/hn-50960211.mp4",
+      "poster": "media/videos/hn-50960211.jpg",
+      "captions": "media/videos/hn-50960211.vtt",
+      "duration": 36.64,
+      "transcript": "Cyberpunk 2077 at seventy frames on a MacBook. Cyberpunk twenty seventy-seven is playable at seventy frames per second on Linux on an M5 Max MacBook, according to this performance report from the project. That headline packs three surprises into one result: a demanding game, Apple's newest laptop silicon, and Linux rather than macOS underneath it all. The report walks through the performance behind that seventy frame rate, showing what the M5 Max MacBook can do outside its usual operating system. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:13:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50960304",
+      "feedId": "hn:50960304",
+      "title": "Expanding our safeguards on AI research",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5509dc5b86977975bea47a01a9238fc3ee032689/hn-50960304.mp4",
+      "poster": "media/videos/hn-50960304.jpg",
+      "captions": "media/videos/hn-50960304.vtt",
+      "duration": 31.87,
+      "transcript": "Anthropic will block pretraining research in Claude. Starting with its next Opus model, Anthropic will block research on pretraining, the first stage of building large language models. It has also changed how it trains public models to slow how quickly each new model improves at language model research and development. The aim is to keep models from advancing substantially beyond Opus five point five there, while coding and other machine learning work stays untargeted. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:12:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50961089",
+      "feedId": "hn:50961089",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@729df2096c81235779542473d83315c32d0c7a29/hn-50961089.mp4",
+      "poster": "media/videos/hn-50961089.jpg",
+      "captions": "media/videos/hn-50961089.vtt",
+      "duration": 33.57,
+      "transcript": "GitLab now supports post-quantum SSH keys. With OpenSSH ten point six or later, every part of your GitLab dot com SSH connection can now resist attacks from future quantum computers. Each algorithm is a hybrid, pairing a new post-quantum algorithm with a classical one, so an attacker has to break both. GitLab nineteen point seven added the new keys for all tiers, for pushing, pulling and signing commits, and setup takes about five minutes. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:12:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50961743",
+      "feedId": "hn:50961743",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2daf18f953cb44235c91cd587a676b82e89c1260/hn-50961743.mp4",
+      "poster": "media/videos/hn-50961743.jpg",
+      "captions": "media/videos/hn-50961743.vtt",
+      "duration": 32.32,
+      "transcript": "Reject all failed on two in five sites. OpenDingo checked forty thousand two hundred fifteen European websites for tracking, outdated code and basic security settings. On forty-two percent of the nine thousand two hundred sixty sites where the reject-all click was confirmed to work, well-known trackers kept loading afterward. Half of all sites loaded trackers before the visitor made any choice, and one in eight used an old jQuery version with an exploited flaw. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:11:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91447424",
+      "feedId": "reading:inc-91447424",
+      "title": "250 Million People Use Strava. Its Most Valuable Asset Isn’t the App",
+      "source": "Reading",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://www.inc.com/sneha-saigal/250-million-people-use-strava-its-most-valuable-asset-isnt-the-app/91447424",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7c5a37bab2c99b0c3e2b8518e06d9e5bf57817ee/reading-inc-91447424.mp4",
+      "poster": "media/videos/reading-inc-91447424.jpg",
+      "captions": "media/videos/reading-inc-91447424.vtt",
+      "duration": 31.65,
+      "transcript": "Two hundred fifty million people use Strava. Strava has grown past two hundred fifty million users, and Inc argues its most valuable asset is not the app itself at all. With only five percent of consumers trusting traditional ads, Strava grew by turning daily exercise habits into a community people return to again and again. The real growth, the piece argues, does not come from runners alone, but from that wider community around them. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:10:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-swiftui-performance-the-ios-27-list-fix-i-check-first-f8c6dc29d8c",
+      "feedId": "reading:medium-swiftui-performance-the-ios-27-list-fix-i-check-first-f8c6dc29d8c2",
+      "title": "SwiftUI Performance: The iOS 27 List Fix I Check First",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://ravi6997.medium.com/swiftui-performance-the-ios-27-list-fix-i-check-first-f8c6dc29d8c2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5be70ff39bd2aae9451248da7f2cf60e7193126a/reading-medium-swiftui-performance-the-ios-27-list-fix-i-check-first-f8c6dc29d8c.mp4",
+      "poster": "media/videos/reading-medium-swiftui-performance-the-ios-27-list-fix-i-check-first-f8c6dc29d8c.jpg",
+      "captions": "media/videos/reading-medium-swiftui-performance-the-ios-27-list-fix-i-check-first-f8c6dc29d8c.vtt",
+      "duration": 32.15,
+      "transcript": "Janky SwiftUI lists usually hide unseen work. When a SwiftUI list scrolls badly, the culprit is often unseen processing preparing rows that are not on screen yet. First check the container: a plain stack builds every row upfront, while a lazy stack builds only what is visible and guesses the rest. Then keep rows simple, moving date formatting, filtering and decoding out of views that SwiftUI re-evaluates again and again. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:10:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually",
+      "feedId": "reading:wired-i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like",
+      "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+      "source": "Reading",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@97002963866a4c761aa21c8e6aa0a4f536ff5a0f/reading-wired-i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually.mp4",
+      "poster": "media/videos/reading-wired-i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually.jpg",
+      "captions": "media/videos/reading-wired-i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually.vtt",
+      "duration": 32.03,
+      "transcript": "A smart wheelchair that steers itself around people. Strutt's electric wheelchair uses lidar to avoid obstacles and people, offers cruise control, and can move itself to preset locations at home. After a triple fracture, Wired's reviewer spent three months in it, far longer than the six to twelve week recovery first expected. It costs seven thousand four hundred ninety-nine dollars, and on a four-mile park trip the battery lost only about forty percent. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:09:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-the-biggest-finding-of-a-20-year-cosmological-survey-is-that-somet",
+      "feedId": "reading:wired-the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing",
+      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c1615a89353609dfc76aa1d0e7169f5a3b4c2522/reading-wired-the-biggest-finding-of-a-20-year-cosmological-survey-is-that-somet.mp4",
+      "poster": "media/videos/reading-wired-the-biggest-finding-of-a-20-year-cosmological-survey-is-that-somet.jpg",
+      "captions": "media/videos/reading-wired-the-biggest-finding-of-a-20-year-cosmological-survey-is-that-somet.vtt",
+      "duration": 32.68,
+      "transcript": "Twenty years of survey, and something is missing. The Dark Energy Survey ran for seven hundred fifty-eight nights between twenty thirteen and twenty nineteen, imaging hundreds of millions of galaxies. Its full dataset, combined with another project, suggests the standard model of cosmology is not complete, and there are cracks in that model. Dark energy makes up roughly two-thirds of creation, and understanding it just got harder for cosmologists, not easier at all. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:08:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-uncensored-qwen4-copies-obey-injected-instructions-up-to-10x-more",
+      "feedId": "reading:medium-uncensored-qwen4-copies-obey-injected-instructions-up-to-10x-more-often-6aa5dc066c45",
+      "title": "Uncensored Qwen4 copies obey injected instructions up to 10x more often",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@maslennikovds/uncensored-qwen4-copies-obey-injected-instructions-up-to-10x-more-often-6aa5dc066c45",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2c2f321445c12f5244cfec4778d945965d46a730/reading-medium-uncensored-qwen4-copies-obey-injected-instructions-up-to-10x-more.mp4",
+      "poster": "media/videos/reading-medium-uncensored-qwen4-copies-obey-injected-instructions-up-to-10x-more.jpg",
+      "captions": "media/videos/reading-medium-uncensored-qwen4-copies-obey-injected-instructions-up-to-10x-more.vtt",
+      "duration": 36.74,
+      "transcript": "Uncensored copies obey injected instructions ten times more. Across eight thousand five hundred sixty-eight agent episodes, removing refusals also removed resistance to instructions hidden in web pages, files and tool outputs. With no defense, the original Qwen four followed injections four point six percent of the time, while an abliterated copy did so forty-eight point one percent. Even with defenses, the copies stayed worse than the original with none, so the advice is simple: never put uncensored weights behind tools. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:08:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-best-topology-books",
+      "feedId": "reading:abakcus-best-topology-books",
+      "title": "The 21 Best Topology Books, in Reading Order",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/book-lists/best-topology-books",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e2d7024b1b0e4942c44bdd0b3a67dd8156d7c7a2/reading-abakcus-best-topology-books.mp4",
+      "poster": "media/videos/reading-abakcus-best-topology-books.jpg",
+      "captions": "media/videos/reading-abakcus-best-topology-books.vtt",
+      "duration": 30.52,
+      "transcript": "Twenty-one topology books, in reading order. Abakcus arranges twenty-one topology books in five steps, from paper bands and the shape of the universe to Poincaré's own papers. The first step is pictures and stories with nothing to prove, before the textbooks where you finally do the proving yourself. Two of the textbooks are free from their authors, and the list spans one hundred twenty-four years, from eighteen ninety-five to twenty nineteen. Full story on the dashboard.",
+      "createdAt": "2026-12-19T13:07:25Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50951473",
       "feedId": "hn:50951473",
       "title": "Using Apple's foundation models in Wolfram Language sessions",

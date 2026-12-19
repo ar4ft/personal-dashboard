@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.694
+A formally verified
+
+00:00:01.506 --> 00:00:02.661
+parser still has
+
+00:00:02.473 --> 00:00:03.416
+three bugs
+
+00:00:03.942 --> 00:00:05.380
+Rattle is Anthropic's
+
+00:00:05.192 --> 00:00:06.666
+new Rust-like language
+
+00:00:06.784 --> 00:00:07.762
+and its parser
+
+00:00:07.574 --> 00:00:09.024
+is formally verified
+
+00:00:08.848 --> 00:00:09.920
+against its grammar
+
+00:00:09.732 --> 00:00:10.887
+specification
+
+00:00:11.422 --> 00:00:12.483
+The proof checks
+
+00:00:12.401 --> 00:00:13.768
+but the specification
+
+00:00:13.580 --> 00:00:14.900
+says something slightly
+
+00:00:14.712 --> 00:00:15.608
+different from what
+
+00:00:15.420 --> 00:00:16.669
+its authors probably
+
+00:00:16.481 --> 00:00:16.999
+meant
+
+00:00:17.188 --> 00:00:18.391
+so three kinds
+
+00:00:18.203 --> 00:00:19.547
+of valid-looking programs
+
+00:00:19.358 --> 00:00:20.278
+get rejected
+
+00:00:20.798 --> 00:00:21.729
+One example
+
+00:00:21.824 --> 00:00:22.673
+a hint before
+
+00:00:22.484 --> 00:00:23.592
+a character literal
+
+00:00:23.404 --> 00:00:24.335
+breaks a match
+
+00:00:24.194 --> 00:00:24.665
+arm
+
+00:00:24.878 --> 00:00:25.703
+while the same
+
+00:00:25.515 --> 00:00:26.352
+hint before a
+
+00:00:26.164 --> 00:00:27.189
+plain number is
+
+00:00:27.001 --> 00:00:28.451
+accepted just fine
+
+00:00:28.974 --> 00:00:29.988
+Full story on
+
+00:00:29.799 --> 00:00:30.695
+the dashboard

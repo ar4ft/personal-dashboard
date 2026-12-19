@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.647
+They made Firecracker
+
+00:00:01.458 --> 00:00:02.484
+replay byte for
+
+00:00:02.296 --> 00:00:02.802
+byte
+
+00:00:03.318 --> 00:00:04.367
+Trigger dot dev
+
+00:00:04.179 --> 00:00:05.310
+runs tasks in
+
+00:00:05.122 --> 00:00:06.808
+Firecracker micro virtual
+
+00:00:06.620 --> 00:00:07.386
+machines
+
+00:00:07.504 --> 00:00:08.530
+where host time
+
+00:00:08.448 --> 00:00:09.780
+and randomness made
+
+00:00:09.592 --> 00:00:10.853
+timing bugs appear
+
+00:00:10.665 --> 00:00:11.395
+once in a
+
+00:00:11.207 --> 00:00:12.586
+few thousand runs
+
+00:00:13.126 --> 00:00:14.258
+Now time comes
+
+00:00:14.069 --> 00:00:14.953
+from a virtual
+
+00:00:14.765 --> 00:00:16.286
+clock and everything
+
+00:00:16.098 --> 00:00:17.253
+random comes from
+
+00:00:17.065 --> 00:00:18.137
+a single seed
+
+00:00:18.315 --> 00:00:19.140
+so the same
+
+00:00:18.951 --> 00:00:20.000
+code and seed
+
+00:00:19.812 --> 00:00:20.885
+replay byte for
+
+00:00:20.697 --> 00:00:21.793
+byte identically
+
+00:00:22.310 --> 00:00:23.218
+Getting there meant
+
+00:00:23.029 --> 00:00:24.173
+fixing forty-three
+
+00:00:23.985 --> 00:00:25.552
+sources of nondeterminism
+
+00:00:25.765 --> 00:00:26.555
+and the testing
+
+00:00:26.367 --> 00:00:27.522
+has already found
+
+00:00:27.334 --> 00:00:28.465
+two real bugs
+
+00:00:28.277 --> 00:00:29.762
+ordinary tests missed
+
+00:00:30.294 --> 00:00:31.308
+Full story on
+
+00:00:31.119 --> 00:00:32.015
+the dashboard
