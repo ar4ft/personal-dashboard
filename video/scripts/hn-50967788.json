@@ -1,0 +1,21 @@
+{
+  "hook": "Decoys cut agent requests from 4,707 to 27",
+  "hookText": "4,707 requests down to 27",
+  "beats": [
+    {
+      "say": "Manifold open-sourced Chicane, a free tool that defends websites and APIs against AI-powered attacks with convincing decoys.",
+      "visual": 0
+    },
+    {
+      "say": "When a decoy answers, the request never reaches your application, and your team sees what the agent tried to read or change.",
+      "visual": 0
+    },
+    {
+      "say": "In testing, requests reaching the site fell from 4,707 to 27, and over seven days it checked 177,019 live requests.",
+      "visual": 0,
+      "stat": "4,707 to 27",
+      "statLabel": "requests reaching site"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

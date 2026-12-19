@@ -1,0 +1,25 @@
+{
+  "hook": "MP3 at 96k matching 128k quality",
+  "hookText": "Smaller MP3s, same quality",
+  "beats": [
+    {
+      "say": "FLAME, Marco Arment's modified LAME encoder, effectively matches LAME's 128 kilobit quality at just 96 kilobits.",
+      "visual": 0,
+      "stat": "96k",
+      "statLabel": "matches 128k quality"
+    },
+    {
+      "say": "It stays extremely competitive even at 80 and 64 kilobits, protecting the midrange and weighting frequencies above twelve kilohertz.",
+      "visual": 0,
+      "stat": "64k",
+      "statLabel": "still competitive"
+    },
+    {
+      "say": "The team tested four encoders across all fourteen standard MP3 bitrates, from 32 to 320 kilobits per second. On the balanced test set, its sixty-four kilobit output estimated like eighty-seven kilobits on the stock LAME scale.",
+      "visual": 0,
+      "stat": "14",
+      "statLabel": "bitrates tested"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

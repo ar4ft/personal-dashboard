@@ -1,0 +1,21 @@
+{
+  "hook": "MIT license, but not for Claude",
+  "hookText": "MIT, but not for Claude",
+  "beats": [
+    {
+      "say": "A new license, MITNC-1.0, keeps permissive MIT-style terms for everyone, with one named exception: Anthropic, PBC.",
+      "visual": 0,
+      "stat": "MITNC-1.0",
+      "statLabel": "license version"
+    },
+    {
+      "say": "It warns licensors to apply it only to work where they hold copyright or have permission to relicense.",
+      "visual": 0
+    },
+    {
+      "say": "Upstream MIT, Apache, BSD, and GPL notices must never be stripped, and the text says plainly it is not legal advice. The repository itself is licensed under the same MITNC-1.0 terms it proposes for everyone else to adopt.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

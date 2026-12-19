@@ -1,0 +1,21 @@
+{
+  "hook": "Prediction intervals, fully vectorized at last",
+  "hookText": "Intervals without the loops",
+  "beats": [
+    {
+      "say": "This implements conformalized quantile regression from the 2019 Romano, Patterson, and Candès paper, using the pyconformal package.",
+      "visual": 0,
+      "stat": "2019",
+      "statLabel": "original paper"
+    },
+    {
+      "say": "Version two is fully vectorized, eliminating loops in both CatBoost and conformal prediction across every miscoverage level.",
+      "visual": 0
+    },
+    {
+      "say": "A single symmetric correction, learned on calibration data, widens or narrows both quantiles into honest prediction intervals. A linked Kaggle notebook contains the complete code for both the base model and the calibration algorithm.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

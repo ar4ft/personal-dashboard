@@ -1,0 +1,23 @@
+{
+  "hook": "100% validation, yet guessing every time",
+  "hookText": "Perfect score, pure guessing",
+  "beats": [
+    {
+      "say": "An expense classifier scored perfectly on validation, then answered Shopping for a jacket, for gibberish, and for an empty string.",
+      "visual": 0,
+      "stat": "100%",
+      "statLabel": "validation score"
+    },
+    {
+      "say": "Every one of its seven categories came back at 0.14, one in seven: the model had no opinion, and Core ML handed over the tie-break as an answer.",
+      "visual": 0,
+      "stat": "0.14",
+      "statLabel": "per category"
+    },
+    {
+      "say": "The lesson sits in the model file: with only a label output, there is nowhere for I don't know to go.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "Register allocation, written in Datalog",
+  "hookText": "Register allocation in Datalog",
+  "beats": [
+    {
+      "say": "This post expresses linear scan register allocation in Datalog, work held back since just after the PLDI 2026 conference.",
+      "visual": 0,
+      "stat": "PLDI 2026",
+      "statLabel": "where it began"
+    },
+    {
+      "say": "Four rules define live-in and live-out sets in mutual recursion, the classic dataflow heart of allocation.",
+      "visual": 0,
+      "stat": "4",
+      "statLabel": "mutually recursive rules"
+    },
+    {
+      "say": "Once live intervals exist, the remaining job is assigning physical registers to variables, empty registers holding a none placeholder. The author admits to not being a Datalog native, which is exactly why expert co-authors matter here.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
