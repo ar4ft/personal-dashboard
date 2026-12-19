@@ -1,0 +1,21 @@
+{
+  "hook": "A formally verified parser still has three bugs.",
+  "hookText": "Verified, but buggy",
+  "beats": [
+    {
+      "say": "Rattle is Anthropic's new Rust-like language, and its parser is formally verified against its grammar specification.",
+      "visual": 0
+    },
+    {
+      "say": "The proof checks, but the specification says something slightly different from what its authors probably meant, so three kinds of valid-looking programs get rejected.",
+      "visual": 0
+    },
+    {
+      "say": "One example: a hint before a character literal breaks a match arm, while the same hint before a plain number is accepted just fine.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "bugs found"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

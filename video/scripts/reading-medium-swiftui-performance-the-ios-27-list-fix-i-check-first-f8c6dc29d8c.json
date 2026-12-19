@@ -1,0 +1,19 @@
+{
+  "hook": "Janky SwiftUI lists usually hide unseen work.",
+  "hookText": "The iOS 27 list fix",
+  "beats": [
+    {
+      "say": "When a SwiftUI list scrolls badly, the culprit is often unseen processing preparing rows that are not on screen yet.",
+      "visual": 0
+    },
+    {
+      "say": "First check the container: a plain stack builds every row upfront, while a lazy stack builds only what is visible and guesses the rest.",
+      "visual": 0
+    },
+    {
+      "say": "Then keep rows simple, moving date formatting, filtering and decoding out of views that SwiftUI re-evaluates again and again.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

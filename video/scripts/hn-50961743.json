@@ -1,0 +1,23 @@
+{
+  "hook": "Reject all failed on two in five sites.",
+  "hookText": "Reject all, tracked anyway",
+  "beats": [
+    {
+      "say": "OpenDingo checked forty thousand two hundred fifteen European websites for tracking, outdated code and basic security settings.",
+      "visual": 0,
+      "stat": "40,215",
+      "statLabel": "sites checked"
+    },
+    {
+      "say": "On forty-two percent of the nine thousand two hundred sixty sites where the reject-all click was confirmed to work, well-known trackers kept loading afterward.",
+      "visual": 0,
+      "stat": "42%",
+      "statLabel": "kept tracking"
+    },
+    {
+      "say": "Half of all sites loaded trackers before the visitor made any choice, and one in eight used an old jQuery version with an exploited flaw.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

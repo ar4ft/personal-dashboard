@@ -1,0 +1,21 @@
+{
+  "hook": "They made Firecracker replay byte for byte.",
+  "hookText": "Deterministic Firecracker VMs",
+  "beats": [
+    {
+      "say": "Trigger dot dev runs tasks in Firecracker micro virtual machines, where host time and randomness made timing bugs appear once in a few thousand runs.",
+      "visual": 0
+    },
+    {
+      "say": "Now time comes from a virtual clock and everything random comes from a single seed, so the same code and seed replay byte for byte identically.",
+      "visual": 1
+    },
+    {
+      "say": "Getting there meant fixing forty-three sources of nondeterminism, and the testing has already found two real bugs ordinary tests missed.",
+      "visual": 2,
+      "stat": "43",
+      "statLabel": "sources fixed"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

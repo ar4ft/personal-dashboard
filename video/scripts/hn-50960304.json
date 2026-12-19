@@ -1,0 +1,19 @@
+{
+  "hook": "Anthropic will block pretraining research in Claude.",
+  "hookText": "Blocking pretraining research",
+  "beats": [
+    {
+      "say": "Starting with its next Opus model, Anthropic will block research on pretraining, the first stage of building large language models.",
+      "visual": 0
+    },
+    {
+      "say": "It has also changed how it trains public models to slow how quickly each new model improves at language model research and development.",
+      "visual": 1
+    },
+    {
+      "say": "The aim is to keep models from advancing substantially beyond Opus five point five there, while coding and other machine learning work stays untargeted.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

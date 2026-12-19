@@ -1,0 +1,23 @@
+{
+  "hook": "Next-token prediction in under a millisecond.",
+  "hookText": "0.76 ms per token",
+  "beats": [
+    {
+      "say": "A hybrid predictor combines a decision tree over the four preceding tokens with a nearest-neighbour search over eighty-three point seven million hidden states.",
+      "visual": 0,
+      "stat": "83.7M",
+      "statLabel": "hidden states"
+    },
+    {
+      "say": "Timed end to end on one CPU core, it predicts the next token with accuracy zero point three three three in zero point seven six milliseconds.",
+      "visual": 0,
+      "stat": "0.76 ms",
+      "statLabel": "per token"
+    },
+    {
+      "say": "The same transformer run plainly reaches only zero point two five one accuracy, and takes longer, at one point one nine milliseconds.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

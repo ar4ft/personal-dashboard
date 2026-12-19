@@ -1,0 +1,21 @@
+{
+  "hook": "GitLab now supports post-quantum SSH keys.",
+  "hookText": "Post-quantum SSH keys",
+  "beats": [
+    {
+      "say": "With OpenSSH ten point six or later, every part of your GitLab dot com SSH connection can now resist attacks from future quantum computers.",
+      "visual": 0
+    },
+    {
+      "say": "Each algorithm is a hybrid, pairing a new post-quantum algorithm with a classical one, so an attacker has to break both.",
+      "visual": 1
+    },
+    {
+      "say": "GitLab nineteen point seven added the new keys for all tiers, for pushing, pulling and signing commits, and setup takes about five minutes.",
+      "visual": 2,
+      "stat": "5 min",
+      "statLabel": "to add a key"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
