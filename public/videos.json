@@ -2,6 +2,220 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each",
+      "feedId": "tldr:kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each",
+      "title": "KAIST Grows Memory Cells in Oxide Defects to Store 4 Bits Each",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "Machine Learning"
+      ],
+      "url": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fd40ccb18597180dee40588e4b13f4929d48ccde/tldr-kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each.mp4",
+      "poster": "media/videos/tldr-kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each.jpg",
+      "captions": "media/videos/tldr-kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each.vtt",
+      "duration": 30.14,
+      "transcript": "Chip defects, turned into four-bit memory cells. Chipmakers normally fight tiny gaps in oxide layers as defects. A KAIST-led team used them as templates instead. Sulfur fed through the gaps reacts with tin to grow tin monosulfide nanopillars that act as memristors, each holding at least sixteen conductance levels. That is enough for four bits where a standard binary cell stores one, and it held up across a one hundred device array. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:20:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-max-planck-team-confirms-superconductivity-near-0c-in-a-lanthanum-scandium-",
+      "feedId": "tldr:max-planck-team-confirms-superconductivity-near-0c-in-a-lanthanum-scandium-hydride",
+      "title": "Max Planck Team Confirms Superconductivity Near 0 °C in a Lanthanum-Scandium Hydride",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-11367-w",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d76d3062168237268417051a76d0a052f0f6133e/tldr-max-planck-team-confirms-superconductivity-near-0c-in-a-lanthanum-scandium-.mp4",
+      "poster": "media/videos/tldr-max-planck-team-confirms-superconductivity-near-0c-in-a-lanthanum-scandium-.jpg",
+      "captions": "media/videos/tldr-max-planck-team-confirms-superconductivity-near-0c-in-a-lanthanum-scandium-.vtt",
+      "duration": 36.31,
+      "transcript": "Superconductivity confirmed near zero degrees Celsius. Max Planck researchers made lanthanum-scandium hydrides at two hundred forty to two hundred sixty gigapascals, inside diamond anvil cells. Resistance started dropping between two hundred fifty-eight and two hundred sixty-seven kelvin, reached zero at up to two hundred forty-three, and stayed there down to two kelvin. That backs an earlier near two hundred seventy kelvin claim another group failed to reproduce, though it still needs roughly two point five million atmospheres. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:20:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-high-na-euv-moves-into-ai-chipmaking",
+      "feedId": "tldr:high-na-euv-moves-into-ai-chipmaking",
+      "title": "High-NA EUV Moves Into AI Chipmaking",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@afb31288c99ab1d07e33314a8baa2941c807f478/tldr-high-na-euv-moves-into-ai-chipmaking.mp4",
+      "poster": "media/videos/tldr-high-na-euv-moves-into-ai-chipmaking.jpg",
+      "captions": "media/videos/tldr-high-na-euv-moves-into-ai-chipmaking.vtt",
+      "duration": 33.43,
+      "transcript": "One exposure instead of three, forty steps to ten. High-NA EUV raises lens numerical aperture from zero point three three to zero point five five, so finer features print in a single exposure. Intel cut one pattern from three exposures and about forty process steps to one exposure and fewer than ten steps. Intel already runs High-NA on some eighteen A layers. Samsung targets High-NA DRAM in twenty twenty-eight, and TSMC follows in twenty thirty. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:19:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-the-back-of-future-chips-will-do-more-than-deliver-power",
+      "feedId": "tldr:the-back-of-future-chips-will-do-more-than-deliver-power",
+      "title": "The Back of Future Chips Will Do More Than Deliver Power",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a5bd3367e8b5c744d12af6905199d5aa1b16ec30/tldr-the-back-of-future-chips-will-do-more-than-deliver-power.mp4",
+      "poster": "media/videos/tldr-the-back-of-future-chips-will-do-more-than-deliver-power.jpg",
+      "captions": "media/videos/tldr-the-back-of-future-chips-will-do-more-than-deliver-power.vtt",
+      "duration": 33.83,
+      "transcript": "The back of the chip is becoming prime real estate. Backside power moves a chip's power wiring under the transistors, leaving the front layers free for signals. Intel already ships it on eighteen A, claiming six percent more performance or fifteen percent less power, with TSMC and Samsung following. At IEDM, direct backside contacts cut resistance by twelve to twenty percent, and backside DRAM simulations showed seventy-nine percent less energy for some AI inference. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:18:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-smolswarm-learning-to-collaborate-through-self-distillation",
+      "feedId": "tldr:smolswarm-learning-to-collaborate-through-self-distillation",
+      "title": "SmolSwarm: Learning to Collaborate Through Self-Distillation",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/blog/smolswarm",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f96cc4e7230660116f83cd339ae3958bb6c03e82/tldr-smolswarm-learning-to-collaborate-through-self-distillation.mp4",
+      "poster": "media/videos/tldr-smolswarm-learning-to-collaborate-through-self-distillation.jpg",
+      "captions": "media/videos/tldr-smolswarm-learning-to-collaborate-through-self-distillation.vtt",
+      "duration": 34.19,
+      "transcript": "Four trained agents matched sixteen untrained ones. Hugging Face's SmolSwarm trains AI agents to collaborate through a shared message board, instead of just adding more agents. It fine-tunes Qwen three point five nine B on transcripts of its own successful teamwork, a simple form of self-distillation. A team of four post-trained agents matched sixteen base-model agents on accuracy, while using substantially fewer tokens. The full recipe is open. That is the open recipe. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:18:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-metas-muse-realtime-voice",
+      "feedId": "tldr:metas-muse-realtime-voice",
+      "title": "Meta's Muse Realtime Voice",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@73fd504f479492636d32cd1c4ab2545cd97f3426/tldr-metas-muse-realtime-voice.mp4",
+      "poster": "media/videos/tldr-metas-muse-realtime-voice.jpg",
+      "captions": "media/videos/tldr-metas-muse-realtime-voice.vtt",
+      "duration": 30.52,
+      "transcript": "Meta's voice model keeps talking while agents work. Meta released Muse Realtime Voice, a speech-to-speech model built for developers who want to create voice agents that feel like a real conversation. It keeps the conversation going while a Muse text model, or the developer's own agent, handles work in the background. That split lets the voice stay responsive in real time, instead of going silent while the heavier reasoning and tool work happen elsewhere in the background. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:17:26Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-neon-vs-opus-we-measured-what-benchmarks-cant-tell-you",
+      "feedId": "tldr:neon-vs-opus-we-measured-what-benchmarks-cant-tell-you",
+      "title": "Neon vs Opus: We Measured What Benchmarks Can't Tell You",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@36169edd35f7127522127d2481aea43a8c35acbc/tldr-neon-vs-opus-we-measured-what-benchmarks-cant-tell-you.mp4",
+      "poster": "media/videos/tldr-neon-vs-opus-we-measured-what-benchmarks-cant-tell-you.jpg",
+      "captions": "media/videos/tldr-neon-vs-opus-we-measured-what-benchmarks-cant-tell-you.vtt",
+      "duration": 37.43,
+      "transcript": "Same benchmark scores. Very different coding sessions. Devin routed some sessions from Opus five point five to Google's Gemini four Neon, and users reported a better experience despite similar coding benchmark scores. Neon finished more of what users asked, drew fewer corrections, and stayed in scope, while Opus still excelled at verification and interface work. In one test, Neon updated the ticket in six of six runs. Opus did so in none, pointing to multi-model setups that prioritize user experience. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:16:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-inkling-interaction",
+      "feedId": "tldr:inkling-interaction",
+      "title": "Inkling Interaction",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7527c19614b84af0d99ee946d7518b02b934a34f/tldr-inkling-interaction.mp4",
+      "poster": "media/videos/tldr-inkling-interaction.jpg",
+      "captions": "media/videos/tldr-inkling-interaction.vtt",
+      "duration": 36.21,
+      "transcript": "An AI that watches, listens, and knows when to interrupt. Thinking Machines' Inkling Interaction is a real-time model that follows what you are seeing, saying, and doing, so it can anticipate, interject, or stay quiet. It forks off separate streams for background tasks and merges each result back, so it can search, show, and build while staying present in the conversation. The model has about four hundred ten billion total parameters, with about eleven point six billion active, and developers can join the waitlist for its Interaction API. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:16:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-create-your-own-claude-code-with-antigravity",
+      "feedId": "reading:simplifyingai-create-your-own-claude-code-with-antigravity",
+      "title": "Create Your Own Claude Code With Antigravity",
+      "source": "Simplifying AI",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://www.simplifyingai.co/p/create-your-own-claude-code-with-antigravity",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d4b57e7fdc2a0a5a58c0b4bff0113d42f873516a/reading-simplifyingai-create-your-own-claude-code-with-antigravity.mp4",
+      "poster": "media/videos/reading-simplifyingai-create-your-own-claude-code-with-antigravity.jpg",
+      "captions": "media/videos/reading-simplifyingai-create-your-own-claude-code-with-antigravity.vtt",
+      "duration": 32.06,
+      "transcript": "Build your own Claude Code alternative, free. Antigravity is Google's agent app with a free plan. It follows project rules, plans builds, checks pages in a built-in browser, and runs scheduled jobs. This guide brings your Claude Code rules over as an AGENTS file, then plans before editing, reserving Turbo mode for test folders. In the test, one landing-page build, a browser check, and a schedule used about a quarter of the weekly allowance. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:15:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-perplexity-launches-perplexity-for-engineering",
+      "feedId": "reading:simplifyingai-perplexity-launches-perplexity-for-engineering",
+      "title": "Perplexity Launches Perplexity For Engineering",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.perplexity.ai/hub/solutions/engineering",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7eb288fbbcf68ec05c8365e59b28976cc41d3e36/reading-simplifyingai-perplexity-launches-perplexity-for-engineering.mp4",
+      "poster": "media/videos/reading-simplifyingai-perplexity-launches-perplexity-for-engineering.jpg",
+      "captions": "media/videos/reading-simplifyingai-perplexity-launches-perplexity-for-engineering.vtt",
+      "duration": 33.59,
+      "transcript": "One coding agent, any model, any machine. Perplexity launched Perplexity for Engineering, a coding agent that plans, builds, and ships code from the Mac app and its CLI. One session can plan with one frontier model, build with another, and have a third review the diff, across Anthropic, OpenAI, Google, and xAI models. Code runs on your local machine, a devbox, and your own cloud servers at once, and work keeps going after you close your laptop. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:14:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-anthropic-launches-quick-write-for-claude",
+      "feedId": "reading:simplifyingai-anthropic-launches-quick-write-for-claude",
+      "title": "Anthropic Launches Quick Write For Claude",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9b6cdaa7a3ac8a66bf13a0b07439f314f07e2898/reading-simplifyingai-anthropic-launches-quick-write-for-claude.mp4",
+      "poster": "media/videos/reading-simplifyingai-anthropic-launches-quick-write-for-claude.jpg",
+      "captions": "media/videos/reading-simplifyingai-anthropic-launches-quick-write-for-claude.vtt",
+      "duration": 32.01,
+      "transcript": "Dictate into almost any app, through Claude. Anthropic launched quick write in beta in the Claude desktop app, so you can talk instead of type in almost any app or website. Hold a shortcut and speak, and the text appears where your cursor is. Claude can tidy corrections, draft replies, or shorten selected text. It works on Mac, Windows, and Linux, listens only while you hold the shortcut, and dictation now covers sixty languages, up from twenty-three. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:14:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-your-christmas-lights-can-see-you",
+      "feedId": "reading:techbrew-your-christmas-lights-can-see-you",
+      "title": "Your Christmas Lights Can…See You?",
+      "source": "Tech Brew",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e80d4dc233f9cb55be2dc8e600c17732a82cdb41/reading-techbrew-your-christmas-lights-can-see-you.mp4",
+      "poster": "media/videos/reading-techbrew-your-christmas-lights-can-see-you.jpg",
+      "captions": "media/videos/reading-techbrew-your-christmas-lights-can-see-you.vtt",
+      "duration": 30.47,
+      "transcript": "Your Christmas lights could spell out: I see you. A man in Barcelona found he could remotely control smart home devices belonging to nearly fifteen million Govee customers. He made a Verge writer's backyard holiday lights spell out I See You, switched on her empty kettle, and pulled her home's coordinates from the cloud. The master key's password was just the name of Govee's app. He reported his findings, and Govee has patched the most pressing flaws. Full story on the dashboard.",
+      "createdAt": "2026-12-19T15:13:50Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50924597",
       "feedId": "hn:50924597",
       "title": "Making Firecracker Deterministic",
