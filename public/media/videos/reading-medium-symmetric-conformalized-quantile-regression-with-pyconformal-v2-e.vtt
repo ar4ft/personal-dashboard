@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+Prediction intervals
+
+00:00:01.565 --> 00:00:02.755
+fully vectorized at
+
+00:00:02.567 --> 00:00:03.262
+last
+
+00:00:03.798 --> 00:00:05.531
+This implements conformalized
+
+00:00:05.343 --> 00:00:06.557
+quantile regression
+
+00:00:06.369 --> 00:00:07.878
+from the 2019
+
+00:00:07.690 --> 00:00:08.432
+Romano
+
+00:00:08.527 --> 00:00:10.165
+Patterson and Candès
+
+00:00:09.977 --> 00:00:10.590
+paper
+
+00:00:10.767 --> 00:00:11.946
+using the pyconformal
+
+00:00:11.758 --> 00:00:12.489
+package
+
+00:00:13.006 --> 00:00:14.126
+Version two is
+
+00:00:13.938 --> 00:00:15.093
+fully vectorized
+
+00:00:15.282 --> 00:00:16.461
+eliminating loops in
+
+00:00:16.273 --> 00:00:17.557
+both CatBoost and
+
+00:00:17.369 --> 00:00:18.642
+conformal prediction
+
+00:00:18.489 --> 00:00:20.069
+across every miscoverage
+
+00:00:19.881 --> 00:00:20.458
+level
+
+00:00:20.990 --> 00:00:22.204
+A single symmetric
+
+00:00:22.016 --> 00:00:22.770
+correction
+
+00:00:22.995 --> 00:00:24.362
+learned on calibration
+
+00:00:24.174 --> 00:00:24.704
+data
+
+00:00:24.917 --> 00:00:26.343
+widens or narrows
+
+00:00:26.202 --> 00:00:27.629
+both quantiles into
+
+00:00:27.464 --> 00:00:29.056
+honest prediction intervals
+
+00:00:29.195 --> 00:00:30.232
+A linked Kaggle
+
+00:00:30.044 --> 00:00:31.281
+notebook contains the
+
+00:00:31.093 --> 00:00:32.201
+complete code for
+
+00:00:32.013 --> 00:00:32.826
+both the base
+
+00:00:32.638 --> 00:00:33.616
+model and the
+
+00:00:33.428 --> 00:00:34.937
+calibration algorithm
+
+00:00:35.478 --> 00:00:36.492
+Full story on
+
+00:00:36.303 --> 00:00:37.199
+the dashboard

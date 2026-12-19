@@ -2,6 +2,198 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50945868",
+      "feedId": "hn:50945868",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://github.com/marcoarment/flame",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0e353f46139304938338a7b1af072f79bae903a9/hn-50945868.mp4",
+      "poster": "media/videos/hn-50945868.jpg",
+      "captions": "media/videos/hn-50945868.vtt",
+      "duration": 42.04,
+      "transcript": "MP3 at 96k matching 128k quality FLAME, Marco Arment's modified LAME encoder, effectively matches LAME's 128 kilobit quality at just 96 kilobits. It stays extremely competitive even at 80 and 64 kilobits, protecting the midrange and weighting frequencies above twelve kilohertz. The team tested four encoders across all fourteen standard MP3 bitrates, from 32 to 320 kilobits per second. On the balanced test set, its sixty-four kilobit output estimated like eighty-seven kilobits on the stock LAME scale. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:16:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50951469",
+      "feedId": "hn:50951469",
+      "title": "Notes from atop the A.I. summit",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e8e9d424ca0d0094768663877d02d9666675ca55/hn-50951469.mp4",
+      "poster": "media/videos/hn-50951469.jpg",
+      "captions": "media/videos/hn-50951469.vtt",
+      "duration": 35.59,
+      "transcript": "Notes from atop the AI summit In May, Maciej Ceglowski attended a Community-Centered AI summit at Cornell University in upstate New York. Universities are racing, he writes, to seize the commanding heights of debate over AI's societal impacts. Already in mid-2026, communities were swamped by LLM-generated petitions, letters, environmental impact statements, and even lawsuits. He was invited to join a panel and reconstructed his opening remarks from his notes for this post. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:15:23Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness",
+      "feedId": "reading:wired-your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness",
+      "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@84df481ba0a881062e6e2c012ea06081d3b367b9/reading-wired-your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness.mp4",
+      "poster": "media/videos/reading-wired-your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness.jpg",
+      "captions": "media/videos/reading-wired-your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness.vtt",
+      "duration": 31.0,
+      "transcript": "Your phone can fight motion sickness Motion sickness in cars, boats, and trains comes from conflicting reports to the brain; looking at the horizon helps reconcile them. Apple's Vehicle Motion Cues arrived with iOS 18 in 2024, and Android's Motion Assist was just added to Android 17. You can pick the dots' color and size, change how many appear, and switch between fixed Regular and looser Dynamic patterns. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:14:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50965110",
+      "feedId": "hn:50965110",
+      "title": "What code looks like when you're blind",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@12189b5ec3d635c4ef2258faf891977111b3fbb5/hn-50965110.mp4",
+      "poster": "media/videos/hn-50965110.jpg",
+      "captions": "media/videos/hn-50965110.vtt",
+      "duration": 33.69,
+      "transcript": "What code looks like when you're blind A completely blind programmer explains what code looks like to him, starting with Notepad2 and a command prompt. Braille codes mix systems: square brackets come from literary braille, while a plus sign comes from the Nemeth math code. Even something as mundane as an array index plus one switches codes mid-expression, with the one written as a dropped number. Letters and digits share dot patterns, so context decides whether a symbol is a letter or a number. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:14:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50965782",
+      "feedId": "hn:50965782",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@698e4a5fc9b6b31b857555c6ca944325563396d2/hn-50965782.mp4",
+      "poster": "media/videos/hn-50965782.jpg",
+      "captions": "media/videos/hn-50965782.vtt",
+      "duration": 32.03,
+      "transcript": "A fake interview breached 1Password 1Password says it will stop using corporate Linux devices after a fake job interview led to a breach, The Register reports. The story links the decision directly to that bogus interview, rather than to a flaw in Linux itself. It is a striking response from a company whose whole product is keeping other people's secrets safe. The move was reported on December eighteenth, and it quickly drew wide discussion among security-minded readers online. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:13:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50966333",
+      "feedId": "hn:50966333",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1ed123e634300717f4d0f40a5ed7934f8b553a0f/hn-50966333.mp4",
+      "poster": "media/videos/hn-50966333.jpg",
+      "captions": "media/videos/hn-50966333.vtt",
+      "duration": 32.9,
+      "transcript": "YouTube flagged his own legally bought media Jeff Geerling received a second community guidelines violation for a video demonstrating LibreELEC on a Raspberry Pi 5 for 4K playback. He says he avoids tools that circumvent purchasing media, and his NAS holds only legally acquired content, bought on physical discs for decades. His worry is sustainability: an audience a hundred times smaller cannot support the same production through patrons and sponsors. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:13:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50966598",
+      "feedId": "hn:50966598",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://github.com/the-shop/mitnc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@10fdd161392ebd645240079b9daddc82cc1d178d/hn-50966598.mp4",
+      "poster": "media/videos/hn-50966598.jpg",
+      "captions": "media/videos/hn-50966598.vtt",
+      "duration": 39.43,
+      "transcript": "MIT license, but not for Claude A new license, MITNC-1.0, keeps permissive MIT-style terms for everyone, with one named exception: Anthropic, PBC. It warns licensors to apply it only to work where they hold copyright or have permission to relicense. Upstream MIT, Apache, BSD, and GPL notices must never be stripped, and the text says plainly it is not legal advice. The repository itself is licensed under the same MITNC-1.0 terms it proposes for everyone else to adopt. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:12:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50967788",
+      "feedId": "hn:50967788",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a263349e970e256e7ef07b960b9816992cf35562/hn-50967788.mp4",
+      "poster": "media/videos/hn-50967788.jpg",
+      "captions": "media/videos/hn-50967788.vtt",
+      "duration": 35.44,
+      "transcript": "Decoys cut agent requests from 4,707 to 27 Manifold open-sourced Chicane, a free tool that defends websites and APIs against AI-powered attacks with convincing decoys. When a decoy answers, the request never reaches your application, and your team sees what the agent tried to read or change. In testing, requests reaching the site fell from 4,707 to 27, and over seven days it checked 177,019 live requests. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:11:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50967977",
+      "feedId": "hn:50967977",
+      "title": "Brilliant computer chip Diné weaving",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4fd65f485162d839de77db64b0719fd7f529b898/hn-50967977.mp4",
+      "poster": "media/videos/hn-50967977.jpg",
+      "captions": "media/videos/hn-50967977.vtt",
+      "duration": 36.59,
+      "transcript": "A chip with twelve transistors, woven A Diné weaving renders the LM100 chip, announced in 1967, which contains just twelve transistors. By contrast, the 1994 Pentium packed three point three million transistors, showing how exponentially chips grew under Moore's Law. The rug measures about forty-two by thirty-eight inches, while the real silicon die was only thirty-eight mils square. Its military-grade sibling handled minus fifty-five to one hundred twenty-five degrees Celsius. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:11:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and",
+      "feedId": "reading:medium-core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and-a-prediction-794aeb8c8eb0",
+      "title": "Core ML From the Model File Up: What Happens Between a .mlmodel and a Prediction",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "url": "https://hari51215.medium.com/core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and-a-prediction-794aeb8c8eb0",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a5831bf8b97f18850904523c87d7c97525d51a4d/reading-medium-core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and.mp4",
+      "poster": "media/videos/reading-medium-core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and.jpg",
+      "captions": "media/videos/reading-medium-core-ml-from-the-model-file-up-what-happens-between-a-mlmodel-and.vtt",
+      "duration": 33.14,
+      "transcript": "100% validation, yet guessing every time An expense classifier scored perfectly on validation, then answered Shopping for a jacket, for gibberish, and for an empty string. Every one of its seven categories came back at 0.14, one in seven: the model had no opinion, and Core ML handed over the tie-break as an answer. The lesson sits in the model file: with only a label output, there is nowhere for I don't know to go. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:10:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-symmetric-conformalized-quantile-regression-with-pyconformal-v2-e",
+      "feedId": "reading:medium-symmetric-conformalized-quantile-regression-with-pyconformal-v2-ebee194cfd7f",
+      "title": "Symmetric Conformalized Quantile Regression with pyconformal v2",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://stephane-degeye.medium.com/symmetric-conformalized-quantile-regression-with-pyconformal-v2-ebee194cfd7f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c727e421441c873a1b74ed7628cdb7ba995f5884/reading-medium-symmetric-conformalized-quantile-regression-with-pyconformal-v2-e.mp4",
+      "poster": "media/videos/reading-medium-symmetric-conformalized-quantile-regression-with-pyconformal-v2-e.jpg",
+      "captions": "media/videos/reading-medium-symmetric-conformalized-quantile-regression-with-pyconformal-v2-e.vtt",
+      "duration": 38.23,
+      "transcript": "Prediction intervals, fully vectorized at last This implements conformalized quantile regression from the 2019 Romano, Patterson, and Candès paper, using the pyconformal package. Version two is fully vectorized, eliminating loops in both CatBoost and conformal prediction across every miscoverage level. A single symmetric correction, learned on calibration data, widens or narrows both quantiles into honest prediction intervals. A linked Kaggle notebook contains the complete code for both the base model and the calibration algorithm. Full story on the dashboard.",
+      "createdAt": "2026-12-19T23:09:54Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each",
       "feedId": "tldr:kaist-grows-memory-cells-in-oxide-defects-to-store-4-bits-each",
       "title": "KAIST Grows Memory Cells in Oxide Defects to Store 4 Bits Each",
