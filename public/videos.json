@@ -2,6 +2,202 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50952276",
+      "feedId": "hn:50952276",
+      "title": "Mistral 5 Architecture Notes",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4426f06932d78275eb44bde98f32ba54ba442bfd/hn-50952276.mp4",
+      "poster": "media/videos/hn-50952276.jpg",
+      "captions": "media/videos/hn-50952276.vtt",
+      "duration": 37.41,
+      "transcript": "Mistral 5 Flash packs 422 billion parameters Three days after DeepSeek's latest Flash release, Mistral shipped two models: Flash at 422 billion total parameters, and the smaller Nano at 95 billion. Only eight of Nano's forty decoder blocks use softmax attention. The other thirty-two use linear attention, a Gated DeltaProduct variation. Its sparse attention picks up to 2,048 token positions per token, about 0.2 percent of a one-million-token context window. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:41:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50955613",
+      "feedId": "hn:50955613",
+      "title": "City Wikis could make the internet kinda fun again",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a2e0cb81cf126a025fce7465d981bb7a41f3d7f6/hn-50955613.mp4",
+      "poster": "media/videos/hn-50955613.jpg",
+      "captions": "media/videos/hn-50955613.vtt",
+      "duration": 36.83,
+      "transcript": "One city wiki got 25,000 local contributors DavisWiki, started by UC Davis undergrads in 2004, became a wildly successful experiment: about 70 percent of the city visited regularly. Around 25,000 residents contributed, building 15,000 pages on everything from bird watching and potholes to a belligerent local turkey. That is a 25 percent participation rate, an order of magnitude above game wikis. The pitch: city wikis could make the internet fun again. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:41:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50960527",
+      "feedId": "hn:50960527",
+      "title": "The next version of Bluetooth will stream video",
+      "source": "Hacker News",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc9949f13a436d24c3c9075774545dcb7472c592/hn-50960527.mp4",
+      "poster": "media/videos/hn-50960527.jpg",
+      "captions": "media/videos/hn-50960527.vtt",
+      "duration": 38.18,
+      "transcript": "Bluetooth 7.0 just streamed 720p video Bluetooth 7.0 adds optional High Data Throughput, raising the maximum Bluetooth LE bitrate from 2 to 7.5 megabits per second. At the Bluetooth Summit in London, Argenox demonstrated 720p video streaming between custom transmitter and receiver hardware. Consumer devices are expected in 2027. The flagship use is lossless audio, plus adaptive bandwidth and encryption without pairing. Both ends will need the optional feature supported in hardware. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:40:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91457099",
+      "feedId": "reading:inc-91457099",
+      "title": "Cognition’s CEO Thinks AI Could Run a Company Better Than Humans. Altman Isn’t So Sure",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.inc.com/dan-schawbel/cognitions-ceo-thinks-ai-could-run-a-company-better-than-humans-altman-isnt-so-sure/91457099",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@84c2b45e399a08dfb409376e442de4e94771e593/reading-inc-91457099.mp4",
+      "poster": "media/videos/reading-inc-91457099.jpg",
+      "captions": "media/videos/reading-inc-91457099.vtt",
+      "duration": 32.59,
+      "transcript": "Cognition's CEO expects Devin to replace him Scott Wu, CEO of Cognition, says he firmly believes Devin, the AI agent his company built, will someday replace him as CEO. His case is measurability: code either passes its tests or it does not, and he expects other knowledge work to follow. Sam Altman counters that people want a person responsible for decisions. Deloitte found 60 percent of executives already use AI for decisions. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:39:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-await-rolling-square-screen-free-digital-camera-makes-getting-real",
+      "feedId": "reading:wired-await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@87200800df21b9731816ed7d1f92ce318e41a497/reading-wired-await-rolling-square-screen-free-digital-camera-makes-getting-real.mp4",
+      "poster": "media/videos/reading-wired-await-rolling-square-screen-free-digital-camera-makes-getting-real.jpg",
+      "captions": "media/videos/reading-wired-await-rolling-square-screen-free-digital-camera-makes-getting-real.vtt",
+      "duration": 35.42,
+      "transcript": "This screen-free camera mails you real prints Rolling Square's Await is a roughly one-hundred-dollar, screen-free digital camera announced at CES 2026, now shipping to Kickstarter backers. Its eight-megapixel Sony sensor shoots three rolls of twenty-four shots, seventy-two total, before it needs to sync to your phone. After syncing, prints are mailed to your door: ten dollars for twenty-four four-by-six photos, or nine dollars with automatic printing. You cannot view images until a full roll is complete. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:39:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50979538",
+      "feedId": "hn:50979538",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://luxir.org/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cc33f811802146974ff48ff0280d1552f3db45b0/hn-50979538.mp4",
+      "poster": "media/videos/hn-50979538.jpg",
+      "captions": "media/videos/hn-50979538.vtt",
+      "duration": 35.03,
+      "transcript": "One engine for full-text, vector and faceted search Luxir is an open-source search engine combining full-text, vector and faceted search with analytics in a single request. It starts with curl and plain JSON. It is native code with no garbage collector: immutable, memory-mapped segments, and a work-stealing scheduler sharing work across all cores. Facets and metrics run in the same pass as the query, so one round trip returns documents, sidebar counts and the header number. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:38:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50979750",
+      "feedId": "hn:50979750",
+      "title": "A 17 year old macOS bug",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8118e0e7291039de1548ccfb934d0b4760de6061/hn-50979750.mp4",
+      "poster": "media/videos/hn-50979750.jpg",
+      "captions": "media/videos/hn-50979750.vtt",
+      "duration": 33.81,
+      "transcript": "A macOS bug has lurked since 2009 A colleague hit a bug that has apparently been lurking in macOS since 2009, or 2001 depending how you count. The install command can make pre-existing HFS-compressed files appear empty when they are not actually empty at all. More generally, copying or clearing file flags can leave transparently compressed files looking empty, a precondition present since Mac OS X 10.1. That makes the failure easy to miss. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:38:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-apples-new-app-replacement-feature-lets-developers-move-you-to-a-",
+      "feedId": "reading:medium-apples-new-app-replacement-feature-lets-developers-move-you-to-a-new-app-without-losing-your-data-cd4a0e6b90c3",
+      "title": "Apple’s New App Replacement Feature Lets Developers Move You to a New App Without Losing Your Data",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@applescope/apples-new-app-replacement-feature-lets-developers-move-you-to-a-new-app-without-losing-your-data-cd4a0e6b90c3",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0485b249d83cf016e9a56305c3aa71cbe8778157/reading-medium-apples-new-app-replacement-feature-lets-developers-move-you-to-a-.mp4",
+      "poster": "media/videos/reading-medium-apples-new-app-replacement-feature-lets-developers-move-you-to-a-.jpg",
+      "captions": "media/videos/reading-medium-apples-new-app-replacement-feature-lets-developers-move-you-to-a-.vtt",
+      "duration": 31.7,
+      "transcript": "Your next app can inherit everything automatically Apple's App Replacement lets a developer move you from a retired app to its successor, with data and settings intact. It works on iOS 27.2 or later. On first launch you choose once; saying yes moves data, permissions, defaults and Home Screen place. Both apps must come from the same developer, with a special Apple entitlement. Logins and subscriptions are not promised to follow. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:37:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50979897",
+      "feedId": "hn:50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/deepseek-ai/3fs",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@14baf6f9df4fa466fde9659487f62b3221a771ac/hn-50979897.mp4",
+      "poster": "media/videos/hn-50979897.jpg",
+      "captions": "media/videos/hn-50979897.vtt",
+      "duration": 40.36,
+      "transcript": "DeepSeek's filesystem peaks at 4.67 tebibytes per second 3FS is DeepSeek's distributed filesystem for AI training and inference, built on modern SSDs and RDMA networks as one shared storage layer. On a 240-node production cluster, aggregate read bandwidth averaged 0.96 tebibytes per second and peaked at 4.67, with writes peaking at 3.23. Its dedicated KV cache capacity kept hit rates around 95 percent for one DeepSeek model and 97.6 percent for the Pro version. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:37:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50980867",
+      "feedId": "hn:50980867",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c3b5fcc35477f3224cb948a16c76a03608cca17a/hn-50980867.mp4",
+      "poster": "media/videos/hn-50980867.jpg",
+      "captions": "media/videos/hn-50980867.vtt",
+      "duration": 30.45,
+      "transcript": "Gemini chat titles streamed to a signed-out browser A researcher poking at Gemini found its update feed would send him other people's chat titles while tasks were still running. He left out the filter for his own account, and the watch opened fine. Signed out, with no cookies, he got the same feed. The notifications were marked public, with his user ID only in the matching path. Google marked the bug fixed on November 19. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:36:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-dont-max-out-reasoning-effort-cost-reliability-across-6-public-be",
+      "feedId": "reading:medium-dont-max-out-reasoning-effort-cost-reliability-across-6-public-benchmarks-7373191accd8",
+      "title": "Don’t Max Out Reasoning Effort: Cost & Reliability Across 6 Public Benchmarks",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@folkbench-dev/dont-max-out-reasoning-effort-cost-reliability-across-6-public-benchmarks-7373191accd8",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7ee7174ed7e9d60d8ca2e54c39fbc54708ffb3ee/reading-medium-dont-max-out-reasoning-effort-cost-reliability-across-6-public-be.mp4",
+      "poster": "media/videos/reading-medium-dont-max-out-reasoning-effort-cost-reliability-across-6-public-be.jpg",
+      "captions": "media/videos/reading-medium-dont-max-out-reasoning-effort-cost-reliability-across-6-public-be.vtt",
+      "duration": 39.59,
+      "transcript": "Max reasoning effort wastes 77 percent of spend Across seven routine operations and repair tasks, locking reasoning effort to extra-high cost 4.37 times the task-optimal setting. On SlopCodeBench, raising one model from medium to extra-high multiplied cost 4.21 times while its strict pass rate dropped. Workload-matched routing cut full-portfolio spend by 37.8 percent at a 100 percent pass rate across six public benchmarks. Neither static extreme survived heterogeneous production traffic in the analysis. Full story on the dashboard.",
+      "createdAt": "2026-12-20T23:36:16Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-aiweekly-my-first-restored-book-a-byte-of-python-by-swaroop-c-h",
       "feedId": "reading:aiweekly-my-first-restored-book-a-byte-of-python-by-swaroop-c-h",
       "title": "My first restored book: A Byte of Python by Swaroop C H",
