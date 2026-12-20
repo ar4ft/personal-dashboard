@@ -1,0 +1,23 @@
+{
+  "hook": "A macOS bug has lurked since 2009",
+  "hookText": "17-year-old macOS bug",
+  "beats": [
+    {
+      "say": "A colleague hit a bug that has apparently been lurking in macOS since 2009, or 2001 depending how you count.",
+      "visual": 0,
+      "stat": "since 2009",
+      "statLabel": "how long the bug has lurked"
+    },
+    {
+      "say": "The install command can make pre-existing HFS-compressed files appear empty when they are not actually empty at all.",
+      "visual": 1
+    },
+    {
+      "say": "More generally, copying or clearing file flags can leave transparently compressed files looking empty, a precondition present since Mac OS X 10.1. That makes the failure easy to miss.",
+      "visual": 2,
+      "stat": "10.1",
+      "statLabel": "Mac OS X version with the precondition"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

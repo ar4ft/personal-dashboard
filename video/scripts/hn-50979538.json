@@ -1,0 +1,21 @@
+{
+  "hook": "One engine for full-text, vector and faceted search",
+  "hookText": "Luxir: three searches, one engine",
+  "beats": [
+    {
+      "say": "Luxir is an open-source search engine combining full-text, vector and faceted search with analytics in a single request. It starts with curl and plain JSON.",
+      "visual": 0
+    },
+    {
+      "say": "It is native code with no garbage collector: immutable, memory-mapped segments, and a work-stealing scheduler sharing work across all cores.",
+      "visual": 1
+    },
+    {
+      "say": "Facets and metrics run in the same pass as the query, so one round trip returns documents, sidebar counts and the header number.",
+      "visual": 2,
+      "stat": "1 request",
+      "statLabel": "for search, facets and analytics"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

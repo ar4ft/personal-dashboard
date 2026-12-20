@@ -1,0 +1,21 @@
+{
+  "hook": "Gemini chat titles streamed to a signed-out browser",
+  "hookText": "Gemini titles, no account needed",
+  "beats": [
+    {
+      "say": "A researcher poking at Gemini found its update feed would send him other people's chat titles while tasks were still running.",
+      "visual": 0
+    },
+    {
+      "say": "He left out the filter for his own account, and the watch opened fine. Signed out, with no cookies, he got the same feed.",
+      "visual": 1
+    },
+    {
+      "say": "The notifications were marked public, with his user ID only in the matching path. Google marked the bug fixed on November 19.",
+      "visual": 2,
+      "stat": "Nov 19",
+      "statLabel": "date Google marked it fixed"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

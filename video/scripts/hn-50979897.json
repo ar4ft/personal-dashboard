@@ -1,0 +1,23 @@
+{
+  "hook": "DeepSeek's filesystem peaks at 4.67 tebibytes per second",
+  "hookText": "3FS peaks at 4.67 TiB/s",
+  "beats": [
+    {
+      "say": "3FS is DeepSeek's distributed filesystem for AI training and inference, built on modern SSDs and RDMA networks as one shared storage layer.",
+      "visual": 0
+    },
+    {
+      "say": "On a 240-node production cluster, aggregate read bandwidth averaged 0.96 tebibytes per second and peaked at 4.67, with writes peaking at 3.23.",
+      "visual": 1,
+      "stat": "4.67 TiB/s",
+      "statLabel": "peak aggregate read bandwidth"
+    },
+    {
+      "say": "Its dedicated KV cache capacity kept hit rates around 95 percent for one DeepSeek model and 97.6 percent for the Pro version.",
+      "visual": 2,
+      "stat": "97.6%",
+      "statLabel": "KV cache hit rate for DeepSeek-V4-Pro"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

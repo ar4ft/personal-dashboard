@@ -1,0 +1,21 @@
+{
+  "hook": "Your next app can inherit everything automatically",
+  "hookText": "App Replacement moves your data",
+  "beats": [
+    {
+      "say": "Apple's App Replacement lets a developer move you from a retired app to its successor, with data and settings intact.",
+      "visual": 0
+    },
+    {
+      "say": "It works on iOS 27.2 or later. On first launch you choose once; saying yes moves data, permissions, defaults and Home Screen place.",
+      "visual": 1,
+      "stat": "iOS 27.2",
+      "statLabel": "minimum version for App Replacement"
+    },
+    {
+      "say": "Both apps must come from the same developer, with a special Apple entitlement. Logins and subscriptions are not promised to follow.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

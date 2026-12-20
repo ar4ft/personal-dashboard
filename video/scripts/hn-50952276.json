@@ -1,0 +1,25 @@
+{
+  "hook": "Mistral 5 Flash packs 422 billion parameters",
+  "hookText": "Mistral 5: 422B Flash, 95B Nano",
+  "beats": [
+    {
+      "say": "Three days after DeepSeek's latest Flash release, Mistral shipped two models: Flash at 422 billion total parameters, and the smaller Nano at 95 billion.",
+      "visual": 0,
+      "stat": "422B",
+      "statLabel": "total parameters in Mistral 5 Flash"
+    },
+    {
+      "say": "Only eight of Nano's forty decoder blocks use softmax attention. The other thirty-two use linear attention, a Gated DeltaProduct variation.",
+      "visual": 1,
+      "stat": "8 of 40",
+      "statLabel": "Nano blocks using softmax attention"
+    },
+    {
+      "say": "Its sparse attention picks up to 2,048 token positions per token, about 0.2 percent of a one-million-token context window.",
+      "visual": 2,
+      "stat": "2,048",
+      "statLabel": "token positions selected per token"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

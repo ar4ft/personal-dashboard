@@ -1,0 +1,25 @@
+{
+  "hook": "Bluetooth 7.0 just streamed 720p video",
+  "hookText": "Bluetooth streams 720p video",
+  "beats": [
+    {
+      "say": "Bluetooth 7.0 adds optional High Data Throughput, raising the maximum Bluetooth LE bitrate from 2 to 7.5 megabits per second.",
+      "visual": 0,
+      "stat": "7.5 Mbps",
+      "statLabel": "new maximum LE bitrate"
+    },
+    {
+      "say": "At the Bluetooth Summit in London, Argenox demonstrated 720p video streaming between custom transmitter and receiver hardware.",
+      "visual": 1,
+      "stat": "720p",
+      "statLabel": "video streamed over Bluetooth"
+    },
+    {
+      "say": "Consumer devices are expected in 2027. The flagship use is lossless audio, plus adaptive bandwidth and encryption without pairing. Both ends will need the optional feature supported in hardware.",
+      "visual": 2,
+      "stat": "2027",
+      "statLabel": "expected consumer devices"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

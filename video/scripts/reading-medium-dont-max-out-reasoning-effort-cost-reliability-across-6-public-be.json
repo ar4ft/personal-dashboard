@@ -1,0 +1,25 @@
+{
+  "hook": "Max reasoning effort wastes 77 percent of spend",
+  "hookText": "Max effort wastes 77% on routine work",
+  "beats": [
+    {
+      "say": "Across seven routine operations and repair tasks, locking reasoning effort to extra-high cost 4.37 times the task-optimal setting.",
+      "visual": 0,
+      "stat": "4.37×",
+      "statLabel": "cost of static extra-high effort"
+    },
+    {
+      "say": "On SlopCodeBench, raising one model from medium to extra-high multiplied cost 4.21 times while its strict pass rate dropped.",
+      "visual": 1,
+      "stat": "4.21×",
+      "statLabel": "cost rise, with a lower pass rate"
+    },
+    {
+      "say": "Workload-matched routing cut full-portfolio spend by 37.8 percent at a 100 percent pass rate across six public benchmarks. Neither static extreme survived heterogeneous production traffic in the analysis.",
+      "visual": 2,
+      "stat": "-37.8%",
+      "statLabel": "spend with workload-matched routing"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

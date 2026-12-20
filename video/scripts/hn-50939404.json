@@ -1,0 +1,23 @@
+{
+  "hook": "Lidar, depth and pose on one tiny board",
+  "hookText": "Tiny camera, lidar and SLAM",
+  "beats": [
+    {
+      "say": "Mighty Pro packs a 1280 by 800 global-shutter color camera, direct time-of-flight lidar, and six-degree-of-freedom pose on one compact board.",
+      "visual": 0,
+      "stat": "1280×800",
+      "statLabel": "global-shutter camera resolution"
+    },
+    {
+      "say": "Its lidar measures true metric distance from under five centimeters up to nine meters, even on textureless walls and in low light.",
+      "visual": 1,
+      "stat": "9 m",
+      "statLabel": "maximum lidar range"
+    },
+    {
+      "say": "It streams synchronized color, depth and pose over USB, UART or Wi-Fi, aimed at indoor drones, obstacle avoidance and robot wrists.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
