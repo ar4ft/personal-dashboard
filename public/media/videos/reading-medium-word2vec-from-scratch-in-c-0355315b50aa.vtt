@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.965
+Word2vec rebuilt from
+
+00:00:01.777 --> 00:00:02.684
+scratch in C
+
+00:00:02.496 --> 00:00:03.156
+sharp
+
+00:00:03.678 --> 00:00:04.904
+Word embeddings map
+
+00:00:04.716 --> 00:00:06.130
+vocabulary to vectors
+
+00:00:05.954 --> 00:00:07.557
+so relationships between
+
+00:00:07.369 --> 00:00:08.265
+words can be
+
+00:00:08.077 --> 00:00:09.515
+measured mathematically
+
+00:00:09.657 --> 00:00:11.366
+unlike one-hot encoding
+
+00:00:11.902 --> 00:00:13.376
+This walkthrough implements
+
+00:00:13.187 --> 00:00:14.413
+the skip-gram model
+
+00:00:14.225 --> 00:00:15.569
+from Mikolov's twenty
+
+00:00:15.381 --> 00:00:16.418
+thirteen paper
+
+00:00:16.607 --> 00:00:17.715
+given a context
+
+00:00:17.527 --> 00:00:18.081
+word
+
+00:00:18.246 --> 00:00:19.378
+predict a target
+
+00:00:19.190 --> 00:00:20.239
+word inside a
+
+00:00:20.051 --> 00:00:20.722
+window
+
+00:00:21.254 --> 00:00:22.409
+Using C sharp
+
+00:00:22.315 --> 00:00:23.600
+and NumSharp it
+
+00:00:23.412 --> 00:00:24.697
+tokenizes text
+
+00:00:24.780 --> 00:00:25.876
+builds the embedding
+
+00:00:25.688 --> 00:00:26.784
+and dense layers
+
+00:00:26.903 --> 00:00:28.117
+then runs forward
+
+00:00:27.929 --> 00:00:28.895
+propagation
+
+00:00:28.990 --> 00:00:30.428
+cross-entropy cost
+
+00:00:30.334 --> 00:00:31.666
+and backpropagation
+
+00:00:31.478 --> 00:00:32.350
+by hand
+
+00:00:32.886 --> 00:00:33.900
+Full story on
+
+00:00:33.711 --> 00:00:34.607
+the dashboard

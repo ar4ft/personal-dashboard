@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.036
+GIF files twenty-six
+
+00:00:01.848 --> 00:00:03.144
+to thirty-two percent
+
+00:00:02.956 --> 00:00:03.651
+smaller
+
+00:00:04.182 --> 00:00:05.290
+Supergif is a
+
+00:00:05.102 --> 00:00:06.245
+new GIF encoder
+
+00:00:06.057 --> 00:00:07.106
+written from scratch
+
+00:00:06.918 --> 00:00:07.637
+in Rust
+
+00:00:07.814 --> 00:00:08.840
+still producing the
+
+00:00:08.651 --> 00:00:10.809
+standard GIF89a format
+
+00:00:10.621 --> 00:00:12.106
+from nineteen eighty-nine
+
+00:00:12.646 --> 00:00:14.155
+Across eleven benchmark
+
+00:00:13.967 --> 00:00:14.521
+clips
+
+00:00:14.698 --> 00:00:15.888
+it used twenty-six
+
+00:00:15.700 --> 00:00:16.973
+to thirty-two percent
+
+00:00:16.785 --> 00:00:17.799
+fewer bytes than
+
+00:00:17.611 --> 00:00:18.388
+gifski
+
+00:00:18.460 --> 00:00:19.462
+FFmpeg
+
+00:00:19.509 --> 00:00:20.688
+and gifsicle at
+
+00:00:20.500 --> 00:00:21.631
+comparable measured
+
+00:00:21.443 --> 00:00:22.351
+image quality
+
+00:00:22.886 --> 00:00:23.652
+It builds a
+
+00:00:23.464 --> 00:00:24.607
+palette per scene
+
+00:00:24.832 --> 00:00:26.506
+reuses unchanged parts
+
+00:00:26.318 --> 00:00:27.154
+of the previous
+
+00:00:26.966 --> 00:00:27.532
+frame
+
+00:00:27.721 --> 00:00:29.065
+and lets compression
+
+00:00:28.877 --> 00:00:29.867
+cost guide its
+
+00:00:29.678 --> 00:00:30.822
+color choices
+
+00:00:31.350 --> 00:00:32.364
+Full story on
+
+00:00:32.175 --> 00:00:33.071
+the dashboard

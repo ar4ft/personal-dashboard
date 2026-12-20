@@ -2,6 +2,217 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50950997",
+      "feedId": "hn:50950997",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/jordanful/supergif",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eac8d75745ac0fc6fe52b38b3d262122f6b333e7/hn-50950997.mp4",
+      "poster": "media/videos/hn-50950997.jpg",
+      "captions": "media/videos/hn-50950997.vtt",
+      "duration": 34.1,
+      "transcript": "GIF files, twenty-six to thirty-two percent smaller Supergif is a new GIF encoder written from scratch in Rust, still producing the standard GIF89a format from nineteen eighty-nine. Across eleven benchmark clips, it used twenty-six to thirty-two percent fewer bytes than gifski, FFmpeg and gifsicle at comparable measured image quality. It builds a palette per scene, reuses unchanged parts of the previous frame, and lets compression cost guide its color choices. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:12:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50955262",
+      "feedId": "hn:50955262",
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@00f557e4c14c6265344410691c39c67aa3c2441a/hn-50955262.mp4",
+      "poster": "media/videos/hn-50955262.jpg",
+      "captions": "media/videos/hn-50955262.vtt",
+      "duration": 34.99,
+      "transcript": "Replicas halved latency; shards did nothing With one million vectors at one thousand four hundred forty searches per second, one machine gave a p99 of nineteen point five five milliseconds in Milvus. Splitting the index across two machines made it slightly worse, at twenty point one seven milliseconds, while two full copies cut p99 to nine point one. The lesson: replicate when you can, shard when you must, because a search waiting on both halves inherits the slowest node's tail. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:12:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50969998",
+      "feedId": "hn:50969998",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@840750704ec570c60a68ea79e9b4d95ea70df425/hn-50969998.mp4",
+      "poster": "media/videos/hn-50969998.jpg",
+      "captions": "media/videos/hn-50969998.vtt",
+      "duration": 34.91,
+      "transcript": "Deleting a Signal chat leaves contacts behind Researchers examining their own Signal Desktop backup found dozens of highly sensitive contacts they believed they had deleted long ago. They reproduced it on a clean device: after deleting conversations on October fifth and twenty-first, both contacts' identifying information remained in the desktop database. The chats vanished from the interface with no live messages left, but the retained identity data could endanger activists, journalists and human rights defenders. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:11:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50971112",
+      "feedId": "hn:50971112",
+      "title": "Don't pay Claude API rates",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e9ba584f1ee871c2c96bb40672e69e8eacd90b68/hn-50971112.mp4",
+      "poster": "media/videos/hn-50971112.jpg",
+      "captions": "media/videos/hn-50971112.vtt",
+      "duration": 37.17,
+      "transcript": "Claude API rates may be fleecing you The author dropped Claude from a benchmark analysis because Anthropic's API was so expensive, and so non-competitive for the price, when spending their own money. Using Artificial Analysis's Intelligence Index, they argue that between twenty-five cents and twenty-five dollars per task, OpenAI's models offer the most intelligence for your buck. One example: instead of Sonnet 5.5 on high through the API, GPT-6.3 Sol on max is plus twenty intelligence and thirty-eight percent cheaper. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:11:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50972864",
+      "feedId": "hn:50972864",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://github.com/gianklug/esp-dect",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@13bc936f6177f7c09aaa1bfd8fced0e1359001ff/hn-50972864.mp4",
+      "poster": "media/videos/hn-50972864.jpg",
+      "captions": "media/videos/hn-50972864.vtt",
+      "duration": 38.78,
+      "transcript": "A five-dollar chip becomes a cordless phone base ESP-DECT drives an ESP32-S3's Wi-Fi radio as a software-defined radio, retuned to the DECT band, with no DECT chip and no extra radio. An ordinary GAP cordless handset registers to it and makes real calls, routed by a PC bridge to an echo test, internet radio, Home Assistant or SIP. So far it is tested on one setup, an M5Stamp S3 with a Gigaset handset, reaching five to ten metres at the lowest transmit gain. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:10:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50973175",
+      "feedId": "hn:50973175",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4530324515ceb084164fc78a20ce98566ece58d3/hn-50973175.mp4",
+      "poster": "media/videos/hn-50973175.jpg",
+      "captions": "media/videos/hn-50973175.vtt",
+      "duration": 36.5,
+      "transcript": "AMD Venice moves one point six terabytes a second Chips and Cheese tested AMD's Venice systems with sixteen channels of MRDIMM memory, for a theoretical one thousand six hundred thirty-eight gigabytes per second per socket. Venice now uses two IO dies instead of the single die every EPYC from Rome to Turin used, each handling about eight hundred gigabytes per second. But link counts bite: the ninety-six eighty-six F reaches only seventy-six percent of theoretical bandwidth, running out of links before memory. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:10:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50974454",
+      "feedId": "hn:50974454",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4126743c831739ba2aff8272127331b18d698bc9/hn-50974454.mp4",
+      "poster": "media/videos/hn-50974454.jpg",
+      "captions": "media/videos/hn-50974454.vtt",
+      "duration": 34.29,
+      "transcript": "TypeScript can now type SQL imports TypeScript 7.1 quietly adds Content Mappers, a true first-party plugin system built directly into the TypeScript compiler. That means vanilla TypeScript can import SQL, TOML and more directly from a TypeScript file, with hover showing the real type signature. The team built it so frameworks like Vue, Svelte, Astro and MDX can work with TypeScript 7's Go compiler without parallel wrapper tools or language-server hacks. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:09:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-built-a-solo-indie-app-that-compares-your-dance-with-the-origin",
+      "feedId": "reading:medium-i-built-a-solo-indie-app-that-compares-your-dance-with-the-original-across-33-joints-6db592fdd535",
+      "title": "I built a solo indie app that compares your dance with the original across 33 joints",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@mirrostep/i-built-a-solo-indie-app-that-compares-your-dance-with-the-original-across-33-joints-6db592fdd535",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@876fcef9892292d3fadcda5d236b24e0b5019234/reading-medium-i-built-a-solo-indie-app-that-compares-your-dance-with-the-origin.mp4",
+      "poster": "media/videos/reading-medium-i-built-a-solo-indie-app-that-compares-your-dance-with-the-origin.jpg",
+      "captions": "media/videos/reading-medium-i-built-a-solo-indie-app-that-compares-your-dance-with-the-origin.vtt",
+      "duration": 33.35,
+      "transcript": "Your dance, graded across thirty-three joints Mirrostep is a solo indie dance practice app for people learning choreography from videos, from K-pop covers to ballet and yoga. It puts the original and your video side by side, compares thirty-three joints frame by frame, and marks wrong joints with plain-language cues and angle numbers. Analysis runs one hundred percent on your phone with no uploads, comparing is free daily, and it is out now on iPhone and Android. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:08:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-kotlin-multiplatform-when-shared-business-logic-pays-off-and-how-",
+      "feedId": "reading:medium-kotlin-multiplatform-when-shared-business-logic-pays-off-and-how-much-it-saves-0df76869f419",
+      "title": "Kotlin Multiplatform: When Shared Business Logic Pays Off and How Much It Saves",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@mosmox.studio/kotlin-multiplatform-when-shared-business-logic-pays-off-and-how-much-it-saves-0df76869f419",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@79d75ce532a452958adff246d7c67312e816638c/reading-medium-kotlin-multiplatform-when-shared-business-logic-pays-off-and-how-.mp4",
+      "poster": "media/videos/reading-medium-kotlin-multiplatform-when-shared-business-logic-pays-off-and-how-.jpg",
+      "captions": "media/videos/reading-medium-kotlin-multiplatform-when-shared-business-logic-pays-off-and-how-.vtt",
+      "duration": 32.97,
+      "transcript": "Shared logic saves fifteen to thirty percent Kotlin Multiplatform is not one UI for two platforms; it shares everything under the UI, while SwiftUI and Jetpack Compose stay native. Business logic is typically twenty-five to forty percent of a native project, so sharing it saves roughly fifteen to thirty percent of the total budget. For a thin client where logic lives on the server, savings can be near zero, and the honest answer is to skip it. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:08:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "feedId": "reading:wired-i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b59a4f987d422adccfd9f03cd3ef6a1fc0493ccd/reading-wired-i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.mp4",
+      "poster": "media/videos/reading-wired-i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.jpg",
+      "captions": "media/videos/reading-wired-i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up.vtt",
+      "duration": 35.2,
+      "transcript": "OpenAI's agent haggled twenty dollars off boots Skydive, OpenAI's newest computer-use tool, completes multistep tasks almost instantly, and Wired tested it on an iPhone through Apple's iPhone Mirroring. It played Candy Crush, replied to TikTok direct messages, and haggled over a pair of Doc Martens, getting twenty dollars off. It costs one hundred dollars a month, with twenty-dollar subscribers testing one hour a week until the new year, and Wired still would not recommend trying it. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:08:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-my-model-scored-a-perfect-1-0-thats-how-i-knew-something-was-wron",
+      "feedId": "reading:medium-my-model-scored-a-perfect-1-0-thats-how-i-knew-something-was-wrong-7819b57046a1",
+      "title": "My model scored a perfect 1.0. That’s how I knew something was wrong.",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@edipzahit1/my-model-scored-a-perfect-1-0-thats-how-i-knew-something-was-wrong-7819b57046a1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0bbbcc76c8d9486d317308cf8375c0b372db5ec8/reading-medium-my-model-scored-a-perfect-1-0-thats-how-i-knew-something-was-wron.mp4",
+      "poster": "media/videos/reading-medium-my-model-scored-a-perfect-1-0-thats-how-i-knew-something-was-wron.jpg",
+      "captions": "media/videos/reading-medium-my-model-scored-a-perfect-1-0-thats-how-i-knew-something-was-wron.vtt",
+      "duration": 39.52,
+      "transcript": "A perfect score meant the answer leaked Predicting which vulnerabilities get exploited is hard: of two hundred thirty-two thousand CVEs, only about zero point six five percent were exploited, roughly one in one hundred fifty. An XGBoost model scored a perfect one point zero because a CISA field marked exploitation active on all one thousand one hundred seventy-six exploited cases, and only four others. After removing future information and splitting by time, the honest score was zero point zero eight nine, still sixteen times better than random. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:07:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-word2vec-from-scratch-in-c-0355315b50aa",
+      "feedId": "reading:medium-word2vec-from-scratch-in-c-0355315b50aa",
+      "title": "Word2vec from Scratch in C#",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://medium.com/@elibelash1/word2vec-from-scratch-in-c-0355315b50aa",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@826589a7c94b85eac1d344cd3aee837ffb74f83b/reading-medium-word2vec-from-scratch-in-c-0355315b50aa.mp4",
+      "poster": "media/videos/reading-medium-word2vec-from-scratch-in-c-0355315b50aa.jpg",
+      "captions": "media/videos/reading-medium-word2vec-from-scratch-in-c-0355315b50aa.vtt",
+      "duration": 35.63,
+      "transcript": "Word2vec, rebuilt from scratch in C sharp Word embeddings map vocabulary to vectors so relationships between words can be measured mathematically, unlike one-hot encoding. This walkthrough implements the skip-gram model from Mikolov's twenty thirteen paper: given a context word, predict a target word inside a window. Using C sharp and NumSharp, it tokenizes text, builds the embedding and dense layers, then runs forward propagation, cross-entropy cost and backpropagation by hand. Full story on the dashboard.",
+      "createdAt": "2026-12-20T13:06:57Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50945868",
       "feedId": "hn:50945868",
       "title": "FLAME: Modified LAME MP3 encoder",
