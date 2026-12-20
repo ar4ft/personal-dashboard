@@ -1,0 +1,23 @@
+{
+  "hook": "Replicas halved latency; shards did nothing",
+  "hookText": "Replicas halved latency; shards did nothing",
+  "beats": [
+    {
+      "say": "With one million vectors at one thousand four hundred forty searches per second, one machine gave a p99 of nineteen point five five milliseconds in Milvus.",
+      "visual": 0,
+      "stat": "19.55 ms",
+      "statLabel": "one-machine p99"
+    },
+    {
+      "say": "Splitting the index across two machines made it slightly worse, at twenty point one seven milliseconds, while two full copies cut p99 to nine point one.",
+      "visual": 1,
+      "stat": "9.10 ms",
+      "statLabel": "replicated p99"
+    },
+    {
+      "say": "The lesson: replicate when you can, shard when you must, because a search waiting on both halves inherits the slowest node's tail.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

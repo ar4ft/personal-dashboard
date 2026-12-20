@@ -1,0 +1,21 @@
+{
+  "hook": "Shared logic saves fifteen to thirty percent",
+  "hookText": "Shared logic saves fifteen to thirty percent",
+  "beats": [
+    {
+      "say": "Kotlin Multiplatform is not one UI for two platforms; it shares everything under the UI, while SwiftUI and Jetpack Compose stay native.",
+      "visual": 0
+    },
+    {
+      "say": "Business logic is typically twenty-five to forty percent of a native project, so sharing it saves roughly fifteen to thirty percent of the total budget.",
+      "visual": 0,
+      "stat": "15–30%",
+      "statLabel": "typical total savings"
+    },
+    {
+      "say": "For a thin client where logic lives on the server, savings can be near zero, and the honest answer is to skip it.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

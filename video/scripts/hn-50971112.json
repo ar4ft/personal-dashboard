@@ -1,0 +1,23 @@
+{
+  "hook": "Claude API rates may be fleecing you",
+  "hookText": "Claude API rates may be fleecing you",
+  "beats": [
+    {
+      "say": "The author dropped Claude from a benchmark analysis because Anthropic's API was so expensive, and so non-competitive for the price, when spending their own money.",
+      "visual": 0
+    },
+    {
+      "say": "Using Artificial Analysis's Intelligence Index, they argue that between twenty-five cents and twenty-five dollars per task, OpenAI's models offer the most intelligence for your buck.",
+      "visual": 1,
+      "stat": "$0.25–$25",
+      "statLabel": "budget range where OpenAI wins"
+    },
+    {
+      "say": "One example: instead of Sonnet 5.5 on high through the API, GPT-6.3 Sol on max is plus twenty intelligence and thirty-eight percent cheaper.",
+      "visual": 0,
+      "stat": "38%",
+      "statLabel": "cheaper in the example"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

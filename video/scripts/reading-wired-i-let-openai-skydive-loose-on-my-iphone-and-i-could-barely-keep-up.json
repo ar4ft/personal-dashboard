@@ -1,0 +1,23 @@
+{
+  "hook": "OpenAI's agent haggled twenty dollars off boots",
+  "hookText": "OpenAI's agent haggled twenty dollars off boots",
+  "beats": [
+    {
+      "say": "Skydive, OpenAI's newest computer-use tool, completes multistep tasks almost instantly, and Wired tested it on an iPhone through Apple's iPhone Mirroring.",
+      "visual": 0
+    },
+    {
+      "say": "It played Candy Crush, replied to TikTok direct messages, and haggled over a pair of Doc Martens, getting twenty dollars off.",
+      "visual": 1,
+      "stat": "$20",
+      "statLabel": "haggled off"
+    },
+    {
+      "say": "It costs one hundred dollars a month, with twenty-dollar subscribers testing one hour a week until the new year, and Wired still would not recommend trying it.",
+      "visual": 0,
+      "stat": "$100/mo",
+      "statLabel": "full tier"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

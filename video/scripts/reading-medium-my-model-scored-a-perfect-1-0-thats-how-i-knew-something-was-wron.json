@@ -1,0 +1,25 @@
+{
+  "hook": "A perfect score meant the answer leaked",
+  "hookText": "A perfect score meant the answer leaked",
+  "beats": [
+    {
+      "say": "Predicting which vulnerabilities get exploited is hard: of two hundred thirty-two thousand CVEs, only about zero point six five percent were exploited, roughly one in one hundred fifty.",
+      "visual": 0,
+      "stat": "1 in 150",
+      "statLabel": "CVEs exploited"
+    },
+    {
+      "say": "An XGBoost model scored a perfect one point zero because a CISA field marked exploitation active on all one thousand one hundred seventy-six exploited cases, and only four others.",
+      "visual": 0,
+      "stat": "1.000",
+      "statLabel": "leaked score"
+    },
+    {
+      "say": "After removing future information and splitting by time, the honest score was zero point zero eight nine, still sixteen times better than random.",
+      "visual": 0,
+      "stat": "16×",
+      "statLabel": "better than random"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

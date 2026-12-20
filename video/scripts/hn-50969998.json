@@ -1,0 +1,21 @@
+{
+  "hook": "Deleting a Signal chat leaves contacts behind",
+  "hookText": "Deleting a Signal chat leaves contacts behind",
+  "beats": [
+    {
+      "say": "Researchers examining their own Signal Desktop backup found dozens of highly sensitive contacts they believed they had deleted long ago.",
+      "visual": 0
+    },
+    {
+      "say": "They reproduced it on a clean device: after deleting conversations on October fifth and twenty-first, both contacts' identifying information remained in the desktop database.",
+      "visual": 1,
+      "stat": "2",
+      "statLabel": "test contacts retained"
+    },
+    {
+      "say": "The chats vanished from the interface with no live messages left, but the retained identity data could endanger activists, journalists and human rights defenders.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

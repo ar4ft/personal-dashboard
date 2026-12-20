@@ -1,0 +1,21 @@
+{
+  "hook": "Word2vec, rebuilt from scratch in C sharp",
+  "hookText": "Word2vec, rebuilt from scratch in C sharp",
+  "beats": [
+    {
+      "say": "Word embeddings map vocabulary to vectors so relationships between words can be measured mathematically, unlike one-hot encoding.",
+      "visual": 0
+    },
+    {
+      "say": "This walkthrough implements the skip-gram model from Mikolov's twenty thirteen paper: given a context word, predict a target word inside a window.",
+      "visual": 0,
+      "stat": "2013",
+      "statLabel": "original paper"
+    },
+    {
+      "say": "Using C sharp and NumSharp, it tokenizes text, builds the embedding and dense layers, then runs forward propagation, cross-entropy cost and backpropagation by hand.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

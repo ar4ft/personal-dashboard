@@ -1,0 +1,25 @@
+{
+  "hook": "GIF files, twenty-six to thirty-two percent smaller",
+  "hookText": "GIF files, twenty-six to thirty-two percent smaller",
+  "beats": [
+    {
+      "say": "Supergif is a new GIF encoder written from scratch in Rust, still producing the standard GIF89a format from nineteen eighty-nine.",
+      "visual": 0,
+      "stat": "1989",
+      "statLabel": "GIF89a format year"
+    },
+    {
+      "say": "Across eleven benchmark clips, it used twenty-six to thirty-two percent fewer bytes than gifski, FFmpeg and gifsicle at comparable measured image quality.",
+      "visual": 0,
+      "stat": "26–32%",
+      "statLabel": "fewer bytes"
+    },
+    {
+      "say": "It builds a palette per scene, reuses unchanged parts of the previous frame, and lets compression cost guide its color choices.",
+      "visual": 0,
+      "stat": "11",
+      "statLabel": "benchmark clips"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "AMD Venice moves one point six terabytes a second",
+  "hookText": "AMD Venice moves one point six terabytes a second",
+  "beats": [
+    {
+      "say": "Chips and Cheese tested AMD's Venice systems with sixteen channels of MRDIMM memory, for a theoretical one thousand six hundred thirty-eight gigabytes per second per socket.",
+      "visual": 0,
+      "stat": "1,638 GB/s",
+      "statLabel": "theoretical bandwidth"
+    },
+    {
+      "say": "Venice now uses two IO dies instead of the single die every EPYC from Rome to Turin used, each handling about eight hundred gigabytes per second.",
+      "visual": 1,
+      "stat": "2",
+      "statLabel": "IO dies"
+    },
+    {
+      "say": "But link counts bite: the ninety-six eighty-six F reaches only seventy-six percent of theoretical bandwidth, running out of links before memory.",
+      "visual": 2,
+      "stat": "76%",
+      "statLabel": "of theoretical bandwidth"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

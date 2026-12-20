@@ -1,0 +1,23 @@
+{
+  "hook": "A five-dollar chip becomes a cordless phone base",
+  "hookText": "A five-dollar chip becomes a cordless phone base",
+  "beats": [
+    {
+      "say": "ESP-DECT drives an ESP32-S3's Wi-Fi radio as a software-defined radio, retuned to the DECT band, with no DECT chip and no extra radio.",
+      "visual": 0,
+      "stat": "$5",
+      "statLabel": "ESP32-S3 board"
+    },
+    {
+      "say": "An ordinary GAP cordless handset registers to it and makes real calls, routed by a PC bridge to an echo test, internet radio, Home Assistant or SIP.",
+      "visual": 0
+    },
+    {
+      "say": "So far it is tested on one setup, an M5Stamp S3 with a Gigaset handset, reaching five to ten metres at the lowest transmit gain.",
+      "visual": 0,
+      "stat": "5–10 m",
+      "statLabel": "tested range"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

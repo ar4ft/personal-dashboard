@@ -1,0 +1,21 @@
+{
+  "hook": "TypeScript can now type SQL imports",
+  "hookText": "TypeScript can now type SQL imports",
+  "beats": [
+    {
+      "say": "TypeScript 7.1 quietly adds Content Mappers, a true first-party plugin system built directly into the TypeScript compiler.",
+      "visual": 0,
+      "stat": "7.1",
+      "statLabel": "TypeScript version"
+    },
+    {
+      "say": "That means vanilla TypeScript can import SQL, TOML and more directly from a TypeScript file, with hover showing the real type signature.",
+      "visual": 1
+    },
+    {
+      "say": "The team built it so frameworks like Vue, Svelte, Astro and MDX can work with TypeScript 7's Go compiler without parallel wrapper tools or language-server hacks.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
