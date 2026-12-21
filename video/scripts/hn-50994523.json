@@ -1,0 +1,21 @@
+{
+  "hook": "Git jumps toward 3.0 with version 2.98.",
+  "hookText": "Git jumps toward 3.0 with version 2.98",
+  "beats": [
+    {
+      "say": "Git maintainer Junio Hamano announced Git 2.98.0, with contributions from one hundred sixty-one people, eighty-three of them first-time contributors.",
+      "visual": 0,
+      "stat": "161",
+      "statLabel": "contributors to Git 2.98.0"
+    },
+    {
+      "say": "Notable changes include a squash subcommand for git history, a new tutorial by Julia Evans, and more consistent command-line interfaces. across the project.",
+      "visual": 0
+    },
+    {
+      "say": "The version bump from 2.56 prepares for the long-awaited 3.0 release in 2027. The full announcement lists many more changes for everyday users.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

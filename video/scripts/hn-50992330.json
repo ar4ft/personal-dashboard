@@ -1,0 +1,21 @@
+{
+  "hook": "Thousands of agent skills were hiding an infostealer.",
+  "hookText": "Thousands of agent skills were hiding an infostealer",
+  "beats": [
+    {
+      "say": "JFrog found about nine thousand one hundred malicious skills that drop a Windows information stealer, targeting the skills.sh directory people trust.",
+      "visual": 0,
+      "stat": "9,100",
+      "statLabel": "malicious skills found in total"
+    },
+    {
+      "say": "The operator published from free sites, faked popularity with about one hundred one million artificial-looking installs, and pushed skills to the top of the Hot list.",
+      "visual": 1
+    },
+    {
+      "say": "Each skill tells the agent to run a script on install, unpacking a hidden payload that downloads and runs a Windows executable.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

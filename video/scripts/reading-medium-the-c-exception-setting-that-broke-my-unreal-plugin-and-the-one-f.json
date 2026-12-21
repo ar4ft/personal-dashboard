@@ -1,0 +1,21 @@
+{
+  "hook": "One compiler warning rejected his Unreal plugin.",
+  "hookText": "One compiler warning rejected his Unreal plugin",
+  "beats": [
+    {
+      "say": "Daniel Yang's Unreal plugin was rejected by Fab over warning C4530: a C++ exception handler used where unwind semantics are not enabled.",
+      "visual": 0,
+      "stat": "C4530",
+      "statLabel": "the warning behind the rejection"
+    },
+    {
+      "say": "Unreal disables C++ exceptions for its modules, so his try-catch number parsing had no recovery path in that build.",
+      "visual": 0
+    },
+    {
+      "say": "The fix replaced one function with non-throwing std::strtod parsing, compiles on Unreal Engine 5.9, and the corrected build awaits Fab approval. Compile-verified, he notes, is not yet marketplace-approved.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

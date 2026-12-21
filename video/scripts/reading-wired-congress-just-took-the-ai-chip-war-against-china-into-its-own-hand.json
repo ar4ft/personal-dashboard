@@ -1,0 +1,21 @@
+{
+  "hook": "Congress just seized the AI chip controls.",
+  "hookText": "Congress just seized the AI chip controls",
+  "beats": [
+    {
+      "say": "Congress passed sweeping legislation reducing the Trump administration's power to decide what AI chips companies like Nvidia can sell to China.",
+      "visual": 0
+    },
+    {
+      "say": "The Export Controls Modernization Act passed the Senate without objection and the House unanimously, and now goes to the president's desk.",
+      "visual": 1
+    },
+    {
+      "say": "It would require anti-smuggling safeguards, restrict China's chipmaking machinery, and quadruple the maximum civil penalty to 1.2 million dollars per violation.",
+      "visual": 0,
+      "stat": "$1.2M",
+      "statLabel": "new maximum penalty per violation"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

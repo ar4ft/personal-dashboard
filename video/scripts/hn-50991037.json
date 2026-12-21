@@ -1,0 +1,21 @@
+{
+  "hook": "Darktable 5.8 lands after thousands of commits.",
+  "hookText": "Darktable 5.8 lands after thousands of commits",
+  "beats": [
+    {
+      "say": "Darktable 5.8.0 is the new feature release of the open-source photography workflow application, with builds for Linux, macOS and Windows.",
+      "visual": 0
+    },
+    {
+      "say": "Since 5.6, the project handled two thousand four hundred seventy commits, over a thousand pull requests, and closed sixty-five issues.",
+      "visual": 1,
+      "stat": "2,470",
+      "statLabel": "commits since darktable 5.6"
+    },
+    {
+      "say": "Upgrading preserves your edits, but the new library will not work with the previous version, so the team strongly advises a backup first.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
