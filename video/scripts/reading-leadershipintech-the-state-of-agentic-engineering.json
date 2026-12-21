@@ -1,0 +1,21 @@
+{
+  "hook": "Top teams now commit straight to main.",
+  "hookText": "State of agentic engineering",
+  "beats": [
+    {
+      "say": "Top engineering teams ship small commits straight to main, use feature flags, and let cloud agents write, test, and monitor code.",
+      "visual": 0
+    },
+    {
+      "say": "Agents handle most review, with one team automating code review for eighty percent of pull requests, and fix production problems fast.",
+      "visual": 0,
+      "stat": "80%",
+      "statLabel": "of PRs auto-reviewed"
+    },
+    {
+      "say": "Humans stay in charge through strong ownership, deep experience, and custom tools, not layers of approval. The roadmap for 2027 is cloud agents, background monitoring, easier merges, and steady cleanup of old code.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

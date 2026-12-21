@@ -1,0 +1,23 @@
+{
+  "hook": "Netflix recommendations improved seventy-seven percent for new titles.",
+  "hookText": "Netflix semantic IDs",
+  "beats": [
+    {
+      "say": "Netflix is testing semantic IDs that encode content similarities, so LLMs can recommend new titles without any viewing history. That solves the cold-start problem, where brand-new titles have no watch history to learn from at all.",
+      "visual": 0
+    },
+    {
+      "say": "In offline experiments, recommendation accuracy for new titles improved by 77.3 percent with the new system.",
+      "visual": 0,
+      "stat": "77.3%",
+      "statLabel": "accuracy gain, new titles"
+    },
+    {
+      "say": "Combined model and infrastructure optimizations also cut training costs by seventy-three percent.",
+      "visual": 0,
+      "stat": "73%",
+      "statLabel": "lower training costs"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

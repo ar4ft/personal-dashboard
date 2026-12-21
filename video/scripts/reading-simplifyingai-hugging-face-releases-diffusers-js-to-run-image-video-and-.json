@@ -1,0 +1,21 @@
+{
+  "hook": "Image, video, and music models, right in your browser.",
+  "hookText": "Diffusers.js in the browser",
+  "beats": [
+    {
+      "say": "Hugging Face released Diffusers.js, a free open-source library that runs generation models on your own graphics card, right in the browser.",
+      "visual": 0
+    },
+    {
+      "say": "It covers eight model families across image, video, and music, with no server, no API key, and prompts staying on your computer.",
+      "visual": 1,
+      "stat": "8",
+      "statLabel": "model families"
+    },
+    {
+      "say": "It copies the Python Diffusers API, but needs WebGPU and room for downloads of several gigabytes per model.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

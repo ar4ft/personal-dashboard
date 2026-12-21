@@ -1,0 +1,19 @@
+{
+  "hook": "Rate the sketch before the agent writes code.",
+  "hookText": "TasteLab by PostHog",
+  "beats": [
+    {
+      "say": "Coding agents often build interfaces before you know what you want, and that means rework. PostHog's TasteLab flips the order.",
+      "visual": 0
+    },
+    {
+      "say": "The agent sends HTML sketches, copy variants, or questions to a local web interface, where you rate, edit, and draw on them.",
+      "visual": 0
+    },
+    {
+      "say": "Your structured feedback goes back through its MCP server, and it works with Claude Code, Codex, Cursor, and other MCP clients.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

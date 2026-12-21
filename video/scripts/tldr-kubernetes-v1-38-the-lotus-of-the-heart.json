@@ -1,0 +1,23 @@
+{
+  "hook": "Kubernetes 1.38 ships sixty-nine enhancements.",
+  "hookText": "Kubernetes v1.38",
+  "beats": [
+    {
+      "say": "Kubernetes version 1.38 ships sixty-nine enhancements: twelve graduated to stable, twenty-eight to beta, and twenty-nine entering alpha.",
+      "visual": 0,
+      "stat": "69",
+      "statLabel": "enhancements"
+    },
+    {
+      "say": "Stable highlights include pod-level resources and in-place pod-level resize, plus DRA partitionable devices for finer hardware allocation. New alpha features add dynamic pods and an EvictionRequest API for more flexible scheduling and controlled evictions.",
+      "visual": 0
+    },
+    {
+      "say": "The SPDY to WebSocket transition for kubectl is now fully stable, finishing a migration that began as alpha in version 1.29.",
+      "visual": 0,
+      "stat": "v1.38",
+      "statLabel": "now stable"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

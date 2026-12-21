@@ -1,0 +1,23 @@
+{
+  "hook": "Discord guards four hundred billion RPCs daily.",
+  "hookText": "Discord load shedding",
+  "beats": [
+    {
+      "say": "When things go wrong, Discord sheds traffic by tier, protecting messages and calls while lower-priority features get dropped first.",
+      "visual": 0,
+      "stat": "400B+",
+      "statLabel": "guarded RPCs per day"
+    },
+    {
+      "say": "Its tier-aware circuit breakers classify traffic by feature group and priority, and engineers can target a tier, method, or service manually. That targeting lets engineers shed exactly the traffic causing trouble, instead of taking everything down together.",
+      "visual": 0
+    },
+    {
+      "say": "The system automatically blocks an average of four million requests every day to keep the core product alive.",
+      "visual": 0,
+      "stat": "4M",
+      "statLabel": "requests blocked daily"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

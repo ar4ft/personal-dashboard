@@ -1,0 +1,21 @@
+{
+  "hook": "Anthropic will block Claude from pretraining research.",
+  "hookText": "Who controls AI?",
+  "beats": [
+    {
+      "say": "On December 18, Anthropic announced its next Claude Opus model will block work on how large language models are built, for everyone except its own researchers.",
+      "visual": 0
+    },
+    {
+      "say": "That means no using Claude for LLM pretraining, a restriction the author argues protects competitive advantage as much as safety.",
+      "visual": 1
+    },
+    {
+      "say": "The post contrasts this with CERN giving the web away in 1993, and asks who should control access to frontier research tools.",
+      "visual": 2,
+      "stat": "1993",
+      "statLabel": "CERN gave away the web"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

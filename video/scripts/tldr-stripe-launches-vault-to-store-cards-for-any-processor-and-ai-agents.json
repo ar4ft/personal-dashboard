@@ -1,0 +1,21 @@
+{
+  "hook": "AI agents can pay without touching your card number.",
+  "hookText": "Stripe Vault for AI agents",
+  "beats": [
+    {
+      "say": "Stripe Vault stores card credentials for businesses, including payments that run through other processors and purchases made by AI agents.",
+      "visual": 0
+    },
+    {
+      "say": "Agents get tokens and single-use cryptograms, so they never touch the raw card number, while network tokens keep stored cards up to date.",
+      "visual": 0,
+      "stat": "12B+",
+      "statLabel": "card network tokens held"
+    },
+    {
+      "say": "Merchants can also pass stored cards to other processors, or move them to another PCI Level 1 provider entirely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

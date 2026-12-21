@@ -1,0 +1,23 @@
+{
+  "hook": "Dynamic languages beat static ones for Claude Code.",
+  "hookText": "Best language for Claude Code?",
+  "beats": [
+    {
+      "say": "One developer had Claude Code build a simplified Git in thirteen languages, twenty runs each, to get hard data on static versus dynamic languages.",
+      "visual": 0,
+      "stat": "13",
+      "statLabel": "languages tested"
+    },
+    {
+      "say": "Ruby, Python, and JavaScript were fastest, cheapest, and most stable, while statically typed languages ran about 1.4 to 2.6 times slower and costlier.",
+      "visual": 0,
+      "stat": "2.6x",
+      "statLabel": "slower at worst"
+    },
+    {
+      "say": "The task was small and from scratch, so typing could still pay off at scale in large existing codebases.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

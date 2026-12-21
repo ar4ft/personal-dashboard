@@ -1,0 +1,21 @@
+{
+  "hook": "Figma's agents check a Git repo for context.",
+  "hookText": "Figma's Data OS",
+  "beats": [
+    {
+      "say": "Figma's data team built Data OS, a Git repository of business context, skills, and workflows for its AI agents.",
+      "visual": 0
+    },
+    {
+      "say": "Agents check it in order: personal, then team, then org directories, with shared context approved by a team member first. That ordering keeps personal shortcuts from overriding shared, verified definitions that the whole organization relies on every day.",
+      "visual": 0
+    },
+    {
+      "say": "Its charting skill uses an actor-critic approach trained on over five hundred examples of good and bad design.",
+      "visual": 0,
+      "stat": "500+",
+      "statLabel": "design examples"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "Canton just switched on post-quantum signatures.",
+  "hookText": "Canton goes post-quantum",
+  "beats": [
+    {
+      "say": "Canton activated ML-DSA-65 post-quantum signatures on mainnet on Saturday, just eleven days after fast-tracking its rollout plans.",
+      "visual": 0,
+      "stat": "11 days",
+      "statLabel": "after fast-tracking"
+    },
+    {
+      "say": "Super validators voted thirteen to zero to enable them, and the foundation calls post-quantum signing ready for production use.",
+      "visual": 1,
+      "stat": "13-0",
+      "statLabel": "validator vote"
+    },
+    {
+      "say": "Holders must move assets to a compatible wallet for now, with post-quantum encryption of private data due in the first half of 2027. More signature schemes, including ML-DSA-87 and SLH-DSA, are planned before the full set goes live by July.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
