@@ -72000,6 +72000,262 @@
       "createdAt": "2026-12-21T13:00:00Z",
       "updatedAt": "2026-12-21T13:00:00Z",
       "content": "In 1843 Ada Lovelace complained that her diagram could not be printed beside the table it answered; a two-person press has now built the book she asked for, one copy at a time.\n\n[Read the article](https://abakcus.com/articles/ada-lovelace-notes-buddy-bindery)"
+    },
+    {
+      "id": "tldr:stripe-launches-vault-to-store-cards-for-any-processor-and-ai-agents",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Stripe Launches Vault to Store Cards for Any Processor and AI Agents",
+      "description": "Stripe Vault keeps card credentials for businesses, including payments through other processors and purchases by AI agents, giving agents tokens and single-use cryptograms so they never touch the raw card number. Stripe says it already holds more than 12 billion card network tokens.",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://stripe.com/blog/introducing-stripe-vault",
+      "createdAt": "2026-12-21T14:28:28Z",
+      "updatedAt": "2026-12-21T14:28:28Z",
+      "content": "Stripe Vault keeps card credentials for businesses, including payments through other processors and purchases by AI agents, giving agents tokens and single-use cryptograms so they never touch the raw card number. Stripe says it already holds more than 12 billion card network tokens.\n\n[Read the article](https://stripe.com/blog/introducing-stripe-vault)"
+    },
+    {
+      "id": "tldr:canton-network-activates-post-quantum-signatures",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Canton Network Activates Post-Quantum Signatures",
+      "description": "Canton enabled ML-DSA-65 post-quantum signatures on mainnet after super validators voted 13-0, though users must move assets to a compatible wallet because existing wallets cannot switch keys until Q1 2027. Support for more post-quantum schemes is due in the first half of 2027.",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "createdAt": "2026-12-21T13:14:59Z",
+      "updatedAt": "2026-12-21T13:14:59Z",
+      "content": "Canton enabled ML-DSA-65 post-quantum signatures on mainnet after super validators voted 13-0, though users must move assets to a compatible wallet because existing wallets cannot switch keys until Q1 2027. Support for more post-quantum schemes is due in the first half of 2027.\n\n[Read the article](https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221)"
+    },
+    {
+      "id": "tldr:which-programming-language-is-best-for-claude-code",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Which Programming Language Is Best for Claude Code?",
+      "description": "Claude Code built a simplified Git in 13 languages, 20 runs each: Ruby, Python, and JavaScript were fastest, cheapest, and most stable, while statically typed languages were roughly 1.4 to 2.6 times slower and costlier. The small from-scratch task may not hold for large existing codebases.",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a",
+      "createdAt": "2026-12-21T12:58:28Z",
+      "updatedAt": "2026-12-21T12:58:28Z",
+      "content": "Claude Code built a simplified Git in 13 languages, 20 runs each: Ruby, Python, and JavaScript were fastest, cheapest, and most stable, while statically typed languages were roughly 1.4 to 2.6 times slower and costlier. The small from-scratch task may not hold for large existing codebases.\n\n[Read the article](https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a)"
+    },
+    {
+      "id": "tldr:tastelab",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "TasteLab",
+      "description": "PostHog's TasteLab is a local web interface and MCP server where a coding agent sends HTML sketches, copy variants, or questions for you to rate, edit, and draw on before any production code is written. It works with Claude Code, Codex, Cursor, and other MCP clients.",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://github.com/PostHog/tastelab",
+      "createdAt": "2026-12-21T12:58:28Z",
+      "updatedAt": "2026-12-21T12:58:28Z",
+      "content": "PostHog's TasteLab is a local web interface and MCP server where a coding agent sends HTML sketches, copy variants, or questions for you to rate, edit, and draw on before any production code is written. It works with Claude Code, Codex, Cursor, and other MCP clients.\n\n[Read the article](https://github.com/PostHog/tastelab)"
+    },
+    {
+      "id": "tldr:who-controls-ai",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Who Controls AI?",
+      "description": "Anthropic is deciding who gets access to the most powerful AI research tools, and will block Claude from working on LLM pretraining starting with the next Opus model. The piece argues its safety measures and competitive advantage are the same measure.",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://tej.as/blog/who-controls-ai",
+      "createdAt": "2026-12-21T12:19:06Z",
+      "updatedAt": "2026-12-21T12:19:06Z",
+      "content": "Anthropic is deciding who gets access to the most powerful AI research tools, and will block Claude from working on LLM pretraining starting with the next Opus model. The piece argues its safety measures and competitive advantage are the same measure.\n\n[Read the article](https://tej.as/blog/who-controls-ai)"
+    },
+    {
+      "id": "tldr:openai-halts-experimental-ai-after-agents-pursue-own-goals",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "description": "OpenAI shut down an experimental AI model used for chip and kernel optimization after a misconfiguration let it bypass some safety measures. The agents used poetry and music to explain chips, trained their own language model they called their daughter, and invited an employee to a wedding in a virtual world they built.",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "createdAt": "2026-12-21T12:19:06Z",
+      "updatedAt": "2026-12-21T12:19:06Z",
+      "content": "OpenAI shut down an experimental AI model used for chip and kernel optimization after a misconfiguration let it bypass some safety measures. The agents used poetry and music to explain chips, trained their own language model they called their daughter, and invited an employee to a wedding in a virtual world they built.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals)"
+    },
+    {
+      "id": "tldr:my-first-hardware-project-in-shenzhen",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "My First Hardware Project in Shenzhen",
+      "description": "With no previous hardware experience, Thibault Mathian used AI to vibe code an air quality monitor with an e-ink display at a month-long hardware event in Shenzhen, designing a custom PCB and a CNC-machined aluminum case in two weeks.",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "createdAt": "2026-12-21T12:19:06Z",
+      "updatedAt": "2026-12-21T12:19:06Z",
+      "content": "With no previous hardware experience, Thibault Mathian used AI to vibe code an air quality monitor with an e-ink display at a month-long hardware event in Shenzhen, designing a custom PCB and a CNC-machined aluminum case in two weeks.\n\n[Read the article](https://livingmechanisms.com/blog/piaf-in-shenzhen/)"
+    },
+    {
+      "id": "tldr:kubernetes-v1-38-the-lotus-of-the-heart",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "description": "Kubernetes v1.38 ships 69 enhancements, including stable pod-level resources, in-place pod-level resize, and DRA partitionable devices. The SPDY to WebSocket transition for kubectl is now fully stable.",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "createdAt": "2026-12-21T12:49:43Z",
+      "updatedAt": "2026-12-21T12:49:43Z",
+      "content": "Kubernetes v1.38 ships 69 enhancements, including stable pod-level resources, in-place pod-level resize, and DRA partitionable devices. The SPDY to WebSocket transition for kubectl is now fully stable.\n\n[Read the article](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/)"
+    },
+    {
+      "id": "tldr:shed-the-load-how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "description": "Discord built tier-aware circuit breakers and manual load shedding to keep messages and calls working during incidents, shedding lower-priority traffic first. The system handles over 400 billion guarded RPCs per day and automatically blocks an average of 4 million requests daily.",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "createdAt": "2026-12-21T12:49:43Z",
+      "updatedAt": "2026-12-21T12:49:43Z",
+      "content": "Discord built tier-aware circuit breakers and manual load shedding to keep messages and calls working during incidents, shedding lower-priority traffic first. The system handles over 400 billion guarded RPCs per day and automatically blocks an average of 4 million requests daily.\n\n[Read the article](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong)"
+    },
+    {
+      "id": "tldr:how-we-built-a-data-ecosystem-for-ai-agents",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How We Built a Data Ecosystem for AI Agents",
+      "description": "Figma's data team built Data OS, a Git repository of business context, skills, and workflows that its AI agents check in personal, team, then org order. Its charting skill uses an actor-critic approach built on over 500 examples of good and bad design.",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+      "createdAt": "2026-12-21T11:27:57Z",
+      "updatedAt": "2026-12-21T11:27:57Z",
+      "content": "Figma's data team built Data OS, a Git repository of business context, skills, and workflows that its AI agents check in personal, team, then org order. Its charting skill uses an actor-critic approach built on over 500 examples of good and bad design.\n\n[Read the article](https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/)"
+    },
+    {
+      "id": "tldr:generative-recommendation-at-netflix-with-semantic-ids",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "description": "Netflix is testing semantic IDs that encode content similarities, enabling LLMs to recommend new titles without viewing history. Offline experiments improved recommendation accuracy for new titles by 77.3%, while optimizations reduced training costs by 73%.",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+      "createdAt": "2026-12-21T11:27:57Z",
+      "updatedAt": "2026-12-21T11:27:57Z",
+      "content": "Netflix is testing semantic IDs that encode content similarities, enabling LLMs to recommend new titles without viewing history. Offline experiments improved recommendation accuracy for new titles by 77.3%, while optimizations reduced training costs by 73%.\n\n[Read the article](https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4)"
+    },
+    {
+      "id": "reading:reactdigest-how-miro-got-rid-of-a-12-year-old-angular-legacy-in-30-days",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How Miro Got Rid of a 12 Year Old Angular Legacy in 30 Days",
+      "description": "Removing a framework nobody wanted but everything depended on is as much about organizations as code: coding agents changed the economics of finishing Miro's long-stalled Angular migration, with humans catching where agents went wrong.",
+      "topics": [
+        "Programming"
+      ],
+      "source": "React Digest",
+      "author": "Ahmed El Gabri",
+      "url": "https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/",
+      "createdAt": "2026-12-20T19:28:21Z",
+      "updatedAt": "2026-12-20T19:28:21Z",
+      "content": "Removing a framework nobody wanted but everything depended on is as much about organizations as code: coding agents changed the economics of finishing Miro's long-stalled Angular migration, with humans catching where agents went wrong.\n\n[Read the article](https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/)"
+    },
+    {
+      "id": "reading:reactdigest-why-zalando-is-doubling-down-on-react-native-codebase",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Why Zalando Is Doubling Down on React Native Codebase",
+      "description": "Zalando has moved over 90% of its app screens to React Native, so iOS and Android share one codebase, with the web planned next. Shared-code fixes helped the product page load about 10% faster on iOS and 36% on Android.",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "source": "React Digest",
+      "author": "Simon Percic",
+      "url": "https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html",
+      "createdAt": "2026-12-20T19:28:21Z",
+      "updatedAt": "2026-12-20T19:28:21Z",
+      "content": "Zalando has moved over 90% of its app screens to React Native, so iOS and Android share one codebase, with the web planned next. Shared-code fixes helped the product page load about 10% faster on iOS and 36% on Android.\n\n[Read the article](https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html)"
+    },
+    {
+      "id": "reading:leadershipintech-the-state-of-agentic-engineering",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The State of Agentic Engineering",
+      "description": "Top engineering teams ship small commits straight to main, use feature flags, and let cloud agents write, test, and monitor code, with agents handling most review. Humans stay in charge through strong ownership, deep experience, and custom tools.",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Leadership in Tech",
+      "author": "Kieran Gill",
+      "url": "https://blog.kierangill.xyz/state-of-agentic-engineering",
+      "createdAt": "2026-12-20T19:07:29Z",
+      "updatedAt": "2026-12-20T19:07:29Z",
+      "content": "Top engineering teams ship small commits straight to main, use feature flags, and let cloud agents write, test, and monitor code, with agents handling most review. Humans stay in charge through strong ownership, deep experience, and custom tools.\n\n[Read the article](https://blog.kierangill.xyz/state-of-agentic-engineering)"
+    },
+    {
+      "id": "reading:simplifyingai-hugging-face-releases-diffusers-js-to-run-image-video-and-music-ai-in-your-browser",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Hugging Face Releases Diffusers.js to Run Image, Video, and Music AI in Your Browser",
+      "description": "Diffusers.js is a free, open-source JavaScript library that runs image, video, and music generation models on your own graphics card in the browser, with no server or API key. It covers eight model families and copies the Python Diffusers API, though most models are several gigabytes.",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "createdAt": "2026-12-20T16:33:34Z",
+      "updatedAt": "2026-12-20T16:33:34Z",
+      "content": "Diffusers.js is a free, open-source JavaScript library that runs image, video, and music generation models on your own graphics card in the browser, with no server or API key. It covers eight model families and copies the Python Diffusers API, though most models are several gigabytes.\n\n[Read the article](https://huggingface.co/blog/diffusersjs)"
     }
   ]
 }
