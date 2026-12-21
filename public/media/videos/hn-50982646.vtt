@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.835
+Looping transformers
+
+00:00:01.730 --> 00:00:03.345
+without losing efficiency
+
+00:00:03.870 --> 00:00:05.226
+Looped transformers
+
+00:00:05.037 --> 00:00:06.370
+reuse shared layers
+
+00:00:06.181 --> 00:00:07.313
+across loops for
+
+00:00:07.125 --> 00:00:08.009
+expressivity
+
+00:00:08.186 --> 00:00:09.141
+but that reuse
+
+00:00:08.953 --> 00:00:10.650
+usually costs efficiency
+
+00:00:11.182 --> 00:00:12.349
+The Mixture-of-Loops
+
+00:00:12.161 --> 00:00:13.870
+Transformer uses keys
+
+00:00:13.682 --> 00:00:14.861
+and values as
+
+00:00:14.673 --> 00:00:15.993
+memory for selective
+
+00:00:15.805 --> 00:00:17.137
+reuse across depths
+
+00:00:16.949 --> 00:00:17.856
+and loops
+
+00:00:18.374 --> 00:00:19.435
+In four hundred
+
+00:00:19.247 --> 00:00:20.767
+billion token pretraining
+
+00:00:20.957 --> 00:00:22.159
+its U-shaped variant
+
+00:00:21.971 --> 00:00:22.937
+beat a rival
+
+00:00:22.749 --> 00:00:23.480
+baseline
+
+00:00:23.704 --> 00:00:24.789
+reaching one point
+
+00:00:24.600 --> 00:00:26.062
+seven times validation
+
+00:00:25.874 --> 00:00:27.218
+token efficiency at
+
+00:00:27.030 --> 00:00:28.208
+the seven hundred
+
+00:00:28.056 --> 00:00:29.600
+million parameter size
+
+00:00:29.786 --> 00:00:31.107
+while also improving
+
+00:00:30.918 --> 00:00:32.592
+downstream task accuracy
+
+00:00:32.463 --> 00:00:33.477
+by two point
+
+00:00:33.289 --> 00:00:34.680
+one percentage points
+
+00:00:35.190 --> 00:00:36.204
+Full story on
+
+00:00:36.015 --> 00:00:36.911
+the dashboard

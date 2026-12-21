@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.434
+A Servo speed
+
+00:00:01.246 --> 00:00:02.283
+fix changed the
+
+00:00:02.107 --> 00:00:03.380
+HTML spec
+
+00:00:03.918 --> 00:00:05.392
+Igalia found Servo
+
+00:00:05.203 --> 00:00:06.406
+spending too much
+
+00:00:06.218 --> 00:00:07.797
+time repeatedly focusing
+
+00:00:07.609 --> 00:00:08.576
+an input that
+
+00:00:08.423 --> 00:00:09.637
+already had focus
+
+00:00:09.460 --> 00:00:10.392
+in a Speedometer
+
+00:00:10.203 --> 00:00:10.851
+suite
+
+00:00:11.374 --> 00:00:12.694
+Other browsers skipped
+
+00:00:12.506 --> 00:00:13.602
+that redundant work
+
+00:00:13.756 --> 00:00:14.758
+but Servo was
+
+00:00:14.570 --> 00:00:16.208
+following the specification
+
+00:00:16.020 --> 00:00:16.774
+as written
+
+00:00:17.294 --> 00:00:18.367
+The resulting fix
+
+00:00:18.178 --> 00:00:19.239
+cut that suite's
+
+00:00:19.051 --> 00:00:20.277
+time by fifty-four
+
+00:00:20.089 --> 00:00:21.621
+percent and improved
+
+00:00:21.433 --> 00:00:23.131
+the HTML specification
+
+00:00:22.943 --> 00:00:23.614
+itself
+
+00:00:23.744 --> 00:00:24.864
+so every browser
+
+00:00:24.676 --> 00:00:25.985
+engine and website
+
+00:00:25.808 --> 00:00:26.810
+can benefit from
+
+00:00:26.622 --> 00:00:27.718
+the clearer shared
+
+00:00:27.530 --> 00:00:28.119
+rule
+
+00:00:28.638 --> 00:00:29.652
+Full story on
+
+00:00:29.463 --> 00:00:30.359
+the dashboard
