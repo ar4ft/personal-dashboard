@@ -1,0 +1,21 @@
+{
+  "hook": "Your iOS design fallback is gone",
+  "hookText": "Your iOS design fallback is gone",
+  "beats": [
+    {
+      "say": "When rebuilding with the iOS twenty-seven SDK, Apple ignores the compatibility setting that preserved the old look, even if you still target iOS twenty-six or earlier versions.",
+      "visual": 0
+    },
+    {
+      "say": "From April twenty twenty-seven, App Store uploads must be built with the iOS twenty-seven or later SDK.",
+      "visual": 0,
+      "stat": "Apr 2027",
+      "statLabel": "SDK deadline"
+    },
+    {
+      "say": "The advice is to start where apps meet Apple's own navigation, toolbars, tab bars, alerts and buttons, not restyle everything first.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

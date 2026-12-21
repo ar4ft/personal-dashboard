@@ -1,0 +1,23 @@
+{
+  "hook": "A Servo speed fix changed the HTML spec",
+  "hookText": "A Servo speed fix changed the HTML spec",
+  "beats": [
+    {
+      "say": "Igalia found Servo spending too much time repeatedly focusing an input that already had focus in a Speedometer suite.",
+      "visual": 0,
+      "stat": "300",
+      "statLabel": "focus calls per iteration"
+    },
+    {
+      "say": "Other browsers skipped that redundant work, but Servo was following the specification as written.",
+      "visual": 0
+    },
+    {
+      "say": "The resulting fix cut that suite's time by fifty-four percent and improved the HTML specification itself, so every browser engine and website can benefit from the clearer, shared rule.",
+      "visual": 0,
+      "stat": "-54%",
+      "statLabel": "suite time"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

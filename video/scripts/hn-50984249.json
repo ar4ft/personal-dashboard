@@ -1,0 +1,21 @@
+{
+  "hook": "Post-quantum SSH keys, now on your YubiKey",
+  "hookText": "Post-quantum SSH keys, now on your YubiKey",
+  "beats": [
+    {
+      "say": "Moving away from two hundred fifty-six bit elliptic curves has made managing hardware SSH keys complicated again.",
+      "visual": 0,
+      "stat": "256-bit",
+      "statLabel": "curves being left behind"
+    },
+    {
+      "say": "The new Yubikey Agent supports post-quantum SSH keys on current YubiKey four and five models and the upcoming YubiKey six.",
+      "visual": 1
+    },
+    {
+      "say": "It generates a small set of keys and guides you to choose the most secure one each server or service supports, instead of forcing a single, compromised key type onto every login.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

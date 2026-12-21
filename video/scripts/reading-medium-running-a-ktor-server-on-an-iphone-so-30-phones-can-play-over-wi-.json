@@ -1,0 +1,23 @@
+{
+  "hook": "One iPhone hosts; thirty phones just play",
+  "hookText": "One iPhone hosts; thirty phones just play",
+  "beats": [
+    {
+      "say": "Quiz Bandits is a party quiz with no backend: one phone hosts, and everyone else scans a QR code and plays in their browser.",
+      "visual": 0,
+      "stat": "30",
+      "statLabel": "phones over Wi-Fi"
+    },
+    {
+      "say": "The host runs a Ktor server inside the app, holding the game rules, timers, questions and connections on the same Wi-Fi.",
+      "visual": 0
+    },
+    {
+      "say": "In load tests, twenty-five browser players stayed connected, and a twenty-six seat game answered every one of over four thousand pings.",
+      "visual": 0,
+      "stat": "4,116",
+      "statLabel": "pings answered"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

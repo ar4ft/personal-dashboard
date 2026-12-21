@@ -1,0 +1,21 @@
+{
+  "hook": "Looping transformers, without losing efficiency",
+  "hookText": "Looping transformers, without losing efficiency",
+  "beats": [
+    {
+      "say": "Looped transformers reuse shared layers across loops for expressivity, but that reuse usually costs efficiency.",
+      "visual": 0
+    },
+    {
+      "say": "The Mixture-of-Loops Transformer uses keys and values as memory for selective reuse across depths and loops.",
+      "visual": 0
+    },
+    {
+      "say": "In four hundred billion token pretraining, its U-shaped variant beat a rival baseline, reaching one point seven times validation token efficiency at the seven hundred million parameter size, while also improving downstream task accuracy by two point one percentage points.",
+      "visual": 0,
+      "stat": "1.7x",
+      "statLabel": "token efficiency at 700M"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

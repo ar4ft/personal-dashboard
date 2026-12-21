@@ -1,0 +1,21 @@
+{
+  "hook": "Agent policies compile; who checks the translation?",
+  "hookText": "Agent policies compile; who checks the translation?",
+  "beats": [
+    {
+      "say": "AWS previewed a service that turns plain-English agent rules into deterministic rules enforced outside the agent, where the agent cannot see or change them at runtime.",
+      "visual": 0
+    },
+    {
+      "say": "Research found static checks repaired or rejected structural defects in over a third of raw airline policy candidates.",
+      "visual": 0,
+      "stat": "36.7%",
+      "statLabel": "airline candidates repaired or rejected"
+    },
+    {
+      "say": "Deterministic enforcement helps, but a proven rule can still say something different from what the original policy sentence actually meant.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
