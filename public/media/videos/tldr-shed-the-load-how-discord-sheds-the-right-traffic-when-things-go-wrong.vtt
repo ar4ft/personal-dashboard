@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.800
+Discord guards four
+
+00:00:01.612 --> 00:00:03.062
+hundred billion RPCs
+
+00:00:02.874 --> 00:00:03.522
+daily
+
+00:00:04.062 --> 00:00:04.863
+When things go
+
+00:00:04.675 --> 00:00:05.253
+wrong
+
+00:00:05.418 --> 00:00:06.809
+Discord sheds traffic
+
+00:00:06.621 --> 00:00:07.352
+by tier
+
+00:00:07.423 --> 00:00:08.684
+protecting messages
+
+00:00:08.496 --> 00:00:09.580
+and calls while
+
+00:00:09.392 --> 00:00:10.842
+lower-priority features
+
+00:00:10.654 --> 00:00:11.868
+get dropped first
+
+00:00:12.406 --> 00:00:13.667
+Its tier-aware circuit
+
+00:00:13.479 --> 00:00:15.224
+breakers classify traffic
+
+00:00:15.036 --> 00:00:16.038
+by feature group
+
+00:00:15.897 --> 00:00:16.828
+and priority
+
+00:00:16.958 --> 00:00:18.219
+and engineers can
+
+00:00:18.031 --> 00:00:19.163
+target a tier
+
+00:00:19.328 --> 00:00:20.766
+method or service
+
+00:00:20.578 --> 00:00:21.332
+manually
+
+00:00:21.472 --> 00:00:22.591
+That targeting lets
+
+00:00:22.403 --> 00:00:23.971
+engineers shed exactly
+
+00:00:23.783 --> 00:00:24.891
+the traffic causing
+
+00:00:24.703 --> 00:00:25.304
+trouble
+
+00:00:25.469 --> 00:00:26.601
+instead of taking
+
+00:00:26.436 --> 00:00:27.815
+everything down together
+
+00:00:28.334 --> 00:00:29.843
+The system automatically
+
+00:00:29.655 --> 00:00:30.716
+blocks an average
+
+00:00:30.527 --> 00:00:31.565
+of four million
+
+00:00:31.376 --> 00:00:32.720
+requests every day
+
+00:00:32.532 --> 00:00:33.204
+to keep the
+
+00:00:33.016 --> 00:00:34.442
+core product alive
+
+00:00:34.974 --> 00:00:35.988
+Full story on
+
+00:00:35.799 --> 00:00:36.695
+the dashboard
