@@ -1,0 +1,23 @@
+{
+  "hook": "Real-time global illumination in under six milliseconds",
+  "hookText": "Real-time global illumination in under six milliseconds",
+  "beats": [
+    {
+      "say": "Radiance Sweeping is a novel approach to two-D global illumination, inspired by Holographic Radiance Cascades, with an interactive demo you can draw in.",
+      "visual": 0,
+      "stat": "<6 ms",
+      "statLabel": "at 3840 by 2160 on a 3080 Ti"
+    },
+    {
+      "say": "It is scene-independent and frame-independent: change the lights, geometry, and materials every frame without changing the work or needing previous frames, and it is very GPU friendly.",
+      "visual": 0
+    },
+    {
+      "say": "At full four-K brightness with color at one-third resolution it runs under three milliseconds, and under twenty milliseconds on a phone with the same settings.",
+      "visual": 0,
+      "stat": "<3 ms",
+      "statLabel": "with color at one-third resolution"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

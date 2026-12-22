@@ -1,0 +1,23 @@
+{
+  "hook": "Kimi K3.2 Flash: one million tokens of context",
+  "hookText": "Kimi K3.2 Flash: one million tokens of context",
+  "beats": [
+    {
+      "say": "Kimi K3.2 Flash is the first Flash model for everyday work, built smaller with a focus on speed and cost efficiency after users asked for a faster, more affordable option.",
+      "visual": 0,
+      "stat": "1M",
+      "statLabel": "token context window"
+    },
+    {
+      "say": "It natively supports image and video inputs and performs strongly on coding, reasoning, and agentic tasks, though K3.1 Pro remains stronger on more demanding work.",
+      "visual": 1
+    },
+    {
+      "say": "API pricing is thirty cents per million input tokens and one dollar twenty per million output, with cached input ninety-eight percent cheaper than uncached.",
+      "visual": 2,
+      "stat": "$0.30",
+      "statLabel": "per million input tokens"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

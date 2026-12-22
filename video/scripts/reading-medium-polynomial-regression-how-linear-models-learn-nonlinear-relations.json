@@ -1,0 +1,21 @@
+{
+  "hook": "Linear models can learn curves, with polynomial features",
+  "hookText": "Linear models can learn curves, with polynomial features",
+  "beats": [
+    {
+      "say": "Linear, Ridge, Lasso, and ElasticNet regression assume a linear relationship, so on nonlinear data they can underfit when the original features are used directly.",
+      "visual": 0
+    },
+    {
+      "say": "Polynomial regression adds polynomial and interaction terms as preprocessing, so three features at degree two generate ten features including the intercept, while the model stays linear in its coefficients.",
+      "visual": 0,
+      "stat": "10",
+      "statLabel": "features from 3 inputs at degree 2"
+    },
+    {
+      "say": "Degree choice matters: too small underfits, too high memorizes noise and overfits, so cross-validation helps pick the degree that actually generalizes.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

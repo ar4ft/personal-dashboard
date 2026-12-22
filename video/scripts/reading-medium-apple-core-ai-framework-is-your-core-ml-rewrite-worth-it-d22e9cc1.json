@@ -1,0 +1,21 @@
+{
+  "hook": "Core AI is not a reason to rewrite Core ML",
+  "hookText": "Core AI is not a reason to rewrite Core ML",
+  "beats": [
+    {
+      "say": "At WWDC twenty-six Apple presented Core AI for on-device model deployment, with a Swift interface, pre- and post-compilation, memory management, and zero-copy data transfers.",
+      "visual": 0
+    },
+    {
+      "say": "But a nicer interface does not explain why customers would switch from a working model, so migrate only where Core AI resolves a demonstrated deployment or inference problem.",
+      "visual": 0
+    },
+    {
+      "say": "Define acceptance criteria first: identical inputs produce suitable outputs, a customer limitation is overcome on the oldest supported device, and preparation fits your resource constraints.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "acceptance criteria before migrating"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

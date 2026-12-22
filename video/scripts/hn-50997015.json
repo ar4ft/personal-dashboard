@@ -1,0 +1,21 @@
+{
+  "hook": "Google open-sources a parametric human head",
+  "hookText": "Google open-sources a parametric human head",
+  "beats": [
+    {
+      "say": "GNM is Google's family of parametric three-D statistical human models, pronounced genome, serving as a blueprint for digital humans with an associated perception stack.",
+      "visual": 0
+    },
+    {
+      "say": "The head model gives disentangled control over identity, expression, and pose, including articulated eyes, teeth, and tongue, while a full-body model is released as a preview.",
+      "visual": 1
+    },
+    {
+      "say": "Companion vision and machine-learning modules reconstruct GNM parameters from real imagery and video, and everything is released under the permissive Apache two point zero license.",
+      "visual": 2,
+      "stat": "Apache 2.0",
+      "statLabel": "license for code and model assets"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

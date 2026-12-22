@@ -1,0 +1,25 @@
+{
+  "hook": "A voice model smaller than a megabyte",
+  "hookText": "A voice model smaller than a megabyte",
+  "beats": [
+    {
+      "say": "This distilled Kokoro text-to-speech runs entirely in your browser tab, with ten American and British voices and no server, so your text never leaves your device.",
+      "visual": 0,
+      "stat": "10",
+      "statLabel": "voices that run on your device"
+    },
+    {
+      "say": "The fastest Heart variant fits the whole app in zero point seven four megabytes and renders over thirteen hundred times faster than realtime on one desktop CPU thread.",
+      "visual": 0,
+      "stat": "1,300x",
+      "statLabel": "realtime on one CPU thread"
+    },
+    {
+      "say": "First sound arrives in about one point three milliseconds, and each voice is a single small file that downloads once, then stays in your browser cache.",
+      "visual": 0,
+      "stat": "0.74 MB",
+      "statLabel": "total cold app size"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

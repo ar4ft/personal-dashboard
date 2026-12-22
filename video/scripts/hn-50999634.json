@@ -1,0 +1,21 @@
+{
+  "hook": "Claude 5.6 arrives, with new limits attached",
+  "hookText": "Claude 5.6 arrives, with new limits attached",
+  "beats": [
+    {
+      "say": "Anthropic released Claude Sonnet 5.6 and Opus 5.6, priced like their predecessors but appearing to be major upgrades, with double usage limits for subscribers.",
+      "visual": 0,
+      "stat": "2x",
+      "statLabel": "usage limit for the holiday period"
+    },
+    {
+      "say": "The release is overshadowed by new restrictions: starting with the next Opus, Anthropic will block LLM pretraining research, worried about compute multipliers spreading dangerous capabilities.",
+      "visual": 0
+    },
+    {
+      "say": "Simon Willison calls it pulling up the ladder, since Anthropic's own research models carry no such limits, heading into the new year against Gemini and GPT.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

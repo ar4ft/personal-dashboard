@@ -1,0 +1,21 @@
+{
+  "hook": "Your agent logs could train open-source models",
+  "hookText": "Your agent logs could train open-source models",
+  "beats": [
+    {
+      "say": "Common Traces is a crowdsourced collection of real coding-agent traces, uploaded by contributors under CC0, so anyone can download them and train on them for free.",
+      "visual": 0,
+      "stat": "CC0",
+      "statLabel": "public domain license for every trace"
+    },
+    {
+      "say": "Closed-source labs see enormous numbers of real sessions through their own products and mine them for training data, while open-source and open-weight labs have almost none.",
+      "visual": 0
+    },
+    {
+      "say": "The upload tool redacts keys and personal details locally on your device, no email is needed, and you can publish anonymously to accelerate open-source LLM research.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

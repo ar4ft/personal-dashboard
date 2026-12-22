@@ -1,0 +1,21 @@
+{
+  "hook": "Apple's own tool for Linux containers on Mac",
+  "hookText": "Apple's own tool for Linux containers on Mac",
+  "beats": [
+    {
+      "say": "Apple Container creates and runs Linux containers as lightweight virtual machines on your Mac, written in Swift and optimized for Apple silicon.",
+      "visual": 0
+    },
+    {
+      "say": "It consumes and produces OCI-compatible container images, so you can pull from any standard registry, push images you build, and run them in other OCI applications.",
+      "visual": 1
+    },
+    {
+      "say": "It needs a Mac with Apple silicon and is designed for macOS twenty-six or later, using new virtualization and networking features from that release.",
+      "visual": 0,
+      "stat": "macOS 26",
+      "statLabel": "or later required"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
