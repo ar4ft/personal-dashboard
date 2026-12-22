@@ -2,6 +2,221 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50993391",
+      "feedId": "hn:50993391",
+      "title": "Pi Roam",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://pi.dev/roam",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5425fc0da1e22dcc5853d3e8e5f05f79ba26b64e/hn-50993391.mp4",
+      "poster": "media/videos/hn-50993391.jpg",
+      "captions": "media/videos/hn-50993391.vtt",
+      "duration": 35.59,
+      "transcript": "Pi Roam: craft anything, with anyone, anywhere Pi Roam is a shared space to craft software around how you work, live and play, taking Pi's malleability out of the terminal into desktop and browser. It can be a coding agent tuned to your workflow, a shared calendar workstation, or a game you build with your kids, with roles from viewers to admins. Run it as a desktop app or server, then reach it from laptop, phone, or any browser. It is an alpha, shared early for the community to shape. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:46:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50995231",
+      "feedId": "hn:50995231",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cd7e77d391541c29bb0ed076582cb4aa9f1fac92/hn-50995231.mp4",
+      "poster": "media/videos/hn-50995231.jpg",
+      "captions": "media/videos/hn-50995231.vtt",
+      "duration": 43.0,
+      "transcript": "Nvidia and SpaceXSI join the Frontier Model Forum The Frontier Model Forum has welcomed Nvidia and SpaceXSI as its newest members, joining Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI. The forum works on consistent safety approaches as frontier systems grow more capable, identifying risks early and testing how safeguards hold up across the model life cycle and agent stack. Its focus is significant public-safety risks, including chemical, biological, radiological, and nuclear threats, plus advanced cyber threats, shared across the whole AI ecosystem. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:46:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50996047",
+      "feedId": "hn:50996047",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://commontraces.org/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ce0b8294054b03cd2bada5f9d4c245cdc9b21f92/hn-50996047.mp4",
+      "poster": "media/videos/hn-50996047.jpg",
+      "captions": "media/videos/hn-50996047.vtt",
+      "duration": 37.51,
+      "transcript": "Your agent logs could train open-source models Common Traces is a crowdsourced collection of real coding-agent traces, uploaded by contributors under CC0, so anyone can download them and train on them for free. Closed-source labs see enormous numbers of real sessions through their own products and mine them for training data, while open-source and open-weight labs have almost none. The upload tool redacts keys and personal details locally on your device, no email is needed, and you can publish anonymously to accelerate open-source LLM research. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:45:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50997015",
+      "feedId": "hn:50997015",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "Technology"
+      ],
+      "url": "https://google.github.io/GNM/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@906aecc457da2807511f559ff7d417da06108e31/hn-50997015.mp4",
+      "poster": "media/videos/hn-50997015.jpg",
+      "captions": "media/videos/hn-50997015.vtt",
+      "duration": 39.88,
+      "transcript": "Google open-sources a parametric human head GNM is Google's family of parametric three-D statistical human models, pronounced genome, serving as a blueprint for digital humans with an associated perception stack. The head model gives disentangled control over identity, expression, and pose, including articulated eyes, teeth, and tongue, while a full-body model is released as a preview. Companion vision and machine-learning modules reconstruct GNM parameters from real imagery and video, and everything is released under the permissive Apache two point zero license. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:44:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50999318",
+      "feedId": "hn:50999318",
+      "title": "Apple Container (2025)",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://github.com/apple/container",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2938db5a3de7cadae3ab9688b3d9fd1605f6e60b/hn-50999318.mp4",
+      "poster": "media/videos/hn-50999318.jpg",
+      "captions": "media/videos/hn-50999318.vtt",
+      "duration": 35.2,
+      "transcript": "Apple's own tool for Linux containers on Mac Apple Container creates and runs Linux containers as lightweight virtual machines on your Mac, written in Swift and optimized for Apple silicon. It consumes and produces OCI-compatible container images, so you can pull from any standard registry, push images you build, and run them in other OCI applications. It needs a Mac with Apple silicon and is designed for macOS twenty-six or later, using new virtualization and networking features from that release. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:43:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-50999634",
+      "feedId": "hn:50999634",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fa90f416e3e061178cb9d3bbfda62f2ffd2bff18/hn-50999634.mp4",
+      "poster": "media/videos/hn-50999634.jpg",
+      "captions": "media/videos/hn-50999634.vtt",
+      "duration": 40.43,
+      "transcript": "Claude 5.6 arrives, with new limits attached Anthropic released Claude Sonnet 5.6 and Opus 5.6, priced like their predecessors but appearing to be major upgrades, with double usage limits for subscribers. The release is overshadowed by new restrictions: starting with the next Opus, Anthropic will block LLM pretraining research, worried about compute multipliers spreading dangerous capabilities. Simon Willison calls it pulling up the ladder, since Anthropic's own research models carry no such limits, heading into the new year against Gemini and GPT. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:43:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51000025",
+      "feedId": "hn:51000025",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0610b28a9ea2dd1c7259e8a203f10b79f43a0872/hn-51000025.mp4",
+      "poster": "media/videos/hn-51000025.jpg",
+      "captions": "media/videos/hn-51000025.vtt",
+      "duration": 34.77,
+      "transcript": "A voice model smaller than a megabyte This distilled Kokoro text-to-speech runs entirely in your browser tab, with ten American and British voices and no server, so your text never leaves your device. The fastest Heart variant fits the whole app in zero point seven four megabytes and renders over thirteen hundred times faster than realtime on one desktop CPU thread. First sound arrives in about one point three milliseconds, and each voice is a single small file that downloads once, then stays in your browser cache. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:42:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51000756",
+      "feedId": "hn:51000756",
+      "title": "Kimi K3.2 Flash",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a87122d6e287163a8968e4ed060dd27333e5c022/hn-51000756.mp4",
+      "poster": "media/videos/hn-51000756.jpg",
+      "captions": "media/videos/hn-51000756.vtt",
+      "duration": 39.83,
+      "transcript": "Kimi K3.2 Flash: one million tokens of context Kimi K3.2 Flash is the first Flash model for everyday work, built smaller with a focus on speed and cost efficiency after users asked for a faster, more affordable option. It natively supports image and video inputs and performs strongly on coding, reasoning, and agentic tasks, though K3.1 Pro remains stronger on more demanding work. API pricing is thirty cents per million input tokens and one dollar twenty per million output, with cached input ninety-eight percent cheaper than uncached. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:41:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51001954",
+      "feedId": "hn:51001954",
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://jason.today/radiance-sweeping-post",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@81b13f5ed50745205ef00bd4c09a549141085490/hn-51001954.mp4",
+      "poster": "media/videos/hn-51001954.jpg",
+      "captions": "media/videos/hn-51001954.vtt",
+      "duration": 38.3,
+      "transcript": "Real-time global illumination in under six milliseconds Radiance Sweeping is a novel approach to two-D global illumination, inspired by Holographic Radiance Cascades, with an interactive demo you can draw in. It is scene-independent and frame-independent: change the lights, geometry, and materials every frame without changing the work or needing previous frames, and it is very GPU friendly. At full four-K brightness with color at one-third resolution it runs under three milliseconds, and under twenty milliseconds on a phone with the same settings. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:40:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+      "feedId": "reading:ft-ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+      "title": "Anthropic expects self-improving AI to arrive by next summer",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fa6cd74a7772e4e450ea65c8a41314c51df30345/reading-ft-ae669e4b-efb0-4e74-b0c5-8660ae4796b7.mp4",
+      "poster": "media/videos/reading-ft-ae669e4b-efb0-4e74-b0c5-8660ae4796b7.jpg",
+      "captions": "media/videos/reading-ft-ae669e4b-efb0-4e74-b0c5-8660ae4796b7.vtt",
+      "duration": 32.56,
+      "transcript": "Anthropic: self-improving AI by next summer Anthropic expects self-improving AI to arrive by next summer, according to the Financial Times, a striking timeline from one of the frontier labs. The company believes systems will be able to build and upgrade themselves without human input within the next six months. That is the claim to watch: not just better models, but models that improve themselves, arriving on a timeline measured in months rather than years. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:40:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-apple-core-ai-framework-is-your-core-ml-rewrite-worth-it-d22e9cc1",
+      "feedId": "reading:medium-apple-core-ai-framework-is-your-core-ml-rewrite-worth-it-d22e9cc10453",
+      "title": "Apple Core AI Framework: Is Your Core ML Rewrite Worth It?",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@sixtinbydizora/apple-core-ai-framework-is-your-core-ml-rewrite-worth-it-d22e9cc10453?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2d1122bf45e6fa59dc6604f03f03e00281ff399f/reading-medium-apple-core-ai-framework-is-your-core-ml-rewrite-worth-it-d22e9cc1.mp4",
+      "poster": "media/videos/reading-medium-apple-core-ai-framework-is-your-core-ml-rewrite-worth-it-d22e9cc1.jpg",
+      "captions": "media/videos/reading-medium-apple-core-ai-framework-is-your-core-ml-rewrite-worth-it-d22e9cc1.vtt",
+      "duration": 42.02,
+      "transcript": "Core AI is not a reason to rewrite Core ML At WWDC twenty-six Apple presented Core AI for on-device model deployment, with a Swift interface, pre- and post-compilation, memory management, and zero-copy data transfers. But a nicer interface does not explain why customers would switch from a working model, so migrate only where Core AI resolves a demonstrated deployment or inference problem. Define acceptance criteria first: identical inputs produce suitable outputs, a customer limitation is overcome on the oldest supported device, and preparation fits your resource constraints. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:39:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-polynomial-regression-how-linear-models-learn-nonlinear-relations",
+      "feedId": "reading:medium-polynomial-regression-how-linear-models-learn-nonlinear-relationships-1430c7402199",
+      "title": "Polynomial Regression: How Linear Models Learn Nonlinear Relationships",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@adedokunjuliusayobami/polynomial-regression-how-linear-models-learn-nonlinear-relationships-1430c7402199?source=rss------artificial_intelligence-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@71519c56372801117018237e60a35f2c66707388/reading-medium-polynomial-regression-how-linear-models-learn-nonlinear-relations.mp4",
+      "poster": "media/videos/reading-medium-polynomial-regression-how-linear-models-learn-nonlinear-relations.jpg",
+      "captions": "media/videos/reading-medium-polynomial-regression-how-linear-models-learn-nonlinear-relations.vtt",
+      "duration": 40.96,
+      "transcript": "Linear models can learn curves, with polynomial features Linear, Ridge, Lasso, and ElasticNet regression assume a linear relationship, so on nonlinear data they can underfit when the original features are used directly. Polynomial regression adds polynomial and interaction terms as preprocessing, so three features at degree two generate ten features including the intercept, while the model stays linear in its coefficients. Degree choice matters: too small underfits, too high memorizes noise and overfits, so cross-validation helps pick the degree that actually generalizes. Full story on the dashboard.",
+      "createdAt": "2026-12-22T13:38:49Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50989626",
       "feedId": "hn:50989626",
       "title": "I am not afraid for the future of mathematics",
