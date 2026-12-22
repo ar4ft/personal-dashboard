@@ -1,0 +1,21 @@
+{
+  "hook": "Ethereum pulled post-quantum plans forward two years.",
+  "hookText": "Ethereum pulled post-quantum plans forward two years",
+  "beats": [
+    {
+      "say": "Two months ago, Ethereum's plan was to be post-quantum resistant by the end of 2028. Now developers target viable options by the end of Q1 2027. The Hegota fork was trimmed to three proposals covering frame transactions, account delegation, and restricted signature recovery.",
+      "visual": 0
+    },
+    {
+      "say": "A first post-quantum devnet is already running with twenty-four thousand validators ahead of the Izar upgrade.",
+      "visual": 1,
+      "stat": "24,000",
+      "statLabel": "validators on the devnet"
+    },
+    {
+      "say": "The plan even lets ordinary accounts migrate without trusting custom smart contract code.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

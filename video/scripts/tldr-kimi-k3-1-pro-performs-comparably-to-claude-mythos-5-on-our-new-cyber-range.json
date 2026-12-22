@@ -1,0 +1,21 @@
+{
+  "hook": "An open model matched Mythos on cyber ranges.",
+  "hookText": "An open model matched Mythos on cyber ranges",
+  "beats": [
+    {
+      "say": "The UK AI Safety Institute rebuilt its evaluation cyber range as a corporate environment with three levels of hardening. Kimi K3.1 Pro finished the first level in three of ten attempts, against two of ten for Claude Mythos 5.",
+      "visual": 0,
+      "stat": "3/10",
+      "statLabel": "level one completions"
+    },
+    {
+      "say": "On the second level, Kimi succeeded once, while Mythos never completed it in any attempt.",
+      "visual": 0
+    },
+    {
+      "say": "Neither model beat the third level, which has no planted exploit path and comprehensive hardening.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "Agents fine-tune models 30 percent better, cheaply.",
+  "hookText": "Agents fine-tune models 30 percent better, cheaply",
+  "beats": [
+    {
+      "say": "TinkerBench measures how well an agent fine-tunes a model end to end: choosing data, building evals, running training. The best agents improved task performance by thirty percent on average across its twenty tasks.",
+      "visual": 0,
+      "stat": "+30%",
+      "statLabel": "average task improvement"
+    },
+    {
+      "say": "The fine-tuned models then complete the task at just one percent of a frontier model's running cost.",
+      "visual": 0,
+      "stat": "1%",
+      "statLabel": "of frontier running cost"
+    },
+    {
+      "say": "Ten tasks are public, so anyone can check which agents actually do this well.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

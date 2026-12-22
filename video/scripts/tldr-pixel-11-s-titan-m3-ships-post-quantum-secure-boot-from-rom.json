@@ -1,0 +1,21 @@
+{
+  "hook": "Pixel 11 boots with post-quantum signatures.",
+  "hookText": "Pixel 11 boots with post-quantum signatures",
+  "beats": [
+    {
+      "say": "Google's Tensor G6 and Titan M3 verify boot with NIST-standardized post-quantum signatures starting in ROM. That makes them among the first mobile chipsets with quantum-resistant secure boot baked into immutable hardware.",
+      "visual": 0,
+      "stat": "2029",
+      "statLabel": "Google's migration deadline"
+    },
+    {
+      "say": "Software can update over the air, but boot ROMs are multi-year bets made years in advance.",
+      "visual": 0
+    },
+    {
+      "say": "Google has worked on post-quantum cryptography since 2016 and accelerated its migration timeline to 2029. The hardware root of trust comes first.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

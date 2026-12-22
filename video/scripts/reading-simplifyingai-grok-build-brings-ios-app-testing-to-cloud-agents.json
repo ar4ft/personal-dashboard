@@ -1,0 +1,19 @@
+{
+  "hook": "iOS testing no longer needs your Mac.",
+  "hookText": "iOS testing no longer needs your Mac",
+  "beats": [
+    {
+      "say": "Grok Build's cloud agents can now build iOS apps in Xcode and test them in the iOS Simulator. Each agent runs macOS Tahoe on Apple silicon, with the latest Xcode as the default.",
+      "visual": 0
+    },
+    {
+      "say": "Several agents can run in parallel across platforms, and record a demo of the app for your pull request.",
+      "visual": 0
+    },
+    {
+      "say": "Reviewers see the change working before anyone opens Xcode on their own machine.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

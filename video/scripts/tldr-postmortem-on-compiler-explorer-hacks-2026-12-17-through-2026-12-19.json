@@ -1,0 +1,23 @@
+{
+  "hook": "An AI-aided attacker rooted Compiler Explorer.",
+  "hookText": "An AI-aided attacker rooted Compiler Explorer",
+  "beats": [
+    {
+      "say": "An automated attacker, very likely aided by AI, used a new kernel exploit to gain root on Compiler Explorer. It read stored secrets and spun up a seven-hundred-dollar AWS GPU node, apparently to run DeepSeek.",
+      "visual": 0,
+      "stat": "$700",
+      "statLabel": "GPU node spun up"
+    },
+    {
+      "say": "Locked out, it returned with an older unpatched kernel exploit and a chain of credential leaks.",
+      "visual": 0
+    },
+    {
+      "say": "Integrity checks found no changes to compilers or site code; the incident cost about twelve hundred dollars.",
+      "visual": 0,
+      "stat": "~$1,200",
+      "statLabel": "total incident cost"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

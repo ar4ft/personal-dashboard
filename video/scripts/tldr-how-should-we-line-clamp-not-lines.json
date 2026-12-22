@@ -1,0 +1,19 @@
+{
+  "hook": "Line-clamp meets things that aren't lines.",
+  "hookText": "Line-clamp meets things that aren't lines",
+  "beats": [
+    {
+      "say": "The prefixed webkit line-clamp is becoming the standard line-clamp property, but its behavior is not exactly the same. Eric Meyer asks what happens when the clamped content is a horizontal rule, a block image, or a table.",
+      "visual": 0
+    },
+    {
+      "say": "Should those count toward the clamp point, and where should the ellipsis go if they do?",
+      "visual": 1
+    },
+    {
+      "say": "It sounds like a corner case, until your card layout truncates something that was never text.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

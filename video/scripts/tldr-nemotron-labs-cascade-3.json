@@ -1,0 +1,23 @@
+{
+  "hook": "Nvidia trained a coding model on a million tasks.",
+  "hookText": "Nvidia trained a coding model on a million tasks",
+  "beats": [
+    {
+      "say": "Nemotron-Labs Cascade-3 is an open thirty-billion-parameter model from Nvidia, built to power coding agents. Nvidia trained it on nearly one million coding environments and tasks, from software engineering to cybersecurity.",
+      "visual": 0,
+      "stat": "~1M",
+      "statLabel": "coding tasks in training"
+    },
+    {
+      "say": "At thirty billion parameters, it is sized to run as an agent's engine rather than a giant frontier model.",
+      "visual": 0,
+      "stat": "30B",
+      "statLabel": "parameters"
+    },
+    {
+      "say": "Open weights mean teams can run and fine-tune it inside their own infrastructure.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
