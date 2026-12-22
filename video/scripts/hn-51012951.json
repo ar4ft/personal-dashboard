@@ -1,0 +1,21 @@
+{
+  "hook": "Verified zero retention now covers 127 models.",
+  "hookText": "OpenRouter Verified ZDR",
+  "beats": [
+    {
+      "say": "OpenRouter's Verified ZDR is a new zero-data-retention tier for providers meeting a higher bar than its standard requirements, across 127 models on day one.",
+      "visual": 0,
+      "stat": "127",
+      "statLabel": "models on day one"
+    },
+    {
+      "say": "Providers qualify through a quarterly independent audit, or by passing Stripe's stringent vendor security assessment, as Google Vertex, Amazon Bedrock and OpenAI have.",
+      "visual": 1
+    },
+    {
+      "say": "OpenRouter argues agreements only show what a provider promised, not what its systems actually do, so every endpoint shows exactly which requirements it meets.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

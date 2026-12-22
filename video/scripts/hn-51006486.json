@@ -1,0 +1,21 @@
+{
+  "hook": "Linux now runs on Macs from M1 to M6.",
+  "hookText": "Linux on Apple Silicon",
+  "beats": [
+    {
+      "say": "Aurora Silicon brings Linux to Apple Silicon Macs, building installers and adapting the kernel and drivers for the display, speakers and Wi-Fi.",
+      "visual": 0
+    },
+    {
+      "say": "The Aurora beta covers Macs from the M1 to the M6 and the MacBook Neo, with Fedora, Arch, Debian, NixOS and its flagship Omarchy among the choices.",
+      "visual": 1,
+      "stat": "M1–M6",
+      "statLabel": "Macs covered by the beta"
+    },
+    {
+      "say": "The team is also developing the drivers Windows needs to boot directly on Apple Silicon, though that support is still coming soon.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

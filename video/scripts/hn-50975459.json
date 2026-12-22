@@ -1,0 +1,25 @@
+{
+  "hook": "Ruby 4.1 is its most memory-efficient version ever.",
+  "hookText": "Ruby 4.1 memory efficiency",
+  "beats": [
+    {
+      "say": "With memory prices skyrocketing in what the post calls the RAMpocalypse, Ruby 4.1 preview two uses ninety-six megabytes on railsbench, its leanest result yet.",
+      "visual": 0,
+      "stat": "96 MB",
+      "statLabel": "on railsbench"
+    },
+    {
+      "say": "That is an 18.4 megabyte saving over Ruby 4.0, with thirteen megabytes coming just from shrinking instruction sequences.",
+      "visual": 1,
+      "stat": "18.4 MB",
+      "statLabel": "saved versus Ruby 4.0"
+    },
+    {
+      "say": "The garbage collector also gets finer slot sizes: twelve sizes from thirty-two to 1024 bytes, replacing the old five, so objects waste less space.",
+      "visual": 2,
+      "stat": "12",
+      "statLabel": "GC slot sizes, up from five"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

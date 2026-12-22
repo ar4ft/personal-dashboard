@@ -1,0 +1,21 @@
+{
+  "hook": "Opus 5.6 keeps self-serve data for thirty days.",
+  "hookText": "Claude Opus 5.6 data retention",
+  "beats": [
+    {
+      "say": "Anthropic says there are no changes to data retention for Claude Free, Pro, Max or Ultra plans, including on Claude Code.",
+      "visual": 0
+    },
+    {
+      "say": "For self-serve Claude Platform customers, Opus 5.6 comes with data retention: data is stored for thirty days, then deleted except in limited cases.",
+      "visual": 1,
+      "stat": "30 days",
+      "statLabel": "of data retention"
+    },
+    {
+      "say": "Enterprise customers can still get Zero Data Retention, and Anthropic says retention helps it spot sophisticated attacks spread across multiple sessions.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

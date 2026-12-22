@@ -1,0 +1,21 @@
+{
+  "hook": "Mobile screen checks in two to eight milliseconds.",
+  "hookText": "oxium mobile automation",
+  "beats": [
+    {
+      "say": "Oxium is an open-source, Rust-powered engine for native Android and iOS and React Native tests, written in Python or TypeScript.",
+      "visual": 0
+    },
+    {
+      "say": "It reads screens as compact binary snapshots in two to eight milliseconds, instead of slow XML dumps taking four hundred to 1,800 milliseconds.",
+      "visual": 0,
+      "stat": "2–8ms",
+      "statLabel": "per screen check"
+    },
+    {
+      "say": "Built-in network mocking gives every parallel worker its own isolated proxy, and passing tests write nothing to disk while failures save video and reports.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

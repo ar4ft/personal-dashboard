@@ -1,0 +1,25 @@
+{
+  "hook": "Claude sent 85,077 vulnerability reports to open source.",
+  "hookText": "Anthropic's open-source patch report",
+  "beats": [
+    {
+      "say": "Between its October launch and December fifteenth, Anthropic's free OSS Scanner enrolled 594 open-source projects and sent them 85,077 vulnerability reports.",
+      "visual": 0,
+      "stat": "85,077",
+      "statLabel": "vulnerability reports sent"
+    },
+    {
+      "say": "Twenty-five percent have been patched so far, including thirty-six percent of the high and critical severity findings.",
+      "visual": 1,
+      "stat": "25%",
+      "statLabel": "patched so far"
+    },
+    {
+      "say": "Eighty-four percent of reports arrived with a Claude-generated, vetted patch, and those were about forty percent more likely to be fixed within two weeks.",
+      "visual": 1,
+      "stat": "84%",
+      "statLabel": "arrived with a proposed patch"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

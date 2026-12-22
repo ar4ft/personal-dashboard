@@ -1,0 +1,23 @@
+{
+  "hook": "Blood checks a one-line change in 0.2 seconds.",
+  "hookText": "Blood programming language",
+  "beats": [
+    {
+      "say": "Blood is a systems language compiling to native code and WebAssembly, with compile-time ownership checks, no garbage collector and no lifetime parameters.",
+      "visual": 0
+    },
+    {
+      "say": "Its incremental checker reuses earlier results: in Blood's own 3.6 million lines, checking a one-line change took about 0.2 seconds.",
+      "visual": 1,
+      "stat": "0.2s",
+      "statLabel": "to check a one-line change"
+    },
+    {
+      "say": "Its benchmark WebAssembly module is twenty-five to twenty-seven percent smaller than the Rust version after gzip, but Blood is early pre-alpha, so do not use it in production.",
+      "visual": 1,
+      "stat": "25–27%",
+      "statLabel": "smaller than Rust, gzipped"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Decision models already take 21 percent of OpenRouter requests.",
+  "hookText": "Train your own decision model",
+  "beats": [
+    {
+      "say": "Decision models return a structured list of outcomes with probabilities, instead of free text your software must parse and validate.",
+      "visual": 0,
+      "stat": "21%",
+      "statLabel": "of OpenRouter requests"
+    },
+    {
+      "say": "They appeared on OpenRouter only thirteen weeks ago, yet already make up twenty-one percent of all its requests.",
+      "visual": 0
+    },
+    {
+      "say": "Gradiated trained its own, linden-1, on a Gemma 4 31B base, and says one day of training was enough to outperform the existing Jev.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
