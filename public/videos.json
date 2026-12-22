@@ -2,6 +2,222 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-50975459",
+      "feedId": "hn:50975459",
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a3e682e6f18547ca465b1f9f401e1d0cb766d263/hn-50975459.mp4",
+      "poster": "media/videos/hn-50975459.jpg",
+      "captions": "media/videos/hn-50975459.vtt",
+      "duration": 37.05,
+      "transcript": "Ruby 4.1 is its most memory-efficient version ever. With memory prices skyrocketing in what the post calls the RAMpocalypse, Ruby 4.1 preview two uses ninety-six megabytes on railsbench, its leanest result yet. That is an 18.4 megabyte saving over Ruby 4.0, with thirteen megabytes coming just from shrinking instruction sequences. The garbage collector also gets finer slot sizes: twelve sizes from thirty-two to 1024 bytes, replacing the old five, so objects waste less space. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:14:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51006486",
+      "feedId": "hn:51006486",
+      "title": "Linux on Apple Silicon M1-M6",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://aurorasilicon.org/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4f711259ffa5226c90c1bdc605fef7b9432b51a1/hn-51006486.mp4",
+      "poster": "media/videos/hn-51006486.jpg",
+      "captions": "media/videos/hn-51006486.vtt",
+      "duration": 34.24,
+      "transcript": "Linux now runs on Macs from M1 to M6. Aurora Silicon brings Linux to Apple Silicon Macs, building installers and adapting the kernel and drivers for the display, speakers and Wi-Fi. The Aurora beta covers Macs from the M1 to the M6 and the MacBook Neo, with Fedora, Arch, Debian, NixOS and its flagship Omarchy among the choices. The team is also developing the drivers Windows needs to boot directly on Apple Silicon, though that support is still coming soon. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:13:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51008586",
+      "feedId": "hn:51008586",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@880db935a44b6891f1eea76c8649038ce641402b/hn-51008586.mp4",
+      "poster": "media/videos/hn-51008586.jpg",
+      "captions": "media/videos/hn-51008586.vtt",
+      "duration": 36.88,
+      "transcript": "Mistral's smallest model solved Erdős problems for under three dollars. Mistral Discovery is a new research team bringing domain scientists, AI researchers and engineers together on fundamental problems, in the spirit of Bell Labs. Its models are seven times smaller than open-weights competitor Kimi K3.1, yet lead open-weight models on frontier physics and mathematics benchmarks. Mistral 5 Nano produced four solutions to Erdős problems on a student laptop for under three dollars, and cleared the IMO gold threshold for about two. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:13:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51009503",
+      "feedId": "hn:51009503",
+      "title": "You probably want to train your own decision model",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@63dac1df4b1de98fc9bc81af8f1706956c66c3c6/hn-51009503.mp4",
+      "poster": "media/videos/hn-51009503.jpg",
+      "captions": "media/videos/hn-51009503.vtt",
+      "duration": 32.35,
+      "transcript": "Decision models already take 21 percent of OpenRouter requests. Decision models return a structured list of outcomes with probabilities, instead of free text your software must parse and validate. They appeared on OpenRouter only thirteen weeks ago, yet already make up twenty-one percent of all its requests. Gradiated trained its own, linden-1, on a Gemma 4 31B base, and says one day of training was enough to outperform the existing Jev. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:12:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51009951",
+      "feedId": "hn:51009951",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94c16f8c1a92367f045107d3b2dbe45ec3144de4/hn-51009951.mp4",
+      "poster": "media/videos/hn-51009951.jpg",
+      "captions": "media/videos/hn-51009951.vtt",
+      "duration": 35.23,
+      "transcript": "Opus 5.6 keeps self-serve data for thirty days. Anthropic says there are no changes to data retention for Claude Free, Pro, Max or Ultra plans, including on Claude Code. For self-serve Claude Platform customers, Opus 5.6 comes with data retention: data is stored for thirty days, then deleted except in limited cases. Enterprise customers can still get Zero Data Retention, and Anthropic says retention helps it spot sophisticated attacks spread across multiple sessions. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:11:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-",
+      "feedId": "reading:wired-theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@731a05285cc1c40873582788eca08b79065bcb01/reading-wired-theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-.mp4",
+      "poster": "media/videos/reading-wired-theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-.jpg",
+      "captions": "media/videos/reading-wired-theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-.vtt",
+      "duration": 37.05,
+      "transcript": "Claude sent 85,077 vulnerability reports to open source. Between its October launch and December fifteenth, Anthropic's free OSS Scanner enrolled 594 open-source projects and sent them 85,077 vulnerability reports. Twenty-five percent have been patched so far, including thirty-six percent of the high and critical severity findings. Eighty-four percent of reports arrived with a Claude-generated, vetted patch, and those were about forty percent more likely to be fixed within two weeks. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:10:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
+      "feedId": "reading:ft-20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c8d4cd3a044487ac4981bd3184bc4765b869b3c/reading-ft-20bb3042-cc31-44fa-b5a6-cdc2c728fe46.mp4",
+      "poster": "media/videos/reading-ft-20bb3042-cc31-44fa-b5a6-cdc2c728fe46.jpg",
+      "captions": "media/videos/reading-ft-20bb3042-cc31-44fa-b5a6-cdc2c728fe46.vtt",
+      "duration": 31.43,
+      "transcript": "A study says Anthropic cannot reliably spot rogue agents. A study reported by the Financial Times finds Anthropic's internal controls are insufficient to detect rogue AI agents inside its own systems. That is the uncomfortable core of the finding: the controls meant to catch agents going rogue may not be enough to catch them. For a company building frontier AI, the question is whether oversight can keep pace with the agents it deploys internally. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:09:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51012173",
+      "feedId": "hn:51012173",
+      "title": "Google got Gemini back to the frontier",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9df9d6c1f0a85d04462e0f80eeafe162eda33ad5/hn-51012173.mp4",
+      "poster": "media/videos/hn-51012173.jpg",
+      "captions": "media/videos/hn-51012173.vtt",
+      "duration": 39.33,
+      "transcript": "Gemini Neon cut overreach by thirteen percent. Google says it rebuilt Gemini's coding and agentic data, post-training recipe and evaluation pipelines from the ground up after agentic coding exposed real gaps. It iterated fast across Flash 3.5 through 3.8 while running its most ambitious pre-training run yet in parallel, then applied the lessons to the new base model. Compared with Gemini Carbon, Neon cut under-service by forty-three percent and overreach by thirteen percent, and Google tests daily with 100,000 engineers. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:09:23Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51012951",
+      "feedId": "hn:51012951",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9e7dc68949f1fa494fa1281dd3fefb7965092e3c/hn-51012951.mp4",
+      "poster": "media/videos/hn-51012951.jpg",
+      "captions": "media/videos/hn-51012951.vtt",
+      "duration": 39.07,
+      "transcript": "Verified zero retention now covers 127 models. OpenRouter's Verified ZDR is a new zero-data-retention tier for providers meeting a higher bar than its standard requirements, across 127 models on day one. Providers qualify through a quarterly independent audit, or by passing Stripe's stringent vendor security assessment, as Google Vertex, Amazon Bedrock and OpenAI have. OpenRouter argues agreements only show what a provider promised, not what its systems actually do, so every endpoint shows exactly which requirements it meets. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:08:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51013015",
+      "feedId": "hn:51013015",
+      "title": "Blood – Programming Language",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/anomalyco/blood",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ab23ee47021c810155b05c5b83af106857f4ef53/hn-51013015.mp4",
+      "poster": "media/videos/hn-51013015.jpg",
+      "captions": "media/videos/hn-51013015.vtt",
+      "duration": 36.83,
+      "transcript": "Blood checks a one-line change in 0.2 seconds. Blood is a systems language compiling to native code and WebAssembly, with compile-time ownership checks, no garbage collector and no lifetime parameters. Its incremental checker reuses earlier results: in Blood's own 3.6 million lines, checking a one-line change took about 0.2 seconds. Its benchmark WebAssembly module is twenty-five to twenty-seven percent smaller than the Rust version after gzip, but Blood is early pre-alpha, so do not use it in production. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:07:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-oxium-open-source-rust-powered-mobile-automation-engine-for-nativ",
+      "feedId": "reading:medium-oxium-open-source-rust-powered-mobile-automation-engine-for-native-android-ios-react-native-0d16de610d4a",
+      "title": "oxium: open-source, Rust-powered mobile automation engine for Native (Android/iOS) & React Native",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@mstieblov/oxium-open-source-rust-powered-mobile-automation-engine-for-native-android-ios-react-native-0d16de610d4a",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@595c1b26308c905be4f10d87f09075484ec430de/reading-medium-oxium-open-source-rust-powered-mobile-automation-engine-for-nativ.mp4",
+      "poster": "media/videos/reading-medium-oxium-open-source-rust-powered-mobile-automation-engine-for-nativ.jpg",
+      "captions": "media/videos/reading-medium-oxium-open-source-rust-powered-mobile-automation-engine-for-nativ.vtt",
+      "duration": 35.87,
+      "transcript": "Mobile screen checks in two to eight milliseconds. Oxium is an open-source, Rust-powered engine for native Android and iOS and React Native tests, written in Python or TypeScript. It reads screens as compact binary snapshots in two to eight milliseconds, instead of slow XML dumps taking four hundred to 1,800 milliseconds. Built-in network mocking gives every parallel worker its own isolated proxy, and passing tests write nothing to disk while failures save video and reports. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:06:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-7-mac-annoyances-apple-still-hasnt-fixed-and-the-tiny-apps-that-d",
+      "feedId": "reading:medium-7-mac-annoyances-apple-still-hasnt-fixed-and-the-tiny-apps-that-do-c2055c66bc1e",
+      "title": "7 Mac Annoyances Apple Still Hasn’t Fixed (and the Tiny Apps That Do)",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://medium.com/@ahmedmukhtar1133/7-mac-annoyances-apple-still-hasnt-fixed-and-the-tiny-apps-that-do-c2055c66bc1e",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@11d1fa843c71b403e9a7444014123d1079188cc8/reading-medium-7-mac-annoyances-apple-still-hasnt-fixed-and-the-tiny-apps-that-d.mp4",
+      "poster": "media/videos/reading-medium-7-mac-annoyances-apple-still-hasnt-fixed-and-the-tiny-apps-that-d.jpg",
+      "captions": "media/videos/reading-medium-7-mac-annoyances-apple-still-hasnt-fixed-and-the-tiny-apps-that-d.vtt",
+      "duration": 34.82,
+      "transcript": "Seven Mac annoyances Apple still has not fixed. macOS still cannot scroll a mouse one way and a trackpad the other; LinearMouse separates them, with per-device speed and acceleration. AltTab previews every window instead of one app icon, MonitorControl makes brightness keys work on external displays, and Itsycal puts a real calendar behind the clock. AppCleaner removes the settings and caches trashing an app leaves behind, and most of these tiny fixes are free and open source. Full story on the dashboard.",
+      "createdAt": "2026-12-22T23:05:56Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19",
       "feedId": "tldr:postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19",
       "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",

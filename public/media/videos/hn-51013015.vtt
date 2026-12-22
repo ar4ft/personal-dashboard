@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.210
+Blood checks a
+
+00:00:01.022 --> 00:00:02.283
+one-line change in
+
+00:00:02.095 --> 00:00:03.604
+0.2 seconds
+
+00:00:04.134 --> 00:00:05.042
+Blood is a
+
+00:00:04.853 --> 00:00:06.622
+systems language compiling
+
+00:00:06.434 --> 00:00:07.506
+to native code
+
+00:00:07.318 --> 00:00:08.402
+and WebAssembly
+
+00:00:08.580 --> 00:00:10.112
+with compile-time ownership
+
+00:00:09.924 --> 00:00:10.501
+checks
+
+00:00:10.620 --> 00:00:12.070
+no garbage collector
+
+00:00:11.882 --> 00:00:12.990
+and no lifetime
+
+00:00:12.801 --> 00:00:13.721
+parameters
+
+00:00:14.254 --> 00:00:15.562
+Its incremental checker
+
+00:00:15.374 --> 00:00:16.777
+reuses earlier results
+
+00:00:16.954 --> 00:00:17.909
+in Blood's own
+
+00:00:17.721 --> 00:00:19.513
+3.6 million lines
+
+00:00:19.584 --> 00:00:20.586
+checking a one-line
+
+00:00:20.398 --> 00:00:21.624
+change took about
+
+00:00:21.436 --> 00:00:23.015
+0.2 seconds
+
+00:00:23.534 --> 00:00:25.067
+Its benchmark WebAssembly
+
+00:00:24.878 --> 00:00:26.340
+module is twenty-five
+
+00:00:26.152 --> 00:00:27.437
+to twenty-seven percent
+
+00:00:27.249 --> 00:00:28.180
+smaller than the
+
+00:00:27.992 --> 00:00:29.076
+Rust version after
+
+00:00:28.888 --> 00:00:29.571
+gzip
+
+00:00:29.701 --> 00:00:30.715
+but Blood is
+
+00:00:30.539 --> 00:00:31.588
+early pre-alpha
+
+00:00:31.812 --> 00:00:32.531
+so do not
+
+00:00:32.343 --> 00:00:32.932
+use it in
+
+00:00:32.744 --> 00:00:33.545
+production
+
+00:00:34.086 --> 00:00:35.100
+Full story on
+
+00:00:34.911 --> 00:00:35.807
+the dashboard
