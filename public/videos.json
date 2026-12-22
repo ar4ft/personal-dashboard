@@ -2,6 +2,256 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:tldr-postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19",
+      "feedId": "tldr:postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19",
+      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d1070b138ff414cfa3419d20aa245ea8dadd0441/tldr-postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19.mp4",
+      "poster": "media/videos/tldr-postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19.jpg",
+      "captions": "media/videos/tldr-postmortem-on-compiler-explorer-hacks-2026-12-17-through-2026-12-19.vtt",
+      "duration": 34.63,
+      "transcript": "An AI-aided attacker rooted Compiler Explorer. An automated attacker, very likely aided by AI, used a new kernel exploit to gain root on Compiler Explorer. It read stored secrets and spun up a seven-hundred-dollar AWS GPU node, apparently to run DeepSeek. Locked out, it returned with an older unpatched kernel exploit and a chain of credential leaks. Integrity checks found no changes to compilers or site code; the incident cost about twelve hundred dollars. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:05:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-pixel-11-s-titan-m3-ships-post-quantum-secure-boot-from-rom",
+      "feedId": "tldr:pixel-11-s-titan-m3-ships-post-quantum-secure-boot-from-rom",
+      "title": "Pixel 11's Titan M3 Ships Post-Quantum Secure Boot From ROM",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://blog.google/security/post-quantum-security-on-android/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0433431a3286b3ae65f5027a5c31c7b4189356f4/tldr-pixel-11-s-titan-m3-ships-post-quantum-secure-boot-from-rom.mp4",
+      "poster": "media/videos/tldr-pixel-11-s-titan-m3-ships-post-quantum-secure-boot-from-rom.jpg",
+      "captions": "media/videos/tldr-pixel-11-s-titan-m3-ships-post-quantum-secure-boot-from-rom.vtt",
+      "duration": 36.74,
+      "transcript": "Pixel 11 boots with post-quantum signatures. Google's Tensor G6 and Titan M3 verify boot with NIST-standardized post-quantum signatures starting in ROM. That makes them among the first mobile chipsets with quantum-resistant secure boot baked into immutable hardware. Software can update over the air, but boot ROMs are multi-year bets made years in advance. Google has worked on post-quantum cryptography since 2016 and accelerated its migration timeline to 2029. The hardware root of trust comes first. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:04:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-atlas-hits-98-completion-in-hyundai-pilot-but-runs-at-half-production-speed",
+      "feedId": "tldr:atlas-hits-98-completion-in-hyundai-pilot-but-runs-at-half-production-speed",
+      "title": "Atlas Hits 98% Completion in Hyundai Pilot but Runs at Half Production Speed",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1b554eeb824a7e45ccfb3a9d0e2f6ba5463c0e31/tldr-atlas-hits-98-completion-in-hyundai-pilot-but-runs-at-half-production-speed.mp4",
+      "poster": "media/videos/tldr-atlas-hits-98-completion-in-hyundai-pilot-but-runs-at-half-production-speed.jpg",
+      "captions": "media/videos/tldr-atlas-hits-98-completion-in-hyundai-pilot-but-runs-at-half-production-speed.vtt",
+      "duration": 32.8,
+      "transcript": "Atlas finished 98 percent, at half speed. In a week-long pilot at Hyundai's Georgia plant, Boston Dynamics' Atlas picked, scanned, and loaded pillar covers. It completed ninety-eight percent of sequences, reading orders straight from the plant's systems. But at about thirty parts an hour, it ran at half the roughly sixty the line needs. A fifty-hertz whole-body controller and five-hertz action model still needed a human nudge every twenty minutes. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:03:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-tinkerbench-measuring-agent-performance-on-fine-tuning-tasks",
+      "feedId": "tldr:tinkerbench-measuring-agent-performance-on-fine-tuning-tasks",
+      "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@912db9724fc809bb2dcfda8e48e46d08da495db8/tldr-tinkerbench-measuring-agent-performance-on-fine-tuning-tasks.mp4",
+      "poster": "media/videos/tldr-tinkerbench-measuring-agent-performance-on-fine-tuning-tasks.jpg",
+      "captions": "media/videos/tldr-tinkerbench-measuring-agent-performance-on-fine-tuning-tasks.vtt",
+      "duration": 30.83,
+      "transcript": "Agents fine-tune models 30 percent better, cheaply. TinkerBench measures how well an agent fine-tunes a model end to end: choosing data, building evals, running training. The best agents improved task performance by thirty percent on average across its twenty tasks. The fine-tuned models then complete the task at just one percent of a frontier model's running cost. Ten tasks are public, so anyone can check which agents actually do this well. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:02:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-nemotron-labs-cascade-3",
+      "feedId": "tldr:nemotron-labs-cascade-3",
+      "title": "Nemotron-Labs Cascade-3",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4d3bf5bb24da486c8834121eb7a8b9a152358f7f/tldr-nemotron-labs-cascade-3.mp4",
+      "poster": "media/videos/tldr-nemotron-labs-cascade-3.jpg",
+      "captions": "media/videos/tldr-nemotron-labs-cascade-3.vtt",
+      "duration": 32.83,
+      "transcript": "Nvidia trained a coding model on a million tasks. Nemotron-Labs Cascade-3 is an open thirty-billion-parameter model from Nvidia, built to power coding agents. Nvidia trained it on nearly one million coding environments and tasks, from software engineering to cybersecurity. At thirty billion parameters, it is sized to run as an agent's engine rather than a giant frontier model. Open weights mean teams can run and fine-tune it inside their own infrastructure. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:02:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-grok-build-brings-ios-app-testing-to-cloud-agents",
+      "feedId": "reading:simplifyingai-grok-build-brings-ios-app-testing-to-cloud-agents",
+      "title": "Grok Build Brings iOS App Testing To Cloud Agents",
+      "source": "Simplifying AI",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "url": "https://x.com/build/status/2133990381687918854",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f8ee628afe81fc4d921658aa9cb24427eb5c9d1e/reading-simplifyingai-grok-build-brings-ios-app-testing-to-cloud-agents.mp4",
+      "poster": "media/videos/reading-simplifyingai-grok-build-brings-ios-app-testing-to-cloud-agents.jpg",
+      "captions": "media/videos/reading-simplifyingai-grok-build-brings-ios-app-testing-to-cloud-agents.vtt",
+      "duration": 29.59,
+      "transcript": "iOS testing no longer needs your Mac. Grok Build's cloud agents can now build iOS apps in Xcode and test them in the iOS Simulator. Each agent runs macOS Tahoe on Apple silicon, with the latest Xcode as the default. Several agents can run in parallel across platforms, and record a demo of the app for your pull request. Reviewers see the change working before anyone opens Xcode on their own machine. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:01:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-we-are-entering-the-software-singularity",
+      "feedId": "tldr:we-are-entering-the-software-singularity",
+      "title": "We are entering the software singularity",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@28b8ed06b29252c7ee9e44dac7fb313322913ae6/tldr-we-are-entering-the-software-singularity.mp4",
+      "poster": "media/videos/tldr-we-are-entering-the-software-singularity.jpg",
+      "captions": "media/videos/tldr-we-are-entering-the-software-singularity.vtt",
+      "duration": 29.99,
+      "transcript": "Software is now faster to build than plan. Boris Cherny argues we are entering the software singularity, where building outruns deciding what to build. A small team can now do an order of magnitude more work and tackle problems once out of reach. It does not need machines smarter than humans, just machines turning ideas into working software faster than humans decide. He calls it the first evidence of a general singularity in the making. Full story on the dashboard.",
+      "createdAt": "2026-12-22T15:00:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-att",
+      "feedId": "tldr:spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt",
+      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@00a9ce663f0655d0b821c46b60ffe02e8f6d8192/tldr-spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-att.mp4",
+      "poster": "media/videos/tldr-spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-att.jpg",
+      "captions": "media/videos/tldr-spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-att.vtt",
+      "duration": 32.15,
+      "transcript": "SpaceX caught its booster mid-air again. On Starship's sixteenth test flight, the Super Heavy booster separated, flew back to the launch tower, and hovered. The tower's chopstick arms captured it just a few minutes after liftoff, in the second double catch attempt. SpaceX also planned to attempt recovering the Starship vehicle itself, not just the booster. Catching both halves is the step toward flying the whole stack again, fast. That is the whole point of the design. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:59:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "feedId": "tldr:meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@74fad72f94b10b718a8e4c95b6e5a8320512e0de/tldr-meta-launches-muse-network-letting-users-personal-ai-agents-work-together.mp4",
+      "poster": "media/videos/tldr-meta-launches-muse-network-letting-users-personal-ai-agents-work-together.jpg",
+      "captions": "media/videos/tldr-meta-launches-muse-network-letting-users-personal-ai-agents-work-together.vtt",
+      "duration": 29.25,
+      "transcript": "Your AI agent can now talk to theirs. Meta launched Muse Network, letting personal AI agents interact with agents owned by trusted people. The agents can coordinate plans and share information to accomplish tasks together, with measures to keep users in control. It is available now in the Muse app, and Meta says it will roll out to WhatsApp soon. Personal agents are becoming a network, not just a chat window on your phone. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:58:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-how-should-we-line-clamp-not-lines",
+      "feedId": "tldr:how-should-we-line-clamp-not-lines",
+      "title": "How Should We line-clamp Not-lines?",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f6e4765e1499f06e9fe49ee29f567e6707570e73/tldr-how-should-we-line-clamp-not-lines.mp4",
+      "poster": "media/videos/tldr-how-should-we-line-clamp-not-lines.jpg",
+      "captions": "media/videos/tldr-how-should-we-line-clamp-not-lines.vtt",
+      "duration": 29.56,
+      "transcript": "Line-clamp meets things that aren't lines. The prefixed webkit line-clamp is becoming the standard line-clamp property, but its behavior is not exactly the same. Eric Meyer asks what happens when the clamped content is a horizontal rule, a block image, or a table. Should those count toward the clamp point, and where should the ellipsis go if they do? It sounds like a corner case, until your card layout truncates something that was never text. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:58:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-your-5g-router-is-two-computers-the-one-you-can-t-see-is-running-linux-from",
+      "feedId": "tldr:your-5g-router-is-two-computers-the-one-you-can-t-see-is-running-linux-from-2010",
+      "title": "Your 5G router is two computers. The one you can't see is running Linux from 2010",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@09661aa04ef6dca455c5ce8cacfd57749cafaee0/tldr-your-5g-router-is-two-computers-the-one-you-can-t-see-is-running-linux-from.mp4",
+      "poster": "media/videos/tldr-your-5g-router-is-two-computers-the-one-you-can-t-see-is-running-linux-from.jpg",
+      "captions": "media/videos/tldr-your-5g-router-is-two-computers-the-one-you-can-t-see-is-running-linux-from.vtt",
+      "duration": 34.17,
+      "transcript": "Your router hides a second, ancient computer. Unpacking thirteen cellular router families revealed a second Linux computer hidden inside every modem the author could open. On a TP-Link Archer, the half you log into runs Linux from 2010, long past upstream security fixes. Current 5G routers from GL.iNet and AVM showed the same problem, with modems keeping their shipped firmware. So the box guarding your network may be running software nobody has patched in years. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:57:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ethereum-targets-q1-2027-post-quantum-options",
+      "feedId": "tldr:ethereum-targets-q1-2027-post-quantum-options",
+      "title": "Ethereum Targets Q1 2027 Post-Quantum Options",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://threadreaderapp.com/thread/2134658534272901521.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@271aa18e1d4eb629f072d8652c69e5e0da286261/tldr-ethereum-targets-q1-2027-post-quantum-options.mp4",
+      "poster": "media/videos/tldr-ethereum-targets-q1-2027-post-quantum-options.jpg",
+      "captions": "media/videos/tldr-ethereum-targets-q1-2027-post-quantum-options.vtt",
+      "duration": 37.27,
+      "transcript": "Ethereum pulled post-quantum plans forward two years. Two months ago, Ethereum's plan was to be post-quantum resistant by the end of 2028. Now developers target viable options by the end of Q1 2027. The Hegota fork was trimmed to three proposals covering frame transactions, account delegation, and restricted signature recovery. A first post-quantum devnet is already running with twenty-four thousand validators ahead of the Izar upgrade. The plan even lets ordinary accounts migrate without trusting custom smart contract code. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:56:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-range",
+      "feedId": "tldr:kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "title": "Kimi K3.1 Pro Performs Comparably to Claude Mythos 5 On Our New Cyber Ranges",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@110303b3430895f751559a1fce4b29521eb8bd13/tldr-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-range.mp4",
+      "poster": "media/videos/tldr-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-range.jpg",
+      "captions": "media/videos/tldr-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-range.vtt",
+      "duration": 33.98,
+      "transcript": "An open model matched Mythos on cyber ranges. The UK AI Safety Institute rebuilt its evaluation cyber range as a corporate environment with three levels of hardening. Kimi K3.1 Pro finished the first level in three of ten attempts, against two of ten for Claude Mythos 5. On the second level, Kimi succeeded once, while Mythos never completed it in any attempt. Neither model beat the third level, which has no planted exploit path and comprehensive hardening. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:55:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-",
+      "feedId": "tldr:british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-was-stolen",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@164583a1169dad7a5f77678cda423b2c7bcd3248/tldr-british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-.mp4",
+      "poster": "media/videos/tldr-british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-.jpg",
+      "captions": "media/videos/tldr-british-tax-agency-was-hacked-and-never-told-8-5-million-people-their-data-.vtt",
+      "duration": 38.56,
+      "transcript": "8.5 million people hacked, never told. Britain's tax agency knew a server flaw was nearly six years old and decided not to fix it, rating the risk acceptable pending a data center migration. Five months later, attackers exploited that flaw and stole names, addresses, and call times from call center records. They stayed inside until at least October 2023, and the national cyber security center alerted the agency in January 2024. Yet the 8.5 million people whose data was taken still have not been informed about the breach. Full story on the dashboard.",
+      "createdAt": "2026-12-22T14:55:04Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50993391",
       "feedId": "hn:50993391",
       "title": "Pi Roam",
