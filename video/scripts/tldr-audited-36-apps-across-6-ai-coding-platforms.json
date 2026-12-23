@@ -1,0 +1,23 @@
+{
+  "hook": "Zero of thirty-six AI-built apps were safe to host",
+  "hookText": "Zero of thirty-six AI-built apps were safe to host",
+  "beats": [
+    {
+      "say": "An audit built the same six apps on Claude Code, Codex, Cursor, Lovable, Replit, and Base44, from B2B software to payments and patient records.",
+      "visual": 0,
+      "stat": "36",
+      "statLabel": "apps audited"
+    },
+    {
+      "say": "Not one one-shot app was safe to host. Even after each platform's own security check and a fix prompt, only one of thirty-six passed.",
+      "visual": 1,
+      "stat": "1 of 36",
+      "statLabel": "passed after fixes"
+    },
+    {
+      "say": "Claude Code and Codex shipped roughly half as many bugs as the other four platforms, with almost no critical flaws.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

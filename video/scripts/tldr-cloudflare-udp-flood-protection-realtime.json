@@ -1,0 +1,19 @@
+{
+  "hook": "Cloudflare filters UDP floods at the socket layer",
+  "hookText": "Cloudflare filters UDP floods at the socket layer",
+  "beats": [
+    {
+      "say": "Cloudflare Realtime runs STUN and TURN services for real-time products, and a traffic burst in twenty twenty-five pushed it to build its own anti-DDoS protection.",
+      "visual": 0
+    },
+    {
+      "say": "The team chose eBPF socket filters at the edge, explaining why filtering at the socket layer fit better than XDP for this workload.",
+      "visual": 1
+    },
+    {
+      "say": "Shared rate limits had previously dropped legitimate video traffic, so the new design aims to stop floods without punishing real calls.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

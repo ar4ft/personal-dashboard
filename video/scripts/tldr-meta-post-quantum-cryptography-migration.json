@@ -1,0 +1,21 @@
+{
+  "hook": "Meta targets post-quantum protection by end of 2027",
+  "hookText": "Meta targets post-quantum protection by end of 2027",
+  "beats": [
+    {
+      "say": "Meta is accelerating its move from classical-only public-key cryptography to vetted post-quantum protection, after AI-assisted cryptanalysis made progress on current security margins.",
+      "visual": 0,
+      "stat": "2027",
+      "statLabel": "target to complete mitigations"
+    },
+    {
+      "say": "The plan prioritizes critical systems and moves authentication work forward alongside encryption, rather than treating authentication as an afterthought in the migration.",
+      "visual": 0
+    },
+    {
+      "say": "WhatsApp already uses hybrid post-quantum protection for app-to-server connections, and has begun rolling it out for one-to-one chats.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

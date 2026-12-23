@@ -1,0 +1,23 @@
+{
+  "hook": "Four hundred robots learning household tasks together",
+  "hookText": "Four hundred robots learning household tasks together",
+  "beats": [
+    {
+      "say": "Figure AI introduced The Loop, a facility for real-world reinforcement learning at fleet scale, where four hundred robots continuously work on tasks seen in any home.",
+      "visual": 0,
+      "stat": "400",
+      "statLabel": "robots in the fleet"
+    },
+    {
+      "say": "Every five minutes, the robots upload their experience, and that data fine-tunes Figure's largest models.",
+      "visual": 0,
+      "stat": "5 min",
+      "statLabel": "experience upload cycle"
+    },
+    {
+      "say": "Updated policies go straight back to the fleet over the air, closing the loop toward humanoids that keep learning from real-world experience.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

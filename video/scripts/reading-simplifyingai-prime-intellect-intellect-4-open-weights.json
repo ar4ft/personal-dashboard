@@ -1,0 +1,23 @@
+{
+  "hook": "An open model built for long agent tasks",
+  "hookText": "An open model built for long agent tasks",
+  "beats": [
+    {
+      "say": "Prime Intellect released INTELLECT-4, a two hundred eighty-four billion parameter mixture-of-experts model with thirteen billion active parameters and a one million token context.",
+      "visual": 0,
+      "stat": "284B",
+      "statLabel": "total parameters"
+    },
+    {
+      "say": "It writes Python, calls tools from that code, passes subtasks to sub-agents, and condenses its own context so jobs can run past the window.",
+      "visual": 1,
+      "stat": "1M",
+      "statLabel": "token context window"
+    },
+    {
+      "say": "Weights are on Hugging Face under the MIT license, but self-hosting takes server-class GPUs, so most people will start in Prime Agent.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

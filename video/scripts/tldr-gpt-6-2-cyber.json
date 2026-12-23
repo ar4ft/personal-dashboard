@@ -1,0 +1,21 @@
+{
+  "hook": "GPT-6.2 Cyber finds exploits without source code",
+  "hookText": "GPT-6.2 Cyber finds exploits without source code",
+  "beats": [
+    {
+      "say": "OpenAI released GPT-6.2 Cyber, its strongest model for finding software exploits and patching the bugs behind them, even without source code.",
+      "visual": 0
+    },
+    {
+      "say": "On ExploitBench Plus it achieved arbitrary code execution in eighty-two point seven percent of cases, against sixty-three point five percent for Gemini Titanium.",
+      "visual": 1,
+      "stat": "82.7%",
+      "statLabel": "arbitrary code execution"
+    },
+    {
+      "say": "Access starts through Daybreak Red for vulnerability research and binary reverse engineering, framing it as defensive tooling with controlled rollout.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

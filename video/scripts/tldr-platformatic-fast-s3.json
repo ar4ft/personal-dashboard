@@ -1,0 +1,25 @@
+{
+  "hook": "An S3 client up to eight times faster",
+  "hookText": "An S3 client up to eight times faster",
+  "beats": [
+    {
+      "say": "Platformatic released fast-s3, a Node.js client supporting all one hundred fifteen operations of the official AWS S3 SDK, with matching parameters and results.",
+      "visual": 0,
+      "stat": "115",
+      "statLabel": "S3 operations supported"
+    },
+    {
+      "say": "For small objects it runs six to eight times faster than the AWS SDK while using five to eight times less CPU.",
+      "visual": 1,
+      "stat": "6–8x",
+      "statLabel": "faster for small objects"
+    },
+    {
+      "say": "At one thousand requests per second, client CPU drops from thirteen percent of a core to under two point five percent.",
+      "visual": 2,
+      "stat": "<2.5%",
+      "statLabel": "of a core at 1,000 req/s"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
