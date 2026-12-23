@@ -1,0 +1,21 @@
+{
+  "hook": "UTM five adds snapshots and disposable machines.",
+  "hookText": "UTM 5: snapshots and throwaway VMs",
+  "beats": [
+    {
+      "say": "UTM version five point zero eight lets you save a virtual machine at any point and return to it later from a new Snapshots tab.",
+      "visual": 0
+    },
+    {
+      "say": "On macOS twenty-seven, Apple Virtualization machines can pass through USB devices, use Secure Boot for Linux, and run without saving changes.",
+      "visual": 0
+    },
+    {
+      "say": "It also brings experimental DirectX graphics for Windows eleven, and Vulkan one point three support for Linux guests. Suspended machines may not resume after updating, so shut them down first.",
+      "visual": 0,
+      "stat": "5.0.8",
+      "statLabel": "UTM version"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "One shared language for WebAssembly values.",
+  "hookText": "The canonical ABI for components",
+  "beats": [
+    {
+      "say": "WebAssembly components define a canonical ABI, a shared binary interface for passing values between languages.",
+      "visual": 0
+    },
+    {
+      "say": "That matters because components written in different languages need to agree exactly on how values are laid out and exchanged.",
+      "visual": 0
+    },
+    {
+      "say": "A canonical definition lets tools and runtimes interoperate instead of each language inventing its own conventions. The specification lives in the WebAssembly component model repository, under its minimum viable product design.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Same search results, different winner.",
+  "hookText": "Why hybrid rankings flip",
+  "beats": [
+    {
+      "say": "A retrieval system runs vector search and keyword search on one question, and both return the same five chunks.",
+      "visual": 0
+    },
+    {
+      "say": "Reciprocal rank fusion puts chunk Y first, because it uses ranks only and rewards agreement between the two lists.",
+      "visual": 0
+    },
+    {
+      "say": "Score fusion with a vector weight of zero point seven five puts chunk X first, because it keeps the size of each lead. Only the top chunks reach the prompt, so the fusion method decides what the model reads.",
+      "visual": 0,
+      "stat": "0.75",
+      "statLabel": "vector weight"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

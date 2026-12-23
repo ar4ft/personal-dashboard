@@ -1,0 +1,23 @@
+{
+  "hook": "Gauss explains your pizza fold.",
+  "hookText": "The remarkable theorem at dinner",
+  "beats": [
+    {
+      "say": "Hold a slice flat and it droops. Bend it once across the crust, and the point stays up.",
+      "visual": 0
+    },
+    {
+      "say": "Gauss proved why in eighteen twenty-seven: bending without stretching cannot change a surface's curvature, and a flat slice starts at zero.",
+      "visual": 1,
+      "stat": "1827",
+      "statLabel": "year of the theorem"
+    },
+    {
+      "say": "So if it bends across, it cannot also bend along its length. A tight fold makes a slice about twenty-four times stiffer. The same theorem governs maps, orange peel, corrugated roofs, and blades of grass.",
+      "visual": 2,
+      "stat": "×24",
+      "statLabel": "stiffer when folded"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

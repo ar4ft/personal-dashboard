@@ -1,0 +1,21 @@
+{
+  "hook": "A ninety-nine-dollar phone on a microkernel.",
+  "hookText": "VioletOS on the seL4 microkernel",
+  "beats": [
+    {
+      "say": "VioletOS is a smartphone operating system built on the seL4 microkernel, rather than a conventional monolithic kernel.",
+      "visual": 0
+    },
+    {
+      "say": "The Violet Phone page lists the device at ninety-nine dollars, with a simple pitch: build, share, mod.",
+      "visual": 0,
+      "stat": "$99",
+      "statLabel": "Violet Phone price"
+    },
+    {
+      "say": "It is a small, niche take on what a phone operating system can be when the kernel stays tiny and verified. The project is aimed at people who want to build, share, and modify their phone.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

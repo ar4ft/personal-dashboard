@@ -1,0 +1,19 @@
+{
+  "hook": "The client was nil all along.",
+  "hookText": "Supabase auth on iOS, done right",
+  "beats": [
+    {
+      "say": "A Kotlin Multiplatform sample supported Supabase on iOS, but the Swift app always passed a nil client, so nothing was really proven.",
+      "visual": 0
+    },
+    {
+      "say": "The fix builds one retained client in Kotlin, bridges it into SwiftUI, and routes OAuth callbacks back to that same instance.",
+      "visual": 0
+    },
+    {
+      "say": "That last step matters, because creating a new client for the callback loses the in-flight PKCE state. Kotlin owns the client and configuration; SwiftUI owns lifecycle and incoming URLs.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

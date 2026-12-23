@@ -1,0 +1,21 @@
+{
+  "hook": "Sixty-two times smaller, still scoring well.",
+  "hookText": "Compressing models by mechanistic intervention",
+  "beats": [
+    {
+      "say": "Researchers cut a nineteen-million-parameter transformer by sixty-two times, to three hundred five thousand parameters, using mechanistic intervention.",
+      "visual": 0,
+      "stat": "62×",
+      "statLabel": "parameter reduction"
+    },
+    {
+      "say": "The compressed neuro-symbolic network still scored seventy-four point three eight percent on the ARC-AGI-one public evaluation set.",
+      "visual": 0
+    },
+    {
+      "say": "Plain distillation into a similar size scored only three point six two percent, so understanding the circuits mattered enormously. Smaller models need less memory, decode faster, and fit into smaller interconnect domains.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
