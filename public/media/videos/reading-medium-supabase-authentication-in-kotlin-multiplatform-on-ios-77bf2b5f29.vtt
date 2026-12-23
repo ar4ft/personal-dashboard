@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.305
+The client was
+
+00:00:01.117 --> 00:00:02.319
+nil all along
+
+00:00:02.838 --> 00:00:04.606
+A Kotlin Multiplatform
+
+00:00:04.418 --> 00:00:06.175
+sample supported Supabase
+
+00:00:05.987 --> 00:00:06.929
+on iOS
+
+00:00:07.142 --> 00:00:08.050
+but the Swift
+
+00:00:07.862 --> 00:00:09.158
+app always passed
+
+00:00:08.970 --> 00:00:10.019
+a nil client
+
+00:00:10.173 --> 00:00:11.139
+so nothing was
+
+00:00:10.987 --> 00:00:12.095
+really proven
+
+00:00:12.622 --> 00:00:13.624
+The fix builds
+
+00:00:13.436 --> 00:00:14.721
+one retained client
+
+00:00:14.532 --> 00:00:15.357
+in Kotlin
+
+00:00:15.535 --> 00:00:16.442
+bridges it into
+
+00:00:16.254 --> 00:00:17.291
+SwiftUI
+
+00:00:17.386 --> 00:00:18.518
+and routes OAuth
+
+00:00:18.330 --> 00:00:19.485
+callbacks back to
+
+00:00:19.297 --> 00:00:20.652
+that same instance
+
+00:00:21.182 --> 00:00:22.125
+That last step
+
+00:00:21.937 --> 00:00:23.481
+matters because creating
+
+00:00:23.293 --> 00:00:24.200
+a new client
+
+00:00:24.012 --> 00:00:24.979
+for the callback
+
+00:00:24.790 --> 00:00:25.910
+loses the in-flight
+
+00:00:25.722 --> 00:00:26.771
+PKCE state
+
+00:00:26.910 --> 00:00:28.054
+Kotlin owns the
+
+00:00:27.865 --> 00:00:29.610
+client and configuration
+
+00:00:29.823 --> 00:00:31.910
+SwiftUI owns lifecycle
+
+00:00:31.757 --> 00:00:33.337
+and incoming URLs
+
+00:00:33.870 --> 00:00:34.884
+Full story on
+
+00:00:34.695 --> 00:00:35.591
+the dashboard

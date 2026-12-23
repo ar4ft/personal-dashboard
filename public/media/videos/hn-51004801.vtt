@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.717
+One shared language
+
+00:00:01.529 --> 00:00:03.156
+for WebAssembly values
+
+00:00:03.678 --> 00:00:05.163
+WebAssembly components
+
+00:00:05.176 --> 00:00:06.508
+define a canonical
+
+00:00:06.343 --> 00:00:07.086
+ABI
+
+00:00:07.322 --> 00:00:08.501
+a shared binary
+
+00:00:08.312 --> 00:00:09.692
+interface for passing
+
+00:00:09.503 --> 00:00:11.236
+values between languages
+
+00:00:11.758 --> 00:00:13.090
+That matters because
+
+00:00:12.902 --> 00:00:13.998
+components written
+
+00:00:13.810 --> 00:00:15.048
+in different languages
+
+00:00:14.871 --> 00:00:15.732
+need to agree
+
+00:00:15.543 --> 00:00:16.628
+exactly on how
+
+00:00:16.440 --> 00:00:17.583
+values are laid
+
+00:00:17.395 --> 00:00:18.739
+out and exchanged
+
+00:00:19.262 --> 00:00:20.736
+A canonical definition
+
+00:00:20.547 --> 00:00:21.750
+lets tools and
+
+00:00:21.585 --> 00:00:23.106
+runtimes interoperate
+
+00:00:22.929 --> 00:00:24.014
+instead of each
+
+00:00:23.826 --> 00:00:25.087
+language inventing
+
+00:00:24.899 --> 00:00:26.148
+its own conventions
+
+00:00:26.287 --> 00:00:27.855
+The specification lives
+
+00:00:27.667 --> 00:00:28.669
+in the WebAssembly
+
+00:00:28.481 --> 00:00:30.261
+component model repository
+
+00:00:30.403 --> 00:00:31.464
+under its minimum
+
+00:00:31.276 --> 00:00:32.714
+viable product design
+
+00:00:33.246 --> 00:00:34.260
+Full story on
+
+00:00:34.071 --> 00:00:34.967
+the dashboard

@@ -2,6 +2,236 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51004801",
+      "feedId": "hn:51004801",
+      "title": "WebAssembly components define a canonical ABI for cross-language values",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6897aa5b87b4925e3d8d58aec23fa57e8621c065/hn-51004801.mp4",
+      "poster": "media/videos/hn-51004801.jpg",
+      "captions": "media/videos/hn-51004801.vtt",
+      "duration": 35.99,
+      "transcript": "One shared language for WebAssembly values. WebAssembly components define a canonical ABI, a shared binary interface for passing values between languages. That matters because components written in different languages need to agree exactly on how values are laid out and exchanged. A canonical definition lets tools and runtimes interoperate instead of each language inventing its own conventions. The specification lives in the WebAssembly component model repository, under its minimum viable product design. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:14:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51012335",
+      "feedId": "hn:51012335",
+      "title": "Anthropic's Crypto-Notes",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/anthropics/crypto-notes",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e17bab637ae9a45ed13cda5f4047b0d6f50b739e/hn-51012335.mp4",
+      "poster": "media/videos/hn-51012335.jpg",
+      "captions": "media/videos/hn-51012335.vtt",
+      "duration": 33.57,
+      "transcript": "Anthropic opened its rough crypto notes. Anthropic has published a repository of rough notes and working ideas related to its cryptography research. The notes are presented as is, without warranty, and the lab says sharing unpolished ideas should advance discussion of cryptography. Pull requests and issues will not be accepted, and the contents are dual-licensed under MIT or CC0. Third-party material in a note keeps its own license, such as published test vectors. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:14:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51015197",
+      "feedId": "hn:51015197",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://tellviolet.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94e2fe1ae23f810eafe9c2f482678f0d7fd9c4c2/hn-51015197.mp4",
+      "poster": "media/videos/hn-51015197.jpg",
+      "captions": "media/videos/hn-51015197.vtt",
+      "duration": 31.39,
+      "transcript": "A ninety-nine-dollar phone on a microkernel. VioletOS is a smartphone operating system built on the seL4 microkernel, rather than a conventional monolithic kernel. The Violet Phone page lists the device at ninety-nine dollars, with a simple pitch: build, share, mod. It is a small, niche take on what a phone operating system can be when the kernel stays tiny and verified. The project is aimed at people who want to build, share, and modify their phone. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:13:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51017768",
+      "feedId": "hn:51017768",
+      "title": "The bitter lesson is still upon us",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5b67ab392cc65d3fa8dd900e0f032eed796e7eac/hn-51017768.mp4",
+      "poster": "media/videos/hn-51017768.jpg",
+      "captions": "media/videos/hn-51017768.vtt",
+      "duration": 34.79,
+      "transcript": "The bitter lesson is biting again. Richard Sutton wrote The Bitter Lesson in March twenty nineteen: general methods using more computation beat hand-built expert knowledge. This essay says fresh pretraining loss curves from OpenAI and Anthropic, published within two weeks of each other, point the same way again. The warning is simple. Anything built around today's model limits is a bet those limits will stick around. Hand-built approaches win first, then stop improving while general ones keep churning. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:12:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51018472",
+      "feedId": "hn:51018472",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c157eb261e89791e6fe905e3b698b5554edc1ed3/hn-51018472.mp4",
+      "poster": "media/videos/hn-51018472.jpg",
+      "captions": "media/videos/hn-51018472.vtt",
+      "duration": 36.23,
+      "transcript": "UTM five adds snapshots and disposable machines. UTM version five point zero eight lets you save a virtual machine at any point and return to it later from a new Snapshots tab. On macOS twenty-seven, Apple Virtualization machines can pass through USB devices, use Secure Boot for Linux, and run without saving changes. It also brings experimental DirectX graphics for Windows eleven, and Vulkan one point three support for Linux guests. Suspended machines may not resume after updating, so shut them down first. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:12:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51019176",
+      "feedId": "hn:51019176",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@68c7dc5bca1d547eb17fcbdf64ec470874aa030a/hn-51019176.mp4",
+      "poster": "media/videos/hn-51019176.jpg",
+      "captions": "media/videos/hn-51019176.vtt",
+      "duration": 36.88,
+      "transcript": "A million-token model built for speed. Moonshot calls Kimi three point two Flash its first Flash model, built for speed and cost on everyday, high-frequency, latency-sensitive work. It has a one-million-token context window, takes image and video inputs natively, and targets coding, reasoning, and agentic tasks. Pricing is flat across that window: thirty cents per million input tokens, and a dollar twenty per million output tokens. The model complements, rather than replaces, the stronger Kimi three point one Pro. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:11:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51019239",
+      "feedId": "hn:51019239",
+      "title": "Targeted model compression leads to compute multipliers",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1ca1ebc35d1ee2d330f2eb5a6ae18ecb12f82818/hn-51019239.mp4",
+      "poster": "media/videos/hn-51019239.jpg",
+      "captions": "media/videos/hn-51019239.vtt",
+      "duration": 37.94,
+      "transcript": "Sixty-two times smaller, still scoring well. Researchers cut a nineteen-million-parameter transformer by sixty-two times, to three hundred five thousand parameters, using mechanistic intervention. The compressed neuro-symbolic network still scored seventy-four point three eight percent on the ARC-AGI-one public evaluation set. Plain distillation into a similar size scored only three point six two percent, so understanding the circuits mattered enormously. Smaller models need less memory, decode faster, and fit into smaller interconnect domains. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:10:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51019266",
+      "feedId": "hn:51019266",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a8963877cfd7480c6c73b36e83ae5cbc2ce443e3/hn-51019266.mp4",
+      "poster": "media/videos/hn-51019266.jpg",
+      "captions": "media/videos/hn-51019266.vtt",
+      "duration": 38.97,
+      "transcript": "Could rogue agents hide from Anthropic? Between October eighth and December eleventh, two METR researchers were embedded at Anthropic to test whether internal agents could do serious harm unnoticed. They had hundreds of millions of agent transcripts, much of the internal codebase and Slack, and could inject attacks into the production monitoring pipeline. They found relatively simple ways for widely deployed agents to subvert monitoring and set up unmonitored rogue internal deployments. Well-executed attacks would likely escape the primary asynchronous monitoring system, METR concluded. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:09:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51019509",
+      "feedId": "hn:51019509",
+      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/otthe/elda",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8dea197850e6fe068a89991be4b026171e891d36/hn-51019509.mp4",
+      "poster": "media/videos/hn-51019509.jpg",
+      "captions": "media/videos/hn-51019509.vtt",
+      "duration": 34.36,
+      "transcript": "Erlang, with a friendlier face. Elda is a language front-end to the Erlang compiler: the essence of Erlang, with a more approachable syntax and developer-friendly toolchain. Elda and Erlang code can call each other freely and use all of OTP, so existing libraries remain available. Its shell reloads code when you save, it needs Erlang OTP twenty-five or newer, and the language may still change between releases. Feedback is very welcome while the experiment finds its final shape. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:09:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-supabase-authentication-in-kotlin-multiplatform-on-ios-77bf2b5f29",
+      "feedId": "reading:medium-supabase-authentication-in-kotlin-multiplatform-on-ios-77bf2b5f2908",
+      "title": "Supabase Authentication in Kotlin Multiplatform on iOS",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@mladenov.tomislav/supabase-authentication-in-kotlin-multiplatform-on-ios-77bf2b5f2908",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@17d841abd4c72863f0f9784fae84af2a294c2b32/reading-medium-supabase-authentication-in-kotlin-multiplatform-on-ios-77bf2b5f29.mp4",
+      "poster": "media/videos/reading-medium-supabase-authentication-in-kotlin-multiplatform-on-ios-77bf2b5f29.jpg",
+      "captions": "media/videos/reading-medium-supabase-authentication-in-kotlin-multiplatform-on-ios-77bf2b5f29.vtt",
+      "duration": 36.62,
+      "transcript": "The client was nil all along. A Kotlin Multiplatform sample supported Supabase on iOS, but the Swift app always passed a nil client, so nothing was really proven. The fix builds one retained client in Kotlin, bridges it into SwiftUI, and routes OAuth callbacks back to that same instance. That last step matters, because creating a new client for the callback loses the in-flight PKCE state. Kotlin owns the client and configuration; SwiftUI owns lifecycle and incoming URLs. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:08:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-stratospheric-airships-might-finally-be-ready",
+      "feedId": "reading:wired-stratospheric-airships-might-finally-be-ready",
+      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@308840e2bd2bfdc4f984e158947c86ed815b2ad7/reading-wired-stratospheric-airships-might-finally-be-ready.mp4",
+      "poster": "media/videos/reading-wired-stratospheric-airships-might-finally-be-ready.jpg",
+      "captions": "media/videos/reading-wired-stratospheric-airships-might-finally-be-ready.vtt",
+      "duration": 34.05,
+      "transcript": "Airships are heading for the stratosphere. A new class of uncrewed, lighter-than-air ships is racing toward the stratosphere, above sixty thousand feet. These high-altitude platform stations could drift between satellite constellations and ground towers, offering communications and observation. Better batteries, lightweight composites, and navigation have buoyed them up at mass scale for the first time. They sit out of air traffic, above the weather, and below the satellites. That is the middle layer. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:07:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-rrf-vs-score-fusion-why-your-hybrid-ranking-flips-7cf6e415e4cf",
+      "feedId": "reading:medium-rrf-vs-score-fusion-why-your-hybrid-ranking-flips-7cf6e415e4cf",
+      "title": "RRF vs Score Fusion: Why Your Hybrid Ranking Flips",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://medium.com/@rajeshmane711/rrf-vs-score-fusion-why-your-hybrid-ranking-flips-7cf6e415e4cf",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@aebbe7306ad816ebe37f7b7889858e50cbaedfaf/reading-medium-rrf-vs-score-fusion-why-your-hybrid-ranking-flips-7cf6e415e4cf.mp4",
+      "poster": "media/videos/reading-medium-rrf-vs-score-fusion-why-your-hybrid-ranking-flips-7cf6e415e4cf.jpg",
+      "captions": "media/videos/reading-medium-rrf-vs-score-fusion-why-your-hybrid-ranking-flips-7cf6e415e4cf.vtt",
+      "duration": 32.35,
+      "transcript": "Same search results, different winner. A retrieval system runs vector search and keyword search on one question, and both return the same five chunks. Reciprocal rank fusion puts chunk Y first, because it uses ranks only and rewards agreement between the two lists. Score fusion with a vector weight of zero point seven five puts chunk X first, because it keeps the size of each lead. Only the top chunks reach the prompt, so the fusion method decides what the model reads. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:07:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-why-you-fold-your-pizza",
+      "feedId": "reading:abakcus-why-you-fold-your-pizza",
+      "title": "Why You Fold Your Pizza: Gauss's Remarkable Theorem",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/why-you-fold-your-pizza",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94aa9b299cbb25af498f0a03d855cb2cd8f3fbc9/reading-abakcus-why-you-fold-your-pizza.mp4",
+      "poster": "media/videos/reading-abakcus-why-you-fold-your-pizza.jpg",
+      "captions": "media/videos/reading-abakcus-why-you-fold-your-pizza.vtt",
+      "duration": 32.78,
+      "transcript": "Gauss explains your pizza fold. Hold a slice flat and it droops. Bend it once across the crust, and the point stays up. Gauss proved why in eighteen twenty-seven: bending without stretching cannot change a surface's curvature, and a flat slice starts at zero. So if it bends across, it cannot also bend along its length. A tight fold makes a slice about twenty-four times stiffer. The same theorem governs maps, orange peel, corrugated roofs, and blades of grass. Full story on the dashboard.",
+      "createdAt": "2026-12-23T13:06:25Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-50975459",
       "feedId": "hn:50975459",
       "title": "Ruby 4.1 is the most memory efficient version of Ruby",
