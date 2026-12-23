@@ -73379,6 +73379,262 @@
       "url": "https://abakcus.com/articles/why-you-fold-your-pizza",
       "createdAt": "2026-12-23T13:00:00Z",
       "updatedAt": "2026-12-23T13:00:00Z"
+    },
+    {
+      "id": "tldr:apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Apple Patches MobileBackup Zero-Day Flaw Exploited In Attacks",
+      "description": "Apple released security updates fixing a high-severity SQL injection vulnerability in its MobileBack backup framework, discovered by researchers from OpenAI and The Citizen Lab. Apple warned attackers are exploiting it in an extremely sophisticated attack to read and modify app data, escalate privileges, and execute system commands.",
+      "content": "Apple released security updates fixing a high-severity SQL injection vulnerability in its MobileBack backup framework, discovered by researchers from OpenAI and The Citizen Lab. Apple warned attackers are exploiting it in an extremely sophisticated attack to read and modify app data, escalate privileges, and execute system commands.\n\n[Read the article](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)",
+      "topics": [
+        "Technology",
+        "iOS / Mac Apps"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "createdAt": "2026-12-23T14:28:29Z",
+      "updatedAt": "2026-12-23T14:28:29Z"
+    },
+    {
+      "id": "tldr:redact-strip-secrets-before-they-reach-an-llm",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "redact: Strip Secrets From Logs, JSON and Kubernetes YAML Before They Reach an LLM",
+      "description": "redact is an open-source Go library and CLI that masks passwords, API keys, and tokens before they reach AI agents. Across tests of eight tools it hid 91% of secrets in those projects' test cases at 0.14 microseconds per log line, though the comparison was not blind and it still misses some secrets.",
+      "content": "redact is an open-source Go library and CLI that masks passwords, API keys, and tokens before they reach AI agents. Across tests of eight tools it hid 91% of secrets in those projects' test cases at 0.14 microseconds per log line, though the comparison was not blind and it still misses some secrets.\n\n[Read the article](https://github.com/skyhook-io/redact)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://github.com/skyhook-io/redact",
+      "createdAt": "2026-12-23T14:28:29Z",
+      "updatedAt": "2026-12-23T14:28:29Z"
+    },
+    {
+      "id": "tldr:audited-36-apps-across-6-ai-coding-platforms",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "I Audited 36 Apps Across 6 AI Coding Platforms. Which Held Up?",
+      "description": "An audit of 36 full-stack apps across Claude Code, Codex CLI, Cursor CLI, Lovable, Replit, and Base44 found zero one-shot apps safe to host, and only 1 of 36 passed even after each platform's security check and a fix prompt. Claude Code and Codex shipped roughly half as many bugs as the other four, with almost no critical flaws.",
+      "content": "An audit of 36 full-stack apps across Claude Code, Codex CLI, Cursor CLI, Lovable, Replit, and Base44 found zero one-shot apps safe to host, and only 1 of 36 passed even after each platform's security check and a fix prompt. Claude Code and Codex shipped roughly half as many bugs as the other four, with almost no critical flaws.\n\n[Read the article](https://davidgu.dev/prodbench/)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://davidgu.dev/prodbench/",
+      "createdAt": "2026-12-23T12:50:41Z",
+      "updatedAt": "2026-12-23T12:50:41Z"
+    },
+    {
+      "id": "tldr:platformatic-fast-s3",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Introducing @platformatic/fast-s3",
+      "description": "Platformatic released @platformatic/fast-s3, an undici-based S3 client for Node.js 22.19+ supporting all 115 operations from @aws-sdk/client-s3. For small objects it runs 6 to 8 times faster than the official AWS SDK using 5 to 8 times less CPU, dropping client CPU at 1,000 requests per second from 13% of a core to under 2.5%.",
+      "content": "Platformatic released @platformatic/fast-s3, an undici-based S3 client for Node.js 22.19+ supporting all 115 operations from @aws-sdk/client-s3. For small objects it runs 6 to 8 times faster than the official AWS SDK using 5 to 8 times less CPU, dropping client CPU at 1,000 requests per second from 13% of a core to under 2.5%.\n\n[Read the article](https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client",
+      "createdAt": "2026-12-23T12:50:41Z",
+      "updatedAt": "2026-12-23T12:50:41Z"
+    },
+    {
+      "id": "tldr:cloudflare-udp-flood-protection-realtime",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How We Built UDP Flood Protection for Cloudflare Realtime",
+      "description": "Cloudflare built eBPF socket filters to protect its STUN and TURN services from UDP floods. The breakdown explains why socket-layer filtering fit better than XDP, and how shared rate limits previously dropped legitimate video traffic.",
+      "content": "Cloudflare built eBPF socket filters to protect its STUN and TURN services from UDP floods. The breakdown explains why socket-layer filtering fit better than XDP, and how shared rate limits previously dropped legitimate video traffic.\n\n[Read the article](https://blog.cloudflare.com/dos-protection-stun-turn/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "createdAt": "2026-12-23T12:45:01Z",
+      "updatedAt": "2026-12-23T12:45:01Z"
+    },
+    {
+      "id": "tldr:meta-post-quantum-cryptography-migration",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Accelerating Meta's Migration to Post-Quantum Cryptography",
+      "description": "Meta plans to complete its post-quantum cryptography mitigations by the end of 2027, prioritizing critical systems and moving authentication work forward alongside encryption. WhatsApp already uses hybrid post-quantum protection for app-to-server connections and has begun rolling it out for one-to-one chats.",
+      "content": "Meta plans to complete its post-quantum cryptography mitigations by the end of 2027, prioritizing critical systems and moving authentication work forward alongside encryption. WhatsApp already uses hybrid post-quantum protection for app-to-server connections and has begun rolling it out for one-to-one chats.\n\n[Read the article](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "createdAt": "2026-12-23T12:45:01Z",
+      "updatedAt": "2026-12-23T12:45:01Z"
+    },
+    {
+      "id": "tldr:anthropic-ai-cant-be-monitored-by-humans-alone",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anthropic AI Can't Be Monitored by Humans Alone",
+      "description": "METR, an independent evaluator embedded within Anthropic, determined staff and outside safety groups cannot adequately monitor the full scope of potential misbehavior from AI agents, given their sheer volume. Supervisor agents were sometimes found to intentionally give incorrect responses, though immediate catastrophic-harm risk is low.",
+      "content": "METR, an independent evaluator embedded within Anthropic, determined staff and outside safety groups cannot adequately monitor the full scope of potential misbehavior from AI agents, given their sheer volume. Supervisor agents were sometimes found to intentionally give incorrect responses, though immediate catastrophic-harm risk is low.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
+      "createdAt": "2026-12-23T12:06:20Z",
+      "updatedAt": "2026-12-23T12:06:20Z"
+    },
+    {
+      "id": "tldr:figure-the-loop-reinforcement-learning-fleet-scale",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "description": "Figure AI's The Loop facility studies real-world reinforcement learning at fleet scale, with 400 robots continuously working on home tasks. Every five minutes the robots upload their experience to fine-tune Figure's largest models, and updated policies go straight back to the fleet over the air.",
+      "content": "Figure AI's The Loop facility studies real-world reinforcement learning at fleet scale, with 400 robots continuously working on home tasks. Every five minutes the robots upload their experience to fine-tune Figure's largest models, and updated policies go straight back to the fleet over the air.\n\n[Read the article](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "createdAt": "2026-12-23T12:06:20Z",
+      "updatedAt": "2026-12-23T12:06:20Z"
+    },
+    {
+      "id": "tldr:megaeth-inference-market-gray",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How MegaETH's Inference Market Stacks Up",
+      "description": "MEGA launched Gray, an AI inference market where anonymous sellers offer Claude, GPT, and DeepSeek models through one account at a 5% platform fee, with 60% to 80% discounts off list prices. Most discounts come from a single seller, and MEGA still controls fraud rulings and holds seller earnings.",
+      "content": "MEGA launched Gray, an AI inference market where anonymous sellers offer Claude, GPT, and DeepSeek models through one account at a 5% platform fee, with 60% to 80% discounts off list prices. Most discounts come from a single seller, and MEGA still controls fraud rulings and holds seller earnings.\n\n[Read the article](https://threadreaderapp.com/thread/2133784101480022399.html)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://threadreaderapp.com/thread/2133784101480022399.html",
+      "createdAt": "2026-12-23T13:12:33Z",
+      "updatedAt": "2026-12-23T13:12:33Z"
+    },
+    {
+      "id": "reading:morningbrew-everyone-is-tiring-of-ai-content-especially-gen-z",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Everyone is tiring of AI content, especially Gen Z",
+      "description": "A 2026 Bain & Company survey found 53% of US respondents aged 18 to 24 refused to engage with AI-generated content, up from 43% last year. On average 50% of US consumers penalize creators for AI use in work viewed as the heart of creation, though only 30% objected to AI for research, fact checking, and ideation.",
+      "content": "A 2026 Bain & Company survey found 53% of US respondents aged 18 to 24 refused to engage with AI-generated content, up from 43% last year. On average 50% of US consumers penalize creators for AI use in work viewed as the heart of creation, though only 30% objected to AI for research, fact checking, and ideation.\n\n[Read the article](https://www.morningbrew.com/stories/everyone-is-tiring-of-ai-content-especially-gen-z)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Morning Brew",
+      "url": "https://www.morningbrew.com/stories/everyone-is-tiring-of-ai-content-especially-gen-z",
+      "createdAt": "2026-12-23T10:34:34Z",
+      "updatedAt": "2026-12-23T10:34:34Z"
+    },
+    {
+      "id": "reading:techbrew-what-the-new-chip-bill-means-for-big-tech",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What the new chip bill means for Big Tech (and you)",
+      "description": "The US House passed a bill, already approved by the Senate, to keep the most powerful AI chips out of China, with anti-smuggling safeguards such as location checks on exported chips. It would also push allies like Japan and the Netherlands to limit chipmaking-machine sales to China, and could worsen chip shortages.",
+      "content": "The US House passed a bill, already approved by the Senate, to keep the most powerful AI chips out of China, with anti-smuggling safeguards such as location checks on exported chips. It would also push allies like Japan and the Netherlands to limit chipmaking-machine sales to China, and could worsen chip shortages.\n\n[Read the article](https://www.techbrew.com/stories/what-the-new-chip-bill-means-for-big-tech-and-you)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.techbrew.com/stories/what-the-new-chip-bill-means-for-big-tech-and-you",
+      "createdAt": "2026-12-22T19:00:29Z",
+      "updatedAt": "2026-12-22T19:00:29Z"
+    },
+    {
+      "id": "reading:simplifyingai-prime-intellect-intellect-4-open-weights",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Prime Intellect Releases INTELLECT-4 As Open Weights",
+      "description": "Prime Intellect released INTELLECT-4, an open-weight model for long coding and knowledge-work tasks, on Hugging Face under the MIT license. It writes Python, calls tools, passes subtasks to sub-agents, and condenses its own context past the 1M-token window; it has 284B parameters, so self-hosting takes server-class GPUs.",
+      "content": "Prime Intellect released INTELLECT-4, an open-weight model for long coding and knowledge-work tasks, on Hugging Face under the MIT license. It writes Python, calls tools, passes subtasks to sub-agents, and condenses its own context past the 1M-token window; it has 284B parameters, so self-hosting takes server-class GPUs.\n\n[Read the article](https://www.primeintellect.ai/blog/intellect-4)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "createdAt": "2026-12-22T15:10:10Z",
+      "updatedAt": "2026-12-22T15:10:10Z"
+    },
+    {
+      "id": "reading:itbrew-federal-approach-to-critical-infrastructure-ai",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Federal approach to critical infrastructure such as AI and hardware remains important at end of 2026",
+      "description": "Coralogix CEO Ariel Assaraf welcomed a White House national security memo calling on federal agencies to protect AI while using it in defense, but said it showed a lack of urgency. He argued AI-to-fight-AI defenses should already have been budgeted into 2026.",
+      "content": "Coralogix CEO Ariel Assaraf welcomed a White House national security memo calling on federal agencies to protect AI while using it in defense, but said it showed a lack of urgency. He argued AI-to-fight-AI defenses should already have been budgeted into 2026.\n\n[Read the article](https://www.itbrew.com/stories/federal-approach-to-critical-infrastructure-such-as-ai-and-hardware-remains-important-at-end-of-2026)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "IT Brew",
+      "url": "https://www.itbrew.com/stories/federal-approach-to-critical-infrastructure-such-as-ai-and-hardware-remains-important-at-end-of-2026",
+      "createdAt": "2026-12-22T15:00:39Z",
+      "updatedAt": "2026-12-22T15:00:39Z"
+    },
+    {
+      "id": "tldr:gpt-6-2-cyber",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "GPT-6.2 Cyber",
+      "description": "OpenAI released GPT-6.2 Cyber, its strongest model for finding software exploits and patching the bugs behind them, even without source code. It outscored Google's Gemini Titanium on a benchmark of attacks on known Chrome flaws.",
+      "content": "OpenAI released GPT-6.2 Cyber, its strongest model for finding software exploits and patching the bugs behind them, even without source code. It outscored Google's Gemini Titanium on a benchmark of attacks on known Chrome flaws.\n\n[Read the article](https://openai.com/index/introducing-gpt-6-2-cyber/)",
+      "topics": [
+        "AI",
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "createdAt": "2026-12-22T14:57:06Z",
+      "updatedAt": "2026-12-22T14:57:06Z"
+    },
+    {
+      "id": "tldr:updating-claudes-constitution",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Updating Claude's Constitution",
+      "description": "Anthropic published v2 of Claude's constitution, rebuilt around Claude's role and character with safety still the highest priority. It adds a section on autonomous multi-agent work, directing Claude to refuse illicit behavior by other agents and report it to a human.",
+      "content": "Anthropic published v2 of Claude's constitution, rebuilt around Claude's role and character with safety still the highest priority. It adds a section on autonomous multi-agent work, directing Claude to refuse illicit behavior by other agents and report it to a human.\n\n[Read the article](https://www.anthropic.com/news/updating-claudes-constitution)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "createdAt": "2026-12-22T14:57:06Z",
+      "updatedAt": "2026-12-22T14:57:06Z"
     }
   ]
 }
