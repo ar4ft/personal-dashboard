@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+Cloudflare filters
+
+00:00:01.435 --> 00:00:02.684
+UDP floods at
+
+00:00:02.496 --> 00:00:03.510
+the socket layer
+
+00:00:04.038 --> 00:00:05.417
+Cloudflare Realtime
+
+00:00:05.229 --> 00:00:06.325
+runs STUN and
+
+00:00:06.137 --> 00:00:07.328
+TURN services for
+
+00:00:07.139 --> 00:00:08.283
+real-time products
+
+00:00:08.330 --> 00:00:09.273
+and a traffic
+
+00:00:09.085 --> 00:00:10.193
+burst in twenty
+
+00:00:10.005 --> 00:00:10.842
+twenty-five
+
+00:00:10.878 --> 00:00:11.655
+pushed it to
+
+00:00:11.467 --> 00:00:12.493
+build its own
+
+00:00:12.305 --> 00:00:14.026
+anti-DDoS protection
+
+00:00:14.566 --> 00:00:15.556
+The team chose
+
+00:00:15.427 --> 00:00:16.948
+eBPF socket filters
+
+00:00:16.759 --> 00:00:17.502
+at the edge
+
+00:00:17.620 --> 00:00:19.035
+explaining why filtering
+
+00:00:18.847 --> 00:00:19.613
+at the socket
+
+00:00:19.424 --> 00:00:20.415
+layer fit better
+
+00:00:20.226 --> 00:00:21.382
+than XDP for
+
+00:00:21.193 --> 00:00:22.054
+this workload
+
+00:00:22.574 --> 00:00:23.706
+Shared rate limits
+
+00:00:23.517 --> 00:00:24.908
+had previously dropped
+
+00:00:24.720 --> 00:00:26.147
+legitimate video traffic
+
+00:00:26.218 --> 00:00:26.866
+so the new
+
+00:00:26.678 --> 00:00:27.597
+design aims to
+
+00:00:27.409 --> 00:00:28.658
+stop floods without
+
+00:00:28.470 --> 00:00:29.814
+punishing real calls
+
+00:00:30.342 --> 00:00:31.356
+Full story on
+
+00:00:31.167 --> 00:00:32.063
+the dashboard
