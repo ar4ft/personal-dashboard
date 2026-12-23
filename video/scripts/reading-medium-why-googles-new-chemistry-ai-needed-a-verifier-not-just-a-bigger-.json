@@ -1,0 +1,23 @@
+{
+  "hook": "Nineteen of twenty molecules, thanks to a verifier",
+  "hookText": "Nineteen of twenty molecules, thanks to a verifier",
+  "beats": [
+    {
+      "say": "Google Research's multi-agent system worked out exact molecular structures from raw NMR data, nailing nineteen of twenty benchmark compounds on its first guess.",
+      "visual": 0,
+      "stat": "19 / 20",
+      "statLabel": "exact structures, first guess"
+    },
+    {
+      "say": "Rule-based chemistry checks reject impossible structures, simulators predict each candidate's spectrum, and adversarial critic agents hunt for mismatches and propose targeted edits.",
+      "visual": 0
+    },
+    {
+      "say": "The test set is small, twenty curated pure compounds, so it shows the value of verification loops rather than replacing analytical chemists.",
+      "visual": 0,
+      "stat": "20",
+      "statLabel": "curated benchmark compounds"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

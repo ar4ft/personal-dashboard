@@ -1,0 +1,23 @@
+{
+  "hook": "Decision models answer in under a hundred milliseconds",
+  "hookText": "Decision models answer in under a hundred milliseconds",
+  "beats": [
+    {
+      "say": "Baseten's decision models make fast, cheap decisions from a state, a list of questions, and options for each question.",
+      "visual": 0,
+      "stat": "<100 ms",
+      "statLabel": "typical latency target"
+    },
+    {
+      "say": "Unlike chat models, inference uses only prefill, with no decode phase; the decision comes directly from that single pass.",
+      "visual": 1
+    },
+    {
+      "say": "Their models range from two to thirty-one billion parameters, with the smallest targeting thirty to fifty millisecond latency in production. Smaller models fit on a single H100 GPU.",
+      "visual": 2,
+      "stat": "2–31B",
+      "statLabel": "parameter range"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

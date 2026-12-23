@@ -1,0 +1,25 @@
+{
+  "hook": "Ordinary Rust beats optimized CUDA by eighteen percent",
+  "hookText": "Ordinary Rust beats optimized CUDA by eighteen percent",
+  "beats": [
+    {
+      "say": "VectorWare reports that Rust written for the CPU can run fast on the GPU, sharing first performance results including safe Rust code.",
+      "visual": 0,
+      "stat": "18%",
+      "statLabel": "faster than optimized CUDA"
+    },
+    {
+      "say": "With both of their changes, blake3 hashes ninety-five gigabytes per second on a DGX Spark GPU, versus thirty-one point three on its CPU.",
+      "visual": 0,
+      "stat": "95 GB/s",
+      "statLabel": "blake3 hashing on the GPU"
+    },
+    {
+      "say": "Their hyalite code beat CUDASW plus plus on all five NVIDIA GPU models tested, and drew six to fourteen percent less power on three of them.",
+      "visual": 0,
+      "stat": "5",
+      "statLabel": "NVIDIA GPU models tested"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

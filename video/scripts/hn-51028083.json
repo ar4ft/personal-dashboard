@@ -1,0 +1,19 @@
+{
+  "hook": "Firecracker or gVisor for AI agent sandboxes?",
+  "hookText": "Firecracker or gVisor for AI agent sandboxes?",
+  "beats": [
+    {
+      "say": "An agent that starts databases, runs test suites, and builds Docker images needs its own Linux kernel, which Firecracker provides per sandbox.",
+      "visual": 0
+    },
+    {
+      "say": "gVisor instead gives each container a user-space kernel written in Go, answering system calls in place of the host kernel.",
+      "visual": 0
+    },
+    {
+      "say": "gVisor suits a fixed, tested toolchain, runs on cloud virtual machines without KVM, and gives the sandbox access to an NVIDIA GPU.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

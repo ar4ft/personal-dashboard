@@ -1,0 +1,23 @@
+{
+  "hook": "DC just stalled the robotaxi rollout",
+  "hookText": "DC just stalled the robotaxi rollout",
+  "beats": [
+    {
+      "say": "Washington DC's city council split three votes to three on legalizing robotaxi service, effectively stalling self-driving cars in the nation's capital.",
+      "visual": 0,
+      "stat": "3–3",
+      "statLabel": "council vote on robotaxis"
+    },
+    {
+      "say": "Alphabet, Amazon, Tesla, Uber, and Lyft all lobbied on the bill, which would have allowed paying passengers without human drivers. Companies may still collect some data locally.",
+      "visual": 1
+    },
+    {
+      "say": "Self-driving developers already run taxi services in fifteen American cities, and they worry DC's vote signals more political fights ahead.",
+      "visual": 1,
+      "stat": "15",
+      "statLabel": "US cities with taxi services"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

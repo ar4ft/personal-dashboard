@@ -1,0 +1,21 @@
+{
+  "hook": "Your Swift struct copy retains every reference",
+  "hookText": "Your Swift struct copy retains every reference",
+  "beats": [
+    {
+      "say": "Structs on the stack, classes on the heap is a helpful slogan, but it can send Swift performance analysis looking in the wrong places.",
+      "visual": 0
+    },
+    {
+      "say": "Copying a struct may retain each reference-bearing property, so three such properties can mean three retains, while copying a class reference retains once.",
+      "visual": 0,
+      "stat": "3 retains",
+      "statLabel": "for three reference properties"
+    },
+    {
+      "say": "Ask how often a value is copied and how many reference-bearing fields each copy carries, then profile with Instruments before restructuring.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

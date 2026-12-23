@@ -1,0 +1,21 @@
+{
+  "hook": "Hacker News hides features in plain sight",
+  "hookText": "Hacker News hides features in plain sight",
+  "beats": [
+    {
+      "say": "Hacker News keeps its interface simple, but many features and behaviors added over the years are not fully documented beyond occasional comments from staff.",
+      "visual": 0
+    },
+    {
+      "say": "This repository collects hidden norms not covered in the Guidelines or FAQ, plus bonus features outside typical Hacker News usage.",
+      "visual": 1
+    },
+    {
+      "say": "Examples include viewing a thread's comments in reverse chronological order, and early users defined as accounts created before February thirteenth, two thousand eight.",
+      "visual": 2,
+      "stat": "501 karma",
+      "statLabel": "unlocks comment downvoting"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

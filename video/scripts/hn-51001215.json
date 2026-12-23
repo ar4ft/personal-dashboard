@@ -1,0 +1,19 @@
+{
+  "hook": "Curl's C headers hide clever hacks",
+  "hookText": "Curl's C headers hide clever hacks",
+  "beats": [
+    {
+      "say": "Artyom Bologov is building Teeny Scheme and needed an HTTP client, so he delegated networking to libcurl instead of implementing it himself.",
+      "visual": 0
+    },
+    {
+      "say": "Writing bindings meant living in curl's headers, where he found fun hacks and bits of C wisdom he plans to reuse.",
+      "visual": 0
+    },
+    {
+      "say": "Curl is built around generic functions C does not have, simulating method dispatch through enum keys and typed variable-argument fetching. It avoids raising curl's requirements to newer C standards.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

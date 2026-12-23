@@ -1,0 +1,23 @@
+{
+  "hook": "Tracking Hacker News sentiment on AI labs",
+  "hookText": "Tracking Hacker News sentiment on AI labs",
+  "beats": [
+    {
+      "say": "This project pulls comments from the Hacker News API and classifies sentiment toward AI labs and their models using a classifier called Jev.",
+      "visual": 0
+    },
+    {
+      "say": "The author labeled about one hundred comments by hand, and Jev agreed on ninety-two percent, a useful check on the automated labels.",
+      "visual": 0,
+      "stat": "92%",
+      "statLabel": "agreement with hand labels"
+    },
+    {
+      "say": "Lab scores sample up to fifteen hundred comments a month per lab, while model scores cover the first forty-five days after release.",
+      "visual": 0,
+      "stat": "1,500",
+      "statLabel": "comments a month per lab"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

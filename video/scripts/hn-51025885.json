@@ -1,0 +1,21 @@
+{
+  "hook": "A Unix operating system inside a font",
+  "hookText": "A Unix operating system inside a font",
+  "beats": [
+    {
+      "say": "Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping, with no JavaScript on its page.",
+      "visual": 0
+    },
+    {
+      "say": "It handles basic data processing with tools like cut and grep, plus text editing with ed, and respects Unix file and directory permissions.",
+      "visual": 0
+    },
+    {
+      "say": "Install the font, select it in a text editor, and type commands. Sessions over twenty lines may run out of memory, depending on the editor.",
+      "visual": 0,
+      "stat": "20+ lines",
+      "statLabel": "may exhaust editor memory"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

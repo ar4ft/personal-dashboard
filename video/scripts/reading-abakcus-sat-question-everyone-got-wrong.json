@@ -1,0 +1,23 @@
+{
+  "hook": "The SAT answer was not on the page",
+  "hookText": "The SAT answer was not on the page",
+  "beats": [
+    {
+      "say": "On May first, nineteen eighty-two, three hundred thousand students met a geometry question whose correct answer was missing from the five choices.",
+      "visual": 0,
+      "stat": "300,000",
+      "statLabel": "students, all rescored"
+    },
+    {
+      "say": "A circle one-third the radius rolls around the larger one: examiners said three revolutions, but the small circle really turns four times.",
+      "visual": 1,
+      "stat": "4",
+      "statLabel": "real revolutions, not 3"
+    },
+    {
+      "say": "Three teenagers wrote to the testing service, the College Board admitted the key was wrong, and every answer sheet was rescored.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

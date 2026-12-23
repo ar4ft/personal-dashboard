@@ -1,0 +1,23 @@
+{
+  "hook": "Ninety-five billion parameters in twenty-three gigabytes",
+  "hookText": "Ninety-five billion parameters in twenty-three gigabytes",
+  "beats": [
+    {
+      "say": "Inferrax is a Rust and Metal four point one inference engine for Apple Silicon that hosts ninety-five billion parameter mixture-of-experts models in about twenty-three gigabytes.",
+      "visual": 0,
+      "stat": "95B",
+      "statLabel": "parameters in about 23 GiB"
+    },
+    {
+      "say": "It reads checkpoints directly through read-only memory mapping, without Python, the MLX runtime, or llama.cpp, and requantizes shared weights on load.",
+      "visual": 1
+    },
+    {
+      "say": "Full loading of the same checkpoint takes forty-two point six gigabytes in Apple MLX, overflowing thirty-two to thirty-six gigabyte Pro Macs.",
+      "visual": 2,
+      "stat": "42.6 GiB",
+      "statLabel": "full-model loading in MLX"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
