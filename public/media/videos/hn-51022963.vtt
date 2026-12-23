@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.564
+Ninety-five billion
+
+00:00:01.376 --> 00:00:02.944
+parameters in twenty-three
+
+00:00:02.756 --> 00:00:03.651
+gigabytes
+
+00:00:04.182 --> 00:00:05.396
+Inferrax is a
+
+00:00:05.208 --> 00:00:06.387
+Rust and Metal
+
+00:00:06.198 --> 00:00:07.189
+four point one
+
+00:00:07.000 --> 00:00:08.274
+inference engine for
+
+00:00:08.097 --> 00:00:09.335
+Apple Silicon that
+
+00:00:09.147 --> 00:00:10.821
+hosts ninety-five billion
+
+00:00:10.632 --> 00:00:12.259
+parameter mixture-of-experts
+
+00:00:12.071 --> 00:00:13.226
+models in about
+
+00:00:13.038 --> 00:00:14.453
+twenty-three gigabytes
+
+00:00:14.974 --> 00:00:16.176
+It reads checkpoints
+
+00:00:15.988 --> 00:00:17.367
+directly through read-only
+
+00:00:17.179 --> 00:00:18.535
+memory mapping without
+
+00:00:18.347 --> 00:00:19.113
+Python
+
+00:00:19.172 --> 00:00:20.622
+the MLX runtime
+
+00:00:20.764 --> 00:00:21.695
+or llama .
+
+00:00:21.507 --> 00:00:22.320
+cpp
+
+00:00:22.403 --> 00:00:23.853
+and requantizes shared
+
+00:00:23.665 --> 00:00:24.702
+weights on load
+
+00:00:25.238 --> 00:00:26.098
+Full loading of
+
+00:00:25.910 --> 00:00:27.054
+the same checkpoint
+
+00:00:26.865 --> 00:00:28.292
+takes forty-two point
+
+00:00:28.104 --> 00:00:29.318
+six gigabytes in
+
+00:00:29.129 --> 00:00:30.108
+Apple MLX
+
+00:00:30.285 --> 00:00:31.782
+overflowing thirty-two
+
+00:00:31.641 --> 00:00:33.150
+to thirty-six gigabyte
+
+00:00:32.962 --> 00:00:33.893
+Pro Macs
+
+00:00:34.422 --> 00:00:35.436
+Full story on
+
+00:00:35.247 --> 00:00:36.143
+the dashboard

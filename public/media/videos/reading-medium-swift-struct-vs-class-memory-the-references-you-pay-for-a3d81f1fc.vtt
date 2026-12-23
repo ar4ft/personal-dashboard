@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.529
+Your Swift struct
+
+00:00:01.341 --> 00:00:02.708
+copy retains every
+
+00:00:02.520 --> 00:00:03.274
+reference
+
+00:00:03.798 --> 00:00:04.623
+Structs on the
+
+00:00:04.435 --> 00:00:05.083
+stack
+
+00:00:05.213 --> 00:00:06.038
+classes on the
+
+00:00:05.850 --> 00:00:06.557
+heap is a
+
+00:00:06.369 --> 00:00:07.524
+helpful slogan
+
+00:00:07.654 --> 00:00:08.408
+but it can
+
+00:00:08.220 --> 00:00:09.647
+send Swift performance
+
+00:00:09.458 --> 00:00:10.731
+analysis looking in
+
+00:00:10.543 --> 00:00:11.687
+the wrong places
+
+00:00:12.214 --> 00:00:13.334
+Copying a struct
+
+00:00:13.146 --> 00:00:14.159
+may retain each
+
+00:00:13.971 --> 00:00:15.315
+reference-bearing property
+
+00:00:15.492 --> 00:00:16.506
+so three such
+
+00:00:16.318 --> 00:00:17.532
+properties can mean
+
+00:00:17.344 --> 00:00:18.428
+three retains
+
+00:00:18.605 --> 00:00:19.501
+while copying a
+
+00:00:19.313 --> 00:00:20.681
+class reference retains
+
+00:00:20.492 --> 00:00:21.140
+once
+
+00:00:21.662 --> 00:00:22.711
+Ask how often
+
+00:00:22.523 --> 00:00:23.324
+a value is
+
+00:00:23.136 --> 00:00:24.197
+copied and how
+
+00:00:24.009 --> 00:00:25.187
+many reference-bearing
+
+00:00:24.999 --> 00:00:26.272
+fields each copy
+
+00:00:26.084 --> 00:00:26.791
+carries
+
+00:00:26.933 --> 00:00:28.029
+then profile with
+
+00:00:27.877 --> 00:00:29.067
+Instruments before
+
+00:00:28.879 --> 00:00:29.834
+restructuring
+
+00:00:30.366 --> 00:00:31.380
+Full story on
+
+00:00:31.191 --> 00:00:32.087
+the dashboard

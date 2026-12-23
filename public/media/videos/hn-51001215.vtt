@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.517
+Curl's C headers
+
+00:00:01.329 --> 00:00:02.743
+hide clever hacks
+
+00:00:03.270 --> 00:00:04.626
+Artyom Bologov is
+
+00:00:04.437 --> 00:00:05.770
+building Teeny Scheme
+
+00:00:05.782 --> 00:00:06.595
+and needed an
+
+00:00:06.442 --> 00:00:07.786
+HTTP client
+
+00:00:07.893 --> 00:00:09.012
+so he delegated
+
+00:00:08.824 --> 00:00:10.227
+networking to libcurl
+
+00:00:10.039 --> 00:00:11.406
+instead of implementing
+
+00:00:11.218 --> 00:00:12.126
+it himself
+
+00:00:12.646 --> 00:00:13.990
+Writing bindings meant
+
+00:00:13.802 --> 00:00:14.709
+living in curl's
+
+00:00:14.521 --> 00:00:15.181
+headers
+
+00:00:15.252 --> 00:00:16.065
+where he found
+
+00:00:15.877 --> 00:00:16.997
+fun hacks and
+
+00:00:16.809 --> 00:00:17.693
+bits of C
+
+00:00:17.505 --> 00:00:18.778
+wisdom he plans
+
+00:00:18.589 --> 00:00:19.556
+to reuse
+
+00:00:20.078 --> 00:00:21.103
+Curl is built
+
+00:00:20.939 --> 00:00:22.401
+around generic functions
+
+00:00:22.378 --> 00:00:23.167
+C does not
+
+00:00:22.979 --> 00:00:23.545
+have
+
+00:00:23.698 --> 00:00:25.325
+simulating method dispatch
+
+00:00:25.137 --> 00:00:26.221
+through enum keys
+
+00:00:26.045 --> 00:00:27.719
+and typed variable-argument
+
+00:00:27.531 --> 00:00:28.203
+fetching
+
+00:00:28.342 --> 00:00:29.556
+It avoids raising
+
+00:00:29.368 --> 00:00:30.605
+curl's requirements
+
+00:00:30.417 --> 00:00:31.313
+to newer C
+
+00:00:31.125 --> 00:00:32.032
+standards
+
+00:00:32.550 --> 00:00:33.564
+Full story on
+
+00:00:33.375 --> 00:00:34.271
+the dashboard

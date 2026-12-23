@@ -2,6 +2,255 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51001215",
+      "feedId": "hn:51001215",
+      "title": "C Appreciation: Curl",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://aartaka.me/curl.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c33496930de209e9a17cade78a5acc2428603f7a/hn-51001215.mp4",
+      "poster": "media/videos/hn-51001215.jpg",
+      "captions": "media/videos/hn-51001215.vtt",
+      "duration": 35.3,
+      "transcript": "Curl's C headers hide clever hacks Artyom Bologov is building Teeny Scheme and needed an HTTP client, so he delegated networking to libcurl instead of implementing it himself. Writing bindings meant living in curl's headers, where he found fun hacks and bits of C wisdom he plans to reuse. Curl is built around generic functions C does not have, simulating method dispatch through enum keys and typed variable-argument fetching. It avoids raising curl's requirements to newer C standards. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:15:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-expired-tired-wired-uber-robotaxi",
+      "feedId": "reading:wired-expired-tired-wired-uber-robotaxi",
+      "title": "The Waymo Wars Are Just Beginning",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1b4bb928dc13df4aabfa508c2e5d638d0f259de3/reading-wired-expired-tired-wired-uber-robotaxi.mp4",
+      "poster": "media/videos/reading-wired-expired-tired-wired-uber-robotaxi.jpg",
+      "captions": "media/videos/reading-wired-expired-tired-wired-uber-robotaxi.vtt",
+      "duration": 36.21,
+      "transcript": "DC just stalled the robotaxi rollout Washington DC's city council split three votes to three on legalizing robotaxi service, effectively stalling self-driving cars in the nation's capital. Alphabet, Amazon, Tesla, Uber, and Lyft all lobbied on the bill, which would have allowed paying passengers without human drivers. Companies may still collect some data locally. Self-driving developers already run taxi services in fifteen American cities, and they worry DC's vote signals more political fights ahead. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:14:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51022222",
+      "feedId": "hn:51022222",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "source": "Hacker News",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2099dfc3cb40d8ee2d7da690d6af40079df41a54/hn-51022222.mp4",
+      "poster": "media/videos/hn-51022222.jpg",
+      "captions": "media/videos/hn-51022222.vtt",
+      "duration": 38.49,
+      "transcript": "Cochlear implants are disappearing under the skin Three fully implantable cochlear systems will reach key milestones in twenty twenty-seven, removing the external hardware worn behind the ear. External hardware is easily lost or damaged. In Envoy's trial, average word-recognition scores rose from fifteen percent before implantation to fifty-three percent after twelve months, across ten participants. Recipients valued twenty-four seven hearing even more than invisibility, which could lift uptake from just thirteen percent of eligible Americans. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:13:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-scientific-fraud",
+      "feedId": "reading:abakcus-scientific-fraud",
+      "title": "The Most Unbelievable Frauds in the History of Science",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/articles/scientific-fraud",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b1ce616d4d4a1879e919d74d35510edbab709954/reading-abakcus-scientific-fraud.mp4",
+      "poster": "media/videos/reading-abakcus-scientific-fraud.jpg",
+      "captions": "media/videos/reading-abakcus-scientific-fraud.vtt",
+      "duration": 33.76,
+      "transcript": "One author, two hundred forty retracted papers Scientific fraud ranges from a felt-tip pen darkening grafts on two white mice to an anaesthetist inventing one hundred seventy-two clinical trials. The current record is two hundred forty retracted papers by a single author, and one hundred fifty-seven journals accepted a paper by nobody. In twenty twenty-three alone, thirteen thousand three hundred seventy-seven papers were retracted, more than in the whole twentieth century. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:13:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-sat-question-everyone-got-wrong",
+      "feedId": "reading:abakcus-sat-question-everyone-got-wrong",
+      "title": "The SAT Question Everyone Got Wrong",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/sat-question-everyone-got-wrong",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc52dc314a8c284acd92af5d80251b0058e9c954/reading-abakcus-sat-question-everyone-got-wrong.mp4",
+      "poster": "media/videos/reading-abakcus-sat-question-everyone-got-wrong.jpg",
+      "captions": "media/videos/reading-abakcus-sat-question-everyone-got-wrong.vtt",
+      "duration": 31.7,
+      "transcript": "The SAT answer was not on the page On May first, nineteen eighty-two, three hundred thousand students met a geometry question whose correct answer was missing from the five choices. A circle one-third the radius rolls around the larger one: examiners said three revolutions, but the small circle really turns four times. Three teenagers wrote to the testing service, the College Board admitted the key was wrong, and every answer sheet was rescored. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:12:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51022690",
+      "feedId": "hn:51022690",
+      "title": "Undocumented Hacker News Features",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d14b59b617a2edfec9accc955dc275c77cb13118/hn-51022690.mp4",
+      "poster": "media/videos/hn-51022690.jpg",
+      "captions": "media/videos/hn-51022690.vtt",
+      "duration": 33.71,
+      "transcript": "Hacker News hides features in plain sight Hacker News keeps its interface simple, but many features and behaviors added over the years are not fully documented beyond occasional comments from staff. This repository collects hidden norms not covered in the Guidelines or FAQ, plus bonus features outside typical Hacker News usage. Examples include viewing a thread's comments in reverse chronological order, and early users defined as accounts created before February thirteenth, two thousand eight. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:11:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51022963",
+      "feedId": "hn:51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://github.com/erfanzar/inferrex",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7238e7e2699fa5b19978f828d90e6fa5b13f9a9c/hn-51022963.mp4",
+      "poster": "media/videos/hn-51022963.jpg",
+      "captions": "media/videos/hn-51022963.vtt",
+      "duration": 37.17,
+      "transcript": "Ninety-five billion parameters in twenty-three gigabytes Inferrax is a Rust and Metal four point one inference engine for Apple Silicon that hosts ninety-five billion parameter mixture-of-experts models in about twenty-three gigabytes. It reads checkpoints directly through read-only memory mapping, without Python, the MLX runtime, or llama.cpp, and requantizes shared weights on load. Full loading of the same checkpoint takes forty-two point six gigabytes in Apple MLX, overflowing thirty-two to thirty-six gigabyte Pro Macs. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:10:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51025260",
+      "feedId": "hn:51025260",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Machine Learning"
+      ],
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3f9876e792a8fe9659402e9ee01752ec2373104c/hn-51025260.mp4",
+      "poster": "media/videos/hn-51025260.jpg",
+      "captions": "media/videos/hn-51025260.vtt",
+      "duration": 35.08,
+      "transcript": "Ordinary Rust beats optimized CUDA by eighteen percent VectorWare reports that Rust written for the CPU can run fast on the GPU, sharing first performance results including safe Rust code. With both of their changes, blake3 hashes ninety-five gigabytes per second on a DGX Spark GPU, versus thirty-one point three on its CPU. Their hyalite code beat CUDASW plus plus on all five NVIDIA GPU models tested, and drew six to fourteen percent less power on three of them. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:10:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51025885",
+      "feedId": "hn:51025885",
+      "title": "Shellvetica",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://eieio.games/shellvetica/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ba10b1e60201ae574137b21a9b6b2f283090157a/hn-51025885.mp4",
+      "poster": "media/videos/hn-51025885.jpg",
+      "captions": "media/videos/hn-51025885.vtt",
+      "duration": 33.02,
+      "transcript": "A Unix operating system inside a font Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping, with no JavaScript on its page. It handles basic data processing with tools like cut and grep, plus text editing with ed, and respects Unix file and directory permissions. Install the font, select it in a text editor, and type commands. Sessions over twenty lines may run out of memory, depending on the editor. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:09:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51025904",
+      "feedId": "hn:51025904",
+      "title": "Inference engineering for decision models",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4fe8abc537cb455c293432b948a747b3506df2dc/hn-51025904.mp4",
+      "poster": "media/videos/hn-51025904.jpg",
+      "captions": "media/videos/hn-51025904.vtt",
+      "duration": 35.15,
+      "transcript": "Decision models answer in under a hundred milliseconds Baseten's decision models make fast, cheap decisions from a state, a list of questions, and options for each question. Unlike chat models, inference uses only prefill, with no decode phase; the decision comes directly from that single pass. Their models range from two to thirty-one billion parameters, with the smallest targeting thirty to fifty millisecond latency in production. Smaller models fit on a single H100 GPU. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:08:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-swift-struct-vs-class-memory-the-references-you-pay-for-a3d81f1fc",
+      "feedId": "reading:medium-swift-struct-vs-class-memory-the-references-you-pay-for-a3d81f1fc0e7",
+      "title": "Swift Struct vs Class Memory: The References You Pay For",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@bhumibhuva18/swift-struct-vs-class-memory-the-references-you-pay-for-a3d81f1fc0e7?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8600ec7f112240f11a8a3fa078d0062370d158c8/reading-medium-swift-struct-vs-class-memory-the-references-you-pay-for-a3d81f1fc.mp4",
+      "poster": "media/videos/reading-medium-swift-struct-vs-class-memory-the-references-you-pay-for-a3d81f1fc.jpg",
+      "captions": "media/videos/reading-medium-swift-struct-vs-class-memory-the-references-you-pay-for-a3d81f1fc.vtt",
+      "duration": 33.11,
+      "transcript": "Your Swift struct copy retains every reference Structs on the stack, classes on the heap is a helpful slogan, but it can send Swift performance analysis looking in the wrong places. Copying a struct may retain each reference-bearing property, so three such properties can mean three retains, while copying a class reference retains once. Ask how often a value is copied and how many reference-bearing fields each copy carries, then profile with Instruments before restructuring. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:08:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51026332",
+      "feedId": "hn:51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@62514e8ba4418e2f64bb12c3014ea4432435ac89/hn-51026332.mp4",
+      "poster": "media/videos/hn-51026332.jpg",
+      "captions": "media/videos/hn-51026332.vtt",
+      "duration": 31.67,
+      "transcript": "Tracking Hacker News sentiment on AI labs This project pulls comments from the Hacker News API and classifies sentiment toward AI labs and their models using a classifier called Jev. The author labeled about one hundred comments by hand, and Jev agreed on ninety-two percent, a useful check on the automated labels. Lab scores sample up to fifteen hundred comments a month per lab, while model scores cover the first forty-five days after release. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:07:17Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51028083",
+      "feedId": "hn:51028083",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c8939e5e0dc55fa09b7cf69bf7338d15cf43a18/hn-51028083.mp4",
+      "poster": "media/videos/hn-51028083.jpg",
+      "captions": "media/videos/hn-51028083.vtt",
+      "duration": 34.27,
+      "transcript": "Firecracker or gVisor for AI agent sandboxes? An agent that starts databases, runs test suites, and builds Docker images needs its own Linux kernel, which Firecracker provides per sandbox. gVisor instead gives each container a user-space kernel written in Go, answering system calls in place of the host kernel. gVisor suits a fixed, tested toolchain, runs on cloud virtual machines without KVM, and gives the sandbox access to an NVIDIA GPU. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:06:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-googles-new-chemistry-ai-needed-a-verifier-not-just-a-bigger-",
+      "feedId": "reading:medium-why-googles-new-chemistry-ai-needed-a-verifier-not-just-a-bigger-model-61251eead857",
+      "title": "Why Google’s New Chemistry AI Needed a Verifier, Not Just a Bigger Model",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/techdevathe/why-googles-new-chemistry-ai-needed-a-verifier-not-just-a-bigger-model-61251eead857?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@55c851b0163c4adb1fdbd0d359fb6b73099f63e7/reading-medium-why-googles-new-chemistry-ai-needed-a-verifier-not-just-a-bigger-.mp4",
+      "poster": "media/videos/reading-medium-why-googles-new-chemistry-ai-needed-a-verifier-not-just-a-bigger-.jpg",
+      "captions": "media/videos/reading-medium-why-googles-new-chemistry-ai-needed-a-verifier-not-just-a-bigger-.vtt",
+      "duration": 37.36,
+      "transcript": "Nineteen of twenty molecules, thanks to a verifier Google Research's multi-agent system worked out exact molecular structures from raw NMR data, nailing nineteen of twenty benchmark compounds on its first guess. Rule-based chemistry checks reject impossible structures, simulators predict each candidate's spectrum, and adversarial critic agents hunt for mismatches and propose targeted edits. The test set is small, twenty curated pure compounds, so it shows the value of verification loops rather than replacing analytical chemists. Full story on the dashboard.",
+      "createdAt": "2026-12-23T23:05:49Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-updating-claudes-constitution",
       "feedId": "tldr:updating-claudes-constitution",
       "title": "Updating Claude's Constitution",

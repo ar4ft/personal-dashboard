@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+Ordinary Rust beats
+
+00:00:01.470 --> 00:00:02.849
+optimized CUDA by
+
+00:00:02.744 --> 00:00:03.911
+eighteen percent
+
+00:00:04.446 --> 00:00:05.684
+VectorWare reports
+
+00:00:05.496 --> 00:00:06.427
+that Rust written
+
+00:00:06.238 --> 00:00:07.264
+for the CPU
+
+00:00:07.076 --> 00:00:08.066
+can run fast
+
+00:00:07.878 --> 00:00:08.821
+on the GPU
+
+00:00:09.045 --> 00:00:10.401
+sharing first performance
+
+00:00:10.213 --> 00:00:11.721
+results including safe
+
+00:00:11.557 --> 00:00:12.346
+Rust code
+
+00:00:12.886 --> 00:00:13.628
+With both of
+
+00:00:13.440 --> 00:00:14.371
+their changes
+
+00:00:14.513 --> 00:00:16.482
+blake3 hashes ninety-five
+
+00:00:16.294 --> 00:00:17.626
+gigabytes per second
+
+00:00:17.438 --> 00:00:18.522
+on a DGX
+
+00:00:18.334 --> 00:00:19.525
+Spark GPU
+
+00:00:19.749 --> 00:00:21.069
+versus thirty-one point
+
+00:00:20.881 --> 00:00:21.694
+three on its
+
+00:00:21.506 --> 00:00:22.296
+CPU
+
+00:00:22.814 --> 00:00:24.016
+Their hyalite code
+
+00:00:23.828 --> 00:00:24.983
+beat CUDASW plus
+
+00:00:24.795 --> 00:00:25.915
+plus on all
+
+00:00:25.727 --> 00:00:27.177
+five NVIDIA GPU
+
+00:00:26.989 --> 00:00:28.061
+models tested
+
+00:00:28.203 --> 00:00:29.288
+and drew six
+
+00:00:29.099 --> 00:00:30.349
+to fourteen percent
+
+00:00:30.161 --> 00:00:31.222
+less power on
+
+00:00:31.033 --> 00:00:31.799
+three of them
+
+00:00:32.334 --> 00:00:33.348
+Full story on
+
+00:00:33.159 --> 00:00:34.055
+the dashboard

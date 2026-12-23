@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.236
+Firecracker or gVisor
+
+00:00:02.048 --> 00:00:03.144
+for AI agent
+
+00:00:02.956 --> 00:00:03.923
+sandboxes
+
+00:00:04.446 --> 00:00:05.389
+An agent that
+
+00:00:05.201 --> 00:00:06.521
+starts databases
+
+00:00:06.628 --> 00:00:07.795
+runs test suites
+
+00:00:07.618 --> 00:00:08.750
+and builds Docker
+
+00:00:08.562 --> 00:00:09.799
+images needs its
+
+00:00:09.694 --> 00:00:10.861
+own Linux kernel
+
+00:00:10.932 --> 00:00:12.606
+which Firecracker provides
+
+00:00:12.418 --> 00:00:13.479
+per sandbox
+
+00:00:14.014 --> 00:00:15.605
+gVisor instead gives
+
+00:00:15.500 --> 00:00:16.443
+each container a
+
+00:00:16.255 --> 00:00:17.811
+user-space kernel written
+
+00:00:17.622 --> 00:00:18.235
+in Go
+
+00:00:18.413 --> 00:00:19.792
+answering system calls
+
+00:00:19.615 --> 00:00:20.452
+in place of
+
+00:00:20.264 --> 00:00:21.313
+the host kernel
+
+00:00:21.830 --> 00:00:23.021
+gVisor suits a
+
+00:00:22.832 --> 00:00:24.565
+fixed tested toolchain
+
+00:00:24.802 --> 00:00:25.733
+runs on cloud
+
+00:00:25.545 --> 00:00:26.924
+virtual machines without
+
+00:00:26.736 --> 00:00:27.490
+KVM
+
+00:00:27.655 --> 00:00:28.410
+and gives the
+
+00:00:28.221 --> 00:00:29.660
+sandbox access to
+
+00:00:29.471 --> 00:00:30.980
+an NVIDIA GPU
+
+00:00:31.518 --> 00:00:32.532
+Full story on
+
+00:00:32.343 --> 00:00:33.239
+the dashboard
