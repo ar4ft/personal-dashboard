@@ -1,0 +1,23 @@
+{
+  "hook": "Syntax highlighting, baked directly into the font",
+  "hookText": "Syntax highlighting in the font",
+  "beats": [
+    {
+      "say": "ChromaType bakes zero-JavaScript syntax highlighting straight into any monospace font, using OpenType color and substitution tables.",
+      "visual": 0
+    },
+    {
+      "say": "It works in pre and code blocks, and even in a live editable textarea, without keeping over twelve hundred extra DOM nodes around for later style recalculations.",
+      "visual": 0,
+      "stat": "1,200+",
+      "statLabel": "DOM nodes skipped"
+    },
+    {
+      "say": "The tradeoff is main-thread shaping during layout, so a two hundred line block on a slower phone is still a fifty millisecond task.",
+      "visual": 0,
+      "stat": "~50 ms",
+      "statLabel": "for 200 lines"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

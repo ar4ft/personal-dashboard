@@ -1,0 +1,21 @@
+{
+  "hook": "Your iOS app did not change, CI compiled anyway",
+  "hookText": "CI compiled it again anyway",
+  "beats": [
+    {
+      "say": "Change button text in a React Native app and the compiled iOS binary stays the same, since the text lives in a JavaScript bundle.",
+      "visual": 0
+    },
+    {
+      "say": "But hosted CI starts from a fresh machine, so it regenerates the project, installs pods, and recompiles everything on an expensive Mac runner.",
+      "visual": 0
+    },
+    {
+      "say": "A native fingerprint hash can reuse the old app and repack only the bundle, cutting a twenty-three minute build to about five.",
+      "visual": 0,
+      "stat": "23 → 5 min",
+      "statLabel": "build to repack"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

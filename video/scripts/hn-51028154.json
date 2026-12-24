@@ -1,0 +1,25 @@
+{
+  "hook": "This tiny 1980s chip plays three Christmas tunes",
+  "hookText": "A chip that plays Christmas tunes",
+  "beats": [
+    {
+      "say": "The UM66T melody chip from the nineteen eighties was made for greeting cards and toys, packaged like a transistor with just three pins.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "pins"
+    },
+    {
+      "say": "Decapped in boiling sulfuric acid, its silicon die measures about one point eight millimetres square, built from flip-flops and gates, not a microcontroller.",
+      "visual": 1,
+      "stat": "1.8 mm",
+      "statLabel": "square die"
+    },
+    {
+      "say": "A program counter steps through sixty-four notes stored in melody ROM, playing Jingle Bells and two other Christmas melodies.",
+      "visual": 2,
+      "stat": "64",
+      "statLabel": "notes in ROM"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

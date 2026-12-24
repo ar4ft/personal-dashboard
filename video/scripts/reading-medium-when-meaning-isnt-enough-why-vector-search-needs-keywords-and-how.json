@@ -1,0 +1,21 @@
+{
+  "hook": "Vector search is great at meaning, bad at exact codes",
+  "hookText": "Why vector search needs keywords",
+  "beats": [
+    {
+      "say": "Dense vector search understands meaning beautifully, but it is surprisingly bad at exact codes, names, IDs, and rare words.",
+      "visual": 0
+    },
+    {
+      "say": "Embeddings chop rare codes into generic pieces and squeeze whole chunks into one summary, so near-identical IDs look almost the same.",
+      "visual": 0,
+      "stat": "0.96",
+      "statLabel": "similarity, wrong ID"
+    },
+    {
+      "say": "Hybrid search pairs vectors with BM25 keyword scoring, which rewards rare exact terms and penalizes repeated-word spam and bloated rambling chunks.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

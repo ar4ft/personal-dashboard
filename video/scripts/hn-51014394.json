@@ -1,0 +1,23 @@
+{
+  "hook": "Ugly code made this dot product eleven times faster",
+  "hookText": "11.7x faster dot product",
+  "beats": [
+    {
+      "say": "The naive dot product is one long dependency chain, so the compiler cannot vectorize its intermediate sums or pipeline them.",
+      "visual": 0
+    },
+    {
+      "say": "Splitting it into sixteen independent accumulators lets each chain run in parallel, ugly code for exactly the same math.",
+      "visual": 0,
+      "stat": "16",
+      "statLabel": "accumulators"
+    },
+    {
+      "say": "On an Apple M4 Pro, throughput jumped from four point two to forty-nine point seven gigaflops per second, eleven point seven times faster.",
+      "visual": 0,
+      "stat": "11.7x",
+      "statLabel": "faster"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

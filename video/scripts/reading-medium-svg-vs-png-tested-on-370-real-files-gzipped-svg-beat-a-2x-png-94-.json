@@ -1,0 +1,25 @@
+{
+  "hook": "Gzipped SVG beat PNG in ninety-four percent of files",
+  "hookText": "SVG beat PNG 94% of the time",
+  "beats": [
+    {
+      "say": "The author gathered four hundred eighty-nine real SVG files from a Mac and kept the three hundred seventy that render cleanly.",
+      "visual": 0,
+      "stat": "370",
+      "statLabel": "files tested"
+    },
+    {
+      "say": "The median gzipped SVG was three hundred seventeen bytes, while the median two-times PNG was four thousand six hundred eighty-one, fourteen times larger.",
+      "visual": 0,
+      "stat": "14x",
+      "statLabel": "median size gap"
+    },
+    {
+      "say": "PNG only won on detailed files full of precise numbers, so use compressed SVG for icons and logos, and check the exceptions.",
+      "visual": 0,
+      "stat": "94%",
+      "statLabel": "SVG wins"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
