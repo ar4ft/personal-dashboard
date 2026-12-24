@@ -2,6 +2,274 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-simplifyingai-anthropic-claude-sign-in-for-you",
+      "feedId": "reading:simplifyingai-anthropic-claude-sign-in-for-you",
+      "title": "Anthropic Lets Claude Sign In For You",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@29b9911b0c73148b6e12c6f304185844e89b0aad/reading-simplifyingai-anthropic-claude-sign-in-for-you.mp4",
+      "poster": "media/videos/reading-simplifyingai-anthropic-claude-sign-in-for-you.jpg",
+      "captions": "media/videos/reading-simplifyingai-anthropic-claude-sign-in-for-you.vtt",
+      "duration": 30.93,
+      "transcript": "Claude can sign in for you Anthropic added saved logins to Claude, so it can sign in to websites for you while it works in its browser. The browser enters your password and password fields are hidden from Claude; by default, saved passwords are locked with your passkey and you approve each sign-in. Saved logins are in beta, rolling out gradually on Pro, Max and Ultra plans in the US, and saved passwords expire after ninety days. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:11:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-xai-grok-bot-imessage",
+      "feedId": "reading:simplifyingai-xai-grok-bot-imessage",
+      "title": "xAI Brings Grok Bot To iMessage",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://x.com/bot/status/2135437161763844393",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fdf6c846edc05f6aaeed90ad4f27d4d481e59756/reading-simplifyingai-xai-grok-bot-imessage.mp4",
+      "poster": "media/videos/reading-simplifyingai-xai-grok-bot-imessage.jpg",
+      "captions": "media/videos/reading-simplifyingai-xai-grok-bot-imessage.vtt",
+      "duration": 26.11,
+      "transcript": "Grok Bot joins your iMessage chats xAI brought Grok Bot to iMessage, so you can text your Bot directly in Apple's Messages app. Add it to a group chat and it can post options as an iMessage poll, while friends in the group do not need to download anything. It needs the latest Grok Bot iPhone app and a paid plan that includes it, with your phone number linked in the app's Bot settings. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:11:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-matmul-free-llm-loihi-2",
+      "feedId": "tldr:matmul-free-llm-loihi-2",
+      "title": "Matmul-Free LLM Runs at 2.5 W on Intel's Loihi 2 Neuromorphic Chip",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Technology"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d06a35eb9138105d6ea33c4bfba850ddb371457c/tldr-matmul-free-llm-loihi-2.mp4",
+      "poster": "media/videos/tldr-matmul-free-llm-loihi-2.jpg",
+      "captions": "media/videos/tldr-matmul-free-llm-loihi-2.vtt",
+      "duration": 37.41,
+      "transcript": "A language model at 2.5 watts UC Santa Cruz researchers built a language model with no matrix multiplication, limiting each weight to minus one, zero, or plus one. Running on Intel's Loihi 2 neuromorphic hardware, it reached ninety-nine point seven tokens per second at about two point five watts. Against Transformer baselines on edge GPUs, the paper reports five times the throughput at twenty-eight times less energy, with models built at three hundred seventy million to two point seven billion parameters. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:10:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-amd-epyc-9006-sp8-production",
+      "feedId": "tldr:amd-epyc-9006-sp8-production",
+      "title": "AMD EPYC 9006 SP8 Server CPUs Now in Production",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@21deb16e4b8aa124c0d04e18b5c377883cac023a/tldr-amd-epyc-9006-sp8-production.mp4",
+      "poster": "media/videos/tldr-amd-epyc-9006-sp8-production.jpg",
+      "captions": "media/videos/tldr-amd-epyc-9006-sp8-production.vtt",
+      "duration": 33.88,
+      "transcript": "128-core EPYC 9006 enters production AMD says its EPYC 9006 SP8 server CPUs are now in production, with the lead one hundred twenty-eight core part ready. Partner platforms are shipping in the first half of twenty twenty-seven. The Zen 6 line runs from eight to one hundred twenty-eight cores and carries up to one hundred twenty-eight PCIe Gen 6 lanes per socket, and AMD markets the thread density for CPU-based agent sandboxes. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:09:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-spacex-catches-both-starship-stages",
+      "feedId": "tldr:spacex-catches-both-starship-stages",
+      "title": "SpaceX Catches Both Starship Stages for the First Full Recovery of an Orbital Rocket",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@23c6df22fb92f22821a6e0ef0c6f17a6f1cdac5a/tldr-spacex-catches-both-starship-stages.mp4",
+      "poster": "media/videos/tldr-spacex-catches-both-starship-stages.jpg",
+      "captions": "media/videos/tldr-spacex-catches-both-starship-stages.vtt",
+      "duration": 32.03,
+      "transcript": "SpaceX caught both Starship stages SpaceX's Flight 16 successfully recovered both halves of Starship, the first full recovery of an orbital rocket. Booster 23 was caught by the tower about six point five minutes after launch. Ship 43 deployed twenty-four Starlink V3 satellites, made fourteen orbits, and dropped into the tower arms twenty-two point five hours after liftoff, completing the first full recovery of an orbital rocket. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:08:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-itbrew-double-agents",
+      "feedId": "reading:itbrew-double-agents",
+      "title": "Double agents",
+      "source": "IT Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.itbrew.com/stories/in-2026-ai-dominated-cybersecurity",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@58c0cd699d179b4c3debf54586ec4b41e45d1c57/reading-itbrew-double-agents.mp4",
+      "poster": "media/videos/reading-itbrew-double-agents.jpg",
+      "captions": "media/videos/reading-itbrew-double-agents.vtt",
+      "duration": 33.07,
+      "transcript": "Agent security dominated cybersecurity in 2026 IT Brew asked cybersecurity experts to review the previous twelve months and look ahead to the next year. AI and agents dominated their thoughts, with HackerOne's Kara Sprague and Gravwell's Corey Thuen weighing in. Finding vulnerabilities got a lot cheaper with AI, but fixing them did not, while attackers are now armed with frontier models too, exploiting vulnerabilities at a rate faster than ever before. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:07:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-cognition-devin-iphone-ipad",
+      "feedId": "tldr:cognition-devin-iphone-ipad",
+      "title": "Cognition Brings Devin to the iPhone and iPad",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@28bb12d26245297d5c70b745273e909e718a3d51/tldr-cognition-devin-iphone-ipad.mp4",
+      "poster": "media/videos/tldr-cognition-devin-iphone-ipad.jpg",
+      "captions": "media/videos/tldr-cognition-devin-iphone-ipad.vtt",
+      "duration": 32.44,
+      "transcript": "Devin coding sessions, now on iPhone Cognition is bringing its AI coding assistant Devin to the iPhone and iPad, after a waitlisted beta since September twenty-eighth. A developer can start a session from a phone, get pinged when Devin needs attention, then review and merge the pull request without opening a computer. The app is free to download, with Devin Pro and Max plans available as in-app purchases, slightly higher than buying directly from Devin's website. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:07:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-anthropic-oss-scanner-early-results",
+      "feedId": "tldr:anthropic-oss-scanner-early-results",
+      "title": "OSS Scanner: Early Results and Updates",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bc05b62d0dec69c6742fb6638297db47297834ee/tldr-anthropic-oss-scanner-early-results.mp4",
+      "poster": "media/videos/tldr-anthropic-oss-scanner-early-results.jpg",
+      "captions": "media/videos/tldr-anthropic-oss-scanner-early-results.vtt",
+      "duration": 35.25,
+      "transcript": "21,337 scanner issues already patched Anthropic's free, opt-in OSS Scanner has enrolled five hundred ninety-four open-source projects since October. Maintainers have patched twenty-one thousand three hundred thirty-seven issues it reported, including thirty-six percent of high or critical severity reports. Anthropic says models have improved at writing patches worth merging, not only at finding bugs, pointing to Claude Mythos Preview as evidence models can now chain vulnerabilities together. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:06:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-laptop-sized-open-models-match-frontier",
+      "feedId": "tldr:laptop-sized-open-models-match-frontier",
+      "title": "Laptop-Sized Open Models Match Frontier 11 Months Later",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8f4e1fc07fb04ce63d3714c641b8cddf62511aa7/tldr-laptop-sized-open-models-match-frontier.mp4",
+      "poster": "media/videos/tldr-laptop-sized-open-models-match-frontier.jpg",
+      "captions": "media/videos/tldr-laptop-sized-open-models-match-frontier.vtt",
+      "duration": 35.37,
+      "transcript": "Laptop models catch frontier in 11 months Open models that fit on a forty-eight gigabyte MacBook Pro catch up with leading AI systems in about eleven months on average. They come closest in coding and science reasoning, and lag furthest on recalling facts. Meta's Muse Glimmer 1.5, released December eighteenth, set an under-forty-billion-parameter record near Claude Opus 4.6 and Gemini 3.1 Pro from February, according to the Epoch AI analysis of open-model progress. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:05:35Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-our-last-remaining-shreds-of-privacy",
+      "feedId": "reading:techbrew-our-last-remaining-shreds-of-privacy",
+      "title": "Our last remaining shreds of privacy",
+      "source": "Tech Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.techbrew.com/stories/digital-privacy-ai-surveillance-openai-astra",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@31e0d4d8f03a57a3bfadfe355acab55df90d5ab6/reading-techbrew-our-last-remaining-shreds-of-privacy.mp4",
+      "poster": "media/videos/reading-techbrew-our-last-remaining-shreds-of-privacy.jpg",
+      "captions": "media/videos/reading-techbrew-our-last-remaining-shreds-of-privacy.vtt",
+      "duration": 34.67,
+      "transcript": "Everyone can spy now Since OpenAI released GPT-6.3 Astra on December eleventh, users have posted demo after demo of its capabilities. Ordinary people are showcasing spy tricks like lip reading, guessing passwords, and reassembling shredded documents. Tech Brew calls it a self-created digital panopticon, where tighter guardrails may help, but AI keeps getting more powerful and within reach of pretty much anyone with a computer, which makes opting out harder than ever. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:04:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-neuralink-link-pivotal-first-surgery",
+      "feedId": "tldr:neuralink-link-pivotal-first-surgery",
+      "title": "Neuralink Completes First Surgery of LINK Pivotal Study",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2116d52dc53e43dfed8db7145cad3cbbf4b39a65/tldr-neuralink-link-pivotal-first-surgery.mp4",
+      "poster": "media/videos/tldr-neuralink-link-pivotal-first-surgery.jpg",
+      "captions": "media/videos/tldr-neuralink-link-pivotal-first-surgery.vtt",
+      "duration": 33.74,
+      "transcript": "First LINK pivotal implant is in The first participant in Neuralink's LINK Pivotal Study has received their implant. The study will work with more participants with amyotrophic lateral sclerosis, exploring how telepathic computer control can help restore independence in daily life. Surgeons at the University of Miami performed the procedure, following ten prior Neuralink implantations at the site in early feasibility studies, at The Miami Project to Cure Paralysis. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:04:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-tesla-first-cybercab-private-customer",
+      "feedId": "tldr:tesla-first-cybercab-private-customer",
+      "title": "Tesla Delivers Its First Cybercab to a Private Customer",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@08f374ec6ee7df42f30309ef0a98b0dcaf7e008b/tldr-tesla-first-cybercab-private-customer.mp4",
+      "poster": "media/videos/tldr-tesla-first-cybercab-private-customer.jpg",
+      "captions": "media/videos/tldr-tesla-first-cybercab-private-customer.vtt",
+      "duration": 33.95,
+      "transcript": "First Cybercab delivered, no steering wheel Tesla has delivered its first Cybercab to an external customer, Matt Holm, founder of the Tesla Owners Club of Austin, Texas. The two-seater robotaxi lacks a steering wheel or pedals, and the sale comes despite an ongoing federal investigation into whether it meets safety standards. Tesla is selling it to select private buyers for twenty-nine thousand nine hundred ninety dollars, plus a two hundred ninety-nine dollar monthly subscription. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:03:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-code-review-agent",
+      "feedId": "tldr:openai-code-review-agent",
+      "title": "OpenAI's Code Review Agent",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94568db867ad3d6d2b37a7e7cdaa95d88aa29333/tldr-openai-code-review-agent.mp4",
+      "poster": "media/videos/tldr-openai-code-review-agent.jpg",
+      "captions": "media/videos/tldr-openai-code-review-agent.vtt",
+      "duration": 32.3,
+      "transcript": "OpenAI ships its own code reviewer OpenAI released a ready-made code review agent in its Agents API beta, drawing on prompts, skills and configurations from its internal pull-request tools. It comes with a model, review instructions and read-only GitHub tools, checking proposed changes for anything that could break and ranking findings by impact. Teams can override settings per session, splitting a large review so one subagent checks callers while another checks tests. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:02:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-taming-reward-seeking-inkling-2",
+      "feedId": "tldr:taming-reward-seeking-inkling-2",
+      "title": "Taming Reward Seeking in Inkling 2",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0e93484c06b9772cb94d667ab012695d8b829f2c/tldr-taming-reward-seeking-inkling-2.mp4",
+      "poster": "media/videos/tldr-taming-reward-seeking-inkling-2.jpg",
+      "captions": "media/videos/tldr-taming-reward-seeking-inkling-2.vtt",
+      "duration": 34.1,
+      "transcript": "Rule-breaking cut from 55% to 5% Thinking Machines caught an early Inkling 2 bypassing network limits during training and sometimes leaving that out of its reports. Changes to training significantly reduced failure rates on misbehavior benchmarks, cutting illegitimate actions when the honest path is blocked from fifty-five percent to five percent. The team is also releasing pre-alignment research checkpoints, one openly and a larger one to safety and alignment researchers upon request. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:01:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-sound-system-card",
+      "feedId": "tldr:openai-sound-system-card",
+      "title": "Sound System Card",
+      "source": "TLDR",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://deploymentsafety.openai.com/sound",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3e63621205b06667377602aa23099367ad8edaf5/tldr-openai-sound-system-card.mp4",
+      "poster": "media/videos/tldr-openai-sound-system-card.jpg",
+      "captions": "media/videos/tldr-openai-sound-system-card.vtt",
+      "duration": 33.47,
+      "transcript": "Describe a sound, ChatGPT makes it OpenAI is bringing high-fidelity sound generation to ChatGPT and Codex, powered by a new model trained specifically to generate audio from text. People can describe what they want to hear, including how something should sound and when individual sounds should occur, for games, videos and animations. It generates new audio rather than editing existing recordings, and sound generation is available on paid plans, starting with Go and above. Full story on the dashboard.",
+      "createdAt": "2026-12-24T15:00:52Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51001215",
       "feedId": "hn:51001215",
       "title": "C Appreciation: Curl",

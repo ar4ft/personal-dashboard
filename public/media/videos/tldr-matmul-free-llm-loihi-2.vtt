@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.541
+A language model
+
+00:00:01.364 --> 00:00:02.991
+at 2.5 watts
+
+00:00:03.510 --> 00:00:04.748
+UC Santa Cruz
+
+00:00:04.560 --> 00:00:05.809
+researchers built a
+
+00:00:05.621 --> 00:00:06.859
+language model with
+
+00:00:06.670 --> 00:00:08.533
+no matrix multiplication
+
+00:00:08.793 --> 00:00:09.889
+limiting each weight
+
+00:00:09.701 --> 00:00:10.762
+to minus one
+
+00:00:10.963 --> 00:00:12.271
+zero or plus
+
+00:00:12.083 --> 00:00:12.602
+one
+
+00:00:13.126 --> 00:00:14.281
+Running on Intel's
+
+00:00:14.093 --> 00:00:15.614
+Loihi 2 neuromorphic
+
+00:00:15.426 --> 00:00:16.144
+hardware
+
+00:00:16.286 --> 00:00:17.595
+it reached ninety-nine
+
+00:00:17.407 --> 00:00:18.597
+point seven tokens
+
+00:00:18.409 --> 00:00:19.375
+per second at
+
+00:00:19.187 --> 00:00:20.213
+about two point
+
+00:00:20.025 --> 00:00:20.944
+five watts
+
+00:00:21.470 --> 00:00:22.837
+Against Transformer
+
+00:00:22.649 --> 00:00:23.840
+baselines on edge
+
+00:00:23.652 --> 00:00:24.536
+GPUs
+
+00:00:24.689 --> 00:00:25.797
+the paper reports
+
+00:00:25.633 --> 00:00:26.552
+five times the
+
+00:00:26.364 --> 00:00:27.790
+throughput at twenty-eight
+
+00:00:27.602 --> 00:00:28.816
+times less energy
+
+00:00:29.053 --> 00:00:30.231
+with models built
+
+00:00:30.055 --> 00:00:31.128
+at three hundred
+
+00:00:30.939 --> 00:00:32.142
+seventy million to
+
+00:00:31.953 --> 00:00:33.097
+two point seven
+
+00:00:32.909 --> 00:00:34.146
+billion parameters
+
+00:00:34.662 --> 00:00:35.676
+Full story on
+
+00:00:35.487 --> 00:00:36.383
+the dashboard

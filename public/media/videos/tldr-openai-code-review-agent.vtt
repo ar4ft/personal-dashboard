@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+OpenAI ships its
+
+00:00:01.435 --> 00:00:02.508
+own code reviewer
+
+00:00:03.030 --> 00:00:04.397
+OpenAI released a
+
+00:00:04.221 --> 00:00:05.506
+ready-made code review
+
+00:00:05.318 --> 00:00:06.225
+agent in its
+
+00:00:06.072 --> 00:00:07.393
+Agents API beta
+
+00:00:07.535 --> 00:00:08.655
+drawing on prompts
+
+00:00:08.749 --> 00:00:10.447
+skills and configurations
+
+00:00:10.259 --> 00:00:11.237
+from its internal
+
+00:00:11.049 --> 00:00:12.275
+pull-request tools
+
+00:00:12.790 --> 00:00:13.591
+It comes with
+
+00:00:13.403 --> 00:00:14.122
+a model
+
+00:00:14.158 --> 00:00:15.290
+review instructions
+
+00:00:15.101 --> 00:00:16.410
+and read-only GitHub
+
+00:00:16.222 --> 00:00:16.834
+tools
+
+00:00:17.035 --> 00:00:18.509
+checking proposed changes
+
+00:00:18.321 --> 00:00:19.334
+for anything that
+
+00:00:19.146 --> 00:00:20.113
+could break and
+
+00:00:19.948 --> 00:00:21.103
+ranking findings by
+
+00:00:20.915 --> 00:00:21.681
+impact
+
+00:00:22.214 --> 00:00:23.416
+Teams can override
+
+00:00:23.228 --> 00:00:24.336
+settings per session
+
+00:00:24.514 --> 00:00:25.515
+splitting a large
+
+00:00:25.327 --> 00:00:26.447
+review so one
+
+00:00:26.259 --> 00:00:27.721
+subagent checks callers
+
+00:00:27.532 --> 00:00:28.499
+while another checks
+
+00:00:28.311 --> 00:00:29.018
+tests
+
+00:00:29.550 --> 00:00:30.564
+Full story on
+
+00:00:30.375 --> 00:00:31.271
+the dashboard
