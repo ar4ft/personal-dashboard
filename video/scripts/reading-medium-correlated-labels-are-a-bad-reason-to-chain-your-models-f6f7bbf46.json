@@ -1,0 +1,23 @@
+{
+  "hook": "Chaining four models gained exactly nothing",
+  "hookText": "Model chain gained 0.0002 AUC",
+  "beats": [
+    {
+      "say": "Four separate disease models versus one chain of four: same data, same settings, 20 random splits. The biggest average difference was 0.0002 AUC.",
+      "visual": 0,
+      "stat": "0.0002",
+      "statLabel": "max AUC difference"
+    },
+    {
+      "say": "The old README claimed the chain won by 0.02 to 0.03 AUC on every disease. That gain could not be reproduced.",
+      "visual": 0
+    },
+    {
+      "say": "The chain passes a prediction computed from the same 13 measurements the next model already has. Correlated labels add no new information.",
+      "visual": 0,
+      "stat": "13",
+      "statLabel": "shared measurements"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A backdoor hid in anacron for a year",
+  "hookText": "Backdoor in anacron since Dec 2025",
+  "beats": [
+    {
+      "say": "During an audit of Debian packages, Google Security found a backdoor in upstream anacron, present since December 2025 in versions 2.3-46 through 2.3-53.",
+      "visual": 0
+    },
+    {
+      "say": "The backdoor lets an attacker run a 4 kilobyte payload matching one specific hash as root, presumably a stager for more code.",
+      "visual": 0,
+      "stat": "4 KB",
+      "statLabel": "root payload"
+    },
+    {
+      "say": "It was smuggled into a bug fix that added hash checking, hiding the payload hash inside an error message.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A 128-core Arm Hackintosh boots macOS natively",
+  "hookText": "128-core Arm Hackintosh",
+  "beats": [
+    {
+      "say": "This is not a Mac Pro. It is a Thelio Astra with an Ampere Altra Max 128-core CPU, booting macOS 27 natively with custom Metal drivers for AMD GPUs.",
+      "visual": 0,
+      "stat": "128",
+      "statLabel": "CPU cores"
+    },
+    {
+      "say": "It has eight DDR4 slots, NVMe expansion, dual 25 gigabit Ethernet, and 128 lanes of PCIe.",
+      "visual": 0
+    },
+    {
+      "say": "An AMD RX 6700 XT inside beats an M4 Pro in Metal compute, and even a Raspberry Pi 5 boots macOS with Metal for its own GPU.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

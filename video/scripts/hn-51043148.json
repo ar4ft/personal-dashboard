@@ -1,0 +1,21 @@
+{
+  "hook": "A TLS bug became a zero-click AirDrop chain",
+  "hookText": "Zero-click AirDrop chain",
+  "beats": [
+    {
+      "say": "Apple recently fixed a TLS bug that let an attacker man-in-the-middle connections and intercept network traffic.",
+      "visual": 0
+    },
+    {
+      "say": "Researchers at Calif turned it into a full zero-click AirDrop attack chain for iOS 27.3, even with AirDrop set to Contacts Only.",
+      "visual": 0,
+      "stat": "0-click",
+      "statLabel": "AirDrop chain"
+    },
+    {
+      "say": "Any exploit that needs its victim to open a document gets that step for free from the first two links, turning a one-click attack into a zero-click one.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

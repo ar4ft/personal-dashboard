@@ -1,0 +1,21 @@
+{
+  "hook": "Your row count is slower than your list",
+  "hookText": "Why Postgres counts are slow",
+  "beats": [
+    {
+      "say": "A list of twenty rows can return in 40 milliseconds while the count above it takes two seconds on a big Postgres table.",
+      "visual": 0,
+      "stat": "2 s",
+      "statLabel": "count vs 40 ms list"
+    },
+    {
+      "say": "Postgres must check every row's visibility for your snapshot, because two transactions at the same moment can both be right with different counts.",
+      "visual": 0
+    },
+    {
+      "say": "An index alone does not fix a plain count. The usual answers are an estimate, a counter table, or showing one thousand plus.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

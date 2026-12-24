@@ -1,0 +1,21 @@
+{
+  "hook": "Swift 6.4 deletes six workarounds you stopped noticing",
+  "hookText": "6 Swift workarounds to delete",
+  "beats": [
+    {
+      "say": "For years, Swift's defer could not await, so developers started a task and hoped cleanup finished. Swift 6.4 lets defer await directly.",
+      "visual": 0
+    },
+    {
+      "say": "It also adds a cancellation shield for cleanup, module selectors for name clashes like two Loggers, and per-line warning control with diagnose.",
+      "visual": 0
+    },
+    {
+      "say": "Start with async cleanup, the author says. It is the only one on the list that may be losing data right now.",
+      "visual": 0,
+      "stat": "6",
+      "statLabel": "workarounds to delete"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

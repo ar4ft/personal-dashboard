@@ -1,0 +1,21 @@
+{
+  "hook": "Siri can finally call your app's own actions",
+  "hookText": "Siri AI and App Intents",
+  "beats": [
+    {
+      "say": "Until now, Siri understood your app best when features fit Apple's predefined domains like mail or messages. A grocery list had fewer options.",
+      "visual": 0
+    },
+    {
+      "say": "The Siri AI Developer Preview lets Siri call custom actions you expose through App Intents, like adding two packs of rice to a list.",
+      "visual": 0
+    },
+    {
+      "say": "It needs version 27.3 or later and works in development builds and internal TestFlight for now, with submissions opening in the spring.",
+      "visual": 0,
+      "stat": "27.3",
+      "statLabel": "minimum OS version"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

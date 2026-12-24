@@ -1,0 +1,25 @@
+{
+  "hook": "Java 25 got close. Rust still won everything",
+  "hookText": "Rust vs Java 25 benchmark",
+  "beats": [
+    {
+      "say": "The same payment settlement API was built in Rust and Java 25, byte-for-byte identical, on one 2-vCPU virtual machine.",
+      "visual": 0,
+      "stat": "2",
+      "statLabel": "vCPUs"
+    },
+    {
+      "say": "Warmed up, Rust beat Java's G1 garbage collector by 1.59 times on CPU batches, with 54 times less peak memory. On I/O, the gap shrank to 1.18 times.",
+      "visual": 0,
+      "stat": "1.59x",
+      "statLabel": "Rust CPU edge"
+    },
+    {
+      "say": "Generational ZGC erased stop-the-world pauses to 16 microseconds, yet lost on tail latency because its workers stole CPU.",
+      "visual": 0,
+      "stat": "16 µs",
+      "statLabel": "max GC pause"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
