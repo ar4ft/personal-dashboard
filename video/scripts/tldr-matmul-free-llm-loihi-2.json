@@ -1,0 +1,23 @@
+{
+ "hook": "A language model at 2.5 watts",
+ "hookText": "A language model at two point five watts",
+ "beats": [
+  {
+   "say": "UC Santa Cruz researchers built a language model with no matrix multiplication, limiting each weight to minus one, zero, or plus one.",
+   "visual": 0,
+   "stat": "2.5 W",
+   "statLabel": "power draw"
+  },
+  {
+   "say": "Running on Intel's Loihi 2 neuromorphic hardware, it reached ninety-nine point seven tokens per second at about two point five watts.",
+   "visual": 1
+  },
+  {
+   "say": "Against Transformer baselines on edge GPUs, the paper reports five times the throughput at twenty-eight times less energy, with models built at three hundred seventy million to two point seven billion parameters.",
+   "visual": 2,
+   "stat": "5x / 28x",
+   "statLabel": "throughput / less energy"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

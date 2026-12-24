@@ -1,0 +1,23 @@
+{
+ "hook": "21,337 scanner issues already patched",
+ "hookText": "Twenty-one thousand scanner issues already patched",
+ "beats": [
+  {
+   "say": "Anthropic's free, opt-in OSS Scanner has enrolled five hundred ninety-four open-source projects since October.",
+   "visual": 0,
+   "stat": "594",
+   "statLabel": "projects enrolled"
+  },
+  {
+   "say": "Maintainers have patched twenty-one thousand three hundred thirty-seven issues it reported, including thirty-six percent of high or critical severity reports.",
+   "visual": 1,
+   "stat": "21,337",
+   "statLabel": "issues patched"
+  },
+  {
+   "say": "Anthropic says models have improved at writing patches worth merging, not only at finding bugs, pointing to Claude Mythos Preview as evidence models can now chain vulnerabilities together.",
+   "visual": 2
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

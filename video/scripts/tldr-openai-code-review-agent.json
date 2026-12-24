@@ -1,0 +1,19 @@
+{
+ "hook": "OpenAI ships its own code reviewer",
+ "hookText": "OpenAI ships its own code reviewer",
+ "beats": [
+  {
+   "say": "OpenAI released a ready-made code review agent in its Agents API beta, drawing on prompts, skills and configurations from its internal pull-request tools.",
+   "visual": 0
+  },
+  {
+   "say": "It comes with a model, review instructions and read-only GitHub tools, checking proposed changes for anything that could break and ranking findings by impact.",
+   "visual": 0
+  },
+  {
+   "say": "Teams can override settings per session, splitting a large review so one subagent checks callers while another checks tests.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

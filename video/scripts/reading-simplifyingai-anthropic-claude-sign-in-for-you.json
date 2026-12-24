@@ -1,0 +1,21 @@
+{
+ "hook": "Claude can sign in for you",
+ "hookText": "Claude can sign in for you",
+ "beats": [
+  {
+   "say": "Anthropic added saved logins to Claude, so it can sign in to websites for you while it works in its browser.",
+   "visual": 0
+  },
+  {
+   "say": "The browser enters your password and password fields are hidden from Claude; by default, saved passwords are locked with your passkey and you approve each sign-in.",
+   "visual": 1
+  },
+  {
+   "say": "Saved logins are in beta, rolling out gradually on Pro, Max and Ultra plans in the US, and saved passwords expire after ninety days.",
+   "visual": 2,
+   "stat": "90 days",
+   "statLabel": "password expiry"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
