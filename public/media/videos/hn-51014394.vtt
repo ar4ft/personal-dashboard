@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.482
+Ugly code made
+
+00:00:01.293 --> 00:00:02.272
+this dot product
+
+00:00:02.107 --> 00:00:03.522
+eleven times faster
+
+00:00:04.062 --> 00:00:04.981
+The naive dot
+
+00:00:04.793 --> 00:00:05.866
+product is one
+
+00:00:05.678 --> 00:00:07.010
+long dependency chain
+
+00:00:07.152 --> 00:00:08.106
+so the compiler
+
+00:00:07.918 --> 00:00:09.097
+cannot vectorize its
+
+00:00:08.909 --> 00:00:10.335
+intermediate sums or
+
+00:00:10.147 --> 00:00:11.090
+pipeline them
+
+00:00:11.614 --> 00:00:12.604
+Splitting it into
+
+00:00:12.416 --> 00:00:13.606
+sixteen independent
+
+00:00:13.418 --> 00:00:15.139
+accumulators lets each
+
+00:00:14.951 --> 00:00:15.741
+chain run in
+
+00:00:15.553 --> 00:00:16.319
+parallel
+
+00:00:16.520 --> 00:00:17.474
+ugly code for
+
+00:00:17.286 --> 00:00:18.441
+exactly the same
+
+00:00:18.253 --> 00:00:18.878
+math
+
+00:00:19.406 --> 00:00:20.337
+On an Apple
+
+00:00:20.161 --> 00:00:21.139
+M4 Pro
+
+00:00:21.246 --> 00:00:22.377
+throughput jumped from
+
+00:00:22.189 --> 00:00:23.250
+four point two
+
+00:00:23.121 --> 00:00:24.429
+to forty-nine point
+
+00:00:24.241 --> 00:00:25.538
+seven gigaflops per
+
+00:00:25.349 --> 00:00:25.950
+second
+
+00:00:26.234 --> 00:00:27.472
+eleven point seven
+
+00:00:27.283 --> 00:00:28.391
+times faster
+
+00:00:28.926 --> 00:00:29.940
+Full story on
+
+00:00:29.751 --> 00:00:30.647
+the dashboard

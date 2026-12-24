@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.399
+Vector search is
+
+00:00:01.211 --> 00:00:02.142
+great at meaning
+
+00:00:02.178 --> 00:00:03.085
+bad at exact
+
+00:00:02.897 --> 00:00:03.592
+codes
+
+00:00:04.110 --> 00:00:05.277
+Dense vector search
+
+00:00:05.089 --> 00:00:06.232
+understands meaning
+
+00:00:06.044 --> 00:00:07.329
+beautifully but it
+
+00:00:07.141 --> 00:00:08.461
+is surprisingly bad
+
+00:00:08.273 --> 00:00:09.440
+at exact codes
+
+00:00:09.511 --> 00:00:11.232
+names IDs and
+
+00:00:11.079 --> 00:00:12.081
+rare words
+
+00:00:12.598 --> 00:00:13.918
+Embeddings chop rare
+
+00:00:13.730 --> 00:00:14.980
+codes into generic
+
+00:00:14.791 --> 00:00:16.088
+pieces and squeeze
+
+00:00:15.900 --> 00:00:16.914
+whole chunks into
+
+00:00:16.725 --> 00:00:17.633
+one summary
+
+00:00:17.822 --> 00:00:19.402
+so near-identical IDs
+
+00:00:19.225 --> 00:00:20.133
+look almost the
+
+00:00:19.945 --> 00:00:20.616
+same
+
+00:00:21.134 --> 00:00:22.372
+Hybrid search pairs
+
+00:00:22.184 --> 00:00:24.058
+vectors with BM25
+
+00:00:23.870 --> 00:00:24.884
+keyword scoring
+
+00:00:25.049 --> 00:00:26.169
+which rewards rare
+
+00:00:25.981 --> 00:00:27.195
+exact terms and
+
+00:00:27.007 --> 00:00:28.586
+penalizes repeated-word
+
+00:00:28.398 --> 00:00:29.860
+spam and bloated
+
+00:00:29.684 --> 00:00:30.827
+rambling chunks
+
+00:00:31.350 --> 00:00:32.364
+Full story on
+
+00:00:32.175 --> 00:00:33.071
+the dashboard

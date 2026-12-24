@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.729
+Syntax highlighting
+
+00:00:01.718 --> 00:00:02.979
+baked directly into
+
+00:00:02.791 --> 00:00:03.604
+the font
+
+00:00:04.134 --> 00:00:06.209
+ChromaType bakes zero-JavaScript
+
+00:00:06.021 --> 00:00:07.235
+syntax highlighting
+
+00:00:07.047 --> 00:00:08.060
+straight into any
+
+00:00:07.872 --> 00:00:08.992
+monospace font
+
+00:00:09.181 --> 00:00:10.702
+using OpenType color
+
+00:00:10.514 --> 00:00:12.223
+and substitution tables
+
+00:00:12.742 --> 00:00:13.520
+It works in
+
+00:00:13.332 --> 00:00:14.381
+pre and code
+
+00:00:14.192 --> 00:00:15.619
+blocks and even
+
+00:00:15.431 --> 00:00:16.244
+in a live
+
+00:00:16.115 --> 00:00:17.293
+editable textarea
+
+00:00:17.459 --> 00:00:18.555
+without keeping over
+
+00:00:18.367 --> 00:00:19.640
+twelve hundred extra
+
+00:00:19.452 --> 00:00:20.772
+DOM nodes around
+
+00:00:20.584 --> 00:00:21.633
+for later style
+
+00:00:21.445 --> 00:00:22.671
+recalculations
+
+00:00:23.198 --> 00:00:24.153
+The tradeoff is
+
+00:00:23.964 --> 00:00:25.155
+main-thread shaping
+
+00:00:24.967 --> 00:00:25.804
+during layout
+
+00:00:25.934 --> 00:00:26.688
+so a two
+
+00:00:26.500 --> 00:00:27.549
+hundred line block
+
+00:00:27.361 --> 00:00:28.115
+on a slower
+
+00:00:27.927 --> 00:00:28.893
+phone is still
+
+00:00:28.705 --> 00:00:29.931
+a fifty millisecond
+
+00:00:29.743 --> 00:00:30.403
+task
+
+00:00:30.942 --> 00:00:31.956
+Full story on
+
+00:00:31.767 --> 00:00:32.663
+the dashboard
