@@ -1,0 +1,21 @@
+{
+  "hook": "In praise of the humble header file",
+  "hookText": "In praise of the humble header file",
+  "beats": [
+    {
+      "say": "Separating public API declarations into their own files, this ode argues, cuts to the heart of good software engineering.",
+      "visual": 0
+    },
+    {
+      "say": "When a C plus plus change only touches implementation files, the API contract is guaranteed unchanged, so it cannot break the ABI.",
+      "visual": 0
+    },
+    {
+      "say": "And a twenty twenty-three study found seventeen point two percent of Rust crates have at least one semver violation. Old technology, the author argues, still earns its keep.",
+      "visual": 1,
+      "stat": "17.2%",
+      "statLabel": "of Rust crates with a semver violation"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

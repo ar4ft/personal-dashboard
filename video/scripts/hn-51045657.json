@@ -1,0 +1,21 @@
+{
+  "hook": "Anacron was backdoored for about a year",
+  "hookText": "Anacron was backdoored for about a year",
+  "beats": [
+    {
+      "say": "Anacron got backdoored, and nobody noticed for about a year.",
+      "visual": 0,
+      "stat": "~1 year",
+      "statLabel": "before the backdoor was noticed"
+    },
+    {
+      "say": "The backdoor was embedded weirdly enough that maintainer review would not obviously have flagged it, with no sign of an xz-style coercion campaign.",
+      "visual": 0
+    },
+    {
+      "say": "It reached Debian Testing, Ubuntu twenty-six point ten and likely other derivatives, found only because Google noticed something. A quiet backdoor is the hardest kind to catch.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

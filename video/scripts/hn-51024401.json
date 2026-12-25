@@ -1,0 +1,19 @@
+{
+  "hook": "Validating UTF-8 at SIMD speed",
+  "hookText": "Validating UTF-8 at SIMD speed",
+  "beats": [
+    {
+      "say": "This deep dive validates UTF-8 and UTF-16 at SIMD speed using a technique called rogue-unit.",
+      "visual": 0
+    },
+    {
+      "say": "On NEON, a single table lookup returns zero for out-of-range indexes, isolating three-byte lead bytes with no extra mask.",
+      "visual": 0
+    },
+    {
+      "say": "The smallest tier is elegant: adding a constant makes overlong encodings wrap to near zero, so one comparison catches them. Tiny tricks, multiplied across every byte of text.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

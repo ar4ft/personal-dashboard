@@ -1,0 +1,21 @@
+{
+  "hook": "A language with no side effects inside",
+  "hookText": "A language with no side effects inside",
+  "beats": [
+    {
+      "say": "Roc, a fast and friendly functional language, has just hit version zero point one.",
+      "visual": 0,
+      "stat": "v0.1",
+      "statLabel": "Roc's first release"
+    },
+    {
+      "say": "Its twist is sans-io: no side effects inside the language or standard library, so no sleeping or opening sockets from your code.",
+      "visual": 0
+    },
+    {
+      "say": "The author even forked in support for Raspberry Pi microcontrollers, a target Roc does not compile to today. Sans-io is the idea that makes Roc different.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

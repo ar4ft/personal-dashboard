@@ -1,0 +1,23 @@
+{
+  "hook": "Ruby 4.1 landed on Christmas Day",
+  "hookText": "Ruby 4.1 landed on Christmas Day",
+  "beats": [
+    {
+      "say": "Ruby 4.1.0 arrives on Christmas Day, as tradition demands, with more standard library methods and performance wins.",
+      "visual": 0,
+      "stat": "4.1.0",
+      "statLabel": "released Christmas Day"
+    },
+    {
+      "say": "The ZJIT compiler, added last year, has made rapid progress, and which JIT to recommend is now less clear-cut.",
+      "visual": 0
+    },
+    {
+      "say": "One patch dropped boot time on an Apple M1 Pro from one hundred fourteen milliseconds to thirty, nearly four times faster. A holiday release, and a meaningful one for Rubyists.",
+      "visual": 0,
+      "stat": "114 → 30 ms",
+      "statLabel": "script boot time on M1 Pro"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
