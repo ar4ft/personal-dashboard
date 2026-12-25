@@ -74843,6 +74843,256 @@
       "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
       "createdAt": "2026-12-25T11:00:08Z",
       "updatedAt": "2026-12-25T11:00:08Z"
+    },
+    {
+      "id": "tldr:grok-4-8-1-8t-looped-model",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "We Decided To Go With The 1.8T Looped Model For Grok 4.8",
+      "description": "SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas, saying it far outperformed the 1.7T unlooped model. A 3.6T looped model has started training, with about 20 days to completion and a lot more unique training data.",
+      "content": "SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas, saying it far outperformed the 1.7T unlooped model. A 3.6T looped model has started training, with about 20 days to completion and a lot more unique training data.\n\n[Read the article](https://threadreaderapp.com/thread/2136222634945790377.html)",
+      "topics": [
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+      "createdAt": "2026-12-25T14:01:30Z",
+      "updatedAt": "2026-12-25T14:01:30Z"
+    },
+    {
+      "id": "tldr:pangram-4-2",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Pangram 4.2",
+      "description": "Pangram 4.2 retrains its AI-generated-text detector with the same architecture and prediction approach. It improves detection of frontier models and challenge writing types, and makes preprocessing more robust.",
+      "content": "Pangram 4.2 retrains its AI-generated-text detector with the same architecture and prediction approach. It improves detection of frontier models and challenge writing types, and makes preprocessing more robust.\n\n[Read the article](https://www.pangram.com/research/model-card/pangram-4-2)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+      "createdAt": "2026-12-25T14:01:30Z",
+      "updatedAt": "2026-12-25T14:01:30Z"
+    },
+    {
+      "id": "tldr:tencent-hy4-1-flash",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Tencent's Hy4.1 Flash",
+      "description": "Hy4.1 Flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 Flash at office work, frontend coding, and computer use for the same price.",
+      "content": "Hy4.1 Flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 Flash at office work, frontend coding, and computer use for the same price.\n\n[Read the article](https://github.com/Tencent-Hunyuan/Hy4.1-flash)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "createdAt": "2026-12-25T14:01:30Z",
+      "updatedAt": "2026-12-25T14:01:30Z"
+    },
+    {
+      "id": "tldr:sandboxes-are-the-new-permission-model",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Sandboxes Are The New Permission Model",
+      "description": "Sandboxes are now the permission model for agents: what limits an agent is what its runtime can reach. With private data, untrusted content, and external communication all reachable, a prompt injection can turn an agent into an exfiltration tool.",
+      "content": "Sandboxes are now the permission model for agents: what limits an agent is what its runtime can reach. With private data, untrusted content, and external communication all reachable, a prompt injection can turn an agent into an exfiltration tool.\n\n[Read the article](https://www.dewanahmed.com/sandboxes-permission-model/)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+      "createdAt": "2026-12-25T14:01:30Z",
+      "updatedAt": "2026-12-25T14:01:30Z"
+    },
+    {
+      "id": "tldr:cancelled-nvidia-orders-glut-secondhand-ai-chip",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Cancelled Nvidia Orders Spark Glut In Secondhand AI Chip Market",
+      "description": "Billions of dollars of debt collateralized by GPU chips is being sold on public markets and held by institutional investors and pension funds. Those loans depend on the chips holding their value secondhand, even as cancelled orders feed a glut.",
+      "content": "Billions of dollars of debt collateralized by GPU chips is being sold on public markets and held by institutional investors and pension funds. Those loans depend on the chips holding their value secondhand, even as cancelled orders feed a glut.\n\n[Read the article](https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "createdAt": "2026-12-25T11:02:28Z",
+      "updatedAt": "2026-12-25T11:02:28Z"
+    },
+    {
+      "id": "tldr:can-we-prove-a-browser-spec",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Can We “Prove” A Browser Spec?",
+      "description": "Formalizing meticulously documented browser specs can reveal odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer formalizing IndexedDB with Claude found several bugs and spec inconsistencies, many of them low-severity.",
+      "content": "Formalizing meticulously documented browser specs can reveal odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer formalizing IndexedDB with Claude found several bugs and spec inconsistencies, many of them low-severity.\n\n[Read the article](https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+      "createdAt": "2026-12-25T11:02:28Z",
+      "updatedAt": "2026-12-25T11:02:28Z"
+    },
+    {
+      "id": "tldr:humanoid-robots-step-back-from-legs",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Humanoid Robots Take A Step Back From Legs",
+      "description": "Some robotics companies are building robots with human-like upper bodies and wheeled bases instead of legs, trading versatility for lower cost and complexity. Wheeled robots suit predictable places like factories and warehouses and could scale sooner.",
+      "content": "Some robotics companies are building robots with human-like upper bodies and wheeled bases instead of legs, trading versatility for lower cost and complexity. Wheeled robots suit predictable places like factories and warehouses and could scale sooner.\n\n[Read the article](https://spectrum.ieee.org/wheeled-humanoid-robot)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "createdAt": "2026-12-25T11:02:28Z",
+      "updatedAt": "2026-12-25T11:02:28Z"
+    },
+    {
+      "id": "tldr:rust-in-2027-runtime-safety",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Rust In 2027: Runtime Safety As The New Normal",
+      "description": "Rust's goal in 2027 should be to make proven runtime safety the new normal, a much higher level than the language currently guarantees. Whether the community should pick an existing tool or change the language is still up for debate.",
+      "content": "Rust's goal in 2027 should be to make proven runtime safety the new normal, a much higher level than the language currently guarantees. Whether the community should pick an existing tool or change the language is still up for debate.\n\n[Read the article](https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
+      "createdAt": "2026-12-25T11:02:28Z",
+      "updatedAt": "2026-12-25T11:02:28Z"
+    },
+    {
+      "id": "reading:itbrew-agents-of-chaos",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Agents of chaos",
+      "description": "Ubiquitous AI agents drove an unprecedented pace of change in security in 2026, moving from experimentation to action. Experts warn the threat surface expands unseen when every engineer runs agents locally without a proper sandbox.",
+      "content": "Ubiquitous AI agents drove an unprecedented pace of change in security in 2026, moving from experimentation to action. Experts warn the threat surface expands unseen when every engineer runs agents locally without a proper sandbox.\n\n[Read the article](https://www.itbrew.com/stories/ai-agents-introduced-added-danger-insecurity-in-2026)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "IT Brew",
+      "url": "https://www.itbrew.com/stories/ai-agents-introduced-added-danger-insecurity-in-2026",
+      "createdAt": "2026-12-24T15:00:46Z",
+      "updatedAt": "2026-12-24T15:00:46Z"
+    },
+    {
+      "id": "reading:techbrew-times-up-for-my-phone-alarm",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Time’s up for my phone alarm",
+      "description": "Amazon's $200 Echo Time smart clock senses breathing to wake you during lighter sleep, at most 20 minutes before the set time in Tech Brew's month-long test. It costs $90 more than the Echo Spot, effectively the premium for sleep sensing.",
+      "content": "Amazon's $200 Echo Time smart clock senses breathing to wake you during lighter sleep, at most 20 minutes before the set time in Tech Brew's month-long test. It costs $90 more than the Echo Spot, effectively the premium for sleep sensing.\n\n[Read the article](https://www.techbrew.com/stories/times-up-for-my-phone-alarm)",
+      "topics": [
+        "Technology",
+        "Wearables"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.techbrew.com/stories/times-up-for-my-phone-alarm",
+      "createdAt": "2026-12-24T19:00:22Z",
+      "updatedAt": "2026-12-24T19:00:22Z"
+    },
+    {
+      "id": "reading:aiweekly-uber-evals-1-million-agent-skill-invocations",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How Uber evals 1 million agent skill invocations a month",
+      "description": "True Positive Weekly highlights Uber's approach to evaluating 1 million agent skill invocations a month.",
+      "content": "True Positive Weekly highlights Uber's approach to evaluating 1 million agent skill invocations a month.\n\n[Read the article](https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "True Positive Weekly",
+      "url": "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/",
+      "createdAt": "2026-12-24T22:20:44Z",
+      "updatedAt": "2026-12-24T22:20:44Z"
+    },
+    {
+      "id": "reading:aiweekly-self-compacting-language-model-agents",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Self-Compacting Language Model Agents",
+      "description": "True Positive Weekly highlights Apple-linked research on language model agents that compact their own context.",
+      "content": "True Positive Weekly highlights Apple-linked research on language model agents that compact their own context.\n\n[Read the article](https://www.chapterpal.com/s/7gvclgqe/self-compacting-language-model-agents)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "True Positive Weekly",
+      "url": "https://www.chapterpal.com/s/7gvclgqe/self-compacting-language-model-agents",
+      "createdAt": "2026-12-24T22:20:44Z",
+      "updatedAt": "2026-12-24T22:20:44Z"
+    },
+    {
+      "id": "reading:thisweekinrust-crates-io-api-changes-crate-versions",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "crates.io: API changes for crate versions",
+      "description": "This Week in Rust highlights crates.io API changes for crate versions from the official Rust blog.",
+      "content": "This Week in Rust highlights crates.io API changes for crate versions from the official Rust blog.\n\n[Read the article](https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "createdAt": "2026-12-24T19:29:33Z",
+      "updatedAt": "2026-12-24T19:29:33Z"
+    },
+    {
+      "id": "reading:thisweekinrust-how-to-speed-up-rust-compiler-december-2026",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How to speed up the Rust compiler in December 2026",
+      "description": "This Week in Rust highlights a December 2026 look at how to speed up the Rust compiler.",
+      "content": "This Week in Rust highlights a December 2026 look at how to speed up the Rust compiler.\n\n[Read the article](https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html",
+      "createdAt": "2026-12-24T19:29:33Z",
+      "updatedAt": "2026-12-24T19:29:33Z"
+    },
+    {
+      "id": "reading:thisweekinrust-cargo-ward-deterministic-static-security",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Introducing cargo-ward: deterministic static security verification for Rust APIs",
+      "description": "This Week in Rust highlights cargo-ward, a tool for deterministic static security verification for Rust APIs.",
+      "content": "This Week in Rust highlights cargo-ward, a tool for deterministic static security verification for Rust APIs.\n\n[Read the article](https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust",
+      "createdAt": "2026-12-24T19:29:33Z",
+      "updatedAt": "2026-12-24T19:29:33Z"
     }
   ]
 }
