@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.272
+Validating UTF-8 at
+
+00:00:02.107 --> 00:00:03.309
+SIMD speed
+
+00:00:03.846 --> 00:00:04.919
+This deep dive
+
+00:00:04.730 --> 00:00:06.758
+validates UTF-8 and
+
+00:00:06.570 --> 00:00:09.022
+UTF-16 at SIMD
+
+00:00:08.834 --> 00:00:09.860
+speed using a
+
+00:00:09.671 --> 00:00:11.310
+technique called rogue-unit
+
+00:00:11.830 --> 00:00:12.749
+On NEON
+
+00:00:12.915 --> 00:00:13.881
+a single table
+
+00:00:13.693 --> 00:00:15.108
+lookup returns zero
+
+00:00:14.920 --> 00:00:16.370
+for out-of-range indexes
+
+00:00:16.594 --> 00:00:17.808
+isolating three-byte
+
+00:00:17.620 --> 00:00:18.657
+lead bytes with
+
+00:00:18.469 --> 00:00:20.049
+no extra mask
+
+00:00:20.582 --> 00:00:21.678
+The smallest tier
+
+00:00:21.490 --> 00:00:22.339
+is elegant
+
+00:00:22.575 --> 00:00:23.648
+adding a constant
+
+00:00:23.459 --> 00:00:25.015
+makes overlong encodings
+
+00:00:24.827 --> 00:00:25.605
+wrap to near
+
+00:00:25.417 --> 00:00:26.077
+zero
+
+00:00:26.313 --> 00:00:27.527
+so one comparison
+
+00:00:27.339 --> 00:00:28.211
+catches them
+
+00:00:28.350 --> 00:00:29.364
+Tiny tricks
+
+00:00:29.412 --> 00:00:31.145
+multiplied across every
+
+00:00:30.957 --> 00:00:32.029
+byte of text
+
+00:00:32.550 --> 00:00:33.564
+Full story on
+
+00:00:33.375 --> 00:00:34.271
+the dashboard
