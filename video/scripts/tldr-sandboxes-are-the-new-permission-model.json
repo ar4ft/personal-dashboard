@@ -1,0 +1,21 @@
+{
+  "hook": "Sandboxes are the new permission model",
+  "hookText": "Sandboxes are the new permission model",
+  "beats": [
+    {
+      "say": "For agents, what actually limits risk is what the runtime can reach, not what the prompt politely asks it to do.",
+      "visual": 0,
+      "stat": "3",
+      "statLabel": "ingredients for exfiltration"
+    },
+    {
+      "say": "Give an agent private data, untrusted content, and a way to communicate externally, and prompt injection can turn it into an exfiltration tool.",
+      "visual": 1
+    },
+    {
+      "say": "An improperly configured sandbox, the argument goes, is about the same as having no sandbox at all. Permissions, in other words, now live in the runtime boundary around the agent.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

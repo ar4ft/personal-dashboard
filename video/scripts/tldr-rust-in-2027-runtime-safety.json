@@ -1,0 +1,21 @@
+{
+  "hook": "Rust wants proven runtime safety by 2027",
+  "hookText": "Rust wants proven runtime safety by 2027",
+  "beats": [
+    {
+      "say": "Memory safety is so 2026, argues this Rust in 2027 post. The goal should be proven runtime safety as the new normal.",
+      "visual": 0,
+      "stat": "2027",
+      "statLabel": "runtime safety goal"
+    },
+    {
+      "say": "That means proving safe code also avoids integer overflows, out-of-bounds indices, and failed assertions that can panic.",
+      "visual": 1
+    },
+    {
+      "say": "Whether Rust picks an existing tool or changes the language itself is still up for debate. That is a much higher bar than the safety Rust guarantees today.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

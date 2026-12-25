@@ -1,0 +1,21 @@
+{
+  "hook": "cargo-ward checks Rust APIs, deterministically",
+  "hookText": "cargo-ward checks Rust APIs, deterministically",
+  "beats": [
+    {
+      "say": "This Week in Rust highlights cargo-ward, a new tool for deterministic static security verification for Rust APIs.",
+      "visual": 0,
+      "stat": "1",
+      "statLabel": "new Rust security tool"
+    },
+    {
+      "say": "Static verification means checking security properties from the code itself, and deterministic means the same input gives the same verdict.",
+      "visual": 1
+    },
+    {
+      "say": "For Rust teams exposing APIs, that is a new option in the security toolbox this week. It arrives via This Week in Rust, in a week full of compiler and tooling news.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "AI detector misses fall from 48% to 0.3%",
+  "hookText": "AI detector misses fall from 48% to 0.3%",
+  "beats": [
+    {
+      "say": "Pangram 4.2 retrains its AI text detector on generations from the latest frontier models, with the same architecture as before.",
+      "visual": 0,
+      "stat": "48% → 0.3%",
+      "statLabel": "false negatives, hard creative writing"
+    },
+    {
+      "say": "On challenging long-form creative writing, its false negative rate falls from forty-eight percent to zero point three percent.",
+      "visual": 1
+    },
+    {
+      "say": "False positives also fall, from zero point zero one four percent to zero point zero zero nine, across eleven human writing domains. Longer text gives the detector more information, so it stays most reliable on longer spans.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

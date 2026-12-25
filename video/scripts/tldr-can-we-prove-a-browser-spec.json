@@ -1,0 +1,21 @@
+{
+  "hook": "Proving a browser spec found nine bugs",
+  "hookText": "Proving a browser spec found nine bugs",
+  "beats": [
+    {
+      "say": "Browsers are meticulously documented, but mostly specified in English. So one developer asked a model to formalize the IndexedDB spec in Lean.",
+      "visual": 0,
+      "stat": "9",
+      "statLabel": "browser bugs filed"
+    },
+    {
+      "say": "Formalizing it surfaced odd edge cases, spec inconsistencies, and real browser bugs, many of them low-severity.",
+      "visual": 1
+    },
+    {
+      "say": "In the end, nine bugs were filed: three on Chromium, three on Firefox, and three on WebKit. LLMs handle the tedious formal parts, which is exactly what makes this approach practical.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

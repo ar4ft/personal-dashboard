@@ -1,0 +1,21 @@
+{
+  "hook": "220 billion parameters, only 12 billion active",
+  "hookText": "220 billion parameters, only 12 billion active",
+  "beats": [
+    {
+      "say": "Tencent's Hy4.1 Flash is open-weight, reads text and images, and handles up to one million tokens of context.",
+      "visual": 0,
+      "stat": "12B",
+      "statLabel": "active parameters per token"
+    },
+    {
+      "say": "It carries two hundred twenty billion total parameters, but only twelve billion are active per token, keeping it cost-effective.",
+      "visual": 1
+    },
+    {
+      "say": "Tencent says it beats Hy4 Flash at frontend coding and computer use, reaching seventy-four point nine percent on OSWorld 2.1. It is pitched as the best value in the Hy line, at the same price as before.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

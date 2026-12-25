@@ -1,0 +1,21 @@
+{
+  "hook": "Rust compiler speedups, a few percent at a time",
+  "hookText": "Rust compiler speedups, a few percent at a time",
+  "beats": [
+    {
+      "say": "December brought a string of Rust compiler optimizations, each shaving a few percent off instruction counts in the best case.",
+      "visual": 0,
+      "stat": "3%+",
+      "statLabel": "best-case instruction cuts"
+    },
+    {
+      "say": "Streamlined interning cut over three percent. Removing a cache that had become a pessimization cut over three percent more.",
+      "visual": 1
+    },
+    {
+      "say": "Another analysis for trivially unwind-free functions simplified generated code, cutting over two percent. Small wins like these compound across every build developers run each day.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

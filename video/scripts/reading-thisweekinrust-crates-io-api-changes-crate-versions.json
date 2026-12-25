@@ -1,0 +1,21 @@
+{
+  "hook": "crates.io busiest endpoint changes February 1",
+  "hookText": "crates.io busiest endpoint changes February 1",
+  "beats": [
+    {
+      "say": "On February first, 2027, the crates.io crate endpoint stops returning versions, keywords, and categories by default.",
+      "visual": 0,
+      "stat": "62M",
+      "statLabel": "requests per week"
+    },
+    {
+      "say": "That endpoint is the site's busiest, with roughly sixty-two million requests per week, so the change matters.",
+      "visual": 1
+    },
+    {
+      "say": "Clients that ignore pagination will silently miss versions. For full version lists, crates.io suggests the sparse index instead. Each page counts as a separate request, so clients should respect the rate limit.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

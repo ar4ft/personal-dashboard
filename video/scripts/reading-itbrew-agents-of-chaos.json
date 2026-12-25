@@ -1,0 +1,21 @@
+{
+  "hook": "AI agents moved from experiments to action",
+  "hookText": "AI agents moved from experiments to action",
+  "beats": [
+    {
+      "say": "Six months ago, agent security was still the experimentation phase. Now, experts tell IT Brew, we are at the point of action.",
+      "visual": 0,
+      "stat": "6 months",
+      "statLabel": "from experimentation to action"
+    },
+    {
+      "say": "Former HackerOne CPO Nidhi Aggarwal calls it the messy middle: systems cannot be secured without AI, yet nobody knows exactly how to adopt agents safely.",
+      "visual": 1
+    },
+    {
+      "say": "Run agents locally without a proper sandbox, and your data leak risk surface increases tremendously. Threat actors, as one CIO put it, have the first mover advantage here.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
