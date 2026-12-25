@@ -2,6 +2,271 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-itbrew-agents-of-chaos",
+      "feedId": "reading:itbrew-agents-of-chaos",
+      "title": "Agents of chaos",
+      "source": "IT Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.itbrew.com/stories/ai-agents-introduced-added-danger-insecurity-in-2026",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ad9928a17cfa5a72839ef800e9a91773089f126a/reading-itbrew-agents-of-chaos.mp4",
+      "poster": "media/videos/reading-itbrew-agents-of-chaos.jpg",
+      "captions": "media/videos/reading-itbrew-agents-of-chaos.vtt",
+      "duration": 35.83,
+      "transcript": "AI agents moved from experiments to action Six months ago, agent security was still the experimentation phase. Now, experts tell IT Brew, we are at the point of action. Former HackerOne CPO Nidhi Aggarwal calls it the messy middle: systems cannot be secured without AI, yet nobody knows exactly how to adopt agents safely. Run agents locally without a proper sandbox, and your data leak risk surface increases tremendously. Threat actors, as one CIO put it, have the first mover advantage here. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:27:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-times-up-for-my-phone-alarm",
+      "feedId": "reading:techbrew-times-up-for-my-phone-alarm",
+      "title": "Time’s up for my phone alarm",
+      "source": "Tech Brew",
+      "topics": [
+        "Technology",
+        "Wearables"
+      ],
+      "url": "https://www.techbrew.com/stories/times-up-for-my-phone-alarm",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4c3abf90dd0e64daeaf673d2c5afef366abcde6d/reading-techbrew-times-up-for-my-phone-alarm.mp4",
+      "poster": "media/videos/reading-techbrew-times-up-for-my-phone-alarm.jpg",
+      "captions": "media/videos/reading-techbrew-times-up-for-my-phone-alarm.vtt",
+      "duration": 31.65,
+      "transcript": "A $200 clock that senses your breathing Amazon's Echo Time promises to wake you during lighter sleep by sensing your breathing, no wearable required. In a month-long test, it woke the reviewer feeling actually awake, at most twenty minutes before the set time. At two hundred dollars, it costs ninety more than the Echo Spot, effectively the premium for sleep sensing. The verdict was signal, if waking up less groggy is worth the premium. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:27:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-thisweekinrust-cargo-ward-deterministic-static-security",
+      "feedId": "reading:thisweekinrust-cargo-ward-deterministic-static-security",
+      "title": "Introducing cargo-ward: deterministic static security verification for Rust APIs",
+      "source": "This Week in Rust",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://klarion.sh/blog/introducing-cargo-ward-static-security-verifier-for-rust",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a1f49d1b721a8a9ea6e8c1ee8c77b4ab76ce551b/reading-thisweekinrust-cargo-ward-deterministic-static-security.mp4",
+      "poster": "media/videos/reading-thisweekinrust-cargo-ward-deterministic-static-security.jpg",
+      "captions": "media/videos/reading-thisweekinrust-cargo-ward-deterministic-static-security.vtt",
+      "duration": 33.86,
+      "transcript": "cargo-ward checks Rust APIs, deterministically This Week in Rust highlights cargo-ward, a new tool for deterministic static security verification for Rust APIs. Static verification means checking security properties from the code itself, and deterministic means the same input gives the same verdict. For Rust teams exposing APIs, that is a new option in the security toolbox this week. It arrives via This Week in Rust, in a week full of compiler and tooling news. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:26:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-thisweekinrust-how-to-speed-up-rust-compiler-december-2026",
+      "feedId": "reading:thisweekinrust-how-to-speed-up-rust-compiler-december-2026",
+      "title": "How to speed up the Rust compiler in December 2026",
+      "source": "This Week in Rust",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c32360ca0c210fedb3ce961cf0adb788b78fdedb/reading-thisweekinrust-how-to-speed-up-rust-compiler-december-2026.mp4",
+      "poster": "media/videos/reading-thisweekinrust-how-to-speed-up-rust-compiler-december-2026.jpg",
+      "captions": "media/videos/reading-thisweekinrust-how-to-speed-up-rust-compiler-december-2026.vtt",
+      "duration": 34.15,
+      "transcript": "Rust compiler speedups, a few percent at a time December brought a string of Rust compiler optimizations, each shaving a few percent off instruction counts in the best case. Streamlined interning cut over three percent. Removing a cache that had become a pessimization cut over three percent more. Another analysis for trivially unwind-free functions simplified generated code, cutting over two percent. Small wins like these compound across every build developers run each day. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:26:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-thisweekinrust-crates-io-api-changes-crate-versions",
+      "feedId": "reading:thisweekinrust-crates-io-api-changes-crate-versions",
+      "title": "crates.io: API changes for crate versions",
+      "source": "This Week in Rust",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4ca2260fcc0961d80ce2f59aaa68f5d80fc51fb3/reading-thisweekinrust-crates-io-api-changes-crate-versions.mp4",
+      "poster": "media/videos/reading-thisweekinrust-crates-io-api-changes-crate-versions.jpg",
+      "captions": "media/videos/reading-thisweekinrust-crates-io-api-changes-crate-versions.vtt",
+      "duration": 36.74,
+      "transcript": "crates.io busiest endpoint changes February 1 On February first, 2027, the crates.io crate endpoint stops returning versions, keywords, and categories by default. That endpoint is the site's busiest, with roughly sixty-two million requests per week, so the change matters. Clients that ignore pagination will silently miss versions. For full version lists, crates.io suggests the sparse index instead. Each page counts as a separate request, so clients should respect the rate limit. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:25:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-aiweekly-self-compacting-language-model-agents",
+      "feedId": "reading:aiweekly-self-compacting-language-model-agents",
+      "title": "Self-Compacting Language Model Agents",
+      "source": "True Positive Weekly",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.chapterpal.com/s/7gvclgqe/self-compacting-language-model-agents",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3c623918d35e6a5a3f8f5358b10123e3d03ef300/reading-aiweekly-self-compacting-language-model-agents.mp4",
+      "poster": "media/videos/reading-aiweekly-self-compacting-language-model-agents.jpg",
+      "captions": "media/videos/reading-aiweekly-self-compacting-language-model-agents.vtt",
+      "duration": 31.1,
+      "transcript": "Agents that compact their own context True Positive Weekly highlights research on language model agents that compact their own context as they work. Long agent runs pile up history, so the question is whether the model itself can decide what to condense and when. It is a shift from fixed limits toward agents managing their own memory, highlighted in this week's issue. Context management is becoming part of the agent's own job, not just the harness. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:25:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-aiweekly-uber-evals-1-million-agent-skill-invocations",
+      "feedId": "reading:aiweekly-uber-evals-1-million-agent-skill-invocations",
+      "title": "How Uber evals 1 million agent skill invocations a month",
+      "source": "True Positive Weekly",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@50a4202285fa84d2a09016c5dfc862d8579c6ec5/reading-aiweekly-uber-evals-1-million-agent-skill-invocations.mp4",
+      "poster": "media/videos/reading-aiweekly-uber-evals-1-million-agent-skill-invocations.jpg",
+      "captions": "media/videos/reading-aiweekly-uber-evals-1-million-agent-skill-invocations.vtt",
+      "duration": 33.64,
+      "transcript": "Uber agents invoked skills a million times Uber's shared skills marketplace grew from one skill in October 2025 to more than five thousand in just one year. Agents invoked those skills more than one million times in a single month, so Uber built serious evals around them. In one test, sessions without a skill made thirteen percent more tool calls and six times as many tool errors. Evals passing seventy to ninety percent, Uber found, can beat perfect scores. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:24:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-rust-in-2027-runtime-safety",
+      "feedId": "tldr:rust-in-2027-runtime-safety",
+      "title": "Rust In 2027: Runtime Safety As The New Normal",
+      "source": "TLDR",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f6cc6911b85b209e99c8481fdecbbf27694b72a9/tldr-rust-in-2027-runtime-safety.mp4",
+      "poster": "media/videos/tldr-rust-in-2027-runtime-safety.jpg",
+      "captions": "media/videos/tldr-rust-in-2027-runtime-safety.vtt",
+      "duration": 32.95,
+      "transcript": "Rust wants proven runtime safety by 2027 Memory safety is so 2026, argues this Rust in 2027 post. The goal should be proven runtime safety as the new normal. That means proving safe code also avoids integer overflows, out-of-bounds indices, and failed assertions that can panic. Whether Rust picks an existing tool or changes the language itself is still up for debate. That is a much higher bar than the safety Rust guarantees today. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:24:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-humanoid-robots-step-back-from-legs",
+      "feedId": "tldr:humanoid-robots-step-back-from-legs",
+      "title": "Humanoid Robots Take A Step Back From Legs",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9bd7458a9a41657a595da46d70ace96b684961bc/tldr-humanoid-robots-step-back-from-legs.mp4",
+      "poster": "media/videos/tldr-humanoid-robots-step-back-from-legs.jpg",
+      "captions": "media/videos/tldr-humanoid-robots-step-back-from-legs.vtt",
+      "duration": 36.14,
+      "transcript": "Humanoid robots are ditching their legs Legged humanoids are costly, complex, and constantly balancing themselves, so some companies are putting human-like upper bodies on wheeled bases instead. Wheeled robots fit predictable places like factories and warehouses, and could scale commercially sooner. Even Agility Robotics, which deployed the first commercial bipedal humanoid in 2024, is showing wheeled concepts now. Legs are more versatile, but versatility is expensive when every step needs balancing. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:23:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-can-we-prove-a-browser-spec",
+      "feedId": "tldr:can-we-prove-a-browser-spec",
+      "title": "Can We “Prove” A Browser Spec?",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eabdf42b2c8e213491af35523cc6672bb7f13e86/tldr-can-we-prove-a-browser-spec.mp4",
+      "poster": "media/videos/tldr-can-we-prove-a-browser-spec.jpg",
+      "captions": "media/videos/tldr-can-we-prove-a-browser-spec.vtt",
+      "duration": 36.02,
+      "transcript": "Proving a browser spec found nine bugs Browsers are meticulously documented, but mostly specified in English. So one developer asked a model to formalize the IndexedDB spec in Lean. Formalizing it surfaced odd edge cases, spec inconsistencies, and real browser bugs, many of them low-severity. In the end, nine bugs were filed: three on Chromium, three on Firefox, and three on WebKit. LLMs handle the tedious formal parts, which is exactly what makes this approach practical. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:23:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-cancelled-nvidia-orders-glut-secondhand-ai-chip",
+      "feedId": "tldr:cancelled-nvidia-orders-glut-secondhand-ai-chip",
+      "title": "Cancelled Nvidia Orders Spark Glut In Secondhand AI Chip Market",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f40bcdcebecb9c68d816137d4f2812bfcd9a5441/tldr-cancelled-nvidia-orders-glut-secondhand-ai-chip.mp4",
+      "poster": "media/videos/tldr-cancelled-nvidia-orders-glut-secondhand-ai-chip.jpg",
+      "captions": "media/videos/tldr-cancelled-nvidia-orders-glut-secondhand-ai-chip.vtt",
+      "duration": 32.15,
+      "transcript": "Cancelled Nvidia orders spark a chip glut Cancelled orders are feeding a glut in the secondhand AI chip market, just as billions in GPU-backed debt sits with institutional investors and pension funds. Those loans broadly depend on the chips holding their value when resold. If secondhand prices sag, many could be left holding worthless bonds. Demand for used chips is still sharp, but many optimistic deals involve only small amounts of GPUs. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:22:52Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-sandboxes-are-the-new-permission-model",
+      "feedId": "tldr:sandboxes-are-the-new-permission-model",
+      "title": "Sandboxes Are The New Permission Model",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.dewanahmed.com/sandboxes-permission-model/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5cff27d630c7f604afdc2a847f8274705c212108/tldr-sandboxes-are-the-new-permission-model.mp4",
+      "poster": "media/videos/tldr-sandboxes-are-the-new-permission-model.jpg",
+      "captions": "media/videos/tldr-sandboxes-are-the-new-permission-model.vtt",
+      "duration": 34.17,
+      "transcript": "Sandboxes are the new permission model For agents, what actually limits risk is what the runtime can reach, not what the prompt politely asks it to do. Give an agent private data, untrusted content, and a way to communicate externally, and prompt injection can turn it into an exfiltration tool. An improperly configured sandbox, the argument goes, is about the same as having no sandbox at all. Permissions, in other words, now live in the runtime boundary around the agent. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:22:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-tencent-hy4-1-flash",
+      "feedId": "tldr:tencent-hy4-1-flash",
+      "title": "Tencent's Hy4.1 Flash",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@36da4538766d3e6ecbd3cf8f31956cce304096f2/tldr-tencent-hy4-1-flash.mp4",
+      "poster": "media/videos/tldr-tencent-hy4-1-flash.jpg",
+      "captions": "media/videos/tldr-tencent-hy4-1-flash.vtt",
+      "duration": 37.46,
+      "transcript": "220 billion parameters, only 12 billion active Tencent's Hy4.1 Flash is open-weight, reads text and images, and handles up to one million tokens of context. It carries two hundred twenty billion total parameters, but only twelve billion are active per token, keeping it cost-effective. Tencent says it beats Hy4 Flash at frontend coding and computer use, reaching seventy-four point nine percent on OSWorld 2.1. It is pitched as the best value in the Hy line, at the same price as before. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:21:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-pangram-4-2",
+      "feedId": "tldr:pangram-4-2",
+      "title": "Pangram 4.2",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@29b2dbe602a6bf6403643371686ca96667799f75/tldr-pangram-4-2.mp4",
+      "poster": "media/videos/tldr-pangram-4-2.jpg",
+      "captions": "media/videos/tldr-pangram-4-2.vtt",
+      "duration": 39.26,
+      "transcript": "AI detector misses fall from 48% to 0.3% Pangram 4.2 retrains its AI text detector on generations from the latest frontier models, with the same architecture as before. On challenging long-form creative writing, its false negative rate falls from forty-eight percent to zero point three percent. False positives also fall, from zero point zero one four percent to zero point zero zero nine, across eleven human writing domains. Longer text gives the detector more information, so it stays most reliable on longer spans. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:21:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-grok-4-8-1-8t-looped-model",
+      "feedId": "tldr:grok-4-8-1-8t-looped-model",
+      "title": "We Decided To Go With The 1.8T Looped Model For Grok 4.8",
+      "source": "TLDR",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0a35630206d25c1c594255a6646102852a8d62a0/tldr-grok-4-8-1-8t-looped-model.mp4",
+      "poster": "media/videos/tldr-grok-4-8-1-8t-looped-model.jpg",
+      "captions": "media/videos/tldr-grok-4-8-1-8t-looped-model.vtt",
+      "duration": 34.65,
+      "transcript": "Grok 4.8 goes looped, at 1.8 trillion SpaceXSI says its 1.8 trillion parameter looped model far outperformed the 1.7 trillion unlooped version, so that is the one chosen for Grok 4.8. A beta is promised shortly after Christmas. Meanwhile, a 3.6 trillion looped model has started training, with about twenty days to completion. That bigger run also has a lot more unique training data. The looped design, not just raw size, is now the bet. Full story on the dashboard.",
+      "createdAt": "2026-12-25T16:20:47Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51024401",
       "feedId": "hn:51024401",
       "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",

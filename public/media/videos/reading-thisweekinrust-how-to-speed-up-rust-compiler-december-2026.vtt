@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.012
+Rust compiler speedups
+
+00:00:02.095 --> 00:00:03.227
+a few percent
+
+00:00:03.039 --> 00:00:03.876
+at a time
+
+00:00:04.398 --> 00:00:05.435
+December brought a
+
+00:00:05.247 --> 00:00:06.355
+string of Rust
+
+00:00:06.167 --> 00:00:07.652
+compiler optimizations
+
+00:00:07.853 --> 00:00:08.702
+each shaving a
+
+00:00:08.514 --> 00:00:09.527
+few percent off
+
+00:00:09.339 --> 00:00:10.388
+instruction counts
+
+00:00:10.200 --> 00:00:10.883
+in the best
+
+00:00:10.695 --> 00:00:11.320
+case
+
+00:00:11.854 --> 00:00:13.210
+Streamlined interning
+
+00:00:13.021 --> 00:00:14.094
+cut over three
+
+00:00:13.906 --> 00:00:14.660
+percent
+
+00:00:14.799 --> 00:00:15.954
+Removing a cache
+
+00:00:15.766 --> 00:00:16.473
+that had become
+
+00:00:16.285 --> 00:00:17.664
+a pessimization cut
+
+00:00:17.535 --> 00:00:18.737
+over three percent
+
+00:00:18.549 --> 00:00:19.174
+more
+
+00:00:19.694 --> 00:00:21.191
+Another analysis for
+
+00:00:21.003 --> 00:00:22.394
+trivially unwind-free
+
+00:00:22.206 --> 00:00:23.644
+functions simplified
+
+00:00:23.456 --> 00:00:24.564
+generated code
+
+00:00:24.753 --> 00:00:25.755
+cutting over two
+
+00:00:25.567 --> 00:00:26.380
+percent
+
+00:00:26.519 --> 00:00:27.651
+Small wins like
+
+00:00:27.462 --> 00:00:28.771
+these compound across
+
+00:00:28.724 --> 00:00:30.056
+every build developers
+
+00:00:29.868 --> 00:00:30.870
+run each day
+
+00:00:31.398 --> 00:00:32.412
+Full story on
+
+00:00:32.223 --> 00:00:33.119
+the dashboard

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.460
+crates.io busiest endpoint
+
+00:00:02.272 --> 00:00:03.934
+changes February 1
+
+00:00:04.470 --> 00:00:05.849
+On February first
+
+00:00:05.755 --> 00:00:06.922
+2027
+
+00:00:06.994 --> 00:00:08.503
+the crates.io crate
+
+00:00:08.350 --> 00:00:09.776
+endpoint stops returning
+
+00:00:09.588 --> 00:00:10.319
+versions
+
+00:00:10.390 --> 00:00:12.229
+keywords and categories
+
+00:00:12.041 --> 00:00:12.936
+by default
+
+00:00:13.462 --> 00:00:14.723
+That endpoint is
+
+00:00:14.535 --> 00:00:15.820
+the site's busiest
+
+00:00:15.714 --> 00:00:17.212
+with roughly sixty-two
+
+00:00:17.023 --> 00:00:18.273
+million requests per
+
+00:00:18.085 --> 00:00:18.556
+week
+
+00:00:18.639 --> 00:00:19.417
+so the change
+
+00:00:19.228 --> 00:00:19.983
+matters
+
+00:00:20.510 --> 00:00:21.689
+Clients that ignore
+
+00:00:21.501 --> 00:00:23.293
+pagination will silently
+
+00:00:23.104 --> 00:00:24.236
+miss versions
+
+00:00:24.375 --> 00:00:25.436
+For full version
+
+00:00:25.248 --> 00:00:27.240
+lists crates.io suggests
+
+00:00:27.052 --> 00:00:28.136
+the sparse index
+
+00:00:27.948 --> 00:00:28.702
+instead
+
+00:00:28.844 --> 00:00:30.011
+Each page counts
+
+00:00:29.823 --> 00:00:30.601
+as a separate
+
+00:00:30.413 --> 00:00:32.004
+request so clients
+
+00:00:31.816 --> 00:00:32.794
+should respect the
+
+00:00:32.606 --> 00:00:33.455
+rate limit
+
+00:00:33.990 --> 00:00:35.004
+Full story on
+
+00:00:34.815 --> 00:00:35.711
+the dashboard
