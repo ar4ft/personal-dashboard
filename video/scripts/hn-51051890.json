@@ -1,0 +1,21 @@
+{
+  "hook": "Editing language models by rotating neurons.",
+  "hookText": "Rogue edits models without a refusal vector",
+  "beats": [
+    {
+      "say": "Rogue edits open-weight language models without using a refusal vector, and without fine-tuning or gradients.",
+      "visual": 0
+    },
+    {
+      "say": "It finds the neurons that write when a model refuses and turns each one 90 degrees against a quiet partner.",
+      "visual": 1,
+      "stat": "90°",
+      "statLabel": "neuron rotation"
+    },
+    {
+      "say": "Every edited matrix keeps every singular value it had, and the output is a normal checkpoint you can evaluate.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

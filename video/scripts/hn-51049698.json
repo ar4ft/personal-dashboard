@@ -1,0 +1,21 @@
+{
+  "hook": "Ladybird's alpha adds extension sidebars.",
+  "hookText": "Ladybird 2026.52.0 alpha",
+  "beats": [
+    {
+      "say": "Ladybird 2026.52.0 brings extension sidebars that stay open when you switch tabs, plus sign-in prompts for password-protected sites.",
+      "visual": 0
+    },
+    {
+      "say": "Form fields now offer suggestions as you type, and Bitwarden's autofill suggestions show up as a list below login fields.",
+      "visual": 0
+    },
+    {
+      "say": "Microsoft Teams calls can now be joined, and a new Flatpak install is about 115 megabytes smaller.",
+      "visual": 0,
+      "stat": "115 MB",
+      "statLabel": "smaller Flatpak"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

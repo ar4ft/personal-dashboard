@@ -1,0 +1,21 @@
+{
+  "hook": "A backdoor hid as a Nix update service.",
+  "hookText": "Backdoor found on a NixOS laptop",
+  "beats": [
+    {
+      "say": "A NixOS user found a backdoor on their laptop: a 12 megabyte Go binary posing as a Nix update service, with its own timer.",
+      "visual": 0,
+      "stat": "12 MB",
+      "statLabel": "Go binary"
+    },
+    {
+      "say": "The files were not managed by home-manager and were not symlinks into the Nix store, which is what made them stand out.",
+      "visual": 0
+    },
+    {
+      "say": "The timeline shows it arriving on October 22nd, but where it came from is still untraced.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
