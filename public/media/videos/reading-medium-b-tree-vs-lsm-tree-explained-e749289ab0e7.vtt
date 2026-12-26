@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.918
+Postgres and RocksDB
+
+00:00:01.730 --> 00:00:02.932
+bet opposite ways
+
+00:00:03.462 --> 00:00:04.605
+Every insert makes
+
+00:00:04.417 --> 00:00:05.466
+a storage engine
+
+00:00:05.278 --> 00:00:06.162
+bet on reads
+
+00:00:05.974 --> 00:00:06.987
+versus writes
+
+00:00:07.127 --> 00:00:08.553
+B-trees update sorted
+
+00:00:08.365 --> 00:00:09.520
+pages in place
+
+00:00:09.591 --> 00:00:11.018
+keeping reads fast
+
+00:00:10.877 --> 00:00:11.867
+and predictable
+
+00:00:12.406 --> 00:00:13.927
+LSM trees instead
+
+00:00:13.750 --> 00:00:15.153
+append writes sequentially
+
+00:00:14.965 --> 00:00:16.073
+to memory and
+
+00:00:15.885 --> 00:00:17.394
+immutable sorted files
+
+00:00:17.465 --> 00:00:18.738
+trading extra read
+
+00:00:18.550 --> 00:00:19.811
+checks and background
+
+00:00:19.623 --> 00:00:21.026
+compaction for higher
+
+00:00:20.838 --> 00:00:21.769
+write throughput
+
+00:00:22.286 --> 00:00:23.123
+In the author's
+
+00:00:22.935 --> 00:00:23.783
+toy test
+
+00:00:23.878 --> 00:00:24.986
+the LSM wrote
+
+00:00:24.798 --> 00:00:25.918
+four point seven
+
+00:00:25.729 --> 00:00:26.849
+times the logical
+
+00:00:26.661 --> 00:00:27.580
+bytes against the
+
+00:00:27.392 --> 00:00:28.559
+B-tree's thirty-two
+
+00:00:28.371 --> 00:00:29.267
+point six
+
+00:00:29.432 --> 00:00:30.422
+but needed three
+
+00:00:30.234 --> 00:00:31.094
+run checks per
+
+00:00:30.906 --> 00:00:32.168
+missing lookup instead
+
+00:00:31.979 --> 00:00:32.569
+of one
+
+00:00:33.102 --> 00:00:34.116
+Full story on
+
+00:00:33.927 --> 00:00:34.823
+the dashboard

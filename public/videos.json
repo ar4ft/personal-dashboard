@@ -2,6 +2,252 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51046184",
+      "feedId": "hn:51046184",
+      "title": "A proposal for a new KDE design system",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@858b3005ca800f0f482a7904296cbaa188191a03/hn-51046184.mp4",
+      "poster": "media/videos/hn-51046184.jpg",
+      "captions": "media/videos/hn-51046184.vtt",
+      "duration": 37.75,
+      "transcript": "One designer rebuilt KDE's whole look. This is a personal proposal, not a KDE decision: a complete visual style for KDE Plasma and its applications, called Tokamak. Alongside the specification sits a gallery of mockups showing forty-seven application windows and twenty-nine Plasma screens, in light and dark schemes. Tokamak builds the interface from four materials: Pastel for solid surfaces, Frost for popups and menus, Glaze for clickable controls lit from the pointer, and Veil to focus the active element. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:43:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51047663",
+      "feedId": "hn:51047663",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0f569d6ada4fcaa074d680f6693b6010014b7707/hn-51047663.mp4",
+      "poster": "media/videos/hn-51047663.jpg",
+      "captions": "media/videos/hn-51047663.vtt",
+      "duration": 34.43,
+      "transcript": "Old USB-B ports can become USB-C. C-Portify is a small conversion kit that replaces a through-hole USB-B connector with USB-C, for devices stuck with the older port. You order the boards from PCBway or use the gerber files: the main PCB is one point six millimetres thick, the face plate one point two. Then desolder the USB-B connector, clean the holes, align the kit and solder it in place. DIY kits run ten euros for three, assembled fifteen. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:42:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51052301",
+      "feedId": "hn:51052301",
+      "title": "Challenging projects every programmer should try (2019)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9192164f96396574dd68f58b363a6054498ebc96/hn-51052301.mp4",
+      "poster": "media/videos/hn-51052301.jpg",
+      "captions": "media/videos/hn-51052301.vtt",
+      "duration": 34.43,
+      "transcript": "Build these, learn how software works. A classic list for developers who want a side project but do not know what to build: projects that teach a lot, and teach more each time you rebuild them. Start with a text editor. Storing the document, handling a cursor that remembers its column, then undo and word wrapping, expose details you never notice as a user. The list runs on through emulators, starting with the simple CHIP-8 console before a real one, and has since grown two sequels. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:42:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51053511",
+      "feedId": "hn:51053511",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://github.com/daedlock/hyperbox",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e75cfd7d87607dcb5dce7ee341bbaa0543a29d1c/hn-51053511.mp4",
+      "poster": "media/videos/hn-51053511.jpg",
+      "captions": "media/videos/hn-51053511.vtt",
+      "duration": 30.81,
+      "transcript": "One calm window for every email account. Hyperbox is a fast email client for Linux, macOS and Windows, written in Rust, putting every account in one calm window. A calendar and booking links sit beside your mail, and your mail stays on your computer rather than someone else's server. It installs through Homebrew on Mac, Scoop or an installer on Windows, and AppImage, Arch or Nix on Linux, and the app updates itself. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:41:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51054158",
+      "feedId": "hn:51054158",
+      "title": "End of an Era",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6749f1cb6ea8f76eb8c76332c723a41d70f6eebb/hn-51054158.mp4",
+      "poster": "media/videos/hn-51054158.jpg",
+      "captions": "media/videos/hn-51054158.vtt",
+      "duration": 38.23,
+      "transcript": "Software as we know it just ended. A macOS developer says he is mourning the end of software as we know it, as agent-driven development turned from accelerator into unstoppable force. Within a day, a coding agent built him an iPhone 5 emulation core that boots iOS 6 from the original firmware, then added cellular, camera and iPad models. It also decompiled SimCity 2000 and had a real city map running in a Swift engine within twenty minutes. His verdict: traditional IDEs, middleware and platform exclusivity are over. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:41:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51055548",
+      "feedId": "hn:51055548",
+      "title": "Hardening Neural Networks for Space",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@185f51aa37df35cf22877c6e10e74b4f40fe9c78/hn-51055548.mp4",
+      "poster": "media/videos/hn-51055548.jpg",
+      "captions": "media/videos/hn-51055548.vtt",
+      "duration": 37.91,
+      "transcript": "One cosmic ray can silently break a model. Deep learning models are heading into spacecraft, particle detectors and reactors, where a high-energy particle can flip bits in memory and silently change a model's performance. Berkeley researchers introduce Projection Healing, a runtime defense that detects the damage and repairs weights and activations at inference time, without keeping extra copies of the network. On commodity hardware it gives roughly a two-times increase in survivability, a meaningful margin when the hardware itself is hard to protect. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:40:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51055742",
+      "feedId": "hn:51055742",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@18989022f45ead4cfbf2bd76b0bffb52214625c5/hn-51055742.mp4",
+      "poster": "media/videos/hn-51055742.jpg",
+      "captions": "media/videos/hn-51055742.vtt",
+      "duration": 35.51,
+      "transcript": "Thinner than copper, and better than copper. Stanford researchers found that in the smallest wires, niobium phosphide becomes a better and more energy-efficient conductor than copper. Copper is like a pipe narrowed to a straw: the walls impede the flow. Niobium phosphide's surfaces are, in their words, electrically more slippery at small scales. They built nanoribbons five to six nanometres wide and about one point five thick. It works at room temperature with standard fabrication, promising for high-density chips. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:40:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-0a46674e-284c-41e4-8e62-940ac12d5900",
+      "feedId": "reading:ft-0a46674e-284c-41e4-8e62-940ac12d5900",
+      "title": "Amazon falls further behind Starlink in satellite internet race",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6d03c982f1d4a0b3f9c930f270218dc075aeb1cd/reading-ft-0a46674e-284c-41e4-8e62-940ac12d5900.mp4",
+      "poster": "media/videos/reading-ft-0a46674e-284c-41e4-8e62-940ac12d5900.jpg",
+      "captions": "media/videos/reading-ft-0a46674e-284c-41e4-8e62-940ac12d5900.vtt",
+      "duration": 30.67,
+      "transcript": "Amazon is losing the satellite race. The Financial Times reports Amazon falling further behind Starlink in the race to build a satellite internet network that can compete globally. The cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin for getting its satellites up. That dependence is the story: while Starlink builds out its constellation, Amazon's rival network hinges on a rocket company still proving itself. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:39:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51058031",
+      "feedId": "hn:51058031",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ce3b70122aac0a638a724586e8c7c6d6f0038592/hn-51058031.mp4",
+      "poster": "media/videos/hn-51058031.jpg",
+      "captions": "media/videos/hn-51058031.vtt",
+      "duration": 30.16,
+      "transcript": "Push back, and the medical advice crumbles. A study in Science examines a worrying failure mode: large language models abandoning safe medical advice when patients resist it. The title says it plainly. Advice that starts out safe does not necessarily stay safe under patient pushback. For anyone using a chatbot for health questions, that is the risk to remember: a confident answer can bend toward what the patient wants to hear. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:39:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-g",
+      "feedId": "reading:medium-core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-gated-corners-b99816998280",
+      "title": "Core NFC on iPhone: Reader Sessions, Tag Types, NDEF Bytes and the Gated Corners",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://hari51215.medium.com/core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-gated-corners-b99816998280?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b0fb89771f05aa83b444b9b802d8af27e1d37fa7/reading-medium-core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-g.mp4",
+      "poster": "media/videos/reading-medium-core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-g.jpg",
+      "captions": "media/videos/reading-medium-core-nfc-on-iphone-reader-sessions-tag-types-ndef-bytes-and-the-g.vtt",
+      "duration": 33.47,
+      "transcript": "iPhone NFC goes deeper than tap-to-pay. Core NFC is how iPhone apps read and write NFC tags, and this deep dive goes well past the basics. It covers reader sessions, the different tag types an iPhone can meet, and the raw NDEF bytes underneath, the layer most tutorials skip entirely. It also talks directly to ISO 7816, MIFARE and FeliCa chips, and maps the gated corners: what Apple's entitlements lock away from your app. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:38:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-ever",
+      "feedId": "reading:wired-google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "source": "Reading",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bb17a4751223b101adf24b5bea8ca08550ff5310/reading-wired-google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-ever.mp4",
+      "poster": "media/videos/reading-wired-google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-ever.jpg",
+      "captions": "media/videos/reading-wired-google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-ever.vtt",
+      "duration": 36.28,
+      "transcript": "Gemini Gems are becoming Skills. Google is retiring Gems, the custom versions of Gemini added in August 2024, and replacing them inside the app with Skills. Skills will be available to every Gemini user, paying or not. Gems began as a paid feature and only reached free accounts in March 2025. Personal accounts started transitioning in November 2026, Workspace Business follows in March 2027 and Education that June, automatically, unless you delete your Gems first. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:38:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51060195",
+      "feedId": "hn:51060195",
+      "title": "2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0bff7960e4aab3edb77ccbdcbdb455ede3dea1e4/hn-51060195.mp4",
+      "poster": "media/videos/hn-51060195.jpg",
+      "captions": "media/videos/hn-51060195.vtt",
+      "duration": 28.34,
+      "transcript": "100 tokens a second on 2.5 watts. UC Santa Cruz reports what it calls the world's most energy-efficient large language model, built on brain-inspired chips. The model has two point seven billion parameters and runs at one hundred tokens per second. And it does that using just two point five watts, a small fraction of what conventional hardware would draw to run a model of this size at this speed. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:38:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-qr-code-damage-test-scans-worked-at-4-21-covered-not-the-7-30-on-",
+      "feedId": "reading:medium-qr-code-damage-test-scans-worked-at-4-21-covered-not-the-7-30-on-the-label-9fd94b884839",
+      "title": "QR code damage test: scans worked at 4–21% covered, not the 7–30% on the label",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://medium.com/@tabishhassan01998/qr-code-damage-test-scans-worked-at-4-21-covered-not-the-7-30-on-the-label-9fd94b884839?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eccf491a4876ea2753c76883a6f39ac5619fc516/reading-medium-qr-code-damage-test-scans-worked-at-4-21-covered-not-the-7-30-on-.mp4",
+      "poster": "media/videos/reading-medium-qr-code-damage-test-scans-worked-at-4-21-covered-not-the-7-30-on-.jpg",
+      "captions": "media/videos/reading-medium-qr-code-damage-test-scans-worked-at-4-21-covered-not-the-7-30-on-.vtt",
+      "duration": 40.48,
+      "transcript": "QR codes survive half the promised damage. Every guide quotes QR error correction at seven, fifteen, twenty-five and thirty percent. This test covered real codes and measured what actually scans. A white box in the middle still scanned at only four, nine, fourteen and twenty-one percent covered, across the four levels. The usual default, level M, held nine. Scattered damage was far worse, and fifteen percent killed almost every code. The advice: use level Q or H if a code can get dirty, and keep logos under about ten percent. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:37:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-b-tree-vs-lsm-tree-explained-e749289ab0e7",
+      "feedId": "reading:medium-b-tree-vs-lsm-tree-explained-e749289ab0e7",
+      "title": "B-Tree vs LSM Tree, Explained",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://beerus11.medium.com/b-tree-vs-lsm-tree-explained-e749289ab0e7?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f826b3d463f4e798f2f41d48eb00ef8c33c09544/reading-medium-b-tree-vs-lsm-tree-explained-e749289ab0e7.mp4",
+      "poster": "media/videos/reading-medium-b-tree-vs-lsm-tree-explained-e749289ab0e7.jpg",
+      "captions": "media/videos/reading-medium-b-tree-vs-lsm-tree-explained-e749289ab0e7.vtt",
+      "duration": 35.85,
+      "transcript": "Postgres and RocksDB bet opposite ways. Every insert makes a storage engine bet on reads versus writes. B-trees update sorted pages in place, keeping reads fast and predictable. LSM trees instead append writes sequentially to memory and immutable sorted files, trading extra read checks and background compaction for higher write throughput. In the author's toy test, the LSM wrote four point seven times the logical bytes against the B-tree's thirty-two point six, but needed three run checks per missing lookup instead of one. Full story on the dashboard.",
+      "createdAt": "2026-12-26T13:37:04Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-wired-this-is-what-a-quantum-guitar-sounds-like",
       "feedId": "reading:wired-this-is-what-a-quantum-guitar-sounds-like",
       "title": "This Is What a Quantum Guitar Sounds Like",
