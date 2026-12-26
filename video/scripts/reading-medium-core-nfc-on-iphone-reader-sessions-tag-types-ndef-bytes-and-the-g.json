@@ -1,0 +1,19 @@
+{
+  "hook": "iPhone NFC goes deeper than tap-to-pay.",
+  "hookText": "Core NFC on iPhone",
+  "beats": [
+    {
+      "say": "Core NFC is how iPhone apps read and write NFC tags, and this deep dive goes well past the basics.",
+      "visual": 0
+    },
+    {
+      "say": "It covers reader sessions, the different tag types an iPhone can meet, and the raw NDEF bytes underneath, the layer most tutorials skip entirely.",
+      "visual": 1
+    },
+    {
+      "say": "It also talks directly to ISO 7816, MIFARE and FeliCa chips, and maps the gated corners: what Apple's entitlements lock away from your app.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

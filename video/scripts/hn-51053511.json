@@ -1,0 +1,21 @@
+{
+  "hook": "One calm window for every email account.",
+  "hookText": "Hyperbox email client",
+  "beats": [
+    {
+      "say": "Hyperbox is a fast email client for Linux, macOS and Windows, written in Rust, putting every account in one calm window.",
+      "visual": 0
+    },
+    {
+      "say": "A calendar and booking links sit beside your mail, and your mail stays on your computer rather than someone else's server.",
+      "visual": 1
+    },
+    {
+      "say": "It installs through Homebrew on Mac, Scoop or an installer on Windows, and AppImage, Arch or Nix on Linux, and the app updates itself.",
+      "visual": 2,
+      "stat": "3",
+      "statLabel": "platforms supported"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

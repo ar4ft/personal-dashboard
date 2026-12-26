@@ -1,0 +1,23 @@
+{
+  "hook": "100 tokens a second on 2.5 watts.",
+  "hookText": "A brain-inspired LLM",
+  "beats": [
+    {
+      "say": "UC Santa Cruz reports what it calls the world's most energy-efficient large language model, built on brain-inspired chips.",
+      "visual": 0
+    },
+    {
+      "say": "The model has two point seven billion parameters and runs at one hundred tokens per second.",
+      "visual": 1,
+      "stat": "100 tok/s",
+      "statLabel": "generation speed"
+    },
+    {
+      "say": "And it does that using just two point five watts, a small fraction of what conventional hardware would draw to run a model of this size at this speed.",
+      "visual": 2,
+      "stat": "2.5 W",
+      "statLabel": "power draw"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

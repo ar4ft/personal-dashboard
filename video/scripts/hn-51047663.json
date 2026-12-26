@@ -1,0 +1,23 @@
+{
+  "hook": "Old USB-B ports can become USB-C.",
+  "hookText": "C-Portify conversion kit",
+  "beats": [
+    {
+      "say": "C-Portify is a small conversion kit that replaces a through-hole USB-B connector with USB-C, for devices stuck with the older port.",
+      "visual": 0
+    },
+    {
+      "say": "You order the boards from PCBway or use the gerber files: the main PCB is one point six millimetres thick, the face plate one point two.",
+      "visual": 1,
+      "stat": "1.6 mm",
+      "statLabel": "main board thickness"
+    },
+    {
+      "say": "Then desolder the USB-B connector, clean the holes, align the kit and solder it in place. DIY kits run ten euros for three, assembled fifteen.",
+      "visual": 2,
+      "stat": "€10",
+      "statLabel": "for three DIY kits"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

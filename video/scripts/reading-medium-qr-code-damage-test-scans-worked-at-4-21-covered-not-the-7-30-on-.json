@@ -1,0 +1,23 @@
+{
+  "hook": "QR codes survive half the promised damage.",
+  "hookText": "QR damage, measured",
+  "beats": [
+    {
+      "say": "Every guide quotes QR error correction at seven, fifteen, twenty-five and thirty percent. This test covered real codes and measured what actually scans.",
+      "visual": 0
+    },
+    {
+      "say": "A white box in the middle still scanned at only four, nine, fourteen and twenty-one percent covered, across the four levels. The usual default, level M, held nine.",
+      "visual": 1,
+      "stat": "4–21%",
+      "statLabel": "actually survived"
+    },
+    {
+      "say": "Scattered damage was far worse, and fifteen percent killed almost every code. The advice: use level Q or H if a code can get dirty, and keep logos under about ten percent.",
+      "visual": 2,
+      "stat": "~10%",
+      "statLabel": "max logo area"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

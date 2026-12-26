@@ -1,0 +1,21 @@
+{
+  "hook": "One cosmic ray can silently break a model.",
+  "hookText": "Hardening neural networks for space",
+  "beats": [
+    {
+      "say": "Deep learning models are heading into spacecraft, particle detectors and reactors, where a high-energy particle can flip bits in memory and silently change a model's performance.",
+      "visual": 0
+    },
+    {
+      "say": "Berkeley researchers introduce Projection Healing, a runtime defense that detects the damage and repairs weights and activations at inference time, without keeping extra copies of the network.",
+      "visual": 1
+    },
+    {
+      "say": "On commodity hardware it gives roughly a two-times increase in survivability, a meaningful margin when the hardware itself is hard to protect.",
+      "visual": 2,
+      "stat": "2×",
+      "statLabel": "survivability increase"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

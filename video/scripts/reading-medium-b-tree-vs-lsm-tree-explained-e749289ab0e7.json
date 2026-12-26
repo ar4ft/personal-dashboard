@@ -1,0 +1,21 @@
+{
+  "hook": "Postgres and RocksDB bet opposite ways.",
+  "hookText": "B-Tree vs LSM Tree",
+  "beats": [
+    {
+      "say": "Every insert makes a storage engine bet on reads versus writes. B-trees update sorted pages in place, keeping reads fast and predictable.",
+      "visual": 0
+    },
+    {
+      "say": "LSM trees instead append writes sequentially to memory and immutable sorted files, trading extra read checks and background compaction for higher write throughput.",
+      "visual": 1
+    },
+    {
+      "say": "In the author's toy test, the LSM wrote four point seven times the logical bytes against the B-tree's thirty-two point six, but needed three run checks per missing lookup instead of one.",
+      "visual": 2,
+      "stat": "4.7× vs 32.6×",
+      "statLabel": "write amplification"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
